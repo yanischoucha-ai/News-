@@ -531,9 +531,12 @@ function build() {
   const schedule = readSchedule();
   const published = schedule.filter((a) => a.slug).sort((a, b) => b.date.localeCompare(a.date));
 
+  // Les articles en noindex restent en ligne mais sortent des listes.
+  const listed = published.filter((a) => !NOINDEX.includes(a.slug));
+
   ['fr', 'en'].forEach((lang) => {
-    buildLangIndex(lang, published, schedule);
-    CATS.forEach((cat) => buildCategory(lang, cat, schedule, published));
+    buildLangIndex(lang, listed, schedule);
+    CATS.forEach((cat) => buildCategory(lang, cat, schedule, listed));
     Object.keys(PAGES).forEach((k) => buildStaticPage(k, lang));
     EX.TOOLS.forEach((t) => buildTool(t, lang));
     buildToolsIndex(lang);
@@ -548,7 +551,7 @@ function build() {
       .forEach((d) => processArticle(path.join(ROOT, lang, d.name), lang));
   });
 
-  buildHome(published);
+  buildHome(listed);
   buildSitemap(published);
   buildLlms(published);
   applyNoindex();

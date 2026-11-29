@@ -277,6 +277,8 @@ ${contactForm('en')}`,
 };
 
 // Articles mis en noindex tant qu'ils n'ont pas été réécrits au niveau des règles actuelles (docs/EDITORIAL.md)
-const NOINDEX = [];
+const NOINDEX = [
+  '/fr/7-outils-ia-business-2026.html', // 29 nov. : hors piliers, générique, prix périmés
+];
 
 module.exports = { BRAND, DOMAIN, YEAR, READERS, CATS, pillarForDate, PAGES, catPath, T, PAGE_CONTENT, NOINDEX };

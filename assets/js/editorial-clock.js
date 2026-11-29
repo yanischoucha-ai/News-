@@ -21,7 +21,7 @@
   const SCHEDULE = [
     // ── PUBLIÉS ──────────────────────────────────────────────────────────────
     // Mardi 10 nov (IA)
-    { date: "2026-11-10", title: "Conciergerie Airbnb à 20 % ou gestion directe : le calcul qui tranche en 2026", lang: "fr", slug: "/fr/automatiser-conciergerie-airbnb.html", tag: "Conciergerie", cat: "hotes", min: 6, desc: "À 20 % de commission, une conciergerie doit faire passer l'occupation de 65 à 81 % pour battre la gestion directe. Calcul, coûts d'outils et seuil d'heures." },
+    { date: "2026-11-10", title: "Conciergerie Airbnb à 20 % ou gestion directe : le calcul qui tranche en 2026", lang: "fr", slug: "/fr/automatiser-conciergerie-airbnb.html", tag: "Conciergerie", cat: "hotes", min: 6, desc: "Commission de 20 % : dans cet exemple, la conciergerie doit atteindre 81 % d'occupation (79,8 % avec les outils) pour égaler la gestion directe." },
     { date: "2026-11-10", title: "Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss", lang: "en", slug: "/en/airbnb-host-concierge-app-2026.html", tag: "Airbnb", cat: "hotes", min: 5, desc: "Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe." },
     // Mercredi 11 nov (Immobilier)
     { date: "2026-11-11", title: "IA et artisans : par où commencer quand 27 % seulement s'y mettent", lang: "fr", slug: "/fr/ia-pour-artisans-comment-se-lancer.html", tag: "IA & PME", cat: "artisans", min: 5, desc: "27 % des artisans utilisent l'IA, moins de 10 % dans le BTP : les trois usages à tester d'abord, le calcul de gain à refaire et les règles CNIL sur les appels." },
@@ -34,7 +34,7 @@
 
     // ── SEMAINE 47 (19–22 nov) ───────────────────────────────────────────────
     // Jeu 19 — Contractors & artisans
-    { date: "2026-11-19", title: "Devis : répondre dans l'heure sans y passer 2 h par jour (calcul et gabarit)", lang: "fr", slug: "/fr/devis-repondre-vite-sans-y-passer-2h-par-jour.html", tag: "Artisans", cat: "artisans", min: 8, desc: "Un point de taux de signature vaut 390 € de marge par mois sur 20 devis à 6 500 €. Le calcul à refaire, le devis d'une page conforme et deux messages à copier." },
+    { date: "2026-11-19", title: "Devis : répondre dans l'heure sans y passer 2 h par jour (calcul et gabarit)", lang: "fr", slug: "/fr/devis-repondre-vite-sans-y-passer-2h-par-jour.html", tag: "Artisans", cat: "artisans", min: 8, desc: "Sur 20 devis à 6 500 € et 30 % de marge, un point de signature vaut 390 € par mois. Le calcul, les mentions obligatoires et deux messages à copier." },
     { date: "2026-11-19", title: "Contractor Google Reviews in 2026: The Rating Math and What Google Now Removes", lang: "en", slug: "/en/contractor-google-reviews-2026-rating-math-policy.html", tag: "Contractors", cat: "artisans", min: 7, desc: "BrightLocal's 2026 survey says 47% skip businesses under 20 reviews. How many reviews lift 4.3 to 4.5, what Google bars you from asking, and what changed this fall." },
     // Ven 20 — Tech & outils productivité
     { date: "2026-11-20", title: "Meublé de tourisme classé F : la pompe à chaleur se rembourse en 3 à 10 ans, mais sans MaPrimeRénov'", lang: "fr", slug: "/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.html", tag: "Durable", cat: "hotes", min: 9, desc: "DPE F ou G en meublé de tourisme : calendrier 2025-2034, fin annoncée des aides au 1er janvier 2027, calcul de retour sur investissement refaisable." },
