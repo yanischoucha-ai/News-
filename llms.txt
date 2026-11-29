@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Best Time to Post on LinkedIn for SaaS: Test Your Own](https://www.margebrief.com/en/best-time-to-post-linkedin-b2b-saas-test-2026): Best time to post on LinkedIn for B2B SaaS: four 2026 benchmarks disagree. See the US time zone math and how many posts it takes to test yours.
 - [1099 Rate vs W-2 Salary: The 2027 Math](https://www.margebrief.com/en/1099-rate-vs-w2-salary-2027-math): What 1099 hourly rate matches a $60k, $90k or $120k W-2 salary? Worked 2027 math on payroll tax, health premiums, billable hours, plus a quote template.
 - [SaaS Content Calendar: Notion vs Airtable vs Sheets](https://www.margebrief.com/en/saas-content-calendar-notion-vs-airtable-vs-sheets-2026): Content calendar costs for a six-person SaaS team: Notion, Airtable and Google Sheets seat math, free-plan limits and break-even hours (November 2026).
 - [Trade Pricing 2026: Set an Hourly Rate That Holds Margin](https://www.margebrief.com/en/trade-pricing-2026-hourly-rate-that-holds-margin): Trade pricing in 2026: a billable-hour rate formula using BLS data, fuel surcharge math, and how many jobs you can lose after raising prices.
@@ -24,6 +25,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Quand publier sur LinkedIn : 4 études, aucun accord](https://www.margebrief.com/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026): Quand publier sur LinkedIn pour un SaaS B2B ? Quatre études se contredisent : voici leurs horaires, leurs limites et le calcul pour tester le vôtre.
 - [Augmenter ses prix en micro : le piège du seuil de TVA](https://www.margebrief.com/fr/augmenter-prix-micro-entreprise-seuil-tva-2026): Hausse de 20 % en micro-entreprise : combien de chantiers perdre sans gagner moins, et ce que change le seuil de TVA de 37 500 €. Calculs et message.
 - [Calendrier éditorial SaaS : Notion, Airtable ou tableur ?](https://www.margebrief.com/fr/calendrier-editorial-saas-notion-airtable-tableur-2026): Calendrier éditorial SaaS : coût de Notion, Airtable et Google Sheets pour 6 personnes, limites des offres gratuites et seuil de rentabilité (nov. 2026).
 - [Tarif horaire artisan 2026 : le calcul avant d'augmenter](https://www.margebrief.com/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation): Tarif horaire artisan : la formule sur les heures facturables, l'effet Smic et gazole de novembre 2026, et les chantiers que vous pouvez perdre.
