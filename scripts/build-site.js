@@ -113,7 +113,7 @@ const footer = (lang) => {
 <div class="sf-inner">
 <div class="sf-brand"><a class="sf-logo" href="/">${BRAND}</a><p>${esc(t.footAbout)}</p></div>
 <div class="sf-col"><p class="sf-h">${t.footTitle1}</p>${CATS.map((c) => `<a href="${catPath(lang, c.id)}">${esc(c[lang].name)}</a>`).join('')}</div>
-<div class="sf-col"><p class="sf-h">${t.footTitle2}</p><a href="/${lang}/">${esc(t.latest)}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><a href="${lang === 'fr' ? '/fr/tribune' : '/en/community'}">${lang === 'fr' ? 'Tribune des auteurs' : 'Community voices'}</a><a href="${PAGES.method[lang]}">${lang === 'fr' ? 'Comment nous travaillons' : 'How we work'}</a><a href="${PAGES.reuse[lang]}">${esc(t.reuse)}</a><a href="${PAGES.about[lang]}">${lang === 'fr' ? 'À propos' : 'About'}</a><a href="${PAGES.money[lang]}">${lang === 'fr' ? 'Comment nous gagnons de l’argent' : 'How we make money'}</a><a href="${PAGES.contact[lang]}">Contact</a><a href="${PAGES.legal[lang]}">${lang === 'fr' ? 'Mentions légales' : 'Legal notice'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="/${other}/">${esc(t.other)}</a></div>
+<div class="sf-col"><p class="sf-h">${t.footTitle2}</p><a href="/${lang}">${esc(t.latest)}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><a href="${lang === 'fr' ? '/fr/tribune' : '/en/community'}">${lang === 'fr' ? 'Tribune des auteurs' : 'Community voices'}</a><a href="${PAGES.method[lang]}">${lang === 'fr' ? 'Comment nous travaillons' : 'How we work'}</a><a href="${PAGES.reuse[lang]}">${esc(t.reuse)}</a><a href="${PAGES.about[lang]}">${lang === 'fr' ? 'À propos' : 'About'}</a><a href="${PAGES.money[lang]}">${lang === 'fr' ? 'Comment nous gagnons de l’argent' : 'How we make money'}</a><a href="${PAGES.contact[lang]}">Contact</a><a href="${PAGES.legal[lang]}">${lang === 'fr' ? 'Mentions légales' : 'Legal notice'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="/${other}/">${esc(t.other)}</a></div>
 </div>
 <div class="sf-legal">${esc(lang === 'fr' ? `${BRAND} est édité par ` : `${BRAND} is published by `)}<a href="https://alturacom-production.odoo.com" rel="noopener">AlturaCom</a>. ${esc(t.legal)} <a href="${PAGES.reuse[lang]}">${esc(t.legalMore)}</a>.</div>
 </footer>`;
@@ -136,14 +136,14 @@ const shortTitle = (t) => {
 };
 const nav = (lang, alt, current) => {
   const t = T[lang]; const m = MH[lang];
-  const nl = current === 'home' ? '#newsletter' : `/${lang}/#newsletter`;
+  const nl = current === 'home' ? '#newsletter' : `/${lang}#newsletter`;
   const menuLbl = lang === 'fr' ? 'Menu' : 'Menu';
   const cats = CATS.map((c) => `<a href="${catPath(lang, c.id)}"${c.id === current ? ' aria-current="page"' : ''}>${esc(c[lang].name)}</a>`).join('');
   return `<!--S:HEAD-->
 <a class="skip-link" href="#contenu">${lang === 'fr' ? 'Aller au contenu' : 'Skip to content'}</a>
 <header class="mh">
   <div class="mh-bar">
-    <a class="mh-logo" href="/${lang}/">${BRAND}<i>.</i></a>
+    <a class="mh-logo" href="/${lang}">${BRAND}<i>.</i></a>
     <p class="mh-tag">${esc(m.tag)}</p>
     <div class="mh-tools">
       <a class="mh-write mh-tools-link" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}">${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a>
@@ -155,7 +155,7 @@ const nav = (lang, alt, current) => {
   </div>
   <nav class="mh-nav" id="mh-menu" aria-label="${esc(t.cats)}">
     <div class="mh-nav-in">
-      <a class="mh-nav-home" href="/${lang}/"${current === 'home' ? ' aria-current="page"' : ''}>${esc(t.latest)}</a>
+      <a class="mh-nav-home" href="/${lang}"${current === 'home' ? ' aria-current="page"' : ''}>${esc(t.latest)}</a>
       ${cats}
       <div class="mh-nav-extra"><a class="mh-nav-tools" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"${current === 'tools' ? ' aria-current="page"' : ''}>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><a class="mh-nav-cta" href="${nl}">${m.sub}</a></div>
     </div>
@@ -259,8 +259,8 @@ ${calendar(lang, schedule)}
 <div class="j-wrap">${catSecs}</div>
 <div style="height:2.5rem"></div>`;
   wr(`${lang}/index.html`, shell({
-    lang, title: `${t.siteTitle} | ${BRAND}`, desc: t.siteDesc, urlPath: `/${lang}/`, alt: { fr: '/fr/', en: '/en/' }, body, current: 'home',
-    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${BRAND} — ${t.siteTitle}`, description: t.siteDesc, url: `${DOMAIN}/${lang}/`, inLanguage: t.locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } },
+    lang, title: `${t.siteTitle} | ${BRAND}`, desc: t.siteDesc, urlPath: `/${lang}`, alt: { fr: '/fr', en: '/en' }, body, current: 'home',
+    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${BRAND} — ${t.siteTitle}`, description: t.siteDesc, url: `${DOMAIN}/${lang}`, inLanguage: t.locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } },
   }));
 }
 
@@ -345,7 +345,7 @@ function setBlock(html, name, inner, fallback) {
 
 function processArticle(file, lang) {
   let html = fs.readFileSync(file, 'utf8');
-  const alt = { fr: '/fr/', en: '/en/' };
+  const alt = { fr: '/fr', en: '/en' };
   if (!html.includes('assets/css/site.css')) html = html.replace('</head>', '  <link rel="stylesheet" href="/assets/css/site.css">\n</head>');
   if (!html.includes('assets/css/journal.css')) html = html.replace('</head>', `  ${FONTS}\n  <link rel="stylesheet" href="/assets/css/journal.css">\n</head>`);
   if (/property="og:site_name"/.test(html)) html = html.replace(/<meta property="og:site_name" content="[^"]*">/, `<meta property="og:site_name" content="${BRAND}">`);
@@ -404,9 +404,9 @@ function buildHome(published) {
 </a>`).join('\n');
   const catRow = (lang) => `<div class="s-cats-row"><div class="s-cats-label">${lang === 'fr' ? '🇫🇷 Rubriques' : '🇬🇧 Topics'}</div><div class="s-cats">${CATS.map((c) => `<a href="${catPath(lang, c.id)}">${esc(c[lang].name)}</a>`).join('')}</div></div>`;
   const m = MH.fr;
-  const band = `<section class="j-nl" id="newsletter"><div class="j-nl-in"><div><h2>${esc(m.nlH)}</h2><p>${esc(m.nlP)} <a href="/en/">${esc(T.fr.gateway)}</a></p></div><div>${nlForm('fr', 'root', T.fr.nlCta)}<p class="s-form-note">${esc(T.fr.note)}</p></div></div></section>`;
+  const band = `<section class="j-nl" id="newsletter"><div class="j-nl-in"><div><h2>${esc(m.nlH)}</h2><p>${esc(m.nlP)} <a href="/en">${esc(T.fr.gateway)}</a></p></div><div>${nlForm('fr', 'root', T.fr.nlCta)}<p class="s-form-note">${esc(T.fr.note)}</p></div></div></section>`;
   html = setBlock(html, 'HERO', band);
-  const head = nav('fr', { fr: '/fr/', en: '/en/' }, 'home');
+  const head = nav('fr', { fr: '/fr', en: '/en' }, 'home');
   if (/<!--S:HEAD-->/.test(html)) html = setBlock(html, 'HEAD', head.replace(/^<!--S:HEAD-->\n|\n<!--\/S:HEAD-->$/g, ''));
   else html = html.replace(/<nav>[\s\S]*?<\/nav>/, () => head);
   if (!html.includes('assets/css/journal.css')) html = html.replace('</head>', `  ${FONTS}\n  <link rel="stylesheet" href="assets/css/journal.css">\n</head>`);
@@ -431,7 +431,7 @@ function buildSitemap(published) {
     <changefreq>${freq}</changefreq>
     <priority>${prio}</priority>${alt ? `\n    <xhtml:link rel="alternate" hreflang="fr" href="${DOMAIN}${alt.fr}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${DOMAIN}${alt.en}"/>` : ''}
   </url>`;
-  const out = [url('/', latest, 'daily', '1.0'), url('/fr/', latest, 'daily', '0.9', { fr: '/fr/', en: '/en/' }), url('/en/', latest, 'daily', '0.9', { fr: '/fr/', en: '/en/' })];
+  const out = [url('/', latest, 'daily', '1.0'), url('/fr', latest, 'daily', '0.9', { fr: '/fr', en: '/en' }), url('/en', latest, 'daily', '0.9', { fr: '/fr', en: '/en' })];
   CATS.forEach((c) => ['fr', 'en'].forEach((l) => out.push(url(catPath(l, c.id), latest, 'daily', '0.7', { fr: catPath('fr', c.id), en: catPath('en', c.id) }))));
   Object.values(PAGES).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], latest, 'yearly', '0.3', pg))));
   out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }));

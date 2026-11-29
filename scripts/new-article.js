@@ -77,8 +77,8 @@ function render(a, words, catId) {
   const human = fr ? `${d} ${FR_M[m - 1]} ${y}` : `${EN_M[m - 1]} ${d}, ${y}`;
   const mins = Math.max(1, Math.round(words / 220));
   const L = fr
-    ? { read: 'min de lecture', share: '🔗 Copier le lien', sum: 'En résumé :', toc: 'Sommaire', sources: 'Sources', faq: 'Questions fréquentes', back: '← Tous les articles', cite: 'Citer cet article', citeTpl: `Source : « ${a.title} », ${BRAND}, ${human}, ${url}`, nav: 'Articles', other: 'English', otherHref: '/en/', home: '/fr/' }
-    : { read: 'min read', share: '🔗 Copy link', sum: 'In short:', toc: 'Contents', sources: 'Sources', faq: 'Frequently asked questions', back: '← All articles', cite: 'Cite this article', citeTpl: `Source: “${a.title}”, ${BRAND}, ${human}, ${url}`, nav: 'Articles', other: 'Français', otherHref: '/fr/', home: '/en/' };
+    ? { read: 'min de lecture', share: '🔗 Copier le lien', sum: 'En résumé :', toc: 'Sommaire', sources: 'Sources', faq: 'Questions fréquentes', back: '← Tous les articles', cite: 'Citer cet article', citeTpl: `Source : « ${a.title} », ${BRAND}, ${human}, ${url}`, nav: 'Articles', other: 'English', otherHref: '/en', home: '/fr' }
+    : { read: 'min read', share: '🔗 Copy link', sum: 'In short:', toc: 'Contents', sources: 'Sources', faq: 'Frequently asked questions', back: '← All articles', cite: 'Cite this article', citeTpl: `Source: “${a.title}”, ${BRAND}, ${human}, ${url}`, nav: 'Articles', other: 'Français', otherHref: '/fr', home: '/en' };
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const artLd = {
     '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.desc, datePublished: a.date, dateModified: a.modified || a.date,
