@@ -294,18 +294,10 @@
   ['pointerup', 'pointercancel'].forEach(function (ev) { pad.addEventListener(ev, function () { drawing = false; }); });
   $('signclear').addEventListener('click', function () { pctx.clearRect(0, 0, pad.width, pad.height); signed = false; });
 
-  /* ---------- installation et hors ligne ---------- */
+  /* ---------- hors ligne ---------- */
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
     navigator.serviceWorker.register('/pr-sw.js', { scope: location.pathname }).catch(function () { });
   }
-  (function () {
-    var link = document.createElement('link'); link.rel = 'manifest'; link.href = '/assets/pwa/photo-report-' + (fr ? 'fr' : 'en') + '.webmanifest'; document.head.appendChild(link);
-    var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0a7a44'; document.head.appendChild(tc);
-    var deferred = null, standalone = window.matchMedia && window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; $('install').hidden = false; });
-    $('install').addEventListener('click', function () { if (!deferred) return; deferred.prompt(); deferred.userChoice.then(function () { deferred = null; $('install').hidden = true; }); });
-    if (!standalone && /iPhone|iPad|iPod/.test(navigator.userAgent)) $('ioshint').hidden = false;
-  })();
 
   /* ---------- PDF ---------- */
   $('go').addEventListener('click', function () { if (!busy && items.length) pdfLib().then(build).catch(function (e) { busy = false; refreshButtons(); status(L.err + (e && e.message ? e.message : e)); }); });

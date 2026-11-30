@@ -1,7 +1,7 @@
 /* Service worker du « Rapport photo PDF » : l'outil fonctionne hors connexion une fois ouvert.
    Pages : réseau d'abord, copie locale si pas de réseau. Fichiers statiques : copie locale, mise à jour en arrière-plan. */
-const V = 'mb-photo-report-v2';
-const CORE = ['/assets/vendor/pdf-lib-1.17.1.min.js', '/assets/vendor/exifr-lite-7.1.3.umd.js', '/assets/vendor/heic2any-0.0.4.min.js', '/assets/pwa/photo-report-192.png'];
+const V = 'mb-photo-report-v3';
+const CORE = ['/assets/vendor/pdf-lib-1.17.1.min.js', '/assets/vendor/exifr-lite-7.1.3.umd.js', '/assets/vendor/heic2any-0.0.4.min.js'];
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const c = await caches.open(V);

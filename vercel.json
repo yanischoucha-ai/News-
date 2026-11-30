@@ -54,15 +54,6 @@
           "value": "application/javascript; charset=utf-8"
         }
       ]
-    },
-    {
-      "source": "/assets/pwa/(.*).webmanifest",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/manifest+json"
-        }
-      ]
     }
   ],
   "rewrites": [

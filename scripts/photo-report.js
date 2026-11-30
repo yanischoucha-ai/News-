@@ -1,12 +1,11 @@
 // Outil « Rapport photo PDF » : HTML rendu au build (FR / EN).
 // Tout le traitement se fait dans le navigateur (assets/js/photo-report.js) : aucune photo n'est envoyée.
-// L'outil s'installe comme une application et fonctionne hors connexion (manifest + /pr-sw.js).
+// L'outil fonctionne hors connexion une fois la page ouverte (/pr-sw.js). Pas d'installation : on revient par le site.
 const T = {
   fr: {
     h1: 'Rapport photo PDF gratuit : chantier, état des lieux, photos avant / après',
     intro: 'Prenez ou glissez vos photos, ajoutez une légende, entourez un défaut, signez : vous obtenez un rapport PDF propre et daté. <strong>Vos photos ne quittent jamais votre appareil</strong> : tout se fait dans votre navigateur, sans compte, sans envoi sur un serveur, et même sans réseau une fois la page ouverte.',
     badges: ['Gratuit, sans limite', 'Sans inscription', 'Fonctionne hors ligne', 'Photos d’iPhone (HEIC)'],
-    install: 'Installer l’outil sur cet appareil', iosHint: 'Sur iPhone : touchez Partager puis « Sur l’écran d’accueil » pour l’avoir comme une appli.',
     kind: 'Type de rapport', kinds: [['chantier', 'Rapport de chantier (avant / pendant / après)'], ['location', 'État des lieux photo d’un logement loué'], ['simple', 'Photos en PDF, sans en-tête'], ['autre', 'Autre rapport photo']],
     s1: '2. Le rapport', s2: '1. Vos photos', s3: '3. Le PDF', more: 'Vos coordonnées, client, adresse, logo (facultatif)', opts: 'Plus d’options : horodatage, GPS, empreintes, signature',
     f: { title: 'Titre du rapport', company: 'Votre nom ou entreprise', contact: 'Téléphone, e-mail, SIRET (facultatif)', client: 'Client ou voyageur', address: 'Adresse du chantier ou du logement', date: 'Date d’intervention ou du séjour', ref: 'Référence (n° de devis, de réservation…)', notes: 'Observations générales', logo: 'Logo (facultatif)' },
@@ -28,7 +27,6 @@ const T = {
     h1: 'Free photo report PDF maker: job site, rental inspection, before and after photos',
     intro: 'Take or drop your photos, add captions, circle a defect, sign: you get a clean, dated PDF report. <strong>Your photos never leave your device</strong>: everything runs in your browser, with no account, no upload to a server, and even no signal once the page is open.',
     badges: ['Free, no limits', 'No signup', 'Works offline', 'iPhone photos (HEIC)'],
-    install: 'Install the tool on this device', iosHint: 'On iPhone: tap Share, then “Add to Home Screen” to use it like an app.',
     kind: 'Report type', kinds: [['chantier', 'Job site report (before / during / after)'], ['location', 'Rental property photo inspection'], ['simple', 'Photos to PDF, no header'], ['autre', 'Other photo report']],
     s1: '2. The report', s2: '1. Your photos', s3: '3. The PDF', more: 'Your details, customer, address, logo (optional)', opts: 'More options: timestamp, GPS, fingerprints, signature',
     f: { title: 'Report title', company: 'Your name or company', contact: 'Phone, email, license number (optional)', client: 'Customer or guest', address: 'Job site or property address', date: 'Date of work or stay', ref: 'Reference (estimate or booking number)', notes: 'General notes', logo: 'Logo (optional)' },
@@ -56,7 +54,6 @@ function body(lang) {
   const t = T[lang]; const fr = lang === 'fr';
   return `<main class="s-page s-tool pr-tool" data-tool="photo" data-lang="${lang}">
 ${require('./tools-ui').toolHead('photo', lang, t.h1, t.intro, t.badges)}
-<p class="pr-install"><button type="button" id="pr-install" class="pr-secondary" hidden>⬇ ${t.install}</button><small id="pr-ioshint" hidden>${t.iosHint}</small></p>
 <noscript><p class="pr-warn">${fr ? 'Cet outil a besoin de JavaScript.' : 'This tool needs JavaScript.'}</p></noscript>
 <div class="pr-app">
 <section class="pr-step">
@@ -143,7 +140,7 @@ const FR_HELP = `<h2 id="usages">Un outil, quatre usages</h2>
 <li><strong>Signature au doigt</strong> du client ou du voyageur, avec son nom.</li>
 <li><strong>Annexe d’empreintes SHA-256</strong> : en conservant vos photos originales, vous pourrez vérifier plus tard que ce sont bien les mêmes fichiers. La moindre modification d’un fichier change son empreinte.</li>
 <li><strong>Brouillon automatique</strong> sur votre appareil : commencez le rapport le premier jour du chantier, ajoutez les photos « après » à la fin.</li>
-<li><strong>Hors ligne et installable :</strong> une fois la page ouverte, l’outil fonctionne sans réseau (cave, chantier isolé). Ajoutez-le à l’écran d’accueil pour l’ouvrir comme une appli.</li>
+<li><strong>Hors ligne :</strong> une fois la page ouverte, l’outil fonctionne sans réseau (cave, chantier isolé).</li>
 </ul>
 <h2 id="limites">Limites</h2>
 <p>Ce rapport documente un état ; il ne remplace pas un procès-verbal de réception de travaux, un état des lieux contractuel ni un constat de commissaire de justice. La date affichée est celle enregistrée par l’appareil photo : elle est exacte si l’horloge du téléphone l’était. Le brouillon reste uniquement dans ce navigateur, sur cet appareil : il disparaît si vous videz les données du navigateur.</p>
@@ -173,7 +170,7 @@ const EN_HELP = `<h2 id="uses">One tool, four uses</h2>
 <li><strong>Finger signature</strong> from the customer or guest, with their name.</li>
 <li><strong>SHA-256 fingerprint appendix:</strong> if you keep your originals, you can later check they are the very same files. Any change to a file changes its fingerprint.</li>
 <li><strong>Automatic draft</strong> on your device: start the report on day one of the job and add the “after” photos at the end.</li>
-<li><strong>Offline and installable:</strong> once the page is open, the tool works without signal (basements, remote sites). Add it to your home screen to open it like an app.</li>
+<li><strong>Works offline:</strong> once the page is open, the tool works without signal (basements, remote sites).</li>
 </ul>
 <h2 id="limits">Limits</h2>
 <p>This report documents a condition; it does not replace a signed completion certificate, a lease inspection form required by your state, or an adjuster’s report. The date shown is the one recorded by the camera, so it is only as accurate as the phone’s clock. The draft stays only in this browser on this device: clearing browser data deletes it.</p>

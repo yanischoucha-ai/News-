@@ -612,7 +612,6 @@ body > .s-newsletter, main .s-newsletter { margin: 2.5rem auto; }
 #pr-status{font-size:.95rem;color:#333}
 .pr-warn{background:#fff4e5;border:1px solid #f0c58a;padding:.6rem .8rem;border-radius:8px}
 @media (max-width:520px){.pr-list li{grid-template-columns:72px 1fr}.pr-list img{width:72px;height:72px}.pr-act{grid-column:1/-1;flex-direction:row;justify-content:flex-end}}
-.pr-install small{display:block;color:#555;margin-top:.3rem}
 .pr-secondary{display:inline-block;font:inherit;font-weight:600;padding:.6rem 1rem;border:1px solid #0a7a44;background:#fff;color:#0a7a44;border-radius:10px;cursor:pointer}
 .pr-cam{margin:.8rem 0 0}.pr-cam input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
 .pr-thumb{position:relative;padding:0!important;border:0!important;background:none!important;cursor:pointer}
@@ -758,8 +757,7 @@ html{scroll-padding-top:var(--mh-h,7.5rem)}
 .tk-kick .tl-ico svg{width:1.2rem;height:1.2rem}
 .s-tool .s-intro{margin-bottom:.9rem}
 .s-tool>.tl-promise{margin:0 0 1.6rem;padding:0}
-.s-tool form,.pr-app,.pr-install{font-family:var(--sans)}
-.pr-install small{font-size:.82rem}
+.s-tool form,.pr-app{font-family:var(--sans)}
 .pr-go:has(#pr-go:disabled){position:static;background:none}
 .s-tool .s-field{margin:0}
 .s-tool .s-field label{font:600 .88rem/1.35 var(--sans);color:var(--ink);margin-bottom:.4rem}
