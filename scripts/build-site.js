@@ -15,6 +15,7 @@ const { BRAND, DOMAIN, CATS, PAGES, T, PAGE_CONTENT, catPath, NOINDEX, pillarFor
 const EX = require('./extras');
 Object.assign(PAGES, EX.PAGES); Object.assign(PAGE_CONTENT, EX.CONTENT);
 const SLUG_CAT = {};
+let LISTED = []; // articles indexables, du plus récent au plus ancien
 const ROOT = path.join(__dirname, '..');
 const rd = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const wr = (p, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursive: true }); fs.writeFileSync(path.join(ROOT, p), p.endsWith('.html') ? s.replace(/<main(?![^>]*\bid=)/, '<main id="contenu"') : s); };
@@ -373,6 +374,14 @@ function processArticle(file, lang) {
   if (pcx) { const tl = EX.TOOLS.find((t) => t.id === pcx); if (tl) { const box = `<aside class="article-tool"><strong>${lang === 'fr' ? 'À refaire avec vos chiffres' : 'Run it with your numbers'}</strong> <a href="${EX.toolPath(tl, lang)}">${esc(tl[lang].title)}</a> <span>${lang === 'fr' ? '(gratuit, sans inscription)' : '(free, no signup)'}</span></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
   const pc = SLUG_CAT[slug];
   if (pc) html = html.replace(/<span class="article-tag">[^<]*<\/span>/, `<span class="article-tag">${esc(catById(pc)[lang].name).replace(/&amp;/g, '&amp;')}</span>`);
+  // À lire aussi : 3 articles indexables du même pilier et de la même langue (rotation, pour que chacun reçoive des liens)
+  const same = LISTED.filter((a) => a.lang === lang && a.cat === SLUG_CAT[slug]);
+  const at = same.findIndex((a) => a.slug === slug);
+  if (at !== -1 && same.length > 1) {
+    const next = [1, 2, 3].filter((i) => i < same.length).map((i) => same[(at + i) % same.length]);
+    const rel = `<aside class="article-related"><strong>${lang === 'fr' ? 'À lire aussi' : 'Read next'}</strong><ul>${next.map((a) => `<li><a href="${prettyUrl(a.slug)}">${esc(a.title)}</a></li>`).join('')}</ul></aside>`;
+    html = setBlock(html, 'RELATED', rel, (h, b) => h.replace(/(<div class="article-nav-links">|<\/article>)/, (m) => `${b}\n        ${m}`));
+  }
   const dm = (html.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/) || [])[1];
   html = html.replace(/<span class="article-updated">[^<]*<\/span>\s*/, '');
   if (dm) html = html.replace(/(<span class="article-date">[^<]*<\/span>)/, `$1\n          <span class="article-updated">${lang === 'fr' ? 'Mis à jour et vérifié le' : 'Updated and verified'} ${fmt(dm, lang)}</span>`);
@@ -542,6 +551,7 @@ function build() {
     buildToolsIndex(lang);
   });
   published.forEach((a) => { SLUG_CAT[a.slug] = a.cat; });
+  LISTED = listed;
   buildSearchIndex(published);
 
   const generated = new Set(['index.html', ...Object.values(PAGES).map((p) => path.basename(p.fr) + '.html'), ...Object.values(PAGES).map((p) => path.basename(p.en) + '.html')]);
