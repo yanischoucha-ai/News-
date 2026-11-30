@@ -39,12 +39,12 @@ const altOf = (im, lang) => (im.alt && (im.alt[lang] || im.alt.fr || im.alt.en))
 const thumb = (a, lang, cls = 'j-thumb', size = 'sm', eager = false) => {
   const im = imgOf(a.slug);
   if (!im) return '';
-  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}" alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${im.caption ? `<em>${esc(im.caption)}</em> ` : ''}<span>Photo : ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span></span>` : ''}`;
+  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}" alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${im.caption ? `<em>${esc(im.caption)}</em> ` : ''}<span>${lang === 'fr' ? 'Photo :' : 'Photo:'} ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span></span>` : ''}`;
 };
 const creditHtml = (im, lang) => {
   const src = im.source || 'Unsplash';
   const srcUrl = im.page || 'https://unsplash.com';
-  return `${lang === 'fr' ? 'Photo' : 'Photo'} : <a href="${esc(im.authorUrl || srcUrl)}" rel="noopener">${esc(im.author)}</a> / <a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>`;
+  return `${lang === 'fr' ? 'Photo :' : 'Photo:'} <a href="${esc(im.authorUrl || srcUrl)}" rel="noopener">${esc(im.author)}</a> / <a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>`;
 };
 
 const ROBOTS = 'index, follow, max-image-preview:large';
@@ -150,8 +150,8 @@ const footer = (lang) => {
 };
 
 const MH = {
-  fr: { tag: 'Le brief quotidien pour développer son activité', sub: 'Newsletter', more: 'Tout voir', up: 'Prochainement', all: 'Toute l’actualité', top: 'À la une', calH: 'Un nouvel article chaque jour, 7 jours sur 7.', dailySub: 'En français et en anglais · voir la semaine →', calP: 'Chaque matin, le sujet est choisi selon l’actualité et les questions que posent les lecteurs. Voici la rubrique prévue chaque jour ; une actualité importante peut la remplacer.', today: 'Aujourd’hui', done: 'Publié', soon: 'À venir', calNl: 'Recevoir la semaine par email', calNlP: 'Un seul email, le meilleur des 7 jours.', behindH: 'Derrière Marge Brief', behindP: 'Marge Brief est édité par AlturaCom. Nous le disons clairement : voici nos projets, présentés comme tels.', nlH: 'Les chiffres de la semaine, dans votre boîte mail.', nlP: 'Un seul email par semaine, que du concret : cas réels, chiffres vérifiés, zéro généralité.', date: 'fr-FR' },
-  en: { tag: 'The daily brief to grow your business', sub: 'Newsletter', more: 'See all', up: 'Coming up', all: 'All stories', top: 'Top stories', calH: 'A new article every day, 7 days a week.', dailySub: 'In English and French · see the week →', calP: 'Each morning the topic is picked from the news and the questions readers ask. Here is the usual section for each day; major news can take its place.', today: 'Today', done: 'Published', soon: 'Coming up', calNl: 'Get the week by email', calNlP: 'One email, the best of the 7 days.', behindH: 'Behind Marge Brief', behindP: 'Marge Brief is published by AlturaCom. We say so plainly: here are our projects, presented as ours.', nlH: 'The week’s numbers, in your inbox.', nlP: 'One email a week, only what you can use: real cases, verified numbers, no filler.', date: 'en-US' },
+  fr: { tag: 'Le brief quotidien pour développer son activité', sub: 'Newsletter', more: 'Tout voir', up: 'Prochainement', all: 'Toute l’actualité', top: 'Les derniers articles', moreH: 'Plus d’articles', byCat: 'Par rubrique', dateTag: 'Un article par jour, en français et en anglais', calH: 'Un nouvel article chaque jour, 7 jours sur 7.', dailySub: 'En français et en anglais · voir la semaine →', calP: 'Chaque matin, le sujet est choisi selon l’actualité et les questions que posent les lecteurs. Voici la rubrique prévue chaque jour ; une actualité importante peut la remplacer.', today: 'Aujourd’hui', done: 'Publié', soon: 'À venir', calNl: 'Recevoir la semaine par email', calNlP: 'Un seul email, le meilleur des 7 jours.', behindH: 'Derrière Marge Brief', behindP: 'Marge Brief est édité par AlturaCom. Nous le disons clairement : voici nos projets, présentés comme tels.', nlH: 'Les chiffres de la semaine, dans votre boîte mail.', nlP: 'Un seul email par semaine, que du concret : cas réels, chiffres vérifiés, zéro généralité.', date: 'fr-FR' },
+  en: { tag: 'The daily brief to grow your business', sub: 'Newsletter', more: 'See all', up: 'Coming up', all: 'All stories', top: 'Latest articles', moreH: 'More articles', byCat: 'By section', dateTag: 'One article a day, in English and French', calH: 'A new article every day, 7 days a week.', dailySub: 'In English and French · see the week →', calP: 'Each morning the topic is picked from the news and the questions readers ask. Here is the usual section for each day; major news can take its place.', today: 'Today', done: 'Published', soon: 'Coming up', calNl: 'Get the week by email', calNlP: 'One email, the best of the 7 days.', behindH: 'Behind Marge Brief', behindP: 'Marge Brief is published by AlturaCom. We say so plainly: here are our projects, presented as ours.', nlH: 'The week’s numbers, in your inbox.', nlP: 'One email a week, only what you can use: real cases, verified numbers, no filler.', date: 'en-US' },
 };
 const FONTS = '<link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>';
 const fixFonts = (html) => {
@@ -246,7 +246,9 @@ ${body.includes('au-form') ? '<script src="/assets/js/author.js" defer></script>
 `;
 }
 
-const jItem = (a, lang, withDesc) => `<a class="j-item${imgOf(a.slug) ? ' has-img' : ''}" href="${prettyUrl(a.slug)}">${thumb(a, lang)}<span class="j-kicker">${esc(catById(a.cat)[lang].name)}</span><h3>${esc(a.title)}</h3>${withDesc && a.desc ? `<p>${esc(a.desc)}</p>` : ''}<span class="j-meta">${fmt(a.date, lang)}${a.min ? ` · ${a.min} ${T[lang].readMin}` : ''}</span></a>`;
+const SHORT = { hotes: { fr: 'Hôtes', en: 'Hosts' }, artisans: { fr: 'Artisans', en: 'Contractors' }, saas: { fr: 'SaaS', en: 'SaaS' } };
+const kick = (cat, lang) => (SHORT[cat] && SHORT[cat][lang]) || catById(cat)[lang].name;
+const jItem = (a, lang, withDesc) => `<a class="j-item${imgOf(a.slug) ? ' has-img' : ''}" href="${prettyUrl(a.slug)}">${thumb(a, lang)}<span class="j-kicker">${esc(kick(a.cat, lang))}</span><h3>${esc(a.title)}</h3>${withDesc && a.desc ? `<p>${esc(a.desc)}</p>` : ''}<span class="j-meta">${fmt(a.date, lang)}${a.min ? ` · ${a.min} ${T[lang].readMin}` : ''}</span></a>`;
 
 
 const parisToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
@@ -281,13 +283,14 @@ function buildLangIndex(lang, published, schedule) {
   const lead = list[0];
   const side = list.slice(1, 5);
   const rest = list.slice(5);
-  const leadHtml = lead ? `<a class="j-lead" href="${prettyUrl(lead.slug)}">${thumb(lead, lang, 'j-lead-img', 'big', true)}<span class="j-kicker">${esc(catById(lead.cat)[lang].name)}</span><h2>${esc(lead.title)}</h2>${lead.desc ? `<p>${esc(lead.desc)}</p>` : ''}<span class="j-meta">${fmt(lead.date, lang)}${lead.min ? ` · ${lead.min} ${t.readMin}` : ''}</span></a>` : '';
-  const catSecs = rest.length ? `<section class="j-sec"><div class="j-sec-h"><h2>${esc(m.all)}</h2></div><div class="j-grid">${rest.slice(0, 12).map((a) => jItem(a, lang, true)).join('')}</div></section>` : '';
+  const leadHtml = lead ? `<a class="j-lead" href="${prettyUrl(lead.slug)}">${thumb(lead, lang, 'j-lead-img', 'big', true)}<span class="j-kicker">${esc(kick(lead.cat, lang))}</span><h2>${esc(lead.title)}</h2>${lead.desc ? `<p>${esc(lead.desc)}</p>` : ''}<span class="j-meta">${fmt(lead.date, lang)}${lead.min ? ` · ${lead.min} ${t.readMin}` : ''}</span></a>` : '';
+  const grid = rest.slice(0, 6); const older = rest.slice(6);
+  const catSecs = rest.length ? `<section class="j-sec"><div class="j-sec-h"><h2>${esc(m.all)}</h2></div><div class="j-grid">${grid.map((a) => jItem(a, lang, true)).join('')}</div>${older.length ? `<div class="j-older"><h3 class="j-side-h"><span>${esc(m.moreH)}</span></h3><ul>${older.map((a) => `<li><a href="${prettyUrl(a.slug)}"><span class="j-kicker">${esc(kick(a.cat, lang))}</span><strong>${esc(a.title)}</strong><span class="j-meta">${fmt(a.date, lang)}</span></a></li>`).join('')}</ul></div>` : ''}<p class="j-bycat"><span>${esc(m.byCat)}</span>${CATS.map((c) => `<a href="${catPath(lang, c.id)}">${esc(c[lang].name)}</a>`).join('')}</p></section>` : '';
   const body = `<h1 class="s-sr">${esc(t.heroH1)}</h1>
-<a class="j-daily" href="#calendrier"><span class="j-daily-dot" aria-hidden="true"></span><strong>${esc(m.calH)}</strong><span class="j-daily-sub">${esc(m.dailySub)}</span></a>
+<div class="j-dateline"><div class="j-wrap"><span class="j-date" id="j-date">${esc(((d) => d.charAt(0).toUpperCase() + d.slice(1))(new Intl.DateTimeFormat(lang === 'fr' ? 'fr-FR' : 'en-US', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' }).format(new Date())))}</span><span class="j-date-tag">${esc(m.dateTag)}</span></div></div>
+<script>(function(){try{var e=document.getElementById('j-date');var t=new Intl.DateTimeFormat('${lang === 'fr' ? 'fr-FR' : 'en-US'}',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Paris'}).format(new Date());e.textContent=t.charAt(0).toUpperCase()+t.slice(1);}catch(x){}})();</script>
 <div class="j-wrap"><div class="j-top">${leadHtml}<aside><h2 class="j-side-h"><span>${m.top}</span></h2>${side.map((a) => jItem(a, lang, false)).join('')}</aside></div></div>
 ${toolsSection(lang)}
-${calendar(lang, schedule)}
 <section class="j-nl" id="newsletter"><div class="j-nl-in"><div><h2>${esc(m.nlH)}</h2><p>${esc(m.nlP)}</p></div><div>${nlForm(lang, 'home', t.nlCta)}<p class="s-form-note">${esc(t.note)}</p></div></div></section>
 <div class="j-wrap">${catSecs}</div>
 <div style="height:2.5rem"></div>`;
@@ -431,38 +434,24 @@ function processArticle(file, lang) {
   fs.writeFileSync(file, html.replace(/<main(?![^>]*\bid=)/, '<main id="contenu"'));
 }
 
-function buildHome(published) {
-  const p = path.join(ROOT, 'index.html');
-  if (!fs.existsSync(p)) return;
-  let html = fs.readFileSync(p, 'utf8');
-  const fr = published.filter((a) => a.lang === 'fr');
-  const en = published.filter((a) => a.lang === 'en');
-  const picks = [fr[0], en[0], fr[1], en[1]].filter(Boolean);
-  const feat = picks.map((a, i) => `<a class="featured-card${i === 0 ? ' big' : ''}" href="${prettyUrl(a.slug)}">
-  ${thumb(a, a.lang, 'card-img', i === 0 ? 'big' : 'sm', i === 0)}
-  <div class="card-tag">${esc(catById(a.cat)[a.lang].name)} · ${a.lang.toUpperCase()}</div>
-  <h3>${esc(a.title)}</h3>
-  ${a.desc ? `<p>${esc(a.desc)}</p>` : ''}
-  <div class="card-meta">${fmt(a.date, a.lang)}${a.min ? ` · ${a.min} ${T[a.lang].readMin}` : ''}</div>
-</a>`).join('\n');
-  const catRow = (lang) => `<div class="s-cats-row"><div class="s-cats-label">${lang === 'fr' ? '🇫🇷 Rubriques' : '🇬🇧 Topics'}</div><div class="s-cats">${CATS.map((c) => `<a href="${catPath(lang, c.id)}">${esc(c[lang].name)}</a>`).join('')}</div></div>`;
-  const m = MH.fr;
-  const band = `<section class="j-nl" id="newsletter"><div class="j-nl-in"><div><h2>${esc(m.nlH)}</h2><p>${esc(m.nlP)} <a href="/en">${esc(T.fr.gateway)}</a></p></div><div>${nlForm('fr', 'root', T.fr.nlCta)}<p class="s-form-note">${esc(T.fr.note)}</p></div></div></section>`;
-  html = setBlock(html, 'HERO', band);
-  const head = nav('fr', { fr: '/fr', en: '/en' }, 'home');
-  if (/<!--S:HEAD-->/.test(html)) html = setBlock(html, 'HEAD', head.replace(/^<!--S:HEAD-->\n|\n<!--\/S:HEAD-->$/g, ''));
-  else html = html.replace(/<nav>[\s\S]*?<\/nav>/, () => head);
-  if (!html.includes('assets/css/journal.css')) html = html.replace('</head>', `  ${FONTS}\n  <link rel="stylesheet" href="assets/css/journal.css">\n</head>`);
-  html = setBlock(html, 'FEATURED', `<div class="featured-grid">\n${feat}\n</div>`);
-  html = setBlock(html, 'CATS', '');
-  html = setBlock(html, 'NEWSLETTER', '');
-  html = setBlock(html, 'FOOTER', footer('fr'));
-  if (!html.includes('assets/css/site.css')) html = html.replace('</head>', '  <link rel="stylesheet" href="assets/css/site.css">\n</head>');
-  if (!html.includes('assets/js/site.js')) html = html.replace('</body>', '  <script src="assets/js/site.js" defer></script>\n</body>');
-  html = fixFonts(html);
-  if (!html.includes('<main')) html = html.replace('<!--/S:HEAD-->', '<!--/S:HEAD-->\n<main id="contenu"><h1 class="s-sr">Marge Brief</h1>').replace('<!--S:FOOTER-->', '</main>\n<!--S:FOOTER-->');
-  if (!/<h1[ >]/.test(html)) html = html.replace(/<main id="contenu">/, '<main id="contenu"><h1 class="s-sr">Marge Brief</h1>');
-  fs.writeFileSync(p, html);
+// Page racine « / » : même une de journal que /fr (édition française par défaut), avec son propre titre,
+// son adresse canonique, ses données d'organisation et un lien vers l'édition anglaise.
+const ROOT_LD = {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.margebrief.com/#org","name":"Marge Brief","url":"https://www.margebrief.com/","logo":"https://www.margebrief.com/favicon.svg","parentOrganization":{"@type":"Organization","name":"AlturaCom","url":"https://alturacom-production.odoo.com"}},{"@type":"WebSite","name":"Marge Brief","url":"https://www.margebrief.com/","description":"Média indépendant pour les hôtes en location courte durée, les artisans et petites entreprises de services et les éditeurs de SaaS, en français et en anglais.","inLanguage":["fr-FR","en-US"],"publisher":{"@id":"https://www.margebrief.com/#org"}}]};
+function buildHome() {
+  const src = path.join(ROOT, 'fr/index.html');
+  if (!fs.existsSync(src)) return;
+  let html = fs.readFileSync(src, 'utf8');
+  const title = `${BRAND} — Le brief quotidien pour développer son activité`;
+  const desc = 'Un article en français et un en anglais chaque jour pour les hôtes, artisans et éditeurs de SaaS. Données sourcées, calculs refaisables, outils gratuits.';
+  html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`)
+    .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(desc)}">`)
+    .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${DOMAIN}/">`)
+    .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${DOMAIN}/">`)
+    .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(title)}">`)
+    .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(desc)}">`)
+    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => `<script type="application/ld+json">${JSON.stringify(ROOT_LD)}</script>`)
+    .replace(/<span class="j-date-tag">[^<]*<\/span>/, '<a class="j-date-tag" href="/en" hreflang="en">Read the English edition →</a>');
+  fs.writeFileSync(path.join(ROOT, 'index.html'), html);
 }
 
 // ── Sitemap ──────────────────────────────────────────────────────────────────
@@ -632,7 +621,7 @@ function build() {
       .forEach((d) => processArticle(path.join(ROOT, lang, d.name), lang));
   });
 
-  buildHome(listed);
+  buildHome();
   buildSitemap(published);
   buildFeeds(listed);
   buildLlms(published);

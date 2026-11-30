@@ -8,6 +8,7 @@
   var LOC = fr ? 'fr-FR' : 'en-US';
   var $ = function (id) { return document.getElementById('pr-' + id); };
   var MAX = 150;
+  var COL = fr ? ' :' : ':';
   var L = fr ? {
     phases: { chantier: ['Avant', 'Pendant', 'Après'], location: ['Entrée / état initial', 'Sortie / état final', 'Dégât constaté'], simple: [], autre: [] },
     none: 'Sans étape', titles: { chantier: 'Rapport de chantier', location: 'État des lieux photo', simple: 'Photos', autre: 'Rapport photo' },
@@ -358,9 +359,9 @@
       y = Math.min(yy, logoImg ? y - 46 : yy) - 10;
       p.drawLine({ start: { x: M, y: y }, end: { x: W - M, y: y }, thickness: 0.8, color: rgb(0.04, 0.48, 0.27) }); y -= 16;
       [[L.client, info.client], [L.address, info.address], [L.date, info.date], [L.ref, info.ref]].filter(function (r) { return r[1]; }).forEach(function (r) {
-        text(p, r[0] + ' :', M, y, 9.5, bold, rgb(0.3, 0.3, 0.3)); wrap(font, r[1], 10, W - 2 * M - 80, 2).forEach(function (l) { text(p, l, M + 80, y, 10); y -= 13; }); y -= 2;
+        text(p, r[0] + COL, M, y, 9.5, bold, rgb(0.3, 0.3, 0.3)); wrap(font, r[1], 10, W - 2 * M - 80, 2).forEach(function (l) { text(p, l, M + 80, y, 10); y -= 13; }); y -= 2;
       });
-      if (info.notes) { text(p, L.notes + ' :', M, y, 9.5, bold, rgb(0.3, 0.3, 0.3)); y -= 13; wrap(font, info.notes, 10, W - 2 * M, 8).forEach(function (l) { text(p, l, M, y, 10); y -= 13; }); }
+      if (info.notes) { text(p, L.notes + COL, M, y, 9.5, bold, rgb(0.3, 0.3, 0.3)); y -= 13; wrap(font, info.notes, 10, W - 2 * M, 8).forEach(function (l) { text(p, l, M, y, 10); y -= 13; }); }
       text(p, L.made + ' ' + fmtDate(new Date()) + ' · ' + items.length + ' ' + L.photos, M, y - 2, 8.5, font, rgb(0.45, 0.45, 0.45)); y -= 20;
       return { y: y };
     }).then(function (st) {
@@ -370,8 +371,14 @@
       var cellW = (W - 2 * M - (cols - 1) * GAP) / cols;
       var cellH = (areaTop - areaBot - (rowsPer - 1) * GAP) / rowsPer;
       var capH = simple ? 0 : (showGps ? 12 : 0) + (per >= 4 ? 38 : 46);
-      var page = pages[0], top = st.y, row = 0, col = 0;
-      if (Math.floor((top - areaBot + GAP) / (cellH + GAP)) < 1) { page = newPage(); top = areaTop; }
+      var fullH = cellH, page = pages[0], top = st.y, row = 0, col = 0;
+      /* Première page : on resserre les lignes pour y tenir autant de rangées que sur les autres pages,
+         tant que les photos gardent au moins 55 % de leur hauteur normale ; sinon on commence page 2. */
+      var firstH = (top - areaBot - (rowsPer - 1) * GAP) / rowsPer;
+      if (top < areaTop - 1) {
+        if (firstH >= fullH * 0.55) cellH = firstH;
+        else if (Math.floor((top - areaBot + GAP) / (cellH + GAP)) < 1) { page = newPage(); top = areaTop; }
+      }
       var i = 0;
       function placeNext() {
         if (i >= items.length) return Promise.resolve({ page: page, y: top - row * (cellH + GAP) - (col ? cellH + GAP : 0) });
@@ -380,7 +387,7 @@
         return render(it, maxEdge, Q[1], stamp)
           .then(function (j) { return j.blob.arrayBuffer().then(function (b) { return doc.embedJpg(b); }); })
           .then(function (img) {
-            if (top - row * (cellH + GAP) - cellH < areaBot - 0.5) { page = newPage(); top = areaTop; row = 0; col = 0; }
+            if (top - row * (cellH + GAP) - cellH < areaBot - 0.5) { page = newPage(); top = areaTop; row = 0; col = 0; cellH = fullH; }
             var x = M + col * (cellW + GAP), yTop = top - row * (cellH + GAP);
             var ih = cellH - capH, iw = cellW;
             var s = Math.min(iw / img.width, ih / img.height); var dw = img.width * s, dh = img.height * s;
@@ -404,7 +411,7 @@
       var name = $('signname').value.trim(); var boxH = 110; var page = end.page; var y = end.y - 10;
       if (y - boxH < M + FOOT) { page = newPage(); y = H - M; }
       page.drawRectangle({ x: M, y: y - boxH, width: 260, height: boxH, borderColor: rgb(0.6, 0.6, 0.6), borderWidth: 0.8 });
-      text(page, L.sign + (name ? ' — ' + L.signed + ' : ' + name : ''), M + 8, y - 14, 9, bold);
+      text(page, L.sign + (name ? ' — ' + L.signed + COL + ' ' + name : ''), M + 8, y - 14, 9, bold);
       text(page, fmtDate(new Date()), M + 8, y - boxH + 8, 8, font, rgb(0.4, 0.4, 0.4));
       if (!signed) return;
       return new Promise(function (ok) { pad.toBlob(ok, 'image/png'); }).then(function (b) { return b.arrayBuffer(); }).then(function (buf) { return doc.embedPng(buf); }).then(function (png) {
