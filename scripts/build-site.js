@@ -25,7 +25,7 @@ const catById = (id) => CATS.find((c) => c.id === id) || CATS[0];
 
 // ── Images d'illustration (assets/data/images.json, photos libres de droits créditées) ──
 const IMAGES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/images.json'), 'utf8')); } catch (e) { return {}; } })();
-{ const noCap = Object.keys(IMAGES).filter((k) => !IMAGES[k].caption); if (noCap.length) console.warn(`⚠️  Photo sans légende (ajouter "caption" dans assets/data/images.json, voir EDITORIAL § 5 bis) : ${noCap.join(', ')}`); }
+{ const noCap = Object.keys(IMAGES).filter((k) => !IMAGES[k].caption); const longCap = Object.keys(IMAGES).filter((k) => (IMAGES[k].caption || '').length > 60); if (longCap.length) console.warn(`⚠️  Légende trop longue (60 caractères au plus) : ${longCap.join(', ')}`); if (noCap.length) console.warn(`⚠️  Photo sans légende (ajouter "caption" dans assets/data/images.json, voir EDITORIAL § 5 bis) : ${noCap.join(', ')}`); }
 const imgOf = (slug) => {
   const v = IMAGES[slug];
   if (!v) return null;
