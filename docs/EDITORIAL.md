@@ -60,6 +60,17 @@ Ajouter pour chaque article : « actualité : événement, date, source » (ou �
 
 Aucun classement Google n'est garanti ; les résultats se mesurent dans la Search Console sur plusieurs semaines.
 
+## Économie de crédits (consigne du propriétaire, 30 nov. 2026 — PRIME sur les prompts des tâches planifiées)
+
+Ne jamais gaspiller de crédits (Firecrawl et tout outil payant). Chaque appel doit servir l'article.
+- **Une seule photo pour un même sujet.** Quand l'article FR et l'article EN du jour traitent le même sujet (seule la langue ou le marché change), ils partagent la même photo : une seule recherche Unsplash, un seul téléchargement, puis copie des fichiers (`cp`) sous le slug de l'autre langue. Avant toute recherche, regarder aussi si une photo déjà dans `assets/data/images.json` convient vraiment au sujet : la réutiliser plutôt que d'en chercher une nouvelle.
+- **Un sujet commun = une seule veille et une seule lecture des sources.** Une page lue sert aux deux langues. Ne jamais relire deux fois la même page dans la même tâche : noter ce qu'on en tire la première fois.
+- **Lire une page coûte le moins possible** : `firecrawl_scrape` en format `markdown` (avec `onlyMainContent`, et `includeTags` si on ne cherche qu'un passage). Les formats `query`, `summary`, `json`, `screenshot` et `branding` coûtent nettement plus : ne pas les utiliser sauf impossibilité de faire autrement.
+- **Chercher des pages** : utiliser d'abord l'outil de recherche web inclus quand il existe ; `firecrawl_search` seulement s'il manque, avec une requête précise et un `limit` bas.
+- **Jamais** d'outils payants sans rapport avec la publication (génération d'image, de vidéo ou de voix, agents de recherche facturés, fournisseurs de données payants « Alexandria »), même pour essayer.
+- Viser au plus une quinzaine de lectures de pages par tâche quotidienne. Si une source est inaccessible, passer à une autre plutôt que de réessayer en boucle.
+- Le compte rendu indique le nombre approximatif de pages lues.
+
 ## Piliers éditoriaux (prime sur les rubriques « SPÉCIFIQUE AU JOUR » des prompts de tâche)
 
 Le média est une référence business utile aux lecteurs d'abord. Il a 3 piliers, chacun lié à un produit du réseau (voir PRODUITS.md) ; chaque article appartient à un pilier et à un seul :
@@ -170,7 +181,7 @@ Si le SCHEDULE ne contient pas d'entrée pour ce jour et cette langue, le script
 
 Consigne du propriétaire : **jamais d'image générée par IA, jamais d'image prise sur Google Images ou un site tiers**. Uniquement des photos libres de droits d'Unsplash (licence Unsplash gratuite), créditées.
 
-1. Chercher avec l'outil Firecrawl `firecrawl_scrape`, format `links`, sur `https://unsplash.com/s/photos/<mots-cles-en-anglais>?license=free&orientation=landscape`. Choisir une photo concrète et liée au sujet (un métier, un lieu, un objet du quotidien du lecteur), sans logo de marque visible, et différente des photos déjà utilisées dans `assets/data/images.json`.
+1. Chercher avec l'outil Firecrawl `firecrawl_scrape`, format `links`, sur `https://unsplash.com/s/photos/<mots-cles-en-anglais>?license=free&orientation=landscape`. Choisir une photo concrète et liée au sujet (un métier, un lieu, un objet du quotidien du lecteur), sans logo de marque visible. **Avant de chercher** (voir « Économie de crédits ») : si l'article de l'autre langue du même jour traite le même sujet, reprendre sa photo ; si une photo déjà présente dans `assets/data/images.json` convient vraiment, la réutiliser. Dans ces deux cas, sauter les étapes 1 à 3 : copier les fichiers (`cp assets/img/articles/<slug-existant>.jpg assets/img/articles/<slug>.jpg`, idem pour `-sm.jpg`) et recopier l'entrée de `images.json` sous le nouveau slug.
 2. Ouvrir la page de la photo avec `firecrawl_scrape` (format `markdown`, `includeTags: ["h1"]`, c'est moins cher). Vérifier que le titre de la page contient « Free Photo on Unsplash » (sinon c'est Unsplash+, payant : en prendre une autre). Relever dans les métadonnées l'identifiant `photo-…` (dans `og:image`), le nom du photographe (`og:title` : « Photo by X on Unsplash ») et son profil (`twitter:creator` → `https://unsplash.com/@…`).
 3. Télécharger deux tailles (le nom de fichier est le slug sans `.html`) :
    ```
