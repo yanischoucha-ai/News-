@@ -187,10 +187,71 @@ const TOOLS = [
       how: ['CAC = spend ÷ new customers.', 'Payback = CAC ÷ (monthly revenue × gross margin).', 'LTV = monthly revenue × gross margin ÷ monthly churn.', 'LTV/CAC = LTV ÷ CAC.'],
       limits: 'Assumes constant churn and ignores expansion revenue. With few customers the figures swing month to month: use an average over several months.' } },
 ];
+// Titre pour les moteurs, questions fréquentes (réponses calculées avec les valeurs d'exemple) par outil
+const SEO = {
+  hotes: {
+    fr: { seo: 'Rentabilité location courte durée : calculateur gratuit', faq: [
+      ['Comment calculer la rentabilité nette d’une location courte durée ?', 'Partez des recettes (nuits louées × tarif, plus les frais de ménage facturés), retirez la commission, le ménage et les charges : c’est le net d’exploitation. Retirez ensuite le prêt pour le cash-flow, puis l’impôt.'],
+      ['Quelle différence entre rendement brut et rendement net ?', 'Le rendement brut compare les seules recettes au capital investi. Le rendement net retire d’abord la commission, le ménage et les charges. L’écart est souvent important : calculez les deux avec vos chiffres.'],
+      ['Quel taux d’occupation faut-il pour être à l’équilibre ?', 'Il dépend de votre tarif, de vos charges et de votre prêt. Le calculateur affiche l’occupation pour laquelle le cash-flow avant impôt est nul.']] },
+    en: { seo: 'Short-term rental profit calculator (free)', faq: [
+      ['How do I calculate short-term rental net profit?', 'Start with revenue (nights booked × rate, plus cleaning fees charged), subtract the platform fee, cleaning and running costs to get operating income, then subtract mortgage payments and estimated tax.'],
+      ['What is the difference between gross and net yield?', 'Gross yield compares revenue alone with the capital invested. Net yield first removes the platform fee, cleaning and costs. Calculate both with your own numbers.'],
+      ['What occupancy rate do I need to break even?', 'It depends on your rate, costs and loan. The calculator shows the occupancy at which cash flow before tax reaches zero.']] },
+  },
+  artisans: {
+    fr: { seo: 'Coût d’un appel manqué pour un artisan : calculateur', faq: [
+      ['Combien coûte un appel manqué à un artisan ?', 'Multipliez le taux de transformation par la valeur d’un chantier, par la part des appelants qui vont ailleurs et par votre marge. Avec 30 %, 1 800 €, 60 % et 30 %, un appel manqué coûte environ 97 € de marge.'],
+      ['Comment mesurer ma part d’appels manqués ?', 'Pendant deux à quatre semaines, relevez dans le journal d’appels de votre téléphone les appels entrants de prospects et ceux restés sans réponse, puis divisez les seconds par le total.'],
+      ['Un service de réponse est-il rentable ?', 'Divisez son prix mensuel par la marge perdue par appel manqué : vous obtenez le nombre d’appels qu’il doit rattraper chaque mois pour se payer. Saisissez son prix dans le calculateur.']] },
+    en: { seo: 'Missed call cost calculator for contractors (free)', faq: [
+      ['What does a missed call cost a contractor?', 'Multiply close rate by average job value, by the share of callers who go elsewhere and by your margin. With 30%, $2,500, 60% and 30%, one missed call costs about $135 in margin.'],
+      ['How do I measure my missed call rate?', 'For two to four weeks, count incoming prospect calls in your phone log and those left unanswered, then divide the second by the first.'],
+      ['Does an answering service pay for itself?', 'Divide its monthly price by the margin lost per missed call: that is how many calls it must recover each month to break even. Enter the price in the calculator.']] },
+  },
+  tarif: {
+    fr: { seo: 'Calcul du tarif horaire artisan : outil gratuit', faq: [
+      ['Comment calculer son tarif horaire d’artisan ?', 'Additionnez le revenu visé et vos frais, divisez par (1 moins les prélèvements sur le chiffre d’affaires et la réserve), puis divisez par vos heures réellement facturées dans l’année.'],
+      ['Combien d’heures facturables compter par an ?', 'Uniquement les heures payées par un client : devis, trajets et administratif sont à retirer. Avec 45 semaines, 5 jours et 5 heures facturées par jour, on obtient 1 125 heures.'],
+      ['Le tarif affiché inclut-il la TVA ?', 'Non, il est hors TVA. Au-delà du seuil de franchise, la TVA s’ajoute à ce tarif.']] },
+    en: { seo: 'Contractor hourly rate calculator (free, 2026)', faq: [
+      ['How do I calculate my contractor hourly rate?', 'Turn your target pay into the profit needed after self-employment tax, add overhead and a reserve, then divide by the hours you actually bill in a year.'],
+      ['How many billable hours should I count?', 'Only hours a customer pays for; remove quoting, driving and admin. At 47 weeks, 5 days and 5 billed hours a day, that is 1,175 hours.'],
+      ['Is self-employment tax included?', 'Yes: 12.4% Social Security up to the 2026 wage base and 2.9% Medicare, on 92.35% of net earnings. Income tax is not included.']] },
+  },
+  saas: {
+    fr: { seo: 'Calculateur CAC, payback et LTV d’un SaaS (gratuit)', faq: [
+      ['Comment calculer le CAC d’un SaaS ?', 'Divisez les dépenses marketing et vente d’une période par le nombre de nouveaux clients payants de la même période. 6 000 € pour 20 clients donnent un CAC de 300 €.'],
+      ['Comment calculer le délai de récupération du CAC ?', 'Divisez le CAC par la marge brute mensuelle d’un client (revenu mensuel × taux de marge). Pour 300 €, 60 € et 80 %, il faut 6,25 mois.'],
+      ['Comment calculer la LTV ?', 'Revenu mensuel × marge brute ÷ churn mensuel. Avec 60 €, 80 % et 3 %, la LTV est de 1 600 €, en supposant un churn constant.']] },
+    en: { seo: 'CAC payback period calculator for SaaS (free)', faq: [
+      ['How do you calculate SaaS CAC?', 'Divide sales and marketing spend for a period by the new paying customers from the same period. $8,000 for 20 customers is a $400 CAC.'],
+      ['How do you calculate CAC payback period?', 'Divide CAC by monthly gross profit per customer (monthly revenue × gross margin). With $400, $80 and 80%, payback is 6.25 months.'],
+      ['How do you calculate LTV?', 'Monthly revenue × gross margin ÷ monthly churn. With $80, 80% and 3%, LTV is about $2,133, assuming constant churn.']] },
+  },
+};
+TOOLS.find((t) => t.id === 'artisans').fr.fields.push(['service', 'Prix mensuel d’un service de réponse ou d’un outil que vous envisagez (€, 0 si aucun)', 0]);
+TOOLS.find((t) => t.id === 'artisans').en.fields.push(['service', 'Monthly price of an answering service or tool you are considering ($, 0 if none)', 0]);
+
+// Bloc commun sous chaque outil : questions fréquentes, articles liés, autres outils
+function toolMore(t, lang, related) {
+  const fr = lang === 'fr';
+  const others = TOOLS.filter((o) => o.id !== t.id);
+  return `<section class="s-tool-more">
+<h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>
+${SEO[t.id][lang].faq.map((f) => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
+${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}</h2><ul>${related.map((a) => `<li><a href="${a.url}">${a.title}</a></li>`).join('')}</ul>` : ''}
+<h2>${fr ? 'Autres outils gratuits' : 'Other free tools'}</h2>
+<ul>${others.map((o) => `<li><a href="${toolPath(o, lang)}">${o[lang].title}</a></li>`).join('')}</ul>
+</section>`;
+}
+
 const toolPath = (t, lang) => (lang === 'fr' ? '/fr/outils/' : '/en/tools/') + t.slug[lang];
 
-function toolBody(t, lang) {
-  if (t.id === 'hotes') return require('./calc-lcd').body(lang);
+function toolBody(t, lang, related = []) {
+  const more = toolMore(t, lang, related);
+  const ui = '<script src="/assets/js/tool-ui.js" defer></script>';
+  if (t.id === 'hotes') return require('./calc-lcd').body(lang).replace(/<\/main>\s*$/, () => `${more}\n${ui}\n</main>`);
   const c = t[lang]; const fr = lang === 'fr';
   return `<main class="s-page s-tool" data-tool="${t.id}" data-lang="${lang}">
 <h1>${c.title}</h1>
@@ -198,7 +259,8 @@ function toolBody(t, lang) {
 <form class="s-form-stack s-tool-form">
 ${c.fields.map((f) => F(f[0], f[1], f[2])).join('\n')}
 </form>
-<section class="s-tool-out" aria-live="polite"><h2>${fr ? 'Résultat' : 'Result'}</h2><dl>${c.out.map((o, i) => `<div><dt>${o}</dt><dd id="o${i}">–</dd></div>`).join('')}</dl>${c.warn ? `<p id="owarn" hidden>${c.warn}</p>` : ''}</section>
+<section class="s-tool-out" aria-live="polite"><h2>${fr ? 'Résultat' : 'Result'}</h2><dl>${c.out.map((o, i) => `<div><dt>${o}</dt><dd id="o${i}">–</dd></div>`).join('')}</dl><p id="overdict" class="s-tool-verdict"></p>${c.warn ? `<p id="owarn" hidden>${c.warn}</p>` : ''}<table class="calc-table" id="osens"></table>
+<div class="calc-actions"><button type="button" id="t-copy">${fr ? 'Copier le lien de ce calcul' : 'Copy the link to this calculation'}</button><button type="button" id="t-print">${fr ? 'Imprimer ou enregistrer en PDF' : 'Print or save as PDF'}</button><button type="button" id="t-reset">${fr ? 'Réinitialiser' : 'Reset'}</button><span id="t-msg" role="status"></span></div></section>
 <h2>${fr ? 'Comment c’est calculé' : 'How it is calculated'}</h2>
 <ul>${c.how.map((h) => `<li>${h}</li>`).join('')}</ul>
 <h2>${fr ? 'Limites' : 'Limits'}</h2>
@@ -206,8 +268,10 @@ ${c.fields.map((f) => F(f[0], f[1], f[2])).join('\n')}
 <h2>Sources</h2>
 <ul>${c.sources.map((s) => `<li><a href="${s[0]}" rel="noopener">${s[1]}</a></li>`).join('')}</ul>` : ''}
 <p class="s-form-note">${fr ? 'Outil gratuit, sans inscription. Les valeurs saisies restent dans votre navigateur.' : 'Free tool, no signup. The values you enter stay in your browser.'} ${fr ? 'Publié le' : 'Published'} ${t.date || '2026-11-21'}.${c.sources ? ` ${fr ? 'Taux vérifiés le' : 'Rates checked'} ${t.date}.` : ''}</p>
+${more}
 <script src="/assets/js/tools.js" defer></script>
+${ui}
 </main>`;
 }
 
-module.exports = { PAGES, CONTENT, TOOLS, toolPath, toolBody, contactForm };
+module.exports = { PAGES, CONTENT, TOOLS, SEO, toolPath, toolBody, contactForm };

@@ -1,0 +1,18 @@
+/* Sur téléphone : rappel du résultat principal en bas d'écran tant que le détail n'est pas visible. */
+(function () {
+  var root = document.querySelector('[data-tool]'); if (!root || !('IntersectionObserver' in window)) return;
+  var out = root.querySelector('.s-tool-out, .calc-out'); if (!out) return;
+  var id = root.getAttribute('data-tool'), fr = root.getAttribute('data-lang') === 'fr';
+  function key() {
+    if (id === 'calc-lcd') { var c = out.querySelectorAll('.calc-card')[1]; return c ? [c.querySelector('span'), c.querySelector('strong')] : null; }
+    var d = out.querySelectorAll('dl > div')[id === 'saas' ? 1 : 2]; return d ? [d.querySelector('dt'), d.querySelector('dd')] : null;
+  }
+  var bar = document.createElement('a'); bar.className = 's-tool-bar'; bar.hidden = true; bar.href = '#resultat';
+  out.id = 'resultat'; document.body.appendChild(bar);
+  var l = document.createElement('span'), val = document.createElement('strong'), see = document.createElement('em');
+  see.textContent = fr ? 'Voir le détail' : 'See details'; bar.append(l, val, see);
+  var visible = false, past = false;
+  function draw() { var k = key(); if (k) { l.textContent = k[0].textContent; val.textContent = k[1].textContent; } bar.hidden = visible || past || !k; }
+  new IntersectionObserver(function (es) { visible = es[0].isIntersecting; past = !visible && es[0].boundingClientRect.top < 0; draw(); }).observe(out);
+  root.addEventListener('input', function () { setTimeout(draw, 0); });
+})();

@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calculateur de CAC et de délai de récupération | Marge Brief</title>
+  <title>Calculateur CAC, payback et LTV d’un SaaS (gratuit) | Marge Brief</title>
   <meta name="description" content="Coût d’acquisition client, délai de récupération et LTV/CAC d’un SaaS, calculés avec vos chiffres.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="alternate" type="application/rss+xml" title="Marge Brief (FR)" href="/fr/feed.xml">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation">
   <link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/cac-payback-calculator">
   <meta property="og:site_name" content="Marge Brief">
-  <meta property="og:title" content="Calculateur de CAC et de délai de récupération | Marge Brief">
+  <meta property="og:title" content="Calculateur CAC, payback et LTV d’un SaaS (gratuit) | Marge Brief">
   <meta property="og:description" content="Coût d’acquisition client, délai de récupération et LTV/CAC d’un SaaS, calculés avec vos chiffres.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation">
@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="/assets/css/blog.css?v=2ec89b14">
   <link rel="stylesheet" href="/assets/css/site.css?v=2a6575ad">
   <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/journal.css?v=c4dc673e">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=34f58a87">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur de CAC et de délai de récupération","description":"Coût d’acquisition client, délai de récupération et LTV/CAC d’un SaaS, calculés avec vos chiffres.","url":"https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation","inLanguage":"fr-FR","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/"}}</script>
 </head>
 <body>
@@ -58,13 +58,25 @@
 <div class="s-field"><label for="t-gm">Marge brute (%)</label><input id="t-gm" name="gm" type="number" inputmode="decimal" step="any" min="0" value="80"></div>
 <div class="s-field"><label for="t-churn">Churn mensuel (% de clients perdus par mois)</label><input id="t-churn" name="churn" type="number" inputmode="decimal" step="any" min="0" value="3"></div>
 </form>
-<section class="s-tool-out" aria-live="polite"><h2>Résultat</h2><dl><div><dt>CAC</dt><dd id="o0">–</dd></div><div><dt>Délai de récupération (mois)</dt><dd id="o1">–</dd></div><div><dt>LTV</dt><dd id="o2">–</dd></div><div><dt>LTV / CAC</dt><dd id="o3">–</dd></div></dl></section>
+<section class="s-tool-out" aria-live="polite"><h2>Résultat</h2><dl><div><dt>CAC</dt><dd id="o0">–</dd></div><div><dt>Délai de récupération (mois)</dt><dd id="o1">–</dd></div><div><dt>LTV</dt><dd id="o2">–</dd></div><div><dt>LTV / CAC</dt><dd id="o3">–</dd></div></dl><p id="overdict" class="s-tool-verdict"></p><table class="calc-table" id="osens"></table>
+<div class="calc-actions"><button type="button" id="t-copy">Copier le lien de ce calcul</button><button type="button" id="t-print">Imprimer ou enregistrer en PDF</button><button type="button" id="t-reset">Réinitialiser</button><span id="t-msg" role="status"></span></div></section>
 <h2>Comment c’est calculé</h2>
 <ul><li>CAC = dépenses ÷ nouveaux clients.</li><li>Délai de récupération = CAC ÷ (revenu mensuel × marge brute).</li><li>LTV = revenu mensuel × marge brute ÷ churn mensuel.</li><li>LTV/CAC = LTV ÷ CAC.</li></ul>
 <h2>Limites</h2>
 <p>Suppose un churn constant et ignore l’expansion de revenu. Avec peu de clients, les chiffres bougent beaucoup d’un mois à l’autre : prenez une moyenne sur plusieurs mois.</p>
 <p class="s-form-note">Outil gratuit, sans inscription. Les valeurs saisies restent dans votre navigateur. Publié le 2026-11-21.</p>
-<script src="/assets/js/tools.js?v=71f3812a" defer></script>
+<section class="s-tool-more">
+<h2>Questions fréquentes</h2>
+<h3>Comment calculer le CAC d’un SaaS ?</h3><p>Divisez les dépenses marketing et vente d’une période par le nombre de nouveaux clients payants de la même période. 6 000 € pour 20 clients donnent un CAC de 300 €.</p>
+<h3>Comment calculer le délai de récupération du CAC ?</h3><p>Divisez le CAC par la marge brute mensuelle d’un client (revenu mensuel × taux de marge). Pour 300 €, 60 € et 80 %, il faut 6,25 mois.</p>
+<h3>Comment calculer la LTV ?</h3><p>Revenu mensuel × marge brute ÷ churn mensuel. Avec 60 €, 80 % et 3 %, la LTV est de 1 600 €, en supposant un churn constant.</p>
+<h2>Pour comprendre et agir</h2><ul><li><a href="/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026">Quand publier sur LinkedIn : 4 études, aucun accord</a></li><li><a href="/fr/calendrier-editorial-saas-notion-airtable-tableur-2026">Calendrier éditorial SaaS : Notion, Airtable ou tableur ?</a></li><li><a href="/fr/frequence-publication-saas-linkedin-donnees-2026">Fréquence de publication SaaS : ce que disent les données</a></li></ul>
+<h2>Autres outils gratuits</h2>
+<ul><li><a href="/fr/outils/calculateur-rentabilite-location-courte-duree">Calculateur de rentabilité nette d’une location courte durée</a></li><li><a href="/fr/outils/calculateur-cout-appel-manque">Calculateur du coût d’un appel manqué</a></li><li><a href="/fr/outils/calculateur-tarif-horaire-artisan">Calculateur de tarif horaire artisan</a></li></ul>
+</section>
+<script src="/assets/js/tools.js?v=c626ab4b" defer></script>
+<script src="/assets/js/tool-ui.js?v=f3c19957" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment calculer le CAC d’un SaaS ?","acceptedAnswer":{"@type":"Answer","text":"Divisez les dépenses marketing et vente d’une période par le nombre de nouveaux clients payants de la même période. 6 000 € pour 20 clients donnent un CAC de 300 €."}},{"@type":"Question","name":"Comment calculer le délai de récupération du CAC ?","acceptedAnswer":{"@type":"Answer","text":"Divisez le CAC par la marge brute mensuelle d’un client (revenu mensuel × taux de marge). Pour 300 €, 60 € et 80 %, il faut 6,25 mois."}},{"@type":"Question","name":"Comment calculer la LTV ?","acceptedAnswer":{"@type":"Answer","text":"Revenu mensuel × marge brute ÷ churn mensuel. Avec 60 €, 80 % et 3 %, la LTV est de 1 600 €, en supposant un churn constant."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Marge Brief","item":"https://www.margebrief.com/fr"},{"@type":"ListItem","position":2,"name":"Outils gratuits","item":"https://www.margebrief.com/fr/outils"},{"@type":"ListItem","position":3,"name":"Calculateur de CAC et de délai de récupération","item":"https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation"}]}</script>
 </main>
 <footer class="site-footer">
 <div class="sf-inner">

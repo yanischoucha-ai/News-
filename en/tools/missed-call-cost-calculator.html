@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Missed call cost calculator | Marge Brief</title>
+  <title>Missed call cost calculator for contractors (free) | Marge Brief</title>
   <meta name="description" content="What unanswered calls cost you: lost jobs, revenue and margin, using your own rates.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="alternate" type="application/rss+xml" title="Marge Brief (EN)" href="/en/feed.xml">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque">
   <link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/missed-call-cost-calculator">
   <meta property="og:site_name" content="Marge Brief">
-  <meta property="og:title" content="Missed call cost calculator | Marge Brief">
+  <meta property="og:title" content="Missed call cost calculator for contractors (free) | Marge Brief">
   <meta property="og:description" content="What unanswered calls cost you: lost jobs, revenue and margin, using your own rates.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.margebrief.com/en/tools/missed-call-cost-calculator">
@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="/assets/css/blog.css?v=2ec89b14">
   <link rel="stylesheet" href="/assets/css/site.css?v=2a6575ad">
   <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/journal.css?v=c4dc673e">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=34f58a87">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Missed call cost calculator","description":"What unanswered calls cost you: lost jobs, revenue and margin, using your own rates.","url":"https://www.margebrief.com/en/tools/missed-call-cost-calculator","inLanguage":"en","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/"}}</script>
 </head>
 <body>
@@ -58,14 +58,27 @@
 <div class="s-field"><label for="t-close">Share of calls that become a job (%)</label><input id="t-close" name="close" type="number" inputmode="decimal" step="any" min="0" value="30"></div>
 <div class="s-field"><label for="t-job">Average job value ($)</label><input id="t-job" name="job" type="number" inputmode="decimal" step="any" min="0" value="2500"></div>
 <div class="s-field"><label for="t-margin">Margin on a job (%)</label><input id="t-margin" name="margin" type="number" inputmode="decimal" step="any" min="0" value="30"></div>
+<div class="s-field"><label for="t-service">Monthly price of an answering service or tool you are considering ($, 0 if none)</label><input id="t-service" name="service" type="number" inputmode="decimal" step="any" min="0" value="0"></div>
 </form>
-<section class="s-tool-out" aria-live="polite"><h2>Result</h2><dl><div><dt>Jobs lost per month</dt><dd id="o0">–</dd></div><div><dt>Revenue lost per year</dt><dd id="o1">–</dd></div><div><dt>Margin lost per year</dt><dd id="o2">–</dd></div><div><dt>Cost of one missed call</dt><dd id="o3">–</dd></div></dl></section>
+<section class="s-tool-out" aria-live="polite"><h2>Result</h2><dl><div><dt>Jobs lost per month</dt><dd id="o0">–</dd></div><div><dt>Revenue lost per year</dt><dd id="o1">–</dd></div><div><dt>Margin lost per year</dt><dd id="o2">–</dd></div><div><dt>Cost of one missed call</dt><dd id="o3">–</dd></div></dl><p id="overdict" class="s-tool-verdict"></p><table class="calc-table" id="osens"></table>
+<div class="calc-actions"><button type="button" id="t-copy">Copy the link to this calculation</button><button type="button" id="t-print">Print or save as PDF</button><button type="button" id="t-reset">Reset</button><span id="t-msg" role="status"></span></div></section>
 <h2>How it is calculated</h2>
 <ul><li>Lost missed calls = calls × share missed × share who go elsewhere.</li><li>Jobs lost = lost missed calls × close rate.</li><li>Revenue lost = jobs lost × average job value; margin lost = revenue lost × margin.</li><li>Cost of one missed call = close rate × average job × share who go elsewhere × margin.</li></ul>
 <h2>Limits</h2>
 <p>Each rate is an estimate you should measure yourself (call log, signed quotes). An answering service or tool has a cost too: compare its monthly price to the margin lost.</p>
 <p class="s-form-note">Free tool, no signup. The values you enter stay in your browser. Published 2026-11-21.</p>
-<script src="/assets/js/tools.js?v=71f3812a" defer></script>
+<section class="s-tool-more">
+<h2>Frequently asked questions</h2>
+<h3>What does a missed call cost a contractor?</h3><p>Multiply close rate by average job value, by the share of callers who go elsewhere and by your margin. With 30%, $2,500, 60% and 30%, one missed call costs about $135 in margin.</p>
+<h3>How do I measure my missed call rate?</h3><p>For two to four weeks, count incoming prospect calls in your phone log and those left unanswered, then divide the second by the first.</p>
+<h3>Does an answering service pay for itself?</h3><p>Divide its monthly price by the margin lost per missed call: that is how many calls it must recover each month to break even. Enter the price in the calculator.</p>
+<h2>Understand and act</h2><ul><li><a href="/en/1099-rate-vs-w2-salary-2027-math">1099 Rate vs W-2 Salary: The 2027 Math</a></li><li><a href="/en/trade-pricing-2026-hourly-rate-that-holds-margin">Trade Pricing 2026: Set an Hourly Rate That Holds Margin</a></li><li><a href="/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026">Contractor Estimate Follow-Up: Zapier vs Make vs By Hand</a></li><li><a href="/en/sole-proprietor-llc-s-corp-salary-share-math-2026">Sole Proprietor vs. LLC vs. S-Corp: The Salary Share That Decides Whether the Election Pays (2026 Math)</a></li><li><a href="/en/contractor-google-reviews-2026-rating-math-policy">Contractor Google Reviews in 2026: The Rating Math and What Google Now Removes</a></li></ul>
+<h2>Other free tools</h2>
+<ul><li><a href="/en/tools/short-term-rental-profit-calculator">Short-term rental net profit calculator</a></li><li><a href="/en/tools/contractor-hourly-rate-calculator">Contractor hourly rate calculator</a></li><li><a href="/en/tools/cac-payback-calculator">CAC and payback period calculator</a></li></ul>
+</section>
+<script src="/assets/js/tools.js?v=c626ab4b" defer></script>
+<script src="/assets/js/tool-ui.js?v=f3c19957" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does a missed call cost a contractor?","acceptedAnswer":{"@type":"Answer","text":"Multiply close rate by average job value, by the share of callers who go elsewhere and by your margin. With 30%, $2,500, 60% and 30%, one missed call costs about $135 in margin."}},{"@type":"Question","name":"How do I measure my missed call rate?","acceptedAnswer":{"@type":"Answer","text":"For two to four weeks, count incoming prospect calls in your phone log and those left unanswered, then divide the second by the first."}},{"@type":"Question","name":"Does an answering service pay for itself?","acceptedAnswer":{"@type":"Answer","text":"Divide its monthly price by the margin lost per missed call: that is how many calls it must recover each month to break even. Enter the price in the calculator."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Marge Brief","item":"https://www.margebrief.com/en"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://www.margebrief.com/en/tools"},{"@type":"ListItem","position":3,"name":"Missed call cost calculator","item":"https://www.margebrief.com/en/tools/missed-call-cost-calculator"}]}</script>
 </main>
 <footer class="site-footer">
 <div class="sf-inner">

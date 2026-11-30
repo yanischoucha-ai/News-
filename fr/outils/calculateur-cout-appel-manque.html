@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calculateur du coût d’un appel manqué | Marge Brief</title>
+  <title>Coût d’un appel manqué pour un artisan : calculateur | Marge Brief</title>
   <meta name="description" content="Combien vous coûtent les appels sans réponse : chantiers perdus, chiffre d’affaires et marge, avec vos propres taux.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="alternate" type="application/rss+xml" title="Marge Brief (FR)" href="/fr/feed.xml">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque">
   <link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/missed-call-cost-calculator">
   <meta property="og:site_name" content="Marge Brief">
-  <meta property="og:title" content="Calculateur du coût d’un appel manqué | Marge Brief">
+  <meta property="og:title" content="Coût d’un appel manqué pour un artisan : calculateur | Marge Brief">
   <meta property="og:description" content="Combien vous coûtent les appels sans réponse : chantiers perdus, chiffre d’affaires et marge, avec vos propres taux.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque">
@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="/assets/css/blog.css?v=2ec89b14">
   <link rel="stylesheet" href="/assets/css/site.css?v=2a6575ad">
   <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/journal.css?v=c4dc673e">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=34f58a87">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur du coût d’un appel manqué","description":"Combien vous coûtent les appels sans réponse : chantiers perdus, chiffre d’affaires et marge, avec vos propres taux.","url":"https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque","inLanguage":"fr-FR","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/"}}</script>
 </head>
 <body>
@@ -58,14 +58,27 @@
 <div class="s-field"><label for="t-close">Part des appels qui deviennent un chantier (%)</label><input id="t-close" name="close" type="number" inputmode="decimal" step="any" min="0" value="30"></div>
 <div class="s-field"><label for="t-job">Valeur moyenne d’un chantier (€)</label><input id="t-job" name="job" type="number" inputmode="decimal" step="any" min="0" value="1800"></div>
 <div class="s-field"><label for="t-margin">Marge sur un chantier (%)</label><input id="t-margin" name="margin" type="number" inputmode="decimal" step="any" min="0" value="30"></div>
+<div class="s-field"><label for="t-service">Prix mensuel d’un service de réponse ou d’un outil que vous envisagez (€, 0 si aucun)</label><input id="t-service" name="service" type="number" inputmode="decimal" step="any" min="0" value="0"></div>
 </form>
-<section class="s-tool-out" aria-live="polite"><h2>Résultat</h2><dl><div><dt>Chantiers perdus par mois</dt><dd id="o0">–</dd></div><div><dt>Chiffre d’affaires perdu par an</dt><dd id="o1">–</dd></div><div><dt>Marge perdue par an</dt><dd id="o2">–</dd></div><div><dt>Coût d’un appel manqué</dt><dd id="o3">–</dd></div></dl></section>
+<section class="s-tool-out" aria-live="polite"><h2>Résultat</h2><dl><div><dt>Chantiers perdus par mois</dt><dd id="o0">–</dd></div><div><dt>Chiffre d’affaires perdu par an</dt><dd id="o1">–</dd></div><div><dt>Marge perdue par an</dt><dd id="o2">–</dd></div><div><dt>Coût d’un appel manqué</dt><dd id="o3">–</dd></div></dl><p id="overdict" class="s-tool-verdict"></p><table class="calc-table" id="osens"></table>
+<div class="calc-actions"><button type="button" id="t-copy">Copier le lien de ce calcul</button><button type="button" id="t-print">Imprimer ou enregistrer en PDF</button><button type="button" id="t-reset">Réinitialiser</button><span id="t-msg" role="status"></span></div></section>
 <h2>Comment c’est calculé</h2>
 <ul><li>Appels manqués perdus = appels × part manquée × part qui part chez un concurrent.</li><li>Chantiers perdus = appels manqués perdus × taux de transformation.</li><li>CA perdu = chantiers perdus × valeur moyenne ; marge perdue = CA perdu × marge.</li><li>Coût d’un appel manqué = taux de transformation × valeur moyenne × part qui part × marge.</li></ul>
 <h2>Limites</h2>
 <p>Chaque taux est une estimation que vous devez mesurer chez vous (carnet d’appels, devis signés). Un service de réponse ou un outil coûte lui aussi : comparez son prix mensuel à la marge perdue.</p>
 <p class="s-form-note">Outil gratuit, sans inscription. Les valeurs saisies restent dans votre navigateur. Publié le 2026-11-21.</p>
-<script src="/assets/js/tools.js?v=71f3812a" defer></script>
+<section class="s-tool-more">
+<h2>Questions fréquentes</h2>
+<h3>Combien coûte un appel manqué à un artisan ?</h3><p>Multipliez le taux de transformation par la valeur d’un chantier, par la part des appelants qui vont ailleurs et par votre marge. Avec 30 %, 1 800 €, 60 % et 30 %, un appel manqué coûte environ 97 € de marge.</p>
+<h3>Comment mesurer ma part d’appels manqués ?</h3><p>Pendant deux à quatre semaines, relevez dans le journal d’appels de votre téléphone les appels entrants de prospects et ceux restés sans réponse, puis divisez les seconds par le total.</p>
+<h3>Un service de réponse est-il rentable ?</h3><p>Divisez son prix mensuel par la marge perdue par appel manqué : vous obtenez le nombre d’appels qu’il doit rattraper chaque mois pour se payer. Saisissez son prix dans le calculateur.</p>
+<h2>Pour comprendre et agir</h2><ul><li><a href="/fr/augmenter-prix-micro-entreprise-seuil-tva-2026">Augmenter ses prix en micro : le piège du seuil de TVA</a></li><li><a href="/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation">Tarif horaire artisan 2026 : le calcul avant d'augmenter</a></li><li><a href="/fr/relance-devis-automatique-artisan-make-zapier-main-2026">Relance de devis automatique : Make, Zapier ou à la main ?</a></li><li><a href="/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026">Micro-entreprise ou SASU en 2026 : le seuil qui compte n'est pas le chiffre d'affaires, c'est la part de frais</a></li><li><a href="/fr/devis-repondre-vite-sans-y-passer-2h-par-jour">Devis : répondre dans l'heure sans y passer 2 h par jour (calcul et gabarit)</a></li></ul>
+<h2>Autres outils gratuits</h2>
+<ul><li><a href="/fr/outils/calculateur-rentabilite-location-courte-duree">Calculateur de rentabilité nette d’une location courte durée</a></li><li><a href="/fr/outils/calculateur-tarif-horaire-artisan">Calculateur de tarif horaire artisan</a></li><li><a href="/fr/outils/calculateur-cac-delai-recuperation">Calculateur de CAC et de délai de récupération</a></li></ul>
+</section>
+<script src="/assets/js/tools.js?v=c626ab4b" defer></script>
+<script src="/assets/js/tool-ui.js?v=f3c19957" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Combien coûte un appel manqué à un artisan ?","acceptedAnswer":{"@type":"Answer","text":"Multipliez le taux de transformation par la valeur d’un chantier, par la part des appelants qui vont ailleurs et par votre marge. Avec 30 %, 1 800 €, 60 % et 30 %, un appel manqué coûte environ 97 € de marge."}},{"@type":"Question","name":"Comment mesurer ma part d’appels manqués ?","acceptedAnswer":{"@type":"Answer","text":"Pendant deux à quatre semaines, relevez dans le journal d’appels de votre téléphone les appels entrants de prospects et ceux restés sans réponse, puis divisez les seconds par le total."}},{"@type":"Question","name":"Un service de réponse est-il rentable ?","acceptedAnswer":{"@type":"Answer","text":"Divisez son prix mensuel par la marge perdue par appel manqué : vous obtenez le nombre d’appels qu’il doit rattraper chaque mois pour se payer. Saisissez son prix dans le calculateur."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Marge Brief","item":"https://www.margebrief.com/fr"},{"@type":"ListItem","position":2,"name":"Outils gratuits","item":"https://www.margebrief.com/fr/outils"},{"@type":"ListItem","position":3,"name":"Calculateur du coût d’un appel manqué","item":"https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque"}]}</script>
 </main>
 <footer class="site-footer">
 <div class="sf-inner">

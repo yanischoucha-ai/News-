@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calculateur de tarif horaire artisan | Marge Brief</title>
+  <title>Calcul du tarif horaire artisan : outil gratuit | Marge Brief</title>
   <meta name="description" content="Partez du revenu que vous voulez garder : chiffre d’affaires nécessaire, heures facturables et tarif horaire hors taxe minimum.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="alternate" type="application/rss+xml" title="Marge Brief (FR)" href="/fr/feed.xml">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan">
   <link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator">
   <meta property="og:site_name" content="Marge Brief">
-  <meta property="og:title" content="Calculateur de tarif horaire artisan | Marge Brief">
+  <meta property="og:title" content="Calcul du tarif horaire artisan : outil gratuit | Marge Brief">
   <meta property="og:description" content="Partez du revenu que vous voulez garder : chiffre d’affaires nécessaire, heures facturables et tarif horaire hors taxe minimum.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan">
@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="/assets/css/blog.css?v=2ec89b14">
   <link rel="stylesheet" href="/assets/css/site.css?v=2a6575ad">
   <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/journal.css?v=c4dc673e">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=34f58a87">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur de tarif horaire artisan","description":"Partez du revenu que vous voulez garder : chiffre d’affaires nécessaire, heures facturables et tarif horaire hors taxe minimum.","url":"https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan","inLanguage":"fr-FR","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/"}}</script>
 </head>
 <body>
@@ -61,7 +61,8 @@
 <div class="s-field"><label for="t-days">Jours travaillés par semaine</label><input id="t-days" name="days" type="number" inputmode="decimal" step="any" min="0" value="5"></div>
 <div class="s-field"><label for="t-hours">Heures réellement facturées par jour (hors devis, trajets, administratif)</label><input id="t-hours" name="hours" type="number" inputmode="decimal" step="any" min="0" value="5"></div>
 </form>
-<section class="s-tool-out" aria-live="polite"><h2>Résultat</h2><dl><div><dt>Chiffre d’affaires annuel nécessaire (hors TVA)</dt><dd id="o0">–</dd></div><div><dt>Heures facturables par an</dt><dd id="o1">–</dd></div><div><dt>Tarif horaire minimum (hors TVA)</dt><dd id="o2">–</dd></div><div><dt>Tarif avec 1 heure facturée de moins par jour</dt><dd id="o3">–</dd></div></dl><p id="owarn" hidden>Votre chiffre d’affaires nécessaire dépasse 37 500 € : vérifiez votre situation au regard de la franchise de TVA, car la TVA s’ajouterait alors à ce tarif.</p></section>
+<section class="s-tool-out" aria-live="polite"><h2>Résultat</h2><dl><div><dt>Chiffre d’affaires annuel nécessaire (hors TVA)</dt><dd id="o0">–</dd></div><div><dt>Heures facturables par an</dt><dd id="o1">–</dd></div><div><dt>Tarif horaire minimum (hors TVA)</dt><dd id="o2">–</dd></div><div><dt>Tarif avec 1 heure facturée de moins par jour</dt><dd id="o3">–</dd></div></dl><p id="overdict" class="s-tool-verdict"></p><p id="owarn" hidden>Votre chiffre d’affaires nécessaire dépasse 37 500 € : vérifiez votre situation au regard de la franchise de TVA, car la TVA s’ajouterait alors à ce tarif.</p><table class="calc-table" id="osens"></table>
+<div class="calc-actions"><button type="button" id="t-copy">Copier le lien de ce calcul</button><button type="button" id="t-print">Imprimer ou enregistrer en PDF</button><button type="button" id="t-reset">Réinitialiser</button><span id="t-msg" role="status"></span></div></section>
 <h2>Comment c’est calculé</h2>
 <ul><li>Chiffre d’affaires = (revenu visé × (1 + cotisations sur rémunération) + frais) ÷ (1 − prélèvements sur le chiffre d’affaires − réserve).</li><li>Heures facturables = semaines × jours × heures facturées par jour.</li><li>Tarif minimum = chiffre d’affaires ÷ heures facturables.</li><li>Exemple vérifié : (30 000 + 9 000) ÷ (1 − 0,215 − 0,05) = 53 061 € ; 45 × 5 × 5 = 1 125 heures ; soit 47,17 € de l’heure, et 58,96 € avec 4 heures facturées par jour.</li><li>En micro-entreprise, les cotisations sont de 21,2 % du chiffre d’affaires pour les prestations de services artisanales (Service-Public, 2026), plus 0,3 % de contribution à la formation pour un artisan (economie.gouv.fr).</li></ul>
 <h2>Limites</h2>
@@ -69,7 +70,18 @@
 <h2>Sources</h2>
 <ul><li><a href="https://entreprendre.service-public.gouv.fr/vosdroits/F36232" rel="noopener">Cotisations sociales d’un micro-entrepreneur, Service-Public (vérifié le 1er janvier 2026)</a></li><li><a href="https://www.economie.gouv.fr/entreprises/gerer-sa-micro-entreprise/micro-entreprises-quel-est-le-montant-de-vos-cotisations-sociales" rel="noopener">Micro-entreprises, montant des cotisations, economie.gouv.fr (6 mars 2026)</a></li><li><a href="https://entreprendre.service-public.gouv.fr/vosdroits/F21746" rel="noopener">Franchise en base de TVA, Service-Public (vérifié le 1er janvier 2026)</a></li></ul>
 <p class="s-form-note">Outil gratuit, sans inscription. Les valeurs saisies restent dans votre navigateur. Publié le 2026-11-30. Taux vérifiés le 2026-11-30.</p>
-<script src="/assets/js/tools.js?v=71f3812a" defer></script>
+<section class="s-tool-more">
+<h2>Questions fréquentes</h2>
+<h3>Comment calculer son tarif horaire d’artisan ?</h3><p>Additionnez le revenu visé et vos frais, divisez par (1 moins les prélèvements sur le chiffre d’affaires et la réserve), puis divisez par vos heures réellement facturées dans l’année.</p>
+<h3>Combien d’heures facturables compter par an ?</h3><p>Uniquement les heures payées par un client : devis, trajets et administratif sont à retirer. Avec 45 semaines, 5 jours et 5 heures facturées par jour, on obtient 1 125 heures.</p>
+<h3>Le tarif affiché inclut-il la TVA ?</h3><p>Non, il est hors TVA. Au-delà du seuil de franchise, la TVA s’ajoute à ce tarif.</p>
+<h2>Pour comprendre et agir</h2><ul><li><a href="/fr/augmenter-prix-micro-entreprise-seuil-tva-2026">Augmenter ses prix en micro : le piège du seuil de TVA</a></li><li><a href="/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation">Tarif horaire artisan 2026 : le calcul avant d'augmenter</a></li><li><a href="/fr/relance-devis-automatique-artisan-make-zapier-main-2026">Relance de devis automatique : Make, Zapier ou à la main ?</a></li><li><a href="/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026">Micro-entreprise ou SASU en 2026 : le seuil qui compte n'est pas le chiffre d'affaires, c'est la part de frais</a></li><li><a href="/fr/devis-repondre-vite-sans-y-passer-2h-par-jour">Devis : répondre dans l'heure sans y passer 2 h par jour (calcul et gabarit)</a></li></ul>
+<h2>Autres outils gratuits</h2>
+<ul><li><a href="/fr/outils/calculateur-rentabilite-location-courte-duree">Calculateur de rentabilité nette d’une location courte durée</a></li><li><a href="/fr/outils/calculateur-cout-appel-manque">Calculateur du coût d’un appel manqué</a></li><li><a href="/fr/outils/calculateur-cac-delai-recuperation">Calculateur de CAC et de délai de récupération</a></li></ul>
+</section>
+<script src="/assets/js/tools.js?v=c626ab4b" defer></script>
+<script src="/assets/js/tool-ui.js?v=f3c19957" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment calculer son tarif horaire d’artisan ?","acceptedAnswer":{"@type":"Answer","text":"Additionnez le revenu visé et vos frais, divisez par (1 moins les prélèvements sur le chiffre d’affaires et la réserve), puis divisez par vos heures réellement facturées dans l’année."}},{"@type":"Question","name":"Combien d’heures facturables compter par an ?","acceptedAnswer":{"@type":"Answer","text":"Uniquement les heures payées par un client : devis, trajets et administratif sont à retirer. Avec 45 semaines, 5 jours et 5 heures facturées par jour, on obtient 1 125 heures."}},{"@type":"Question","name":"Le tarif affiché inclut-il la TVA ?","acceptedAnswer":{"@type":"Answer","text":"Non, il est hors TVA. Au-delà du seuil de franchise, la TVA s’ajoute à ce tarif."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Marge Brief","item":"https://www.margebrief.com/fr"},{"@type":"ListItem","position":2,"name":"Outils gratuits","item":"https://www.margebrief.com/fr/outils"},{"@type":"ListItem","position":3,"name":"Calculateur de tarif horaire artisan","item":"https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan"}]}</script>
 </main>
 <footer class="site-footer">
 <div class="sf-inner">

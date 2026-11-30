@@ -8,6 +8,17 @@
   function v(n) { var e = root.querySelector('[name=' + n + ']'); var x = parseFloat(e && e.value); return isFinite(x) ? x : 0; }
   function set(i, s) { root.querySelector('#o' + i).textContent = s; }
   var na = '–';
+  function money2(x) { return new Intl.NumberFormat(fr ? 'fr-FR' : 'en-US', { style: 'currency', currency: fr ? 'EUR' : 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(x); }
+  function verdict(s) { var e = root.querySelector('#overdict'); if (e) e.textContent = s; }
+  function table(title, head, rows) {
+    var t = root.querySelector('#osens'); if (!t) return; t.textContent = '';
+    if (!rows.length) return;
+    var cap = t.createCaption(); cap.textContent = title;
+    [head].concat(rows).forEach(function (r, i) {
+      var tr = t.insertRow();
+      r.forEach(function (c, j) { var el = document.createElement(i === 0 || j === 0 ? 'th' : 'td'); el.textContent = c; tr.appendChild(el); });
+    });
+  }
   function run() {
     if (id === 'hotes') {
       var nights = 365 * v('occ') / 100, stays = v('stay') > 0 ? nights / v('stay') : 0;
@@ -19,7 +30,17 @@
       var lostCalls = v('calls') * v('miss') / 100 * v('lost') / 100, jobs = lostCalls * v('close') / 100;
       var rev = jobs * v('job') * 52;
       set(0, nf.format(jobs * 52 / 12)); set(1, cur.format(rev)); set(2, cur.format(rev * v('margin') / 100));
-      set(3, cur.format(v('close') / 100 * v('job') * v('lost') / 100 * v('margin') / 100));
+      var per = v('close') / 100 * v('job') * v('lost') / 100 * v('margin') / 100, month = rev * v('margin') / 100 / 12, price = v('service');
+      set(3, cur.format(per));
+      if (per <= 0) verdict('');
+      else if (price > 0) {
+        var needCalls = Math.ceil(price / per), missed = v('calls') * v('miss') / 100 * 52 / 12;
+        verdict(needCalls > missed
+          ? (fr ? 'À ' + cur.format(price) + ' par mois, il faudrait rattraper ' + needCalls + ' appels, plus que vos ' + nf.format(missed) + ' appels manqués par mois : avec ces chiffres, il ne se paie pas.' : 'At ' + cur.format(price) + ' a month it would need to recover ' + needCalls + ' calls, more than the ' + nf.format(missed) + ' you miss: with these numbers it does not pay for itself.')
+          : (fr ? 'À ' + cur.format(price) + ' par mois, il se paie à partir de ' + needCalls + ' appels rattrapés, sur environ ' + nf.format(missed) + ' appels manqués par mois.' : 'At ' + cur.format(price) + ' a month it pays for itself from ' + needCalls + ' recovered calls, out of about ' + nf.format(missed) + ' missed calls a month.'));
+      } else verdict(fr ? 'Avec ces chiffres, vous perdez environ ' + cur.format(month) + ' de marge par mois. Saisissez le prix d’un service de réponse pour voir s’il se paie.' : 'With these numbers you lose about ' + cur.format(month) + ' of margin a month. Enter the price of an answering service to see whether it pays off.');
+      var steps = [10, 20, 30, 40].map(function (m) { return [m + ' %', cur.format(v('calls') * m / 100 * v('lost') / 100 * v('close') / 100 * v('job') * 52 * v('margin') / 100)]; });
+      table(fr ? 'Et si vous manquiez moins d’appels ?' : 'What if you missed fewer calls?', fr ? ['Part d’appels manqués', 'Marge perdue par an'] : ['Share of calls missed', 'Margin lost per year'], per > 0 ? steps : []);
     } else if (id === 'tarif') {
       var keep = v('pay'), fixed = v('fixed'), free = 1 - v('reserve') / 100 - (fr ? v('levy') / 100 : 0), need;
       if (fr) { need = keep * (1 + v('paycharge') / 100) + fixed; }
@@ -34,13 +55,32 @@
       set(2, ca > 0 && base * perDay > 0 ? money.format(ca / (base * perDay)) : na);
       set(3, ca > 0 && base > 0 && perDay > 1 ? money.format(ca / (base * (perDay - 1))) : na);
       var warn = root.querySelector('#owarn'); if (warn) warn.hidden = !(ca > 37500);
+      var ok = ca > 0 && base > 0 && perDay > 0;
+      verdict(ok ? (fr ? 'En dessous de ' + money2(ca / (base * perDay)) + ' de l’heure, vous n’atteignez pas le revenu visé avec ces hypothèses.' : 'Below ' + money2(ca / (base * perDay)) + ' an hour you will not reach your target pay with these inputs.') : '');
+      table(fr ? 'Le tarif selon les heures réellement facturées' : 'Rate by hours actually billed', fr ? ['Heures facturées par jour', 'Tarif minimum'] : ['Billed hours per day', 'Minimum rate'], ok ? [3, 4, 5, 6, 7].map(function (h) { return [String(h), money2(ca / (base * h))]; }) : []);
     } else if (id === 'saas') {
       var cac = v('new') > 0 ? v('spend') / v('new') : 0, gp = v('arpa') * v('gm') / 100;
       var ltv = v('churn') > 0 ? gp / (v('churn') / 100) : 0;
       set(0, v('new') > 0 ? cur.format(cac) : na); set(1, gp > 0 && cac > 0 ? nf.format(cac / gp) : na);
       set(2, ltv > 0 ? cur.format(ltv) : na); set(3, ltv > 0 && cac > 0 ? nf.format(ltv / cac) + '×' : na);
+      var life = v('churn') > 0 ? 100 / v('churn') : 0, pay = gp > 0 ? cac / gp : 0;
+      verdict(!pay || !life ? '' : pay > life
+        ? (fr ? 'Un client reste en moyenne ' + nf.format(life) + ' mois mais il en faut ' + nf.format(pay) + ' pour récupérer son coût : l’acquisition perd de l’argent.' : 'A customer stays ' + nf.format(life) + ' months on average but payback takes ' + nf.format(pay) + ': acquisition loses money.')
+        : (fr ? 'Le coût d’un client est récupéré en ' + nf.format(pay) + ' mois, pour une durée de vie moyenne de ' + nf.format(life) + ' mois. Pour le récupérer en 12 mois, votre CAC ne doit pas dépasser ' + cur.format(gp * 12) + '.' : 'You recover the cost of a customer in ' + nf.format(pay) + ' months, against an average lifetime of ' + nf.format(life) + ' months. To recover it within 12 months, CAC must stay under ' + cur.format(gp * 12) + '.'));
+      table(fr ? 'Ce que change le churn' : 'What churn changes', ['Churn', 'LTV', 'LTV / CAC'], gp > 0 && cac > 0 ? [1, 3, 5, 8].map(function (c) { return [c + ' %', cur.format(gp / (c / 100)), nf.format(gp / (c / 100) / cac) + '×']; }) : []);
     }
   }
   root.addEventListener('submit', function (e) { e.preventDefault(); });
+  // lien partageable : les valeurs sont reprises depuis l'adresse
+  var q = new URLSearchParams(location.search);
+  root.querySelectorAll('input[name]').forEach(function (e) { var x = q.get(e.name); if (x !== null && isFinite(parseFloat(x))) e.value = parseFloat(x); });
+  function on(i, f) { var e = root.querySelector(i); if (e) e.addEventListener('click', f); }
+  on('#t-copy', function () {
+    var p = new URLSearchParams(); root.querySelectorAll('input[name]').forEach(function (e) { p.set(e.name, e.value); });
+    var url = location.origin + location.pathname + '?' + p.toString(), msg = root.querySelector('#t-msg');
+    navigator.clipboard.writeText(url).then(function () { msg.textContent = fr ? 'Lien copié' : 'Link copied'; }, function () { msg.textContent = url; });
+  });
+  on('#t-print', function () { window.print(); });
+  on('#t-reset', function () { root.querySelector('form').reset(); history.replaceState(null, '', location.pathname); run(); });
   root.addEventListener('input', run); run();
 })();

@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contractor hourly rate calculator | Marge Brief</title>
+  <title>Contractor hourly rate calculator (free, 2026) | Marge Brief</title>
   <meta name="description" content="Start from the pay you want to keep: required revenue, billable hours, self-employment tax and your minimum hourly rate.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="alternate" type="application/rss+xml" title="Marge Brief (EN)" href="/en/feed.xml">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan">
   <link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator">
   <meta property="og:site_name" content="Marge Brief">
-  <meta property="og:title" content="Contractor hourly rate calculator | Marge Brief">
+  <meta property="og:title" content="Contractor hourly rate calculator (free, 2026) | Marge Brief">
   <meta property="og:description" content="Start from the pay you want to keep: required revenue, billable hours, self-employment tax and your minimum hourly rate.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator">
@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="/assets/css/blog.css?v=2ec89b14">
   <link rel="stylesheet" href="/assets/css/site.css?v=2a6575ad">
   <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/journal.css?v=c4dc673e">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=34f58a87">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Contractor hourly rate calculator","description":"Start from the pay you want to keep: required revenue, billable hours, self-employment tax and your minimum hourly rate.","url":"https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator","inLanguage":"en","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/"}}</script>
 </head>
 <body>
@@ -59,7 +59,8 @@
 <div class="s-field"><label for="t-days">Days worked per week</label><input id="t-days" name="days" type="number" inputmode="decimal" step="any" min="0" value="5"></div>
 <div class="s-field"><label for="t-hours">Hours actually billed per day (excluding quotes, driving, admin)</label><input id="t-hours" name="hours" type="number" inputmode="decimal" step="any" min="0" value="5"></div>
 </form>
-<section class="s-tool-out" aria-live="polite"><h2>Result</h2><dl><div><dt>Revenue needed per year</dt><dd id="o0">–</dd></div><div><dt>Billable hours per year</dt><dd id="o1">–</dd></div><div><dt>Minimum hourly rate</dt><dd id="o2">–</dd></div><div><dt>Rate with 1 fewer billed hour per day</dt><dd id="o3">–</dd></div></dl></section>
+<section class="s-tool-out" aria-live="polite"><h2>Result</h2><dl><div><dt>Revenue needed per year</dt><dd id="o0">–</dd></div><div><dt>Billable hours per year</dt><dd id="o1">–</dd></div><div><dt>Minimum hourly rate</dt><dd id="o2">–</dd></div><div><dt>Rate with 1 fewer billed hour per day</dt><dd id="o3">–</dd></div></dl><p id="overdict" class="s-tool-verdict"></p><table class="calc-table" id="osens"></table>
+<div class="calc-actions"><button type="button" id="t-copy">Copy the link to this calculation</button><button type="button" id="t-print">Print or save as PDF</button><button type="button" id="t-reset">Reset</button><span id="t-msg" role="status"></span></div></section>
 <h2>How it is calculated</h2>
 <ul><li>Self-employment tax is 12.4% Social Security plus 2.9% Medicare on 92.35% of net earnings (IRS Topic 554). The Social Security part stops at $184,500 for 2026 (SSA).</li><li>Net profit needed = target pay ÷ (1 − 0.9235 × 0.153) while 92.35% of profit stays under the wage base; above it, only the 2.9% Medicare part keeps growing.</li><li>Revenue = (net profit needed + overhead) ÷ (1 − reserve). Minimum rate = revenue ÷ (weeks × days × billed hours).</li><li>Checked example: $60,000 ÷ 0.8587 = $69,873 of profit; ($69,873 + $18,000) ÷ 0.95 = $92,498; over 1,175 hours that is $78.72, or $98.40 with 4 billed hours a day.</li></ul>
 <h2>Limits</h2>
@@ -67,7 +68,18 @@
 <h2>Sources</h2>
 <ul><li><a href="https://www.irs.gov/taxtopics/tc554" rel="noopener">Topic no. 554, Self-employment tax, Internal Revenue Service</a></li><li><a href="https://www.ssa.gov/oact/cola/cbb.html" rel="noopener">Contribution and benefit base, Social Security Administration (2026: $184,500)</a></li><li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="noopener">Self-employment tax (Social Security and Medicare taxes), Internal Revenue Service</a></li></ul>
 <p class="s-form-note">Free tool, no signup. The values you enter stay in your browser. Published 2026-11-30. Rates checked 2026-11-30.</p>
-<script src="/assets/js/tools.js?v=71f3812a" defer></script>
+<section class="s-tool-more">
+<h2>Frequently asked questions</h2>
+<h3>How do I calculate my contractor hourly rate?</h3><p>Turn your target pay into the profit needed after self-employment tax, add overhead and a reserve, then divide by the hours you actually bill in a year.</p>
+<h3>How many billable hours should I count?</h3><p>Only hours a customer pays for; remove quoting, driving and admin. At 47 weeks, 5 days and 5 billed hours a day, that is 1,175 hours.</p>
+<h3>Is self-employment tax included?</h3><p>Yes: 12.4% Social Security up to the 2026 wage base and 2.9% Medicare, on 92.35% of net earnings. Income tax is not included.</p>
+<h2>Understand and act</h2><ul><li><a href="/en/1099-rate-vs-w2-salary-2027-math">1099 Rate vs W-2 Salary: The 2027 Math</a></li><li><a href="/en/trade-pricing-2026-hourly-rate-that-holds-margin">Trade Pricing 2026: Set an Hourly Rate That Holds Margin</a></li><li><a href="/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026">Contractor Estimate Follow-Up: Zapier vs Make vs By Hand</a></li><li><a href="/en/sole-proprietor-llc-s-corp-salary-share-math-2026">Sole Proprietor vs. LLC vs. S-Corp: The Salary Share That Decides Whether the Election Pays (2026 Math)</a></li><li><a href="/en/contractor-google-reviews-2026-rating-math-policy">Contractor Google Reviews in 2026: The Rating Math and What Google Now Removes</a></li></ul>
+<h2>Other free tools</h2>
+<ul><li><a href="/en/tools/short-term-rental-profit-calculator">Short-term rental net profit calculator</a></li><li><a href="/en/tools/missed-call-cost-calculator">Missed call cost calculator</a></li><li><a href="/en/tools/cac-payback-calculator">CAC and payback period calculator</a></li></ul>
+</section>
+<script src="/assets/js/tools.js?v=c626ab4b" defer></script>
+<script src="/assets/js/tool-ui.js?v=f3c19957" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my contractor hourly rate?","acceptedAnswer":{"@type":"Answer","text":"Turn your target pay into the profit needed after self-employment tax, add overhead and a reserve, then divide by the hours you actually bill in a year."}},{"@type":"Question","name":"How many billable hours should I count?","acceptedAnswer":{"@type":"Answer","text":"Only hours a customer pays for; remove quoting, driving and admin. At 47 weeks, 5 days and 5 billed hours a day, that is 1,175 hours."}},{"@type":"Question","name":"Is self-employment tax included?","acceptedAnswer":{"@type":"Answer","text":"Yes: 12.4% Social Security up to the 2026 wage base and 2.9% Medicare, on 92.35% of net earnings. Income tax is not included."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Marge Brief","item":"https://www.margebrief.com/en"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://www.margebrief.com/en/tools"},{"@type":"ListItem","position":3,"name":"Contractor hourly rate calculator","item":"https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator"}]}</script>
 </main>
 <footer class="site-footer">
 <div class="sf-inner">

@@ -580,11 +580,19 @@ function applyNoindex() {
   });
 }
 
-function buildTool(t, lang) {
+function buildTool(t, lang, listed) {
   const c = t[lang]; const urlPath = EX.toolPath(t, lang);
   const alt = { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
+  const mine = listed.filter((a) => a.lang === lang);
+  const picked = mine.filter((a) => (t.articles || []).includes(a.slug));
+  const related = [...picked, ...mine.filter((a) => a.cat === (t.cat || t.id) && !picked.includes(a))].slice(0, 5).map((a) => ({ url: prettyUrl(a.slug), title: esc(a.title) }));
+  const seo = EX.SEO[t.id][lang];
+  const extraLd = [
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: seo.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[BRAND, `/${lang}`], [lang === 'fr' ? 'Outils gratuits' : 'Free tools', TOOL_HOME(lang)], [c.title, urlPath]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) },
+  ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
-    lang, title: `${c.title} | ${BRAND}`, desc: c.desc, urlPath, alt, body: EX.toolBody(t, lang), current: t.cat || t.id,
+    lang, title: `${seo.seo} | ${BRAND}`, desc: c.desc, urlPath, alt, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
     jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, applicationCategory: 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' } },
   }));
 }
@@ -607,7 +615,7 @@ function build() {
     buildLangIndex(lang, listed, schedule);
     CATS.forEach((cat) => buildCategory(lang, cat, schedule, listed));
     Object.keys(PAGES).forEach((k) => buildStaticPage(k, lang));
-    EX.TOOLS.forEach((t) => buildTool(t, lang));
+    EX.TOOLS.forEach((t) => buildTool(t, lang, published.filter((a) => !NOINDEX.includes(a.slug))));
     buildToolsIndex(lang);
   });
   published.forEach((a) => { SLUG_CAT[a.slug] = a.cat; });
