@@ -205,7 +205,7 @@ ${a.desc ? `<p>${esc(a.desc)}</p>` : ''}
 };
 
 // ── Pages générées ───────────────────────────────────────────────────────────
-function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website', current }) {
+function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website', current, ogImage = '/assets/img/og-default.png' }) {
   const url = DOMAIN + urlPath;
   return `<!doctype html>
 <!-- Page générée par scripts/build-site.js — ne pas éditer à la main (modifier scripts/site-config.js) -->
@@ -225,7 +225,9 @@ function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website'
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:type" content="${type}">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="${DOMAIN}/assets/img/og-default.png">
+  <meta property="og:image" content="${DOMAIN}${ogImage}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/assets/css/blog.css">
   <link rel="stylesheet" href="/assets/css/site.css">
@@ -297,20 +299,17 @@ ${calendar(lang, schedule)}
 
 
 const TOOL_HOME = (lang) => `/${lang}/${lang === 'fr' ? 'outils' : 'tools'}`;
+const TUI = require('./tools-ui');
 function toolCards(lang, ids) {
-  const fr = lang === 'fr';
-  return EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => `<a class="tool-card" href="${EX.toolPath(t, lang)}"><span class="tool-card-k">${fr ? 'Outil gratuit' : 'Free tool'}</span><strong>${esc(t[lang].title)}</strong><span>${esc(t[lang].desc)}</span><span class="tool-card-go">${t[lang].go || (fr ? 'Ouvrir le calculateur →' : 'Open the calculator →')}</span></a>`).join('');
+  return `<div class="tl-grid">${EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => TUI.card(EX, t, lang, esc)).join('')}</div>`;
 }
-function toolsSection(lang) {
-  const fr = lang === 'fr';
-  return `<section class="s-section tools-strip" id="outils"><div class="j-wrap"><h2 class="j-side-h"><span>${fr ? 'Outils gratuits, sans inscription' : 'Free tools, no signup'}</span></h2><div class="tool-cards">${toolCards(lang)}</div></div></section>`;
-}
+function toolsSection(lang) { return TUI.homeSection(EX, lang, esc); }
 function buildToolsIndex(lang) {
   const fr = lang === 'fr'; const p = TOOL_HOME(lang);
   const alt = { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') };
   const title = fr ? 'Outils gratuits pour hôtes, artisans et éditeurs de SaaS' : 'Free tools for hosts, contractors and SaaS founders';
-  const desc = fr ? 'Outils gratuits, sans inscription : rapport photo PDF, rentabilité d’une location courte durée, coût d’un appel manqué, tarif horaire artisan, CAC.' : 'Free tools, no signup: photo report PDF, short-term rental profitability, missed call cost, contractor hourly rate, CAC.';
-  wr(p.slice(1) + '/index.html', shell({ lang, title: `${title} | ${BRAND}`, desc, urlPath: p, alt, current: 'tools', body: `<main class="s-page"><h1>${title}</h1><p class="s-intro">${fr ? 'Chaque outil se calcule dans votre navigateur, rien n’est envoyé. Les valeurs affichées sont des exemples : remplacez-les par les vôtres.' : 'Every tool runs in your browser and nothing is sent. The values shown are examples: replace them with yours.'}</p><div class="tool-cards">${toolCards(lang)}</div></main>`, jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url: DOMAIN + p, inLanguage: T[lang].locale } }));
+  const desc = fr ? 'Outils gratuits sans inscription : rapport photo PDF de chantier ou d’état des lieux, rentabilité Airbnb, coût d’un appel manqué, tarif horaire artisan, CAC.' : 'Free tools, no signup: job site and rental inspection photo report PDF, Airbnb profit, missed call cost, contractor hourly rate and SaaS CAC calculators.';
+  wr(p.slice(1) + '/index.html', shell({ lang, title: `${fr ? 'Outils gratuits pour hôtes, artisans et SaaS' : 'Free tools for hosts, contractors and SaaS'} | ${BRAND}`, desc, urlPath: p, alt, current: 'tools', ogImage: `/assets/img/og/tools-${lang}.png`, body: TUI.indexBody(EX, lang, esc), jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url: DOMAIN + p, inLanguage: T[lang].locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } }, ...TUI.indexLd(EX, lang, DOMAIN, title)] }));
 }
 
 function pillarExtras(lang, cat, list) {
@@ -328,7 +327,7 @@ function pillarExtras(lang, cat, list) {
       if (u && !/residencemanager|mayapilot|alturacom|margebrief/.test(u) && !src.has(u)) src.set(u, tx);
     });
   });
-  return `${tools.length ? `<section class="s-section"><h2 class="s-h2">${fr ? 'Outils gratuits' : 'Free tools'}</h2><ul class="s-upcoming">${tools.map((t) => `<li><a href="${EX.toolPath(t, lang)}">${esc(t[lang].title)}</a> <span>${esc(t[lang].desc)}</span></li>`).join('')}</ul></section>` : ''}
+  return `${tools.length ? `<section class="s-section"><h2 class="s-h2">${fr ? 'Outils gratuits' : 'Free tools'}</h2>${toolCards(lang, tools.map((t) => t.id))}</section>` : ''}
 ${src.size ? `<section class="s-section"><h2 class="s-h2">${fr ? 'Sources citées dans nos articles' : 'Sources cited in our articles'}</h2><ul class="s-sources">${[...src].map(([u, tx]) => `<li><a href="${esc(u)}" rel="noopener">${esc(tx || u)}</a></li>`).join('')}</ul></section>` : ''}`;
 }
 
@@ -596,7 +595,7 @@ function buildTool(t, lang, listed) {
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[BRAND, `/${lang}`], [lang === 'fr' ? 'Outils gratuits' : 'Free tools', TOOL_HOME(lang)], [c.title, urlPath]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) },
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
-    lang, title: `${seo.seo} | ${BRAND}`, desc: c.desc, urlPath, alt, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
+    lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
     jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: EX.NAMES[t.id][lang].join(', ') } : {}), description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' } },
   }));
 }

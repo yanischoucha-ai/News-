@@ -257,6 +257,43 @@ const SEO = {
 TOOLS.find((t) => t.id === 'artisans').fr.fields.push(['service', 'Prix mensuel d’un service de réponse ou d’un outil que vous envisagez (€, 0 si aucun)', 0]);
 TOOLS.find((t) => t.id === 'artisans').en.fields.push(['service', 'Monthly price of an answering service or tool you are considering ($, 0 if none)', 0]);
 
+// Descriptions pour les moteurs (plus complètes que celles des cartes) et questions fréquentes supplémentaires.
+const MORE = {
+  photo: { fr: { desc: 'Créez gratuitement un rapport photo PDF de chantier ou un état des lieux avec photos : avant/après, annotation, date, signature, hors ligne, sans compte.' }, en: { desc: 'Free photo report PDF maker for job sites and rental inspections: before/after, markup, timestamps, signature, works offline, no account, nothing uploaded.' } },
+  hotes: {
+    fr: { desc: 'Calculez la rentabilité nette d’une location courte durée ou Airbnb : revenu net, cash-flow après prêt, micro-BIC ou réel, seuil d’occupation. Gratuit.', faq: [
+      ['Micro-BIC ou régime réel : lequel choisir pour un meublé de tourisme ?', 'Cela dépend de vos recettes, de vos charges et de l’amortissement. Le calculateur estime l’impôt dans les deux régimes avec vos chiffres et indique le moins cher. Le micro-BIC n’est ouvert que sous un plafond de recettes qui dépend du classement du meublé.'],
+      ['Le calcul tient-il compte du prêt ?', 'Oui : la mensualité (capital et intérêts) est calculée à partir du montant emprunté, du taux et de la durée, puis retirée du net d’exploitation pour donner le cash-flow.']] },
+    en: { desc: 'Free Airbnb and short-term rental profit calculator: monthly net income, cash flow after the mortgage, estimated tax and break-even occupancy. No signup.', faq: [
+      ['Does the calculator include the mortgage?', 'Yes: the monthly payment is computed from the loan amount, rate and term, then subtracted from operating income to get cash flow.'],
+      ['Does it estimate taxes?', 'Roughly: it applies your federal and state marginal rates to rental profit after depreciation of the building and furniture. Ask a CPA for your actual return.']] },
+  },
+  artisans: {
+    fr: { desc: 'Combien vous coûtent les appels manqués ? Chantiers perdus, chiffre d’affaires et marge par an, et rentabilité d’un service de réponse. Calculateur gratuit.', faq: [
+      ['Quelle part d’appels un artisan manque-t-il en moyenne ?', 'Nous n’avons pas trouvé de mesure publique fiable pour la France. Mesurez la vôtre pendant deux à quatre semaines avec le journal d’appels de votre téléphone : c’est le chiffre qui compte.'],
+      ['Comment rater moins d’appels sans embaucher ?', 'Un message de répondeur clair avec un délai de rappel, un créneau de rappel chaque jour, puis, si les pertes restent importantes, un renvoi vers un service de réponse. Le calculateur indique combien ce service doit rattraper d’appels pour être rentable.']] },
+    en: { desc: 'What do missed calls cost your contracting business? Lost jobs, revenue and margin per year, and the break-even of an answering service. Free calculator.', faq: [
+      ['What share of calls do contractors miss?', 'Invoca’s 2026 home-services benchmark reports that a person answers 34% of calls to HVAC companies and 74% of calls to plumbers. Measure your own rate before relying on an average.'],
+      ['How can I miss fewer calls without hiring?', 'A clear voicemail with a callback time, a daily callback block, then, if losses stay high, call forwarding to an answering service. The calculator shows how many calls that service must recover to pay for itself.']] },
+  },
+  tarif: {
+    fr: { desc: 'Calculez votre tarif horaire minimum d’artisan : revenu voulu, frais, cotisations de micro-entreprise, heures vraiment facturables. Gratuit, sans inscription.', faq: [
+      ['Faut-il compter les congés et les jours sans chantier ?', 'Oui : ne comptez que les semaines réellement travaillées et seulement les heures facturées au client. C’est ce qui fait le plus monter le tarif minimum.'],
+      ['Le calcul marche-t-il hors micro-entreprise ?', 'Oui : mettez 0 en prélèvements sur le chiffre d’affaires et indiquez le taux de cotisations sur votre rémunération donné par votre comptable.']] },
+    en: { desc: 'Contractor hourly rate calculator: start from the pay you want, add overhead and self-employment tax, divide by billable hours. Free, no signup, 2026 rates.', faq: [
+      ['Should I count vacation and slow weeks?', 'Yes: count only the weeks you actually work and only the hours a customer pays for. That is what raises the minimum rate the most.'],
+      ['Does it include income tax?', 'No. It covers self-employment tax only; federal and state income tax depend on your whole household and are not computed.']] },
+  },
+  saas: {
+    fr: { desc: 'Calculez le CAC, le délai de récupération (payback), la LTV et le ratio LTV/CAC de votre SaaS avec vos propres chiffres. Calculateur gratuit, sans inscription.', faq: [
+      ['Quel ratio LTV/CAC viser ?', 'Un repère souvent cité est 3 pour 1, mais ce n’est pas une règle : l’essentiel est de récupérer le CAC assez vite pour votre trésorerie. Suivez surtout l’évolution de votre ratio d’un trimestre à l’autre.'],
+      ['Faut-il inclure les salaires dans le CAC ?', 'Oui pour un CAC complet : publicité, outils et part des salaires marketing et vente. Un CAC limité à la publicité paraît meilleur qu’il n’est.']] },
+    en: { desc: 'Free SaaS calculator for CAC, payback period, LTV and LTV/CAC ratio from your own numbers. See how fast you recover acquisition cost. No signup.', faq: [
+      ['What LTV/CAC ratio should I aim for?', 'A commonly cited benchmark is 3 to 1, but it is not a rule: what matters is recovering CAC fast enough for your cash. Track how your ratio moves quarter to quarter.'],
+      ['Should salaries be included in CAC?', 'Yes for a fully loaded CAC: ad spend, tools and the share of marketing and sales salaries. An ads-only CAC looks better than it is.']] },
+  },
+};
+Object.keys(MORE).forEach((id) => ['fr', 'en'].forEach((l) => { const m = MORE[id][l]; if (m.desc) SEO[id][l].desc = m.desc; if (m.faq) SEO[id][l].faq.push(...m.faq); }));
 // Autres noms sous lesquels les gens cherchent chaque outil (affichés sur la page et déclarés aux moteurs) et fonctions clés.
 const NAMES = {
   photo: {
