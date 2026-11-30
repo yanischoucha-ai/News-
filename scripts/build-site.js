@@ -39,7 +39,7 @@ const altOf = (im, lang) => (im.alt && (im.alt[lang] || im.alt.fr || im.alt.en))
 const thumb = (a, lang, cls = 'j-thumb', size = 'sm', eager = false) => {
   const im = imgOf(a.slug);
   if (!im) return '';
-  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}" alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>`;
+  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}" alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${im.caption ? `<em>${esc(im.caption)}</em> ` : ''}<span>Photo : ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span></span>` : ''}`;
 };
 const creditHtml = (im, lang) => {
   const src = im.source || 'Unsplash';

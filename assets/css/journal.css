@@ -785,3 +785,6 @@ html{scroll-padding-top:var(--mh-h,7.5rem)}
 .tl-home .tl-row a::before{grid-row:auto;font-size:1.1rem}
 .tl-home .tl-row .tl-name{font-size:1.02rem}
 @media (max-width:760px){.tl-une{grid-template-columns:1fr;gap:1.2rem}.tl-doc{width:min(42%,170px)}.tl-home .tl-doc{display:none}.tl-index,.tl-home .tl-index{grid-template-columns:1fr}.tl-home .tl-row a{grid-template-columns:2rem 1fr}.tl-home .tl-row a::before{grid-row:span 3}}
+.j-cap{display:block;margin:-.75rem 0 1.1rem;font:.74rem/1.4 var(--sans);color:var(--muted)}
+.j-cap em{display:block;font:italic .95rem/1.45 var(--serif);color:var(--ink2);margin-bottom:.15rem}
+.featured-card .j-cap{margin:-.6rem 0 1rem}
