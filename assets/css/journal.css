@@ -715,3 +715,4 @@ body:has(.sticky-cta) .site-footer { padding-bottom: 2rem; }
 .pr-tool [hidden]{display:none!important}
 .pr-ann{max-height:calc(100dvh - 16px);overflow:auto}
 .pr-ann .pr-bar{justify-content:flex-end}
+.article-hero figcaption .fig-cap{display:block;text-align:left;font:italic .92rem/1.45 var(--serif);color:var(--ink2);margin-bottom:.2rem}

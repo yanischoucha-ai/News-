@@ -1,322 +1,354 @@
 {
- "/fr/automatiser-conciergerie-airbnb.html": {
-  "photo": "photo-1779216032276-250b67929698",
-  "page": "https://unsplash.com/photos/4TLjuwu4lAE",
-  "author": "Rads Vacation",
-  "authorUrl": "https://unsplash.com/@radsvacation",
-  "alt": {
-   "fr": "Salon et coin repas d'une location de vacances meublée",
-   "en": "Living and dining area of a furnished vacation rental"
+  "/fr/automatiser-conciergerie-airbnb.html": {
+    "photo": "photo-1779216032276-250b67929698",
+    "page": "https://unsplash.com/photos/4TLjuwu4lAE",
+    "author": "Rads Vacation",
+    "authorUrl": "https://unsplash.com/@radsvacation",
+    "alt": {
+      "fr": "Salon et coin repas d'une location de vacances meublée",
+      "en": "Living and dining area of a furnished vacation rental"
+    },
+    "caption": "Confier son meublé à une conciergerie ou le gérer seul : tout se joue sur la valeur de vos heures."
+  },
+  "/en/airbnb-host-concierge-app-2026.html": {
+    "photo": "photo-1746682975155-ae1cce0853a3",
+    "page": "https://unsplash.com/photos/z8OGyY0v24w",
+    "author": "Jakub Żerdzicki",
+    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+    "alt": {
+      "fr": "Une main tient un trousseau de clés devant une porte ouverte",
+      "en": "A hand holds a keyring near an open door"
+    },
+    "caption": "Connecting host software can change how Airbnb charges its fee on every booking."
+  },
+  "/en/airbnb-host-plateau-3-listings.html": {
+    "photo": "photo-1650137938625-11576502aecd",
+    "page": "https://unsplash.com/photos/G4fICun7Q48",
+    "author": "Steph Wilson",
+    "authorUrl": "https://unsplash.com/@stephwilll",
+    "alt": {
+      "fr": "Salon lumineux d'un appartement meublé",
+      "en": "Bright living room in a furnished apartment"
+    },
+    "caption": "A third listing adds turnovers to manage and brings new IRS rules into play."
+  },
+  "/fr/investir-location-courte-duree-2026.html": {
+    "photo": "photo-1729505305192-610539203144",
+    "page": "https://unsplash.com/photos/ZZdsJmzuerA",
+    "author": "Jakub Żerdzicki",
+    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+    "alt": {
+      "fr": "Une clé de maison tenue devant une calculatrice et des documents",
+      "en": "A house key held in front of a calculator and documents"
+    },
+    "caption": "Avant d'acheter pour louer en courte durée : le rendement net, une fois commission, charges et plafonds déduits."
+  },
+  "/fr/ia-pour-artisans-comment-se-lancer.html": {
+    "photo": "photo-1683115096447-5d01c11d3ead",
+    "page": "https://unsplash.com/photos/KLW7Ql_k9Sc",
+    "author": "Ryno Marais",
+    "authorUrl": "https://unsplash.com/@ryno_marais",
+    "alt": {
+      "fr": "Un menuisier travaille une pièce de bois dans son atelier",
+      "en": "A carpenter working on a piece of wood in his workshop"
+    },
+    "caption": "Pour un artisan, l'IA fait d'abord gagner du temps sur l'administratif : devis, réponses, comptes rendus."
+  },
+  "/en/ai-for-hvac-plumbing-contractors.html": {
+    "photo": "photo-1792799881226-e841c0f9c125",
+    "page": "https://unsplash.com/photos/8RbiLgfqoqQ",
+    "author": "Joel Muniz",
+    "authorUrl": "https://unsplash.com/@jmuniz",
+    "alt": {
+      "fr": "Un technicien entretient une unité extérieure de climatisation",
+      "en": "A technician servicing an outdoor air conditioning unit"
+    },
+    "caption": "HVAC companies answer about a third of their calls, according to Invoca's 2026 benchmark."
+  },
+  "/fr/7-outils-ia-business-2026.html": {
+    "photo": "photo-1729714055320-4d1c5d5e213d",
+    "page": "https://unsplash.com/photos/jdS1UfbbIA8",
+    "author": "Mina Rad",
+    "authorUrl": "https://unsplash.com/@miinrad",
+    "alt": {
+      "fr": "Une personne travaille sur un ordinateur portable à son bureau",
+      "en": "A person typing on a laptop at a desk"
+    },
+    "caption": "Avant de payer un outil d'IA, comparer son prix publié au temps qu'il fait réellement gagner."
+  },
+  "/en/honest-guide-ai-tools-contractors-2026.html": {
+    "photo": "photo-1771122453274-d3270e73cf94",
+    "page": "https://unsplash.com/photos/IYgVzZrZeOw",
+    "author": "Toni Reed",
+    "authorUrl": "https://unsplash.com/@trfotos",
+    "alt": {
+      "fr": "Sac à outils d'artisan rempli d'outils",
+      "en": "A contractor's tool bag filled with tools"
+    },
+    "caption": "An answering service pays for itself only if it recovers enough booked jobs each month."
+  },
+  "/fr/devis-repondre-vite-sans-y-passer-2h-par-jour.html": {
+    "photo": "photo-1716037991590-c975184b37df",
+    "page": "https://unsplash.com/photos/MThcHX1xBAs",
+    "author": "Wesley Pacífico",
+    "authorUrl": "https://unsplash.com/@wpacifico",
+    "alt": {
+      "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
+      "en": "A construction professional in a hard hat reviewing a document on site"
+    },
+    "caption": "Répondre vite à une demande de devis, avec une trame prête et les mentions obligatoires."
+  },
+  "/en/contractor-google-reviews-2026-rating-math-policy.html": {
+    "photo": "photo-1621255457330-7ef4e88ec27f",
+    "page": "https://unsplash.com/photos/_joofjYCG1Q",
+    "author": "David Hahn",
+    "authorUrl": "https://unsplash.com/@hahn_david_com",
+    "alt": {
+      "fr": "Un professionnel au téléphone avec un client",
+      "en": "A business owner on a phone call with a client"
+    },
+    "caption": "How many reviews it takes to move a Google rating, and what you can no longer ask for."
+  },
+  "/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.html": {
+    "photo": "photo-1788469161958-60a29310c780",
+    "page": "https://unsplash.com/photos/AGq9nhgaMRQ",
+    "author": "Yuanzheng Xiang",
+    "authorUrl": "https://unsplash.com/@yuan2heng",
+    "alt": {
+      "fr": "Gros plan sur la poignée en bois et la vanne d'un radiateur en fonte ancien",
+      "en": "Close-up of the wooden handle and valve of an old cast iron radiator"
+    },
+    "caption": "Remplacer un vieux chauffage dans un meublé classé F : le délai de remboursement d'une pompe à chaleur."
+  },
+  "/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026.html": {
+    "photo": "photo-1687422810663-c316494f725a",
+    "page": "https://unsplash.com/photos/PxlKOcj0a3Q",
+    "author": "Ali Mkumbwa",
+    "authorUrl": "https://unsplash.com/@mkumbwajr",
+    "alt": {
+      "fr": "Un menuisier souriant travaille une pièce de bois dans son atelier",
+      "en": "A smiling carpenter works on a piece of wood in his workshop"
+    },
+    "caption": "Micro-entreprise ou SASU : le niveau de vos frais compte plus que votre chiffre d'affaires."
+  },
+  "/en/sole-proprietor-llc-s-corp-salary-share-math-2026.html": {
+    "photo": "photo-1647085215540-ba65ac35f182",
+    "page": "https://unsplash.com/photos/hX10i1RGFHo",
+    "author": "laura adai",
+    "authorUrl": "https://unsplash.com/@lauraadaiphoto",
+    "alt": {
+      "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
+      "en": "A person sitting at a desk with a laptop and papers"
+    },
+    "caption": "Choosing between a sole proprietorship, an LLC and an S-corp comes down to the salary-to-profit ratio."
+  },
+  "/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html": {
+    "photo": "photo-1599028274511-e02a767949a3",
+    "page": "https://unsplash.com/photos/ihx1LdtnGXw",
+    "author": "Julian Hochgesang",
+    "authorUrl": "https://unsplash.com/@julianhochgesang",
+    "alt": {
+      "fr": "Un radiateur blanc ancien devant un mur carrelé et une fenêtre en bois",
+      "en": "An old white radiator in front of a tiled wall and a wooden window"
+    },
+    "caption": "Replacing an old heating system in a rental: payback depends on your local electric rate."
+  },
+  "/fr/frequence-publication-saas-linkedin-donnees-2026.html": {
+    "photo": "photo-1683921045416-3c511862e8de",
+    "page": "https://unsplash.com/photos/d4EqtySGBNk",
+    "author": "Fiona Murray-deGraaff",
+    "authorUrl": "https://unsplash.com/@fionamurrayphoto",
+    "alt": {
+      "fr": "Un bloc-notes posé sur un ordinateur portable sur un fond pêche, vue de dessus",
+      "en": "A notepad resting on a laptop against a peach background, seen from above"
+    },
+    "caption": "À quel rythme publier sur LinkedIn pour un SaaS : ce que les données permettent de dire."
+  },
+  "/en/saas-founder-linkedin-posting-frequency-timing-data-2026.html": {
+    "photo": "photo-1770250959829-de36726e99c4",
+    "page": "https://unsplash.com/photos/drg6s76J8YU",
+    "author": "LOGAN WEAVER | @LGNWVR",
+    "authorUrl": "https://unsplash.com/@lgnwvr",
+    "alt": {
+      "fr": "Un homme écrit sur un grand calendrier mural 2026",
+      "en": "A man writing on a large 2026 wall calendar"
+    },
+    "caption": "How often a SaaS founder should post on LinkedIn, according to the available data."
+  },
+  "/fr/conciergerie-airbnb-ou-seul-seuil-euros-par-heure-2026.html": {
+    "photo": "photo-1685886069739-c1b96bba7953",
+    "page": "https://unsplash.com/photos/5Dp7XJxILTk",
+    "author": "Ries Bosch",
+    "authorUrl": "https://unsplash.com/@ries_bosch",
+    "alt": {
+      "fr": "Un trousseau de clés accroché à un crochet",
+      "en": "A bunch of keys hanging on a hook"
+    },
+    "caption": "Gérer seul ou déléguer : le seuil en euros par heure au-delà duquel la conciergerie devient rentable."
+  },
+  "/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html": {
+    "photo": "photo-1790148574034-1d1756d1fcbf",
+    "page": "https://unsplash.com/photos/zWvy2pp-lUw",
+    "author": "engin akyurt",
+    "authorUrl": "https://unsplash.com/@enginakyurt",
+    "alt": {
+      "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
+      "en": "Two white towels folded into bow shapes on a bed with grey bedding"
+    },
+    "caption": "Every turnover takes hours: the break-even between self-managing and hiring a manager."
+  },
+  "/fr/relance-devis-automatique-artisan-make-zapier-main-2026.html": {
+    "photo": "photo-1450101499163-c8848c66ca85",
+    "page": "https://unsplash.com/photos/OQMZwNd3ThU",
+    "author": "Scott Graham",
+    "authorUrl": "https://unsplash.com/@amstram",
+    "alt": {
+      "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
+      "en": "A hand holding a pen over sheets of paper on a table"
+    },
+    "caption": "Relancer un devis à la main ou automatiquement : le coût de chaque méthode."
+  },
+  "/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html": {
+    "photo": "photo-1659353590883-49110aa0036a",
+    "page": "https://unsplash.com/photos/dWooWJ2TxQQ",
+    "author": "Fotos",
+    "authorUrl": "https://unsplash.com/@fotospk",
+    "alt": {
+      "fr": "Un ouvrier casqué écrit sur un bloc-notes orange sur fond rose",
+      "en": "A worker in a hard hat writing on an orange clipboard against a pink background"
+    },
+    "caption": "Following up on estimates by hand or with automation: what each method costs."
+  },
+  "/fr/loi-le-meur-2026-regles-hotes-airbnb-amortissement-lmnp.html": {
+    "photo": "photo-1787826249483-edfeee468445",
+    "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
+    "author": "Athithan Vignakaran",
+    "authorUrl": "https://unsplash.com/@avignakaran",
+    "alt": {
+      "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
+      "en": "A Haussmann-style stone facade with black iron balconies in Paris"
+    },
+    "caption": "La loi Le Meur encadre plus strictement les meublés de tourisme, à Paris comme ailleurs."
+  },
+  "/en/us-short-term-rental-rules-4-checks-before-you-buy-2026.html": {
+    "photo": "photo-1792628953547-784aefd6dcdf",
+    "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
+    "author": "Josh Lemmon",
+    "authorUrl": "https://unsplash.com/@wolfie_website",
+    "alt": {
+      "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
+      "en": "A white two-story house with a covered front porch and lawn under a blue sky"
+    },
+    "caption": "Before buying a US short-term rental: financing, HOA rules, local votes and lodging taxes."
+  },
+  "/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation.html": {
+    "photo": "photo-1761544775659-aaa6fa2e5b3d",
+    "page": "https://unsplash.com/photos/WWLuyDP3t1U",
+    "author": "Minh Đức",
+    "authorUrl": "https://unsplash.com/@meanduck",
+    "alt": {
+      "fr": "Rabots, ciseaux à bois et outils de menuiserie rangés sur un mur sombre",
+      "en": "Hand planes, chisels and woodworking tools arranged on a dark wall"
+    },
+    "caption": "Le tarif horaire d'un artisan se calcule à partir des heures réellement facturées."
+  },
+  "/en/trade-pricing-2026-hourly-rate-that-holds-margin.html": {
+    "photo": "photo-1779031242528-da09f3af18c7",
+    "page": "https://unsplash.com/photos/aTWyvqRJoYY",
+    "author": "Minh Đức",
+    "authorUrl": "https://unsplash.com/@meanduck",
+    "alt": {
+      "fr": "Un artisan penché sur son ouvrage dans un atelier à la lumière chaude",
+      "en": "A craftsman leaning over his work in a warmly lit workshop"
+    },
+    "caption": "A trade's hourly rate has to cover the hours you cannot bill."
+  },
+  "/fr/calendrier-editorial-saas-notion-airtable-tableur-2026.html": {
+    "photo": "photo-1435527173128-983b87201f4d",
+    "page": "https://unsplash.com/photos/FoKO4DpXamQ",
+    "author": "Eric Rothermel",
+    "authorUrl": "https://unsplash.com/@erothermel",
+    "alt": {
+      "fr": "Un agenda mensuel ouvert sur un bureau en bois",
+      "en": "An open monthly planner on a wooden desk"
+    },
+    "caption": "Notion, Airtable ou tableur pour un calendrier éditorial : le coût par équipe."
+  },
+  "/en/saas-content-calendar-notion-vs-airtable-vs-sheets-2026.html": {
+    "photo": "photo-1590402494587-44b71d7772f6",
+    "page": "https://unsplash.com/photos/v89zhr0iBFY",
+    "author": "airfocus",
+    "authorUrl": "https://unsplash.com/@airfocus",
+    "alt": {
+      "fr": "Deux personnes organisent un plan trimestriel avec des notes adhésives sur une paroi vitrée",
+      "en": "Two people arranging a quarterly plan with sticky notes on a glass wall"
+    },
+    "caption": "Planning content for a SaaS team: Notion, Airtable or Google Sheets, seat by seat."
+  },
+  "/fr/augmenter-prix-micro-entreprise-seuil-tva-2026.html": {
+    "photo": "photo-1728379891769-5429538b17fc",
+    "page": "https://unsplash.com/photos/WsE66WTJCwE",
+    "author": "Bob van Aubel",
+    "authorUrl": "https://unsplash.com/@bobvanaubel",
+    "alt": {
+      "fr": "Un artisan travaille sur un ancien châssis vitré dans son atelier",
+      "en": "A craftsperson works on an old window frame in a workshop"
+    },
+    "caption": "Augmenter ses prix en micro-entreprise peut faire franchir le seuil de la TVA."
+  },
+  "/en/1099-rate-vs-w2-salary-2027-math.html": {
+    "photo": "photo-1626266061368-46a8f578ddd6",
+    "page": "https://unsplash.com/photos/JhevWHCbVyw",
+    "author": "Towfiqu barbhuiya",
+    "authorUrl": "https://unsplash.com/@towfiqu999999",
+    "alt": {
+      "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
+      "en": "Hands using a calculator on a desk next to a mug"
+    },
+    "caption": "Matching a W-2 salary as a 1099 contractor means pricing in taxes, insurance and unbilled hours."
+  },
+  "/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026.html": {
+    "photo": "photo-1749703996043-f9a937fe6d52",
+    "page": "https://unsplash.com/photos/JFrN7-3wXPE",
+    "author": "Kailun Zhang",
+    "authorUrl": "https://unsplash.com/@kailun2019",
+    "alt": {
+      "fr": "Horloge à volets affichant 8:45 sur une étagère verte",
+      "en": "Flip clock showing 8:45 on a green shelf"
+    },
+    "caption": "Les études ne s'accordent pas sur la meilleure heure pour publier sur LinkedIn."
+  },
+  "/en/best-time-to-post-linkedin-b2b-saas-test-2026.html": {
+    "photo": "photo-1525562929550-63ef340cfe1d",
+    "page": "https://unsplash.com/photos/QrPDA15pRkM",
+    "author": "Luis Cortes",
+    "authorUrl": "https://unsplash.com/@luiscortestamez",
+    "alt": {
+      "fr": "Cinq horloges murales étiquetées Sydney, Londres, Monterrey, Vancouver et New York",
+      "en": "Five wall clocks labeled Sydney, London, Monterrey, Vancouver and New York"
+    },
+    "caption": "The best time to post depends on your audience's time zones, not on a universal hour."
+  },
+  "/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html": {
+    "photo": "photo-1737442886747-9fb768b96ed2",
+    "page": "https://unsplash.com/photos/a-person-is-holding-a-key-to-a-door-UBIqmkNE96M",
+    "author": "Jakub Żerdzicki",
+    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+    "alt": {
+      "fr": "Une main tient un trousseau de clés devant une porte d'entrée ouverte",
+      "en": "A hand holding a set of keys in front of an open front door"
+    },
+    "caption": "Pour les réservations faites depuis le 20 novembre, une appli d'accès avec inscription ne peut plus être imposée sans autre moyen d'entrer."
+  },
+  "/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html": {
+    "photo": "photo-1634224143538-ce0221abf732",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-metal-object-with-numbers-on-it-eNxYF6cexYU",
+    "author": "rc.xyz NFT gallery",
+    "authorUrl": "https://unsplash.com/@moneyphotos",
+    "alt": {
+      "fr": "Un clavier à code métallique fixé sur un mur",
+      "en": "A metal numeric keypad mounted on a wall"
+    },
+    "caption": "For bookings made since November 20, a keyless app that needs registration must come with another way in."
   }
- },
- "/en/airbnb-host-concierge-app-2026.html": {
-  "photo": "photo-1746682975155-ae1cce0853a3",
-  "page": "https://unsplash.com/photos/z8OGyY0v24w",
-  "author": "Jakub Żerdzicki",
-  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-  "alt": {
-   "fr": "Une main tient un trousseau de clés devant une porte ouverte",
-   "en": "A hand holds a keyring near an open door"
-  }
- },
- "/en/airbnb-host-plateau-3-listings.html": {
-  "photo": "photo-1650137938625-11576502aecd",
-  "page": "https://unsplash.com/photos/G4fICun7Q48",
-  "author": "Steph Wilson",
-  "authorUrl": "https://unsplash.com/@stephwilll",
-  "alt": {
-   "fr": "Salon lumineux d'un appartement meublé",
-   "en": "Bright living room in a furnished apartment"
-  }
- },
- "/fr/investir-location-courte-duree-2026.html": {
-  "photo": "photo-1729505305192-610539203144",
-  "page": "https://unsplash.com/photos/ZZdsJmzuerA",
-  "author": "Jakub Żerdzicki",
-  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-  "alt": {
-   "fr": "Une clé de maison tenue devant une calculatrice et des documents",
-   "en": "A house key held in front of a calculator and documents"
-  }
- },
- "/fr/ia-pour-artisans-comment-se-lancer.html": {
-  "photo": "photo-1683115096447-5d01c11d3ead",
-  "page": "https://unsplash.com/photos/KLW7Ql_k9Sc",
-  "author": "Ryno Marais",
-  "authorUrl": "https://unsplash.com/@ryno_marais",
-  "alt": {
-   "fr": "Un menuisier travaille une pièce de bois dans son atelier",
-   "en": "A carpenter working on a piece of wood in his workshop"
-  }
- },
- "/en/ai-for-hvac-plumbing-contractors.html": {
-  "photo": "photo-1792799881226-e841c0f9c125",
-  "page": "https://unsplash.com/photos/8RbiLgfqoqQ",
-  "author": "Joel Muniz",
-  "authorUrl": "https://unsplash.com/@jmuniz",
-  "alt": {
-   "fr": "Un technicien entretient une unité extérieure de climatisation",
-   "en": "A technician servicing an outdoor air conditioning unit"
-  }
- },
- "/fr/7-outils-ia-business-2026.html": {
-  "photo": "photo-1729714055320-4d1c5d5e213d",
-  "page": "https://unsplash.com/photos/jdS1UfbbIA8",
-  "author": "Mina Rad",
-  "authorUrl": "https://unsplash.com/@miinrad",
-  "alt": {
-   "fr": "Une personne travaille sur un ordinateur portable à son bureau",
-   "en": "A person typing on a laptop at a desk"
-  }
- },
- "/en/honest-guide-ai-tools-contractors-2026.html": {
-  "photo": "photo-1771122453274-d3270e73cf94",
-  "page": "https://unsplash.com/photos/IYgVzZrZeOw",
-  "author": "Toni Reed",
-  "authorUrl": "https://unsplash.com/@trfotos",
-  "alt": {
-   "fr": "Sac à outils d'artisan rempli d'outils",
-   "en": "A contractor's tool bag filled with tools"
-  }
- },
- "/fr/devis-repondre-vite-sans-y-passer-2h-par-jour.html": {
-  "photo": "photo-1716037991590-c975184b37df",
-  "page": "https://unsplash.com/photos/MThcHX1xBAs",
-  "author": "Wesley Pacífico",
-  "authorUrl": "https://unsplash.com/@wpacifico",
-  "alt": {
-   "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
-   "en": "A construction professional in a hard hat reviewing a document on site"
-  }
- },
- "/en/contractor-google-reviews-2026-rating-math-policy.html": {
-  "photo": "photo-1621255457330-7ef4e88ec27f",
-  "page": "https://unsplash.com/photos/_joofjYCG1Q",
-  "author": "David Hahn",
-  "authorUrl": "https://unsplash.com/@hahn_david_com",
-  "alt": {
-   "fr": "Un professionnel au téléphone avec un client",
-   "en": "A business owner on a phone call with a client"
-  }
- },
- "/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.html": {
-  "photo": "photo-1788469161958-60a29310c780",
-  "page": "https://unsplash.com/photos/AGq9nhgaMRQ",
-  "author": "Yuanzheng Xiang",
-  "authorUrl": "https://unsplash.com/@yuan2heng",
-  "alt": {
-   "fr": "Gros plan sur la poignée en bois et la vanne d'un radiateur en fonte ancien",
-   "en": "Close-up of the wooden handle and valve of an old cast iron radiator"
-  }
- },
- "/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026.html": {
-  "photo": "photo-1687422810663-c316494f725a",
-  "page": "https://unsplash.com/photos/PxlKOcj0a3Q",
-  "author": "Ali Mkumbwa",
-  "authorUrl": "https://unsplash.com/@mkumbwajr",
-  "alt": {
-   "fr": "Un menuisier souriant travaille une pièce de bois dans son atelier",
-   "en": "A smiling carpenter works on a piece of wood in his workshop"
-  }
- },
- "/en/sole-proprietor-llc-s-corp-salary-share-math-2026.html": {
-  "photo": "photo-1647085215540-ba65ac35f182",
-  "page": "https://unsplash.com/photos/hX10i1RGFHo",
-  "author": "laura adai",
-  "authorUrl": "https://unsplash.com/@lauraadaiphoto",
-  "alt": {
-   "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
-   "en": "A person sitting at a desk with a laptop and papers"
-  }
- },
- "/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html": {
-  "photo": "photo-1599028274511-e02a767949a3",
-  "page": "https://unsplash.com/photos/ihx1LdtnGXw",
-  "author": "Julian Hochgesang",
-  "authorUrl": "https://unsplash.com/@julianhochgesang",
-  "alt": {
-   "fr": "Un radiateur blanc ancien devant un mur carrelé et une fenêtre en bois",
-   "en": "An old white radiator in front of a tiled wall and a wooden window"
-  }
- },
- "/fr/frequence-publication-saas-linkedin-donnees-2026.html": {
-  "photo": "photo-1683921045416-3c511862e8de",
-  "page": "https://unsplash.com/photos/d4EqtySGBNk",
-  "author": "Fiona Murray-deGraaff",
-  "authorUrl": "https://unsplash.com/@fionamurrayphoto",
-  "alt": {
-   "fr": "Un bloc-notes posé sur un ordinateur portable sur un fond pêche, vue de dessus",
-   "en": "A notepad resting on a laptop against a peach background, seen from above"
-  }
- },
- "/en/saas-founder-linkedin-posting-frequency-timing-data-2026.html": {
-  "photo": "photo-1770250959829-de36726e99c4",
-  "page": "https://unsplash.com/photos/drg6s76J8YU",
-  "author": "LOGAN WEAVER | @LGNWVR",
-  "authorUrl": "https://unsplash.com/@lgnwvr",
-  "alt": {
-   "fr": "Un homme écrit sur un grand calendrier mural 2026",
-   "en": "A man writing on a large 2026 wall calendar"
-  }
- },
- "/fr/conciergerie-airbnb-ou-seul-seuil-euros-par-heure-2026.html": {
-  "photo": "photo-1685886069739-c1b96bba7953",
-  "page": "https://unsplash.com/photos/5Dp7XJxILTk",
-  "author": "Ries Bosch",
-  "authorUrl": "https://unsplash.com/@ries_bosch",
-  "alt": {
-   "fr": "Un trousseau de clés accroché à un crochet",
-   "en": "A bunch of keys hanging on a hook"
-  }
- },
- "/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html": {
-  "photo": "photo-1790148574034-1d1756d1fcbf",
-  "page": "https://unsplash.com/photos/zWvy2pp-lUw",
-  "author": "engin akyurt",
-  "authorUrl": "https://unsplash.com/@enginakyurt",
-  "alt": {
-   "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
-   "en": "Two white towels folded into bow shapes on a bed with grey bedding"
-  }
- },
- "/fr/relance-devis-automatique-artisan-make-zapier-main-2026.html": {
-  "photo": "photo-1450101499163-c8848c66ca85",
-  "page": "https://unsplash.com/photos/OQMZwNd3ThU",
-  "author": "Scott Graham",
-  "authorUrl": "https://unsplash.com/@amstram",
-  "alt": {
-   "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
-   "en": "A hand holding a pen over sheets of paper on a table"
-  }
- },
- "/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html": {
-  "photo": "photo-1659353590883-49110aa0036a",
-  "page": "https://unsplash.com/photos/dWooWJ2TxQQ",
-  "author": "Fotos",
-  "authorUrl": "https://unsplash.com/@fotospk",
-  "alt": {
-   "fr": "Un ouvrier casqué écrit sur un bloc-notes orange sur fond rose",
-   "en": "A worker in a hard hat writing on an orange clipboard against a pink background"
-  }
- },
- "/fr/loi-le-meur-2026-regles-hotes-airbnb-amortissement-lmnp.html": {
-  "photo": "photo-1787826249483-edfeee468445",
-  "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
-  "author": "Athithan Vignakaran",
-  "authorUrl": "https://unsplash.com/@avignakaran",
-  "alt": {
-   "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
-   "en": "A Haussmann-style stone facade with black iron balconies in Paris"
-  }
- },
- "/en/us-short-term-rental-rules-4-checks-before-you-buy-2026.html": {
-  "photo": "photo-1792628953547-784aefd6dcdf",
-  "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
-  "author": "Josh Lemmon",
-  "authorUrl": "https://unsplash.com/@wolfie_website",
-  "alt": {
-   "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
-   "en": "A white two-story house with a covered front porch and lawn under a blue sky"
-  }
- },
- "/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation.html": {
-  "photo": "photo-1761544775659-aaa6fa2e5b3d",
-  "page": "https://unsplash.com/photos/WWLuyDP3t1U",
-  "author": "Minh Đức",
-  "authorUrl": "https://unsplash.com/@meanduck",
-  "alt": {
-   "fr": "Rabots, ciseaux à bois et outils de menuiserie rangés sur un mur sombre",
-   "en": "Hand planes, chisels and woodworking tools arranged on a dark wall"
-  }
- },
- "/en/trade-pricing-2026-hourly-rate-that-holds-margin.html": {
-  "photo": "photo-1779031242528-da09f3af18c7",
-  "page": "https://unsplash.com/photos/aTWyvqRJoYY",
-  "author": "Minh Đức",
-  "authorUrl": "https://unsplash.com/@meanduck",
-  "alt": {
-   "fr": "Un artisan penché sur son ouvrage dans un atelier à la lumière chaude",
-   "en": "A craftsman leaning over his work in a warmly lit workshop"
-  }
- },
- "/fr/calendrier-editorial-saas-notion-airtable-tableur-2026.html": {
-  "photo": "photo-1435527173128-983b87201f4d",
-  "page": "https://unsplash.com/photos/FoKO4DpXamQ",
-  "author": "Eric Rothermel",
-  "authorUrl": "https://unsplash.com/@erothermel",
-  "alt": {
-   "fr": "Un agenda mensuel ouvert sur un bureau en bois",
-   "en": "An open monthly planner on a wooden desk"
-  }
- },
- "/en/saas-content-calendar-notion-vs-airtable-vs-sheets-2026.html": {
-  "photo": "photo-1590402494587-44b71d7772f6",
-  "page": "https://unsplash.com/photos/v89zhr0iBFY",
-  "author": "airfocus",
-  "authorUrl": "https://unsplash.com/@airfocus",
-  "alt": {
-   "fr": "Deux personnes organisent un plan trimestriel avec des notes adhésives sur une paroi vitrée",
-   "en": "Two people arranging a quarterly plan with sticky notes on a glass wall"
-  }
- },
- "/fr/augmenter-prix-micro-entreprise-seuil-tva-2026.html": {
-  "photo": "photo-1728379891769-5429538b17fc",
-  "page": "https://unsplash.com/photos/WsE66WTJCwE",
-  "author": "Bob van Aubel",
-  "authorUrl": "https://unsplash.com/@bobvanaubel",
-  "alt": {
-   "fr": "Un artisan travaille sur un ancien châssis vitré dans son atelier",
-   "en": "A craftsperson works on an old window frame in a workshop"
-  }
- },
- "/en/1099-rate-vs-w2-salary-2027-math.html": {
-  "photo": "photo-1626266061368-46a8f578ddd6",
-  "page": "https://unsplash.com/photos/JhevWHCbVyw",
-  "author": "Towfiqu barbhuiya",
-  "authorUrl": "https://unsplash.com/@towfiqu999999",
-  "alt": {
-   "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
-   "en": "Hands using a calculator on a desk next to a mug"
-  }
- },
- "/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026.html": {
-  "photo": "photo-1749703996043-f9a937fe6d52",
-  "page": "https://unsplash.com/photos/JFrN7-3wXPE",
-  "author": "Kailun Zhang",
-  "authorUrl": "https://unsplash.com/@kailun2019",
-  "alt": {
-   "fr": "Horloge à volets affichant 8:45 sur une étagère verte",
-   "en": "Flip clock showing 8:45 on a green shelf"
-  }
- },
- "/en/best-time-to-post-linkedin-b2b-saas-test-2026.html": {
-  "photo": "photo-1525562929550-63ef340cfe1d",
-  "page": "https://unsplash.com/photos/QrPDA15pRkM",
-  "author": "Luis Cortes",
-  "authorUrl": "https://unsplash.com/@luiscortestamez",
-  "alt": {
-   "fr": "Cinq horloges murales étiquetées Sydney, Londres, Monterrey, Vancouver et New York",
-   "en": "Five wall clocks labeled Sydney, London, Monterrey, Vancouver and New York"
-  }
- },
- "/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html": {
-  "photo": "photo-1737442886747-9fb768b96ed2",
-  "page": "https://unsplash.com/photos/a-person-is-holding-a-key-to-a-door-UBIqmkNE96M",
-  "author": "Jakub Żerdzicki",
-  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-  "alt": {
-   "fr": "Une main tient un trousseau de clés devant une porte d'entrée ouverte",
-   "en": "A hand holding a set of keys in front of an open front door"
-  }
- },
- "/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html": {
-  "photo": "photo-1634224143538-ce0221abf732",
-  "page": "https://unsplash.com/photos/a-close-up-of-a-metal-object-with-numbers-on-it-eNxYF6cexYU",
-  "author": "rc.xyz NFT gallery",
-  "authorUrl": "https://unsplash.com/@moneyphotos",
-  "alt": {
-   "fr": "Un clavier à code métallique fixé sur un mur",
-   "en": "A metal numeric keypad mounted on a wall"
-  }
- }
 }

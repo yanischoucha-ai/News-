@@ -394,7 +394,7 @@ function processArticle(file, lang) {
   const slug = '/' + lang + '/' + path.basename(file);
   const im = imgOf(slug);
   if (im) {
-    const fig = `<figure class="article-hero"><img src="${im.big}" alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${creditHtml(im, lang)}</figcaption></figure>`;
+    const fig = `<figure class="article-hero"><img src="${im.big}" alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${im.caption ? `<span class="fig-cap">${esc(im.caption)}</span> ` : ''}<span class="fig-credit">${creditHtml(im, lang)}</span></figcaption></figure>`;
     html = setBlock(html, 'IMG', fig, (h, b) => h.replace(/(<header class="article-header">[\s\S]*?<\/header>)/, (m) => `${m}\n      ${b}`));
     const og = `<meta property="og:image" content="${DOMAIN}${im.big}">\n  <meta property="og:image:width" content="1600">\n  <meta property="og:image:height" content="900">\n  <meta property="og:image:alt" content="${esc(altOf(im, lang))}">\n  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:image" content="${DOMAIN}${im.big}">`;
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));
