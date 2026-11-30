@@ -25,7 +25,6 @@ const catById = (id) => CATS.find((c) => c.id === id) || CATS[0];
 
 // ── Images d'illustration (assets/data/images.json, photos libres de droits créditées) ──
 const IMAGES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/images.json'), 'utf8')); } catch (e) { return {}; } })();
-{ const noCap = Object.keys(IMAGES).filter((k) => !IMAGES[k].caption); const longCap = Object.keys(IMAGES).filter((k) => (IMAGES[k].caption || '').length > 60); if (longCap.length) console.warn(`⚠️  Légende trop longue (60 caractères au plus) : ${longCap.join(', ')}`); if (noCap.length) console.warn(`⚠️  Photo sans légende (ajouter "caption" dans assets/data/images.json, voir EDITORIAL § 5 bis) : ${noCap.join(', ')}`); }
 const imgOf = (slug) => {
   const v = IMAGES[slug];
   if (!v) return null;
@@ -39,7 +38,7 @@ const altOf = (im, lang) => (im.alt && (im.alt[lang] || im.alt.fr || im.alt.en))
 const thumb = (a, lang, cls = 'j-thumb', size = 'sm', eager = false) => {
   const im = imgOf(a.slug);
   if (!im) return '';
-  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}"${size === 'big' && im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${im.caption ? `<em>${esc(im.caption)}</em> ` : ''}<span>${lang === 'fr' ? 'Photo :' : 'Photo:'} ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span></span>` : ''}`;
+  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}"${size === 'big' && im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${lang === 'fr' ? 'Photo :' : 'Photo:'} ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span>` : ''}`;
 };
 const creditHtml = (im, lang) => {
   const src = im.source || 'Unsplash';
@@ -383,7 +382,7 @@ function processArticle(file, lang) {
   const slug = '/' + lang + '/' + path.basename(file);
   const im = imgOf(slug);
   if (im) {
-    const fig = `<figure class="article-hero"><img src="${im.big}"${im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${im.caption ? `<span class="fig-cap">${esc(im.caption)}</span> ` : ''}<span class="fig-credit">${creditHtml(im, lang)}</span></figcaption></figure>`;
+    const fig = `<figure class="article-hero"><img src="${im.big}"${im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${creditHtml(im, lang)}</figcaption></figure>`;
     html = setBlock(html, 'IMG', fig, (h, b) => h.replace(/(<header class="article-header">[\s\S]*?<\/header>)/, (m) => `${m}\n      ${b}`));
     const og = `<meta property="og:image" content="${DOMAIN}${im.big}">\n  <meta property="og:image:width" content="1600">\n  <meta property="og:image:height" content="900">\n  <meta property="og:image:alt" content="${esc(altOf(im, lang))}">\n  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:image" content="${DOMAIN}${im.big}">`;
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));
