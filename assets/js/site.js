@@ -57,3 +57,24 @@
     hdr.querySelectorAll('.mh-nav a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
     window.addEventListener('resize', function () { if (window.innerWidth > 900) set(false); });
   })();
+
+/* Newsletter : amène le formulaire sous l'en-tête fixe (et non dessous), sur la page en cours si elle a un bloc newsletter. */
+(function () {
+  var hdr = document.querySelector('.mh');
+  function hh() { return hdr ? hdr.getBoundingClientRect().height : 0; }
+  function setVar() { document.documentElement.style.setProperty('--mh-h', (hh() + 16) + 'px'); }
+  setVar(); window.addEventListener('resize', setVar);
+  function go(smooth) {
+    var sec = document.getElementById('newsletter'); if (!sec) return false;
+    var f = sec.querySelector('form') || sec; var h = sec.querySelector('h2') || f;
+    var top = Math.min(h.getBoundingClientRect().top, f.getBoundingClientRect().top) + window.pageYOffset - hh() - 16;
+    window.scrollTo({ top: Math.max(0, top), behavior: smooth ? 'smooth' : 'auto' });
+    var inp = sec.querySelector('input[type=email]'); if (inp) setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) { } }, smooth ? 500 : 50);
+    return true;
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href$="#newsletter"]'); if (!a) return;
+    if (document.getElementById('newsletter')) { e.preventDefault(); if (history.replaceState) history.replaceState(null, '', '#newsletter'); go(true); }
+  });
+  if (location.hash === '#newsletter') { window.addEventListener('load', function () { go(false); }); setTimeout(function () { go(false); }, 60); }
+})();

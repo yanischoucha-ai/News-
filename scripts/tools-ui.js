@@ -20,16 +20,18 @@ const go = (t, lang) => t[lang].go || (lang === 'fr' ? 'Ouvrir le calculateur �
 const whoTags = (t, lang) => (META[t.id] ? META[t.id].who : []).map((w) => `<span class="tl-who">${WHO[w][lang]}</span>`).join('');
 const pts = (t, lang) => (META[t.id] ? `<ul class="tl-pts">${META[t.id][lang].map((p) => `<li>${p}</li>`).join('')}</ul>` : '');
 
-function card(EX, t, lang, esc) {
+function row(EX, t, lang, esc) {
   const who = META[t.id] ? META[t.id].who.join(' ') : '';
-  return `<a class="tl-card" data-who="${who}" href="${EX.toolPath(t, lang)}">${icon(t.id)}<span class="tl-tags">${whoTags(t, lang)}</span><strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-desc">${esc(t[lang].desc)}</span>${pts(t, lang)}<span class="tl-go">${go(t, lang)}</span></a>`;
+  return `<li class="tl-row" data-who="${who}"><a href="${EX.toolPath(t, lang)}"><span>${whoTags(t, lang)}</span><strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-desc">${esc(t[lang].desc)}</span><span class="tl-read">${go(t, lang).replace(' →', '')}</span></a></li>`;
 }
-function feature(EX, t, lang, esc, small) {
+const card = (EX, t, lang, esc) => row(EX, t, lang, esc);
+const doc = (lang) => `<span class="tl-doc" aria-hidden="true"><i class="d-t"></i><span><i></i><i class="d-l"></i></span><span class="d-ph"><span><b></b><small>${lang === 'fr' ? 'Avant' : 'Before'}</small></span><span><b></b><small>${lang === 'fr' ? 'Après' : 'After'}</small></span></span><span class="d-tx"><i></i><i></i><i></i></span><span class="d-sig"><span>M. Martin</span><em>SHA-256 ✓</em></span></span>`;
+function feature(EX, t, lang, esc) {
   const fr = lang === 'fr';
-  return `<a class="tl-feature${small ? ' tl-feature-sm' : ''}" data-who="${META[t.id].who.join(' ')}" href="${EX.toolPath(t, lang)}">${icon(t.id, 'tl-ico tl-ico-xl')}<span class="tl-fbody"><span class="tl-kicker">${fr ? 'Nouveau · le plus complet' : 'New · our most complete tool'}</span><strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-desc">${esc(t[lang].desc)}</span>${pts(t, lang)}<span class="tl-btn">${go(t, lang).replace(' →', '')} →</span></span></a>`;
+  return `<a class="tl-une" data-who="${META[t.id].who.join(' ')}" href="${EX.toolPath(t, lang)}"><span><span class="tl-kicker">${fr ? 'Nouveau' : 'New'}<em>${fr ? 'Outil gratuit' : 'Free tool'}</em></span><strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-desc">${esc(t[lang].desc)}</span>${pts(t, lang)}<span class="tl-read">${go(t, lang).replace(' →', '')}</span></span>${doc(lang)}</a>`;
 }
 
-const BADGES = { fr: ['100 % gratuit', 'Sans inscription', 'Rien n’est envoyé : tout se calcule dans votre navigateur', 'Sur téléphone et ordinateur'], en: ['100% free', 'No signup', 'Nothing is sent: everything runs in your browser', 'Phone and computer'] };
+const BADGES = { fr: ['Gratuit', 'Sans inscription', 'Rien n’est envoyé', 'Téléphone et ordinateur'], en: ['Free', 'No signup', 'Nothing is uploaded', 'Phone and computer'] };
 const IDX_FAQ = {
   fr: [
     ['Ces outils sont-ils vraiment gratuits ?', 'Oui, sans inscription, sans limite et sans version payante cachée. Ils sont édités par la même société que ce média, qui développe aussi des logiciels pour hôtes et artisans : c’est indiqué sur chaque page concernée.'],
@@ -50,15 +52,15 @@ function indexBody(EX, lang, esc) {
   const [first, ...rest] = EX.TOOLS;
   const chips = [['all', fr ? 'Tous' : 'All'], ['artisans', WHO.artisans[lang]], ['hotes', WHO.hotes[lang]], ['saas', 'SaaS']];
   return `<main class="tl-page">
-<header class="tl-hero"><span class="tl-eyebrow">${fr ? 'Boîte à outils' : 'Toolbox'}</span>
+<header class="tl-hero"><span class="tl-eyebrow">${fr ? 'La boîte à outils de la rédaction' : 'The newsroom toolbox'}</span>
 <h1>${fr ? 'Outils gratuits pour hôtes, artisans et éditeurs de SaaS' : 'Free tools for hosts, contractors and SaaS founders'}</h1>
-<p class="tl-lead">${fr ? 'Des outils concrets pour décider avec vos propres chiffres et produire des documents propres, en quelques minutes.' : 'Practical tools to decide with your own numbers and produce clean documents in minutes.'}</p>
-<ul class="tl-badges">${BADGES[lang].map((b) => `<li>${b}</li>`).join('')}</ul></header>
-<div class="tl-chips" role="group" aria-label="${fr ? 'Filtrer par public' : 'Filter by audience'}">${chips.map(([k, l], i) => `<button type="button" data-f="${k}"${i ? '' : ' aria-pressed="true"'}>${l}</button>`).join('')}</div>
+<p class="tl-lead">${fr ? 'Pour décider avec vos propres chiffres et produire des documents propres, en quelques minutes.' : 'To decide with your own numbers and produce clean documents, in minutes.'}</p>
+<p class="tl-promise">${BADGES[lang].map((b) => `<span>${b}</span>`).join('')}</p></header>
+<div class="tl-filter" role="group" aria-label="${fr ? 'Filtrer par public' : 'Filter by audience'}"><span>${fr ? 'Pour' : 'For'}</span>${chips.map(([k, l], i) => `<button type="button" data-f="${k}"${i ? ' aria-pressed="false"' : ' aria-pressed="true"'}>${l}</button>`).join('')}</div>
 ${feature(EX, first, lang, esc)}
-<div class="tl-grid">${rest.map((t) => card(EX, t, lang, esc)).join('')}</div>
+<ol class="tl-index">${rest.map((t) => row(EX, t, lang, esc)).join('')}</ol>
 <section class="tl-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
-<script>(function(){var b=document.querySelectorAll('.tl-chips button'),c=document.querySelectorAll('.tl-page [data-who]');b.forEach(function(x){x.addEventListener('click',function(){var f=x.getAttribute('data-f');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false');});c.forEach(function(e){e.hidden=f!=='all'&&(' '+e.getAttribute('data-who')+' ').indexOf(' '+f+' ')<0;});});});})();</script>
+<script>(function(){var b=document.querySelectorAll('.tl-filter button'),c=document.querySelectorAll('.tl-page [data-who]');b.forEach(function(x){x.addEventListener('click',function(){var f=x.getAttribute('data-f');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false');});c.forEach(function(e){e.hidden=f!=='all'&&(' '+e.getAttribute('data-who')+' ').indexOf(' '+f+' ')<0;});});});})();</script>
 </main>`;
 }
 function indexLd(EX, lang, DOMAIN, title) {
@@ -70,9 +72,9 @@ function indexLd(EX, lang, DOMAIN, title) {
 function homeSection(EX, lang, esc) {
   const fr = lang === 'fr'; const [first, ...rest] = EX.TOOLS; const home = fr ? '/fr/outils' : '/en/tools';
   return `<section class="s-section tl-home" id="outils"><div class="j-wrap">
-<div class="tl-home-head"><h2>${fr ? 'Outils gratuits, sans inscription' : 'Free tools, no signup'}</h2><a href="${home}">${fr ? 'Tous les outils →' : 'All tools →'}</a></div>
-${feature(EX, first, lang, esc, true)}
-<div class="tl-mini">${rest.map((t) => `<a class="tl-mini-card" href="${EX.toolPath(t, lang)}">${icon(t.id)}<span><strong>${esc(t[lang].title)}</strong><small>${whoTags(t, lang)}</small></span></a>`).join('')}</div>
+<h2 class="j-side-h"><span>${fr ? 'Outils gratuits, sans inscription' : 'Free tools, no signup'}</span><a href="${home}">${fr ? 'Tous les outils →' : 'All tools →'}</a></h2>
+${feature(EX, first, lang, esc)}
+<ol class="tl-index">${rest.map((t) => `<li class="tl-row"><a href="${EX.toolPath(t, lang)}"><strong class="tl-name">${esc(t[lang].title)}</strong><span>${whoTags(t, lang)}</span></a></li>`).join('')}</ol>
 </div></section>`;
 }
 

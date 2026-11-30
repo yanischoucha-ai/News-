@@ -109,7 +109,7 @@ const newsletter = (lang, pillar) => {
   const pc = pillar && CATS.find((c) => c.id === pillar);
   const title = pc ? (lang === 'fr' ? `La newsletter ${pc.fr.name}` : `The ${pc.en.name} newsletter`) : t.nlTitle;
   const lead = pc ? (lang === 'fr' ? 'Les meilleurs articles et outils de ce pilier, par email, sans autre sujet.' : 'The best articles and tools of this pillar, by email, nothing else.') : t.nlLead;
-  return `<section class="s-newsletter"><div class="s-newsletter-inner">
+  return `<section class="s-newsletter" id="newsletter"><div class="s-newsletter-inner">
 <h2>${esc(title)}</h2>
 <p class="s-lead">${esc(lead)}</p>
 ${nlForm(lang, 'box', t.nlCta, pillar)}
@@ -176,7 +176,7 @@ const nav = (lang, alt, current) => {
     <a class="mh-logo" href="/${lang}">${BRAND}<i>.</i></a>
     <p class="mh-tag">${esc(m.tag)}</p>
     <div class="mh-tools">
-      <a class="mh-write mh-tools-link" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}">${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a>
+      <a class="mh-write mh-tools-link" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"><span class="mh-new">${lang === 'fr' ? 'Nouveau' : 'New'}</span>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a>
       <a class="mh-write" href="${PAGES.write[lang]}">${esc(t.write)}</a>
       <span class="mh-lang"><a href="${alt.fr}"${lang === 'fr' ? ' aria-current="true"' : ''}>FR</a><a href="${alt.en}"${lang === 'en' ? ' aria-current="true"' : ''}>EN</a></span>
       <a class="mh-sub" href="${nl}">${m.sub}</a>
@@ -187,7 +187,7 @@ const nav = (lang, alt, current) => {
     <div class="mh-nav-in">
       <a class="mh-nav-home" href="/${lang}"${current === 'home' ? ' aria-current="page"' : ''}>${esc(t.latest)}</a>
       ${cats}
-      <div class="mh-nav-extra"><a class="mh-nav-tools" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"${current === 'tools' ? ' aria-current="page"' : ''}>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><a class="mh-nav-cta" href="${nl}">${m.sub}</a></div>
+      <div class="mh-nav-extra"><a class="mh-nav-tools" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"${current === 'tools' ? ' aria-current="page"' : ''}><span class="mh-new">${lang === 'fr' ? 'Nouveau' : 'New'}</span>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><a class="mh-nav-cta" href="${nl}">${m.sub}</a></div>
     </div>
   </nav>
 </header>
@@ -301,7 +301,7 @@ ${calendar(lang, schedule)}
 const TOOL_HOME = (lang) => `/${lang}/${lang === 'fr' ? 'outils' : 'tools'}`;
 const TUI = require('./tools-ui');
 function toolCards(lang, ids) {
-  return `<div class="tl-grid">${EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => TUI.card(EX, t, lang, esc)).join('')}</div>`;
+  return `<ol class="tl-index">${EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => TUI.card(EX, t, lang, esc)).join('')}</ol>`;
 }
 function toolsSection(lang) { return TUI.homeSection(EX, lang, esc); }
 function buildToolsIndex(lang) {
