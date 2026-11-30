@@ -173,6 +173,9 @@ const TOOLS = [
       how: ['Self-employment tax is 12.4% Social Security plus 2.9% Medicare on 92.35% of net earnings (IRS Topic 554). The Social Security part stops at $184,500 for 2026 (SSA).', 'Net profit needed = target pay ÷ (1 − 0.9235 × 0.153) while 92.35% of profit stays under the wage base; above it, only the 2.9% Medicare part keeps growing.', 'Revenue = (net profit needed + overhead) ÷ (1 − reserve). Minimum rate = revenue ÷ (weeks × days × billed hours).', 'Checked example: $60,000 ÷ 0.8587 = $69,873 of profit; ($69,873 + $18,000) ÷ 0.95 = $92,498; over 1,175 hours that is $78.72, or $98.40 with 4 billed hours a day.'],
       limits: 'Federal and state income tax, the half self-employment tax deduction, the 0.9% Additional Medicare Tax (over $200,000 for single filers), other wage income that uses up the wage base, materials and markup are not computed. This is a floor, not a market price. Figures are for 2026: check the wage base again for 2027. Information, not tax advice.',
       sources: [['https://www.irs.gov/taxtopics/tc554', 'Topic no. 554, Self-employment tax, Internal Revenue Service'], ['https://www.ssa.gov/oact/cola/cbb.html', 'Contribution and benefit base, Social Security Administration (2026: $184,500)'], ['https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes', 'Self-employment tax (Social Security and Medicare taxes), Internal Revenue Service']] } },
+  { id: 'photo', cat: 'artisans', cats: ['artisans', 'hotes'], date: '2026-11-30', custom: true, slug: { fr: 'rapport-photo-pdf', en: 'photo-report-pdf' },
+    fr: { title: 'Rapport photo PDF (chantier, état des lieux)', desc: 'Vos photos en rapport PDF daté et légendé, avant / après, avec signature : gratuit, sans compte, les photos ne quittent pas votre appareil.', go: 'Créer un rapport →' },
+    en: { title: 'Photo report PDF maker (job site, rental inspection)', desc: 'Turn photos into a dated, captioned PDF report, before and after, with a signature: free, no account, photos never leave your device.', go: 'Make a report →' } },
   { id: 'saas', slug: { fr: 'calculateur-cac-delai-recuperation', en: 'cac-payback-calculator' },
     fr: { title: 'Calculateur de CAC et de délai de récupération', desc: 'Coût d’acquisition client, délai de récupération et LTV/CAC d’un SaaS, calculés avec vos chiffres.',
       intro: 'Entrez vos chiffres (valeurs d’exemple à remplacer). Le calcul se fait dans votre navigateur.',
@@ -187,6 +190,7 @@ const TOOLS = [
       how: ['CAC = spend ÷ new customers.', 'Payback = CAC ÷ (monthly revenue × gross margin).', 'LTV = monthly revenue × gross margin ÷ monthly churn.', 'LTV/CAC = LTV ÷ CAC.'],
       limits: 'Assumes constant churn and ignores expansion revenue. With few customers the figures swing month to month: use an average over several months.' } },
 ];
+TOOLS.unshift(TOOLS.splice(TOOLS.findIndex((t) => t.id === 'photo'), 1)[0]); // outil phare en premier
 // Titre pour les moteurs, questions fréquentes (réponses calculées avec les valeurs d'exemple) par outil
 const SEO = {
   hotes: {
@@ -218,6 +222,16 @@ const SEO = {
       ['How do I calculate my contractor hourly rate?', 'Turn your target pay into the profit needed after self-employment tax, add overhead and a reserve, then divide by the hours you actually bill in a year.'],
       ['How many billable hours should I count?', 'Only hours a customer pays for; remove quoting, driving and admin. At 47 weeks, 5 days and 5 billed hours a day, that is 1,175 hours.'],
       ['Is self-employment tax included?', 'Yes: 12.4% Social Security up to the 2026 wage base and 2.9% Medicare, on 92.35% of net earnings. Income tax is not included.']] },
+  },
+  photo: {
+    fr: { seo: 'Rapport photo PDF gratuit : chantier, état des lieux, avant/après', faq: [
+      ['Comment faire un rapport photo de chantier en PDF ?', 'Ajoutez vos photos dans l’outil, choisissez l’étape (avant, pendant, après) et écrivez une légende courte pour chacune. Le PDF reprend vos coordonnées, l’adresse, la date de prise de vue de chaque photo et peut recevoir la signature du client.'],
+      ['Mes photos sont-elles envoyées sur internet ?', 'Non. Le PDF est fabriqué par votre navigateur, sur votre téléphone ou votre ordinateur. Aucune photo n’est envoyée sur un serveur, et tout est effacé quand vous fermez la page.'],
+      ['La date affichée sous les photos est-elle fiable ?', 'C’est la date de prise de vue enregistrée par l’appareil photo dans le fichier. Elle est juste si l’horloge du téléphone l’était. Quand une photo n’en contient pas, l’outil le signale par un astérisque et affiche la date du fichier.']] },
+    en: { seo: 'Free photo report PDF maker for contractors and hosts', faq: [
+      ['How do I make a job site photo report in PDF?', 'Add your photos to the tool, pick the stage (before, during, after) and write a short caption for each. The PDF includes your details, the address, the date each photo was taken and an optional customer signature.'],
+      ['Are my photos uploaded anywhere?', 'No. Your browser builds the PDF on your phone or computer. No photo is sent to a server, and everything is erased when you close the page.'],
+      ['Is the date shown under each photo reliable?', 'It is the date the camera stored in the file, so it is accurate if the phone clock was. When a photo has none, the tool marks it with an asterisk and shows the file date instead.']] },
   },
   saas: {
     fr: { seo: 'Calculateur CAC, payback et LTV d’un SaaS (gratuit)', faq: [
@@ -252,6 +266,7 @@ function toolBody(t, lang, related = []) {
   const more = toolMore(t, lang, related);
   const ui = '<script src="/assets/js/tool-ui.js" defer></script>';
   if (t.id === 'hotes') return require('./calc-lcd').body(lang).replace(/<\/main>\s*$/, () => `${more}\n${ui}\n</main>`);
+  if (t.id === 'photo') return require('./photo-report').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   const c = t[lang]; const fr = lang === 'fr';
   return `<main class="s-page s-tool" data-tool="${t.id}" data-lang="${lang}">
 <h1>${c.title}</h1>

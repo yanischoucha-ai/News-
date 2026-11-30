@@ -216,6 +216,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools"/>
   </url>
   <url>
+    <loc>https://www.margebrief.com/fr/outils/rapport-photo-pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/rapport-photo-pdf"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/photo-report-pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/rapport-photo-pdf"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
+  </url>
+  <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>

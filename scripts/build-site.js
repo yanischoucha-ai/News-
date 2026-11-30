@@ -298,7 +298,7 @@ ${calendar(lang, schedule)}
 const TOOL_HOME = (lang) => `/${lang}/${lang === 'fr' ? 'outils' : 'tools'}`;
 function toolCards(lang, ids) {
   const fr = lang === 'fr';
-  return EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => `<a class="tool-card" href="${EX.toolPath(t, lang)}"><span class="tool-card-k">${fr ? 'Outil gratuit' : 'Free tool'}</span><strong>${esc(t[lang].title)}</strong><span>${esc(t[lang].desc)}</span><span class="tool-card-go">${fr ? 'Ouvrir le calculateur →' : 'Open the calculator →'}</span></a>`).join('');
+  return EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => `<a class="tool-card" href="${EX.toolPath(t, lang)}"><span class="tool-card-k">${fr ? 'Outil gratuit' : 'Free tool'}</span><strong>${esc(t[lang].title)}</strong><span>${esc(t[lang].desc)}</span><span class="tool-card-go">${t[lang].go || (fr ? 'Ouvrir le calculateur →' : 'Open the calculator →')}</span></a>`).join('');
 }
 function toolsSection(lang) {
   const fr = lang === 'fr';
@@ -308,13 +308,13 @@ function buildToolsIndex(lang) {
   const fr = lang === 'fr'; const p = TOOL_HOME(lang);
   const alt = { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') };
   const title = fr ? 'Outils gratuits pour hôtes, artisans et éditeurs de SaaS' : 'Free tools for hosts, contractors and SaaS founders';
-  const desc = fr ? 'Calculateurs gratuits, sans inscription : rentabilité d’une location courte durée, coût d’un appel manqué, tarif horaire artisan, CAC.' : 'Free calculators, no signup: short-term rental profitability, missed call cost, contractor hourly rate, CAC.';
+  const desc = fr ? 'Outils gratuits, sans inscription : rapport photo PDF, rentabilité d’une location courte durée, coût d’un appel manqué, tarif horaire artisan, CAC.' : 'Free tools, no signup: photo report PDF, short-term rental profitability, missed call cost, contractor hourly rate, CAC.';
   wr(p.slice(1) + '/index.html', shell({ lang, title: `${title} | ${BRAND}`, desc, urlPath: p, alt, current: 'tools', body: `<main class="s-page"><h1>${title}</h1><p class="s-intro">${fr ? 'Chaque outil se calcule dans votre navigateur, rien n’est envoyé. Les valeurs affichées sont des exemples : remplacez-les par les vôtres.' : 'Every tool runs in your browser and nothing is sent. The values shown are examples: replace them with yours.'}</p><div class="tool-cards">${toolCards(lang)}</div></main>`, jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url: DOMAIN + p, inLanguage: T[lang].locale } }));
 }
 
 function pillarExtras(lang, cat, list) {
   const fr = lang === 'fr';
-  const tools = EX.TOOLS.filter((t) => (t.cat || t.id) === cat.id);
+  const tools = EX.TOOLS.filter((t) => (t.cats || [t.cat || t.id]).includes(cat.id));
   const src = new Map();
   list.forEach((a) => {
     const f = path.join(ROOT, a.slug.replace(/^\//, ''));
