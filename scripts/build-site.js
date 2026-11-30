@@ -212,7 +212,7 @@ ${a.desc ? `<p>${esc(a.desc)}</p>` : ''}
 };
 
 // ── Pages générées ───────────────────────────────────────────────────────────
-function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website', current, ogImage = '/assets/img/og-default.png' }) {
+function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website', current, ogImage = '/assets/img/og-default.png', single = false }) {
   const url = DOMAIN + urlPath;
   return `<!doctype html>
 <!-- Page générée par scripts/build-site.js — ne pas éditer à la main (modifier scripts/site-config.js) -->
@@ -225,8 +225,8 @@ function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website'
   <meta name="robots" content="${ROBOTS}">
   ${feedLink(lang)}
   <link rel="canonical" href="${url}">
-  <link rel="alternate" hreflang="fr" href="${DOMAIN}${alt.fr}">
-  <link rel="alternate" hreflang="en" href="${DOMAIN}${alt.en}">${urlPath === '/fr' || urlPath === '/en' ? `\n  <link rel="alternate" hreflang="x-default" href="${DOMAIN}/">` : ''}
+  ${single ? '' : `<link rel="alternate" hreflang="fr" href="${DOMAIN}${alt.fr}">
+  <link rel="alternate" hreflang="en" href="${DOMAIN}${alt.en}">`}${urlPath === '/fr' || urlPath === '/en' ? `\n  <link rel="alternate" hreflang="x-default" href="${DOMAIN}/">` : ''}
   <meta property="og:site_name" content="${BRAND}">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(desc)}">
@@ -289,20 +289,20 @@ ${toolsSection(lang)}
 const TOOL_HOME = (lang) => `/${lang}/${lang === 'fr' ? 'outils' : 'tools'}`;
 const TUI = require('./tools-ui');
 function toolCards(lang, ids) {
-  return `<ul class="tl-cards">${EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => TUI.card(EX, t, lang, esc)).join('')}</ul>`;
+  return `<ul class="tl-cards">${EX.toolsFor(lang).filter((t) => !ids || ids.includes(t.id)).map((t) => TUI.card(EX, t, lang, esc)).join('')}</ul>`;
 }
 function toolsSection(lang) { return TUI.homeSection(EX, lang, esc); }
 function buildToolsIndex(lang) {
   const fr = lang === 'fr'; const p = TOOL_HOME(lang);
   const alt = { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') };
   const title = fr ? 'Outils gratuits pour hôtes, artisans et éditeurs de SaaS' : 'Free tools for hosts, contractors and SaaS founders';
-  const desc = fr ? 'Outils gratuits sans inscription : rapport photo PDF de chantier ou d’état des lieux, rentabilité Airbnb, coût d’un appel manqué, tarif horaire artisan, CAC.' : 'Free tools, no signup: job site and rental inspection photo report PDF, Airbnb profit, missed call cost, contractor hourly rate and SaaS CAC calculators.';
+  const desc = fr ? 'Outils gratuits sans inscription : rapport photo PDF de chantier ou d’état des lieux, rentabilité Airbnb, coût d’un appel manqué, tarif horaire artisan, CAC.' : 'Free tools, no signup: change order form, short-term rental hours log, photo report PDF, Airbnb profit, contractor hourly rate and SaaS CAC calculators.';
   wr(p.slice(1) + '/index.html', shell({ lang, title: `${fr ? 'Outils gratuits pour hôtes, artisans et SaaS' : 'Free tools for hosts, contractors and SaaS'} | ${BRAND}`, desc, urlPath: p, alt, current: 'tools', ogImage: `/assets/img/og/tools-${lang}.png`, body: TUI.indexBody(EX, lang, esc), jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url: DOMAIN + p, inLanguage: T[lang].locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } }, ...TUI.indexLd(EX, lang, DOMAIN, title)] }));
 }
 
 function pillarExtras(lang, cat, list) {
   const fr = lang === 'fr';
-  const tools = EX.TOOLS.filter((t) => (t.cats || [t.cat || t.id]).includes(cat.id));
+  const tools = EX.toolsFor(lang).filter((t) => (t.cats || [t.cat || t.id]).includes(cat.id));
   const src = new Map();
   list.forEach((a) => {
     const f = path.join(ROOT, a.slug.replace(/^\//, ''));
@@ -388,7 +388,7 @@ function processArticle(file, lang) {
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));
   }
   const pcx = SLUG_CAT[slug];
-  if (pcx) { const tl = EX.TOOLS.find((t) => (t.articles || []).includes(slug)) || EX.TOOLS.find((t) => t.id === pcx); if (tl) { const box = `<aside class="article-tool"><a href="${EX.toolPath(tl, lang)}">${TUI.icon(tl.id, 'tl-ico')}<span><small>${lang === 'fr' ? 'Outil gratuit · à refaire avec vos chiffres' : 'Free tool · run it with your numbers'}</small><strong>${esc(tl[lang].title)}</strong><span class="tl-go">${lang === 'fr' ? 'Ouvrir l’outil' : 'Open the tool'}</span></span></a></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
+  if (pcx) { const tl = EX.toolsFor(lang).find((t) => (t.articles || []).includes(slug)) || EX.TOOLS.find((t) => t.id === pcx); if (tl) { const box = `<aside class="article-tool"><a href="${EX.toolPath(tl, lang)}">${TUI.icon(tl.id, 'tl-ico')}<span><small>${lang === 'fr' ? 'Outil gratuit · à refaire avec vos chiffres' : 'Free tool · run it with your numbers'}</small><strong>${esc(tl[lang].title)}</strong><span class="tl-go">${lang === 'fr' ? 'Ouvrir l’outil' : 'Open the tool'}</span></span></a></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
   if (/<meta name="robots"[^>]*>/.test(html)) html = html.replace(/<meta name="robots" content="index, follow[^"]*">/, `<meta name="robots" content="${ROBOTS}">`);
   else html = html.replace('</head>', `  <meta name="robots" content="${ROBOTS}">\n</head>`);
   if (!html.includes('application/rss+xml')) html = html.replace('</head>', `  ${feedLink(lang)}\n</head>`);
@@ -464,7 +464,7 @@ function buildSitemap(published) {
   CATS.forEach((c) => ['fr', 'en'].forEach((l) => out.push(url(catPath(l, c.id), latest, 'daily', '0.7', { fr: catPath('fr', c.id), en: catPath('en', c.id) }))));
   Object.values(PAGES).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], latest, 'yearly', '0.3', pg))));
   out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }));
-  EX.TOOLS.forEach((t) => ['fr', 'en'].forEach((l) => out.push(url(EX.toolPath(t, l), latest, 'monthly', '0.7', { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }))));
+  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => out.push(url(EX.toolPath(t, l), t.updated || latest, 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }))));
   published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), modifiedOf(a), 'monthly', '0.8')));
   wr('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${out.join('\n')}\n</urlset>\n`);
 }
@@ -515,7 +515,7 @@ ${L('en').join('\n') || '- (coming)'}
 ${L('fr').join('\n') || '- (à venir)'}
 
 ## Free tools (run in the browser, no signup)
-${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.en.desc}${toolExample(t)}${EX.NAMES[t.id] ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''} Français : [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')})${EX.NAMES[t.id] ? ' (aussi : ' + EX.NAMES[t.id].fr.slice(0, 6).join(' ; ') + ')' : ''}.`).join('\n')}
+${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.en.desc}${toolExample(t)}${EX.NAMES[t.id] ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''} ${t.fr ? `Français : [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')})${EX.NAMES[t.id] && EX.NAMES[t.id].fr ? ' (aussi : ' + EX.NAMES[t.id].fr.slice(0, 6).join(' ; ') + ')' : ''}.` : 'US edition only.'}`).join('\n')}
 
 ## Community authors
 - [Community voices](${DOMAIN}/en/community): pieces by independent authors, published without editorial review, links marked nofollow.
@@ -600,7 +600,7 @@ function applyNoindex() {
 
 function buildTool(t, lang, listed) {
   const c = t[lang]; const urlPath = EX.toolPath(t, lang);
-  const alt = { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
+  const alt = t.langs ? { fr: TOOL_HOME('fr'), en: urlPath } : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
   const mine = listed.filter((a) => a.lang === lang);
   const picked = mine.filter((a) => (t.articles || []).includes(a.slug));
   const related = [...picked, ...mine.filter((a) => a.cat === (t.cat || t.id) && !picked.includes(a))].slice(0, 5).map((a) => ({ url: prettyUrl(a.slug), title: esc(a.title) }));
@@ -610,7 +610,7 @@ function buildTool(t, lang, listed) {
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[BRAND, `/${lang}`], [lang === 'fr' ? 'Outils gratuits' : 'Free tools', TOOL_HOME(lang)], [c.title, urlPath]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) },
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
-    lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
+    lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, single: !!t.langs, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
     jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: EX.NAMES[t.id][lang].join(', ') } : {}), description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: t.updated || TOOLS_UPDATED, isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
   }));
 }
@@ -618,7 +618,7 @@ function buildTool(t, lang, listed) {
 function buildSearchIndex(published) {
   const idx = [];
   published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => idx.push({ t: a.title, d: a.desc || '', u: prettyUrl(a.slug), l: a.lang }));
-  EX.TOOLS.forEach((t) => ['fr', 'en'].forEach((l) => idx.push({ t: t[l].title, d: t[l].desc, u: EX.toolPath(t, l), l })));
+  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => idx.push({ t: t[l].title, d: t[l].desc, u: EX.toolPath(t, l), l })));
   wr('assets/data/search.json', JSON.stringify(idx));
 }
 
@@ -633,7 +633,7 @@ function build() {
     buildLangIndex(lang, listed, schedule);
     CATS.forEach((cat) => buildCategory(lang, cat, schedule, listed));
     Object.keys(PAGES).forEach((k) => buildStaticPage(k, lang));
-    EX.TOOLS.forEach((t) => buildTool(t, lang, published.filter((a) => !NOINDEX.includes(a.slug))));
+    EX.toolsFor(lang).forEach((t) => buildTool(t, lang, published.filter((a) => !NOINDEX.includes(a.slug))));
     buildToolsIndex(lang);
   });
   published.forEach((a) => { SLUG_CAT[a.slug] = a.cat; });

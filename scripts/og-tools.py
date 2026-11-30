@@ -11,7 +11,7 @@ def font(w, sz):
     return ImageFont.load_default()
 data = json.loads(subprocess.check_output(['node', '-e', """
 const EX=require('./scripts/extras.js');const U=require('./scripts/tools-ui.js');
-console.log(JSON.stringify(EX.TOOLS.map(t=>({id:t.id,fr:t.fr.title,en:t.en.title,pts:{fr:(U.META[t.id]||{}).fr||[],en:(U.META[t.id]||{}).en||[]}}))))"""], cwd=ROOT))
+console.log(JSON.stringify(EX.TOOLS.map(t=>({id:t.id,fr:t.fr?t.fr.title:null,en:t.en.title,pts:{fr:(U.META[t.id]||{}).fr||[],en:(U.META[t.id]||{}).en||[]}}))))"""], cwd=ROOT))
 G = (10, 122, 68)
 def wrap(d, text, f, maxw):
     words, lines, cur = text.split(), [], ''
@@ -33,8 +33,8 @@ def make(title, pts, kicker, foot, out):
     d.text((1120 - d.textlength('margebrief.com', font=font('Bold', 30)), 560), 'margebrief.com', font=font('Bold', 30), fill=G)
     im.save(out, optimize=True)
 for t in data:
-    make(t['fr'], t['pts']['fr'], 'Outil gratuit', 'Sans inscription · rien n’est envoyé', f'{ROOT}/assets/img/og/tool-{t["id"]}-fr.png')
+    if t['fr']: make(t['fr'], t['pts']['fr'], 'Outil gratuit', 'Sans inscription · rien n’est envoyé', f'{ROOT}/assets/img/og/tool-{t["id"]}-fr.png')
     make(t['en'], t['pts']['en'], 'Free tool', 'No signup · nothing is uploaded', f'{ROOT}/assets/img/og/tool-{t["id"]}-en.png')
 make('Outils gratuits pour hôtes, artisans et SaaS', ['Rapport photo PDF de chantier ou d’état des lieux', 'Rentabilité Airbnb, tarif horaire, appels manqués', 'Calcul dans votre navigateur'], 'Boîte à outils', 'Gratuit · sans inscription', f'{ROOT}/assets/img/og/tools-fr.png')
-make('Free tools for hosts, contractors and SaaS', ['Job site and rental inspection photo report PDF', 'Airbnb profit, hourly rate, missed calls', 'Runs in your browser'], 'Toolbox', 'Free · no signup', f'{ROOT}/assets/img/og/tools-en.png')
+make('Free tools for hosts, contractors and SaaS', ['Change order form, STR hours log, photo report', 'Airbnb profit, hourly rate, missed calls', 'Runs in your browser'], 'Toolbox', 'Free · no signup', f'{ROOT}/assets/img/og/tools-en.png')
 print('ok', len(data) * 2 + 2)

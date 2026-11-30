@@ -4,6 +4,8 @@ const ICON = {
   hotes: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
   artisans: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/><path d="M16 3l5 5M21 3l-5 5"/>',
   tarif: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/>',
+  strhours: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/>',
+  co: '<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><path d="M8 17c1.5-2 2.5-2 3 0s1.5 1 2.5-1"/>',
   saas: '<path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/>',
 };
 const icon = (id, cls = 'tl-ico') => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[id] || ICON.saas}</svg></span>`;
@@ -14,9 +16,11 @@ const META = {
   hotes: { who: ['hotes'], fr: ['Net mensuel et cash-flow après le prêt', 'Micro-BIC ou réel : lequel coûte le moins', 'Seuil d’occupation et scénarios « et si »'], en: ['Monthly net and cash flow after the mortgage', 'Estimated tax with depreciation', 'Break-even occupancy and what-if scenarios'] },
   artisans: { who: ['artisans'], fr: ['Chantiers et marge perdus par an', 'Ce que coûte vraiment un appel sans réponse', 'Rentabilité d’un service de réponse'], en: ['Jobs and margin lost per year', 'What one unanswered call really costs', 'Break-even of an answering service'] },
   tarif: { who: ['artisans'], fr: ['Chiffre d’affaires nécessaire', 'Heures vraiment facturables', 'Cotisations de micro-entreprise incluses'], en: ['Revenue you actually need', 'Truly billable hours', 'Self-employment tax included'] },
+  strhours: { who: ['hotes'], en: ['IRS 7-day average stay check', '500- and 100-hour tests as you log', 'PDF and spreadsheet for your CPA'] },
+  co: { who: ['artisans'], en: ['Line items, markup, new contract total', 'Customer signs on your phone', 'Photos and new completion date in the PDF'] },
   saas: { who: ['saas'], fr: ['CAC et délai de récupération', 'LTV et ratio LTV / CAC', 'Avec vos propres chiffres'], en: ['CAC and payback period', 'LTV and LTV / CAC ratio', 'With your own numbers'] },
 };
-const KIND = { photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, _: { fr: 'Calculateur', en: 'Calculator' } };
+const KIND = { photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, _: { fr: 'Calculateur', en: 'Calculator' } };
 const kind = (t, lang) => (KIND[t.id] || KIND._)[lang];
 const go = (t, lang) => t[lang].go || (lang === 'fr' ? 'Ouvrir le calculateur →' : 'Open the calculator →');
 const whoTags = (t, lang) => (META[t.id] ? META[t.id].who : []).map((w) => `<span class="tl-who">${WHO[w][lang]}</span>`).join('');
@@ -26,7 +30,7 @@ const tag = (t, lang) => `<span class="tl-tag">${icon(t.id, 'tl-ico')}<span><b>$
 // Carte d'outil (page Outils, rubriques) : icône, type, public, titre, description, bouton.
 function row(EX, t, lang, esc) {
   const who = META[t.id] ? META[t.id].who.join(' ') : '';
-  return `<li class="tl-card" data-who="${who}"><a href="${EX.toolPath(t, lang)}">${tag(t, lang)}<strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-desc">${esc(t[lang].desc)}</span><span class="tl-go">${go(t, lang).replace(' →', '')}</span></a></li>`;
+  return `<li class="tl-card" data-who="${who}"><a href="${EX.toolPath(t, lang)}">${t.fresh ? `<span class="tl-kicker">${lang === 'fr' ? 'Nouveau' : 'New'}</span>` : ''}${tag(t, lang)}<strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-desc">${esc(t[lang].desc)}</span><span class="tl-go">${go(t, lang).replace(' →', '')}</span></a></li>`;
 }
 const card = (EX, t, lang, esc) => row(EX, t, lang, esc);
 const doc = (lang, eager) => `<figure class="tl-sample"><img src="/assets/img/tools/rapport-photo-exemple-${lang}.jpg" srcset="/assets/img/tools/rapport-photo-exemple-${lang}-sm.jpg 400w, /assets/img/tools/rapport-photo-exemple-${lang}.jpg 640w" sizes="(max-width: 760px) 70vw, 320px" width="640" height="${lang === 'fr' ? 905 : 828}" alt="${lang === 'fr' ? 'Page d’un rapport photo PDF créé avec l’outil : deux photos datées et légendées, un défaut entouré en rouge' : 'Page of a photo report PDF made with the tool: two dated, captioned photos with a defect circled in red'}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"><figcaption>${lang === 'fr' ? 'Photos : Unsplash' : 'Photos: Unsplash'}</figcaption></figure>`;
@@ -53,7 +57,8 @@ const IDX_FAQ = {
 
 function indexBody(EX, lang, esc) {
   const fr = lang === 'fr';
-  const [first, ...rest] = EX.TOOLS;
+  const [first, ...rest] = EX.toolsFor(lang);
+  const docs = rest.filter((t) => t.custom), calcs = rest.filter((t) => !t.custom);
   const chips = [['all', fr ? 'Tous' : 'All'], ['artisans', WHO.artisans[lang]], ['hotes', WHO.hotes[lang]], ['saas', 'SaaS']];
   return `<main class="tl-page">
 <header class="tl-hero"><span class="tl-eyebrow">${fr ? 'La boîte à outils de la rédaction' : 'The newsroom toolbox'}</span>
@@ -62,20 +67,22 @@ function indexBody(EX, lang, esc) {
 <ul class="tl-promise">${BADGES[lang].map((b) => `<li>${b}</li>`).join('')}</ul></header>
 <div class="tl-filter" role="group" aria-label="${fr ? 'Filtrer par public' : 'Filter by audience'}"><span>${fr ? 'Pour' : 'For'}</span>${chips.map(([k, l], i) => `<button type="button" data-f="${k}"${i ? ' aria-pressed="false"' : ' aria-pressed="true"'}>${l}</button>`).join('')}</div>
 ${feature(EX, first, lang, esc, true)}
+${docs.length ? `<h2 class="tl-h2">${fr ? 'Documents et suivis' : 'Documents and records'}</h2>
+<ul class="tl-cards">${docs.map((t) => row(EX, t, lang, esc)).join('')}</ul>` : ''}
 <h2 class="tl-h2">${fr ? 'Calculateurs : décidez avec vos chiffres' : 'Calculators: decide with your numbers'}</h2>
-<ul class="tl-cards">${rest.map((t) => row(EX, t, lang, esc)).join('')}</ul>
+<ul class="tl-cards">${calcs.map((t) => row(EX, t, lang, esc)).join('')}</ul>
 <section class="tl-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
 <script>(function(){var b=document.querySelectorAll('.tl-filter button'),c=document.querySelectorAll('.tl-page [data-who]');b.forEach(function(x){x.addEventListener('click',function(){var f=x.getAttribute('data-f');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false');});c.forEach(function(e){e.hidden=f!=='all'&&(' '+e.getAttribute('data-who')+' ').indexOf(' '+f+' ')<0;});});});})();</script>
 </main>`;
 }
 function indexLd(EX, lang, DOMAIN, title) {
   return [
-    { '@context': 'https://schema.org', '@type': 'ItemList', name: title, itemListElement: EX.TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: DOMAIN + EX.toolPath(t, lang), name: t[lang].title })) },
+    { '@context': 'https://schema.org', '@type': 'ItemList', name: title, itemListElement: EX.toolsFor(lang).map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: DOMAIN + EX.toolPath(t, lang), name: t[lang].title })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: IDX_FAQ[lang].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ];
 }
 function homeSection(EX, lang, esc) {
-  const fr = lang === 'fr'; const [first, ...rest] = EX.TOOLS; const home = fr ? '/fr/outils' : '/en/tools';
+  const fr = lang === 'fr'; const [first, ...rest] = EX.toolsFor(lang); const home = fr ? '/fr/outils' : '/en/tools';
   return `<section class="tl-home" id="outils"><div class="j-wrap">
 <h2 class="j-side-h"><span>${fr ? 'Outils gratuits, sans inscription' : 'Free tools, no signup'}</span><a href="${home}">${fr ? 'Tous les outils →' : 'All tools →'}</a></h2>
 ${feature(EX, first, lang, esc)}

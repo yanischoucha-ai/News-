@@ -191,6 +191,14 @@ const TOOLS = [
       limits: 'Assumes constant churn and ignores expansion revenue. With few customers the figures swing month to month: use an average over several months.' } },
 ];
 TOOLS.unshift(TOOLS.splice(TOOLS.findIndex((t) => t.id === 'photo'), 1)[0]); // outil phare en premier
+// Outils réservés à l'édition américaine (langs: ['en']) : pas de version française, pas de hreflang.
+TOOLS.splice(1, 0,
+  { id: 'co', cat: 'artisans', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'change-order-form' }, articles: ['/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html'],
+    en: { title: 'Change order form maker (signed on your phone)', desc: 'Price the extra work, update the contract total and completion date, add photos and get the customer’s finger signature: PDF in seconds. Free, no account.', go: 'Make a change order →' } },
+  { id: 'strhours', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'str-material-participation-tracker' }, articles: ['/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html', '/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html'],
+    en: { title: 'Short-term rental hours log (material participation tracker)', desc: 'Log your hours and your cleaner’s, check the IRS 7-day average stay rule and the 500- and 100-hour tests, export a PDF for your CPA. Free, no account, works offline.', go: 'Start my log →' } });
+const toolsFor = (lang) => TOOLS.filter((t) => !t.langs || t.langs.includes(lang));
+const langsOf = (t) => t.langs || ['fr', 'en'];
 // Titre pour les moteurs, questions fréquentes (réponses calculées avec les valeurs d'exemple) par outil
 const SEO = {
   hotes: {
@@ -242,6 +250,27 @@ const SEO = {
       ['How do I combine several photos into one PDF?', 'Choose “Photos to PDF, no header”, add your JPG, PNG, WebP or HEIC photos, pick 1 to 6 photos per page and click “Create the PDF”. Nothing is uploaded.'],
       ['How do I add the date and time to a photo?', 'Tick “Stamp the date and time onto the photo”: the tool writes the date the phone recorded into the image. A photo with no stored date gets an asterisk.'],
       ['Is it really free with no limits?', 'Yes: no account, no forced watermark, no limit on reports, up to 150 photos per report. A small “Made with Marge Brief” footer line can be removed with one click.']] },
+  },
+  strhours: {
+    en: { seo: 'STR material participation tracker: free hours log', desc: 'Free short-term rental hours log: checks the IRS 7-day average stay rule and the 500- and 100-hour material participation tests, exports a PDF for your CPA.', faq: [
+      ['What is the 7-day rule for short-term rentals?', 'If the average guest stay is 7 days or less, the IRS does not treat the property as a rental activity under the passive loss rules. Average stay = total days rented ÷ number of rentals in the year. Whether losses are passive then depends on material participation (IRS Publication 925).'],
+      ['How many hours do I need for material participation on an Airbnb?', 'Most hosts rely on one of two IRS tests: more than 500 hours in the year, or more than 100 hours and at least as much as any other individual, including your cleaner or co-host. Your spouse’s hours count as yours. Five other tests exist; ask your tax preparer.'],
+      ['Do my cleaner’s hours count against me?', 'For the 100-hour test, yes: you must participate at least as much as any other individual, even one who owns nothing. A cleaner doing 52 turnovers of 2.5 hours logs 130 hours, so you would need more than that. The tracker estimates their hours from your turnovers.'],
+      ['Do I need a log written as I go?', 'The IRS accepts any reasonable method, such as an appointment book, calendar or narrative summary, and does not require daily time reports (Publication 925). A log kept as you go, with a short description of each task, is still much easier to support than hours rebuilt at tax time.'],
+      ['Do my spouse’s hours count?', 'Yes. Your participation includes your spouse’s, even if your spouse does not own the property and you file separate returns (Publication 925). Add your spouse with the role “Spouse” and their hours are added to yours.'],
+      ['What work does not count?', 'Investor-type work, such as reviewing statements or analyzing the finances for your own use, does not count unless you are directly involved in day-to-day management. Work an owner would not usually do, done mainly to get around the passive loss limits, does not count either.'],
+      ['Where is my log stored?', 'Only in this browser, on this device. Nothing is uploaded. Download a backup file to keep a copy or to open your log on another phone or computer, and export the PDF or spreadsheet for your tax preparer.'],
+      ['Is this tax advice?', 'No. The tool organizes your records and reads them against the IRS tests; it does not compute depreciation or tax savings and does not decide your tax position. Show the PDF to a CPA or enrolled agent.']] },
+  },
+  co: {
+    en: { seo: 'Free change order form for contractors (sign on phone)', desc: 'Free construction change order form: line items, markup, new contract sum and completion date, photos and customer signature on your phone. PDF in seconds, no signup.', faq: [
+      ['What is a change order in construction?', 'A written amendment to the contract that records added, removed or different work, its price and its effect on the schedule, signed by the customer before the work is done. Once signed, it becomes part of the original contract.'],
+      ['What should a change order include?', 'At least the scope of the change, the amount added or subtracted, and the effect on payments or the completion date. California makes these three items a condition for a home improvement change order to be enforceable against the homeowner (Business and Professions Code 7159.6).'],
+      ['Should the customer sign before the work starts?', 'Yes. The point of a change order is to agree on scope, price and schedule before the extra work. Work done first and priced later is the most common source of unpaid change work. In California, the homeowner cannot require extra work without written authorization.'],
+      ['Can the customer sign on my phone?', 'Yes: the customer draws a signature on the screen and the PDF records it with the date and time. Whether that is enough for your contract depends on its terms and your state’s rules; for large or disputed changes, ask a construction attorney.'],
+      ['How do I price a change order?', 'List labor and materials as lines, add your overhead and profit percentage, then sales tax if it applies in your state. Example: $1,800 of lines plus 15% overhead and profit is a $2,070 change order.'],
+      ['Can a change order lower the contract price?', 'Yes. Enter removed work as a credit line (a negative amount). The tool subtracts it and shows the lower new contract sum.'],
+      ['Is anything uploaded?', 'No. The PDF is built in your browser; your photos and signatures never leave the phone or computer. The draft and the list of change orders per job stay on this device.']] },
   },
   saas: {
     fr: { seo: 'Calculateur CAC, payback et LTV d’un SaaS (gratuit)', faq: [
@@ -316,6 +345,12 @@ const NAMES = {
     fr: ['calcul du taux horaire artisan', 'combien facturer de l’heure', 'simulateur de prix de l’heure auto-entrepreneur', 'calculer son tarif horaire en micro-entreprise', 'tarif horaire minimum hors TVA'],
     en: ['how much to charge per hour as a contractor', 'self-employed hourly rate calculator', 'handyman hourly rate calculator', 'contractor billing rate calculator'],
     feat: { fr: ['Chiffre d’affaires nécessaire', 'Heures facturables', 'Cotisations micro-entreprise'], en: ['Revenue needed', 'Billable hours', 'Self-employment tax'] } },
+  strhours: {
+    en: ['material participation log', 'material participation tracker', 'STR loophole hours log', 'Airbnb hours log for taxes', 'short-term rental time log', 'rental property hours tracker', 'IRS 7-day rule average stay calculator', '100-hour test tracker', '500-hour test tracker', 'vacation rental material participation spreadsheet'],
+    feat: { en: ['IRS 7-day average stay check', '14-day / 10% personal use check', 'Test 1 (500 hours) and Test 3 (100 hours and more than anyone) as you log', 'Spouse hours pooled', 'Cleaner and co-host hours, with an estimate from turnovers', 'Several properties', 'PDF log and CSV spreadsheet for your CPA', 'Backup file to move devices', 'Works offline', 'Nothing uploaded'] } },
+  co: {
+    en: ['change order form', 'change order template', 'construction change order', 'change order generator', 'contractor change order PDF', 'extra work order', 'additional work authorization form', 'change order app', 'scope change form', 'home improvement change order'],
+    feat: { en: ['Line items and credits', 'Overhead, profit and sales tax', 'New contract sum and completion date', 'Customer and contractor finger signatures', 'Photos of hidden conditions', 'Change order log and numbering per job', 'PDF to download or share', 'Works offline', 'Nothing uploaded'] } },
   saas: {
     fr: ['calcul du CAC', 'coût d’acquisition client', 'ratio LTV / CAC', 'délai de récupération du CAC (payback)'],
     en: ['customer acquisition cost calculator', 'LTV to CAC ratio calculator', 'CAC payback period calculator', 'SaaS unit economics calculator'],
@@ -324,7 +359,7 @@ const NAMES = {
 // Bloc commun sous chaque outil : questions fréquentes, articles liés, autres outils
 function toolMore(t, lang, related) {
   const fr = lang === 'fr';
-  const others = TOOLS.filter((o) => o.id !== t.id);
+  const others = toolsFor(lang).filter((o) => o.id !== t.id);
   return `<section class="s-tool-more">
 <h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>
 ${SEO[t.id][lang].faq.map((f) => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
@@ -336,13 +371,15 @@ ${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}
 </section>`;
 }
 
-const toolPath = (t, lang) => (lang === 'fr' ? '/fr/outils/' : '/en/tools/') + t.slug[lang];
+const toolPath = (t, lang) => (lang === 'fr' ? '/fr/outils/' : '/en/tools/') + (t.slug[lang] || t.slug.en);
 
 function toolBody(t, lang, related = []) {
   const more = toolMore(t, lang, related);
   const ui = '<script src="/assets/js/tool-ui.js" defer></script>';
   if (t.id === 'hotes') return require('./calc-lcd').body(lang).replace(/<\/main>\s*$/, () => `${more}\n${ui}\n</main>`);
   if (t.id === 'photo') return require('./photo-report').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
+  if (t.id === 'strhours') return require('./str-hours').body().replace(/<\/main>\s*$/, () => `${more}\n</main>`);
+  if (t.id === 'co') return require('./change-order').body().replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   const c = t[lang]; const fr = lang === 'fr';
   return require('./prerender-tools').inject(`<main class="s-page s-tool" data-tool="${t.id}" data-lang="${lang}">
 ${require('./tools-ui').toolHead(t.id, lang, c.title, c.intro)}
@@ -364,4 +401,4 @@ ${ui}
 </main>`, t.id, lang, c.fields);
 }
 
-module.exports = { PAGES, CONTENT, TOOLS, SEO, NAMES, toolPath, toolBody, contactForm };
+module.exports = { PAGES, CONTENT, TOOLS, SEO, NAMES, toolPath, toolBody, contactForm, toolsFor, langsOf };
