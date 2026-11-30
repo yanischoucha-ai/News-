@@ -71,8 +71,8 @@
 
     // ── SEMAINE 49 (30 nov–6 déc) ────────────────────────────────────────────
     // Lun 30 — Airbnb → residencemanager.online
-    { date: "2026-11-30", title: "Check-in automatique Airbnb : guide complet 2026 (boîte à clés, Nuki, Igloohome)", lang: "fr", slug: null, tag: "Gestion locative" },
-    { date: "2026-11-30", title: "Airbnb Self Check-In in 2026: Smart Locks, Key Boxes & the Best Options", lang: "en", slug: null, tag: "Airbnb" },
+    { date: "2026-11-30", title: "Check-in autonome Airbnb : ce que change le 20 novembre", lang: "fr", slug: "/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html", tag: "Gestion locative", cat: "hotes", min: 8, desc: "Check-in autonome Airbnb après le 20 novembre 2026 : appli imposée interdite, boîte à clés en copropriété, fiche de police et seuil de rentabilité à 287 €." },
+    { date: "2026-11-30", title: "Airbnb Self Check-In After Nov. 20: What You Can Require", lang: "en", slug: "/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html", tag: "Airbnb", cat: "hotes", min: 6, desc: "Airbnb self check-in after Nov. 20, 2026: required apps and ID uploads are restricted. What to change this week and when a $299 keypad lock pays off." },
     // Mar 1 déc — IA
     { date: "2026-12-01", title: "Prospecter des chantiers par e-mail quand on est artisan : taux de réponse et limites légales", lang: "fr", slug: null, tag: "Prospection" },
     { date: "2026-12-01", title: "Cold Email for Contractors in 2026: Reply Rates and Where CAN-SPAM Draws the Line", lang: "en", slug: null, tag: "Prospecting" },

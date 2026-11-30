@@ -298,5 +298,25 @@
    "fr": "Cinq horloges murales étiquetées Sydney, Londres, Monterrey, Vancouver et New York",
    "en": "Five wall clocks labeled Sydney, London, Monterrey, Vancouver and New York"
   }
+ },
+ "/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html": {
+  "photo": "photo-1737442886747-9fb768b96ed2",
+  "page": "https://unsplash.com/photos/a-person-is-holding-a-key-to-a-door-UBIqmkNE96M",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une main tient un trousseau de clés devant une porte d'entrée ouverte",
+   "en": "A hand holding a set of keys in front of an open front door"
+  }
+ },
+ "/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html": {
+  "photo": "photo-1634224143538-ce0221abf732",
+  "page": "https://unsplash.com/photos/a-close-up-of-a-metal-object-with-numbers-on-it-eNxYF6cexYU",
+  "author": "rc.xyz NFT gallery",
+  "authorUrl": "https://unsplash.com/@moneyphotos",
+  "alt": {
+   "fr": "Un clavier à code métallique fixé sur un mur",
+   "en": "A metal numeric keypad mounted on a wall"
+  }
  }
 }
