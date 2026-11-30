@@ -150,8 +150,8 @@ const footer = (lang) => {
 };
 
 const MH = {
-  fr: { tag: 'Le brief quotidien pour développer son activité', sub: 'Newsletter', more: 'Tout voir', up: 'Prochainement', all: 'Toute l’actualité', top: 'Les derniers articles', moreH: 'Plus d’articles', byCat: 'Par rubrique', calH: 'Un nouvel article chaque jour, 7 jours sur 7.', dailySub: 'En français et en anglais · voir les articles →', behindH: 'Derrière Marge Brief', behindP: 'Marge Brief est édité par AlturaCom. Nous le disons clairement : voici nos projets, présentés comme tels.', nlH: 'Les chiffres de la semaine, dans votre boîte mail.', nlP: 'Un seul email par semaine, que du concret : cas réels, chiffres vérifiés, zéro généralité.', date: 'fr-FR' },
-  en: { tag: 'The daily brief to grow your business', sub: 'Newsletter', more: 'See all', up: 'Coming up', all: 'All stories', top: 'Latest articles', moreH: 'More articles', byCat: 'By section', calH: 'A new article every day, 7 days a week.', dailySub: 'In English and French · see the articles →', behindH: 'Behind Marge Brief', behindP: 'Marge Brief is published by AlturaCom. We say so plainly: here are our projects, presented as ours.', nlH: 'The week’s numbers, in your inbox.', nlP: 'One email a week, only what you can use: real cases, verified numbers, no filler.', date: 'en-US' },
+  fr: { tag: 'Le brief quotidien pour développer son activité', sub: 'Newsletter', more: 'Tout voir', up: 'Prochainement', all: 'Toute l’actualité', top: 'Les derniers articles', moreH: 'Plus d’articles', byCat: 'Par rubrique', calH: 'Un nouvel article chaque jour, 7 jours sur 7.', dailySub: 'En français et en anglais · voir la semaine →', calP: 'Chaque matin, le sujet est choisi selon l’actualité et les questions que posent les lecteurs. Voici la rubrique prévue chaque jour ; une actualité importante peut la remplacer.', today: 'Aujourd’hui', done: 'Publié', soon: 'À venir', calNl: 'Recevoir la semaine par email', calNlP: 'Un seul email, le meilleur des 7 jours.', behindH: 'Derrière Marge Brief', behindP: 'Marge Brief est édité par AlturaCom. Nous le disons clairement : voici nos projets, présentés comme tels.', nlH: 'Les chiffres de la semaine, dans votre boîte mail.', nlP: 'Un seul email par semaine, que du concret : cas réels, chiffres vérifiés, zéro généralité.', date: 'fr-FR' },
+  en: { tag: 'The daily brief to grow your business', sub: 'Newsletter', more: 'See all', up: 'Coming up', all: 'All stories', top: 'Latest articles', moreH: 'More articles', byCat: 'By section', calH: 'A new article every day, 7 days a week.', dailySub: 'In English and French · see the week →', calP: 'Each morning the topic is picked from the news and the questions readers ask. Here is the usual section for each day; major news can take its place.', today: 'Today', done: 'Published', soon: 'Coming up', calNl: 'Get the week by email', calNlP: 'One email, the best of the 7 days.', behindH: 'Behind Marge Brief', behindP: 'Marge Brief is published by AlturaCom. We say so plainly: here are our projects, presented as ours.', nlH: 'The week’s numbers, in your inbox.', nlP: 'One email a week, only what you can use: real cases, verified numbers, no filler.', date: 'en-US' },
 };
 const FONTS = '<link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>';
 const fixFonts = (html) => {
@@ -253,6 +253,31 @@ const jItem = (a, lang, withDesc) => `<a class="j-item${imgOf(a.slug) ? ' has-im
 
 const parisToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
 
+const addDays = (iso, n) => { const d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+
+// Calendrier des 7 prochains jours (accueil)
+function calendar(lang, schedule) {
+  const m = MH[lang]; const today = parisToday();
+  const locale = lang === 'fr' ? 'fr-FR' : 'en-US';
+  const cells = [];
+  for (let i = 0; i < 7; i++) {
+    const date = addDays(today, i);
+    const cat = catById(pillarForDate(date));
+    const items = schedule.filter((a) => a.lang === lang && a.date === date);
+    const it = items.find((a) => a.slug) || items[0];
+    const wd = new Intl.DateTimeFormat(locale, { weekday: 'short', timeZone: 'UTC' }).format(new Date(date + 'T12:00:00Z'));
+    const dm = fmt(date, lang).replace(/ 20\d\d$/, '').replace(/, 20\d\d$/, '');
+    const status = it && it.slug ? m.done : (i === 0 ? m.today : m.soon);
+    const title = it ? it.title : (lang === 'fr' ? 'Sujet choisi le matin selon l’actualité' : 'Topic picked that morning from the news');
+    const tag = `<span class="j-kicker">${esc(cat[lang].name)}</span>`;
+    const inner = `<span class="cal-date"><b>${esc(wd)}</b> ${esc(dm)}${i === 0 ? ` <em>${esc(m.today)}</em>` : ''}</span>${tag}<span class="cal-title">${esc(title)}</span><span class="cal-status ${it && it.slug ? 'is-done' : ''}">${esc(status)}</span>`;
+    const cls = `cal-day${i === 0 ? ' is-today' : ''}`;
+    cells.push(it && it.slug ? `<a class="${cls}" href="${prettyUrl(it.slug)}">${inner}</a>` : `<a class="${cls}" href="${catPath(lang, cat.id)}">${inner}</a>`);
+  }
+  cells.push(`<a class="cal-day cal-nl" href="#newsletter"><span class="cal-date"><b>${esc(m.sub)}</b></span><span class="cal-title">${esc(m.calNl)}</span><span class="cal-status">${esc(m.calNlP)}</span></a>`);
+  return `<section class="j-cal" id="calendrier" aria-labelledby="cal-h"><div class="j-wrap"><div class="j-sec-h"><h2 id="cal-h">${esc(m.calH)}</h2></div><p class="j-cal-p">${esc(m.calP)}</p><div class="cal-grid">${cells.join('')}</div></div></section>`;
+}
+
 function buildLangIndex(lang, published, schedule) {
   const t = T[lang]; const m = MH[lang];
   const list = published.filter((a) => a.lang === lang);
@@ -261,11 +286,12 @@ function buildLangIndex(lang, published, schedule) {
   const rest = list.slice(5);
   const leadHtml = lead ? `<a class="j-lead" href="${prettyUrl(lead.slug)}">${thumb(lead, lang, 'j-lead-img', 'big', true)}<span class="j-kicker">${esc(kick(lead.cat, lang))}</span><h2>${esc(lead.title)}</h2>${lead.desc ? `<p>${esc(lead.desc)}</p>` : ''}<span class="j-meta">${fmt(lead.date, lang)}${lead.min ? ` · ${lead.min} ${t.readMin}` : ''}</span></a>` : '';
   const grid = rest.slice(0, 6); const older = rest.slice(6);
-  const catSecs = rest.length ? `<section class="j-sec" id="actu"><div class="j-sec-h"><h2>${esc(m.all)}</h2></div><div class="j-grid">${grid.map((a) => jItem(a, lang, true)).join('')}</div>${older.length ? `<div class="j-older"><h3 class="j-side-h"><span>${esc(m.moreH)}</span></h3><ul>${older.map((a) => `<li><a href="${prettyUrl(a.slug)}"><span class="j-kicker">${esc(kick(a.cat, lang))}</span><strong>${esc(a.title)}</strong><span class="j-meta">${fmt(a.date, lang)}</span></a></li>`).join('')}</ul></div>` : ''}<p class="j-bycat"><span>${esc(m.byCat)}</span>${CATS.map((c) => `<a href="${catPath(lang, c.id)}">${esc(c[lang].name)}</a>`).join('')}</p></section>` : '';
+  const catSecs = rest.length ? `<section class="j-sec"><div class="j-sec-h"><h2>${esc(m.all)}</h2></div><div class="j-grid">${grid.map((a) => jItem(a, lang, true)).join('')}</div>${older.length ? `<div class="j-older"><h3 class="j-side-h"><span>${esc(m.moreH)}</span></h3><ul>${older.map((a) => `<li><a href="${prettyUrl(a.slug)}"><span class="j-kicker">${esc(kick(a.cat, lang))}</span><strong>${esc(a.title)}</strong><span class="j-meta">${fmt(a.date, lang)}</span></a></li>`).join('')}</ul></div>` : ''}<p class="j-bycat"><span>${esc(m.byCat)}</span>${CATS.map((c) => `<a href="${catPath(lang, c.id)}">${esc(c[lang].name)}</a>`).join('')}</p></section>` : '';
   const body = `<h1 class="s-sr">${esc(t.heroH1)}</h1>
-<a class="j-daily" href="#actu"><span class="j-daily-dot" aria-hidden="true"></span><strong>${esc(m.calH)}</strong><span class="j-daily-sub">${esc(m.dailySub)}</span></a>
+<a class="j-daily" href="#calendrier"><span class="j-daily-dot" aria-hidden="true"></span><strong>${esc(m.calH)}</strong><span class="j-daily-sub">${esc(m.dailySub)}</span></a>
 <div class="j-wrap"><div class="j-top">${leadHtml}<aside><h2 class="j-side-h"><span>${m.top}</span></h2>${side.map((a) => jItem(a, lang, false)).join('')}</aside></div></div>
 ${toolsSection(lang)}
+${calendar(lang, schedule)}
 <section class="j-nl" id="newsletter"><div class="j-nl-in"><div><h2>${esc(m.nlH)}</h2><p>${esc(m.nlP)}</p></div><div>${nlForm(lang, 'home', t.nlCta)}<p class="s-form-note">${esc(t.note)}</p></div></div></section>
 <div class="j-wrap">${catSecs}</div>
 <div style="height:2.5rem"></div>`;
