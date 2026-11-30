@@ -54,6 +54,11 @@
   function load(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
   function loadScript(src) { return new Promise(function (ok, ko) { var s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); }); }
   var heicReady = null;
+  /* Bibliothèques chargées seulement quand on en a besoin (page plus légère à l'ouverture). */
+  var libs = {};
+  function lib(name, src) { if (!libs[name]) libs[name] = window[name] ? Promise.resolve() : loadScript(src); return libs[name]; }
+  function exifLib() { return lib('exifr', '/assets/vendor/exifr-lite-7.1.3.umd.js').catch(function () { }); }
+  function pdfLib() { return lib('PDFLib', '/assets/vendor/pdf-lib-1.17.1.min.js'); }
   function heicLib() { if (!heicReady) heicReady = window.heic2any ? Promise.resolve() : loadScript('/assets/vendor/heic2any-0.0.4.min.js'); return heicReady; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -128,7 +133,7 @@
   function restore() {
     return idb('readonly', function (st) { return st.get('draft'); }).then(function (d) {
       if (!d || !d.items) return;
-      restoring = true;
+      restoring = true; pdfLib().catch(function () { });
       FIELDS.forEach(function (k) { if (d.f && d.f[k] != null && d.f[k] !== '') $(k).value = d.f[k]; });
       CHECKS.forEach(function (k) { if (d.o && k in d.o) $(k).checked = d.o[k]; });
       $('signbox').hidden = !$('osign').checked; syncKind();
@@ -145,12 +150,13 @@
     var room = MAX - items.length; var over = files.length > room; files = files.slice(0, Math.max(0, room));
     if (!files.length) { if (over) status(L.tooMany); return; }
     busy = true; refreshButtons(); var bad = 0; var i = 0;
+    pdfLib().catch(function () { });
     var next = function () {
       if (i >= files.length) { busy = false; renderList(); refreshButtons(); status((bad ? L.bad(bad) + ' ' : '') + (over ? L.tooMany : '')); scheduleSave(); return; }
       var f = files[i++]; status(L.reading + ' ' + i + '/' + files.length + '…');
       prepare(f).then(function (it) { items.push(it); renderList(); }).catch(function () { bad++; }).then(next);
     };
-    next();
+    exifLib().then(next);
   }
   function prepare(f) {
     var it = { id: ++seq, name: f.name || ('photo-' + seq + '.jpg'), taken: null, exif: false, gps: null, phase: '', caption: '', hash: '', ann: [], src: f, thumb: '' };
@@ -300,7 +306,7 @@
   })();
 
   /* ---------- PDF ---------- */
-  $('go').addEventListener('click', function () { if (!busy && items.length) build().catch(function (e) { busy = false; refreshButtons(); status(L.err + (e && e.message ? e.message : e)); }); });
+  $('go').addEventListener('click', function () { if (!busy && items.length) pdfLib().then(build).catch(function (e) { busy = false; refreshButtons(); status(L.err + (e && e.message ? e.message : e)); }); });
 
   function build() {
     if (!window.PDFLib) return Promise.reject(new Error('pdf-lib'));

@@ -39,7 +39,7 @@ const altOf = (im, lang) => (im.alt && (im.alt[lang] || im.alt.fr || im.alt.en))
 const thumb = (a, lang, cls = 'j-thumb', size = 'sm', eager = false) => {
   const im = imgOf(a.slug);
   if (!im) return '';
-  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}" alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${im.caption ? `<em>${esc(im.caption)}</em> ` : ''}<span>${lang === 'fr' ? 'Photo :' : 'Photo:'} ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span></span>` : ''}`;
+  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}"${size === 'big' && im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${im.caption ? `<em>${esc(im.caption)}</em> ` : ''}<span>${lang === 'fr' ? 'Photo :' : 'Photo:'} ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span></span>` : ''}`;
 };
 const creditHtml = (im, lang) => {
   const src = im.source || 'Unsplash';
@@ -150,8 +150,8 @@ const footer = (lang) => {
 };
 
 const MH = {
-  fr: { tag: 'Le brief quotidien pour développer son activité', sub: 'Newsletter', more: 'Tout voir', up: 'Prochainement', all: 'Toute l’actualité', top: 'Les derniers articles', moreH: 'Plus d’articles', byCat: 'Par rubrique', dateTag: 'Un article par jour, en français et en anglais', calH: 'Un nouvel article chaque jour, 7 jours sur 7.', dailySub: 'En français et en anglais · voir la semaine →', calP: 'Chaque matin, le sujet est choisi selon l’actualité et les questions que posent les lecteurs. Voici la rubrique prévue chaque jour ; une actualité importante peut la remplacer.', today: 'Aujourd’hui', done: 'Publié', soon: 'À venir', calNl: 'Recevoir la semaine par email', calNlP: 'Un seul email, le meilleur des 7 jours.', behindH: 'Derrière Marge Brief', behindP: 'Marge Brief est édité par AlturaCom. Nous le disons clairement : voici nos projets, présentés comme tels.', nlH: 'Les chiffres de la semaine, dans votre boîte mail.', nlP: 'Un seul email par semaine, que du concret : cas réels, chiffres vérifiés, zéro généralité.', date: 'fr-FR' },
-  en: { tag: 'The daily brief to grow your business', sub: 'Newsletter', more: 'See all', up: 'Coming up', all: 'All stories', top: 'Latest articles', moreH: 'More articles', byCat: 'By section', dateTag: 'One article a day, in English and French', calH: 'A new article every day, 7 days a week.', dailySub: 'In English and French · see the week →', calP: 'Each morning the topic is picked from the news and the questions readers ask. Here is the usual section for each day; major news can take its place.', today: 'Today', done: 'Published', soon: 'Coming up', calNl: 'Get the week by email', calNlP: 'One email, the best of the 7 days.', behindH: 'Behind Marge Brief', behindP: 'Marge Brief is published by AlturaCom. We say so plainly: here are our projects, presented as ours.', nlH: 'The week’s numbers, in your inbox.', nlP: 'One email a week, only what you can use: real cases, verified numbers, no filler.', date: 'en-US' },
+  fr: { tag: 'Le brief quotidien pour développer son activité', sub: 'Newsletter', more: 'Tout voir', up: 'Prochainement', all: 'Toute l’actualité', top: 'Les derniers articles', moreH: 'Plus d’articles', byCat: 'Par rubrique', dateTag: 'Un article par jour, en français et en anglais', behindH: 'Derrière Marge Brief', behindP: 'Marge Brief est édité par AlturaCom. Nous le disons clairement : voici nos projets, présentés comme tels.', nlH: 'Les chiffres de la semaine, dans votre boîte mail.', nlP: 'Un seul email par semaine, que du concret : cas réels, chiffres vérifiés, zéro généralité.', date: 'fr-FR' },
+  en: { tag: 'The daily brief to grow your business', sub: 'Newsletter', more: 'See all', up: 'Coming up', all: 'All stories', top: 'Latest articles', moreH: 'More articles', byCat: 'By section', dateTag: 'One article a day, in English and French', behindH: 'Behind Marge Brief', behindP: 'Marge Brief is published by AlturaCom. We say so plainly: here are our projects, presented as ours.', nlH: 'The week’s numbers, in your inbox.', nlP: 'One email a week, only what you can use: real cases, verified numbers, no filler.', date: 'en-US' },
 };
 const FONTS = '<link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>';
 const fixFonts = (html) => {
@@ -252,30 +252,6 @@ const jItem = (a, lang, withDesc) => `<a class="j-item${imgOf(a.slug) ? ' has-im
 
 
 const parisToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
-const addDays = (iso, n) => { const d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
-
-// Calendrier des 7 prochains jours (accueil)
-function calendar(lang, schedule) {
-  const m = MH[lang]; const today = parisToday();
-  const locale = lang === 'fr' ? 'fr-FR' : 'en-US';
-  const cells = [];
-  for (let i = 0; i < 7; i++) {
-    const date = addDays(today, i);
-    const cat = catById(pillarForDate(date));
-    const items = schedule.filter((a) => a.lang === lang && a.date === date);
-    const it = items.find((a) => a.slug) || items[0];
-    const wd = new Intl.DateTimeFormat(locale, { weekday: 'short', timeZone: 'UTC' }).format(new Date(date + 'T12:00:00Z'));
-    const dm = fmt(date, lang).replace(/ 20\d\d$/, '').replace(/, 20\d\d$/, '');
-    const status = it && it.slug ? m.done : (i === 0 ? m.today : m.soon);
-    const title = it ? it.title : (lang === 'fr' ? 'Sujet choisi le matin selon l’actualité' : 'Topic picked that morning from the news');
-    const tag = `<span class="j-kicker">${esc(cat[lang].name)}</span>`;
-    const inner = `<span class="cal-date"><b>${esc(wd)}</b> ${esc(dm)}${i === 0 ? ` <em>${esc(m.today)}</em>` : ''}</span>${tag}<span class="cal-title">${esc(title)}</span><span class="cal-status ${it && it.slug ? 'is-done' : ''}">${esc(status)}</span>`;
-    const cls = `cal-day${i === 0 ? ' is-today' : ''}`;
-    cells.push(it && it.slug ? `<a class="${cls}" href="${prettyUrl(it.slug)}">${inner}</a>` : `<a class="${cls}" href="${catPath(lang, cat.id)}">${inner}</a>`);
-  }
-  cells.push(`<a class="cal-day cal-nl" href="#newsletter"><span class="cal-date"><b>${esc(m.sub)}</b></span><span class="cal-title">${esc(m.calNl)}</span><span class="cal-status">${esc(m.calNlP)}</span></a>`);
-  return `<section class="j-cal" id="calendrier" aria-labelledby="cal-h"><div class="j-wrap"><div class="j-sec-h"><h2 id="cal-h">${esc(m.calH)}</h2></div><p class="j-cal-p">${esc(m.calP)}</p><div class="cal-grid">${cells.join('')}</div></div></section>`;
-}
 
 function buildLangIndex(lang, published, schedule) {
   const t = T[lang]; const m = MH[lang];
@@ -397,7 +373,7 @@ function processArticle(file, lang) {
   const slug = '/' + lang + '/' + path.basename(file);
   const im = imgOf(slug);
   if (im) {
-    const fig = `<figure class="article-hero"><img src="${im.big}" alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${im.caption ? `<span class="fig-cap">${esc(im.caption)}</span> ` : ''}<span class="fig-credit">${creditHtml(im, lang)}</span></figcaption></figure>`;
+    const fig = `<figure class="article-hero"><img src="${im.big}"${im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${im.caption ? `<span class="fig-cap">${esc(im.caption)}</span> ` : ''}<span class="fig-credit">${creditHtml(im, lang)}</span></figcaption></figure>`;
     html = setBlock(html, 'IMG', fig, (h, b) => h.replace(/(<header class="article-header">[\s\S]*?<\/header>)/, (m) => `${m}\n      ${b}`));
     const og = `<meta property="og:image" content="${DOMAIN}${im.big}">\n  <meta property="og:image:width" content="1600">\n  <meta property="og:image:height" content="900">\n  <meta property="og:image:alt" content="${esc(altOf(im, lang))}">\n  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:image" content="${DOMAIN}${im.big}">`;
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));

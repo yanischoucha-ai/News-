@@ -114,8 +114,6 @@ ${chk('ocredit', t.oCredit, true)}
 <div class="pr-bar"><label>${t.ann.color} <select id="pr-ann-color"><option value="#e0201b" style="color:#e0201b">●</option><option value="#ffd400" style="color:#ffd400">●</option><option value="#ffffff" style="color:#ffffff">●</option><option value="#1565ff" style="color:#1565ff">●</option></select></label><button type="button" id="pr-ann-undo">${t.ann.undo}</button><button type="button" id="pr-ann-clear">${t.ann.clear}</button><button type="button" id="pr-ann-cancel">${t.ann.cancel}</button><button type="button" id="pr-ann-ok" class="pr-primary">${t.ann.ok}</button></div>
 </dialog>
 ${fr ? FR_HELP : EN_HELP}
-<script src="/assets/vendor/exifr-lite-7.1.3.umd.js" defer></script>
-<script src="/assets/vendor/pdf-lib-1.17.1.min.js" defer></script>
 <script src="/assets/js/photo-report.js" defer></script>
 </main>`;
 }
