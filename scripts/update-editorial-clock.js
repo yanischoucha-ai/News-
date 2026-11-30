@@ -91,7 +91,7 @@ function main() {
     ).join('\n');
 
     html = html.replace(
-      /(<div class="ec-today">[\s\S]*?<span class="ec-new-badge">NOUVEAU<\/span>)([\s\S]*?)(<\/div>\s*<div class="ec-next">)/,
+      /(<div class="ec-today">[\s\S]*?<span class="ec-new-badge">NOUVEAU<\/span>)([\s\S]*?)(<\/div>)/,
       `$1\n${links}\n    $3`
     );
   }
@@ -121,7 +121,7 @@ function main() {
   const summary = [
     `📊 ${published.length} articles publiés | ${streak}🔥 jours actifs`,
     todayPub.length > 0 ? `✅ Publiés aujourd'hui : ${todayPub.map(a => a.title.substring(0, 40)).join(' | ')}` : '⚪ Aucun article publié aujourd\'hui',
-    nextArticle ? `⏭  Prochain : [${nextArticle.date}] ${nextArticle.title.substring(0, 60)}` : '⚠️  Aucun article planifié',
+    nextArticle ? `⏭  Prochain : [${nextArticle.date}] ${nextArticle.title.substring(0, 60)}` : 'Sujet du prochain jour choisi le matin selon l\'actualité',
   ].join('\n');
 
   console.log('\n' + summary);

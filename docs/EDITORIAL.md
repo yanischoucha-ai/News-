@@ -2,6 +2,33 @@
 
 Source unique de vérité pour les 7 tâches planifiées (une par jour de semaine, 7h00 Paris). Chaque exécution produit **2 articles : 1 FR + 1 EN**, avec pour objectif d'être les meilleurs articles possibles sur leur sujet : plus utiles, plus précis et mieux sourcés que ce que le lecteur trouve en première page de Google.
 
+## Actualité et recherche d'abord (consigne du propriétaire, 30 nov. 2026 — PRIME sur tout le reste, y compris les prompts des tâches planifiées)
+
+Les sujets ne sont plus planifiés à l'avance. Chaque article répond à une question que des gens tapent vraiment, de préférence parce que quelque chose vient de changer. Le tableau SCHEDULE n'enregistre que les articles publiés : l'absence d'entrée du jour avant publication est normale, `new-article.js` la crée.
+
+### Chaque matin, avant d'écrire (une fois par langue, FR = France, EN = États-Unis)
+1. **Veille** : chercher ce qui a changé depuis 72 heures (élargir à 7 jours si rien) dans les 3 piliers : textes officiels, impôts, URSSAF, Service-Public, Légifrance, annonces de plateformes et d'outils, chiffres publics ; côté US : IRS, SBA, DOL, BLS, FTC, annonces de plateformes. Regarder aussi les échéances proches (date limite, entrée en vigueur sous 30 jours).
+2. **Liste courte** : 3 à 5 sujets, chacun avec l'événement daté, le lecteur concerné et la requête qu'il taperait (formulation naturelle : « est-ce que… », « combien… », « que change… », « how much… », « do I need to… »).
+3. **Contrôle de la demande** : lancer la requête dans la recherche web. Regarder qui répond, ce qui manque (calcul, exemple, tableau, démarche, date) et les questions associées. Ne jamais inventer un volume de recherche : dire « non mesuré ».
+4. **Choix**, dans cet ordre : (a) conséquence concrète pour le lecteur (argent, obligation, délai) ; (b) fraîcheur ; (c) première page incomplète ou confuse ; (d) source primaire disponible. Écarter l'actualité sans conséquence pratique et les rumeurs non confirmées.
+5. **Pilier** : celui du jour par défaut ; une actualité nettement plus importante dans un autre des 3 piliers passe devant (renseigner `cat`). Les mentions de produits restent soumises à `docs/PRODUITS.md` (jour ET sujet).
+6. **S'il n'y a aucune actualité utile** : écrire un article pratique durable qui répond à une question précise (voir `docs/SEO-PLAN.md`, réserve `docs/IDEES.md`). Ne pas fabriquer une actualité.
+
+### Écrire pour être trouvé et pour instruire
+- Titre : les mots de la requête en premier, 60 caractères environ. Slug construit sur la requête.
+- Les deux premières phrases donnent la réponse. Ensuite : qui est concerné, ce qui change et à partir de quand, un exemple chiffré refaisable, la marche à suivre étape par étape, les cas particuliers, ce qui reste incertain.
+- Le lecteur doit comprendre et savoir agir sans connaître le sujet au départ : définir les termes.
+- La FAQ reprend les autres formulations réellement vues pendant la recherche.
+- Lier vers 2 ou 3 articles ou outils du site sur le même sujet.
+
+### Ne pas se répéter
+Avant d'écrire, chercher dans le SCHEDULE un article qui répond déjà à la même requête. Si oui et qu'une actualité le modifie : le mettre à jour (`"replace": true`, `modified`) peut valoir mieux qu'un doublon ; la tâche du jour publie alors cette mise à jour et le dit dans son compte rendu.
+
+### Compte rendu
+Ajouter pour chaque article : « actualité : événement, date, source » (ou « sujet durable »), « requête visée », sujets écartés et pourquoi.
+
+Aucun classement Google n'est garanti ; les résultats se mesurent dans la Search Console sur plusieurs semaines.
+
 ## Piliers éditoriaux (prime sur les rubriques « SPÉCIFIQUE AU JOUR » des prompts de tâche)
 
 Le média est une référence business utile aux lecteurs d'abord. Il a 3 piliers, chacun lié à un produit du réseau (voir PRODUITS.md) ; chaque article appartient à un pilier et à un seul :
@@ -48,7 +75,7 @@ Le manager de 8h relit chaque jour les articles du jour et quelques anciens selo
 ## 0. Préparation
 
 1. `cd /home/claude/news-` (sinon `git clone https://github.com/yanischoucha-ai/News-.git /home/claude/news-`), puis `git pull --rebase origin main`.
-2. Lire `assets/js/editorial-clock.js` : les 2 entrées du jour (date du jour, `lang` fr et en, `slug: null`) sont les sujets planifiés. Tu peux rendre le titre plus tranchant ; jamais plus générique.
+2. Faire la veille et choisir le sujet (section « Actualité et recherche d'abord »). Consulter `assets/js/editorial-clock.js` pour éviter les doublons. Aucun titre n'est imposé.
 
 ## 1. Recherche (avant toute rédaction)
 
@@ -104,7 +131,7 @@ node scripts/new-article.js /tmp/article-fr.json
 node scripts/new-article.js /tmp/article-en.json
 ```
 
-Le script refuse l'article (exit 1 + liste d'erreurs) en cas de tournure générique, moins de 3 sources, longueur hors plage ou FAQ incomplète : corriger **le contenu**, pas le script, puis relancer. Il génère la page (SEO, JSON-LD Article + FAQPage, sources, bloc « Citer cet article ») et met à jour le SCHEDULE.
+Si le SCHEDULE ne contient pas d'entrée pour ce jour et cette langue, le script la crée (renseigner `cat` et `tagLabel`). Le script refuse l'article (exit 1 + liste d'erreurs) en cas de tournure générique, moins de 3 sources, longueur hors plage ou FAQ incomplète : corriger **le contenu**, pas le script, puis relancer. Il génère la page (SEO, JSON-LD Article + FAQPage, sources, bloc « Citer cet article ») et met à jour le SCHEDULE.
 
 `bodyHtml` : uniquement `h2`, `h3`, `p`, `ul`, `ol`, `blockquote`, `table`, `div.article-callout`. Un `id` sur chaque `h2`. Sources citées en ligne avec `<a href>`. Pas de `<h1>`.
 

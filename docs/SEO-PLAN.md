@@ -4,6 +4,8 @@ Principe : un site jeune gagne sur la longue traîne à intention business, pas 
 
 Règles d'écriture SEO (s'ajoutent à EDITORIAL.md) : titre ≤ 60 caractères avec le sujet en premier (le détail va dans le sous-titre), description 140–160 caractères avec un bénéfice, réponse directe en 40–60 mots au début de chaque section clé, 3 à 5 liens internes (article, outil, page pilier), mise à jour datée.
 
+Depuis le 30 nov. 2026, l'actualité et la recherche du jour passent d'abord (EDITORIAL.md) ; ces clusters servent quand aucune actualité utile ne se présente et pour relier les articles entre eux.
+
 ## Hôtes et location courte durée (FR France / EN US)
 | Cluster | Requêtes types | Intention | Diff. | Contenu | Cible |
 |---|---|---|---|---|---|

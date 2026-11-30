@@ -8,7 +8,7 @@
  * JSON attendu :
  * {
  *   "lang": "fr" | "en",
- *   "date": "2026-11-19",            // doit correspondre à une entrée du SCHEDULE sans slug (date + lang)
+ *   "date": "2026-11-19",            // jour de publication (jamais futur) ; l'entrée du SCHEDULE est créée si besoin
  *   "slug": "mon-slug-sans-extension",
  *   "title": "Titre final",
  *   "desc": "Meta description 140-160 caractères (aussi résumé des cartes)",
@@ -18,7 +18,8 @@
  *   "sources": [ { "title": "...", "publisher": "...", "url": "https://...", "date": "2026-10" }, ... ],   // 3 minimum
  *   "faq": [ { "q": "...", "a": "..." }, ... ],      // 4, réponses tirées de l'article
  *   "tags": ["...", "..."],
- *   "cat": "hotes|artisans|saas"   // facultatif (défaut : entrée du SCHEDULE)
+ *   "cat": "hotes|artisans|saas",  // pilier du sujet (défaut : pilier du jour)
+ *   "tagLabel": "Fiscalité",         // étiquette courte du sujet
  *   "replace": true, "modified": "2026-11-18"   // facultatif : réécrit un article déjà publié (même slug, date d'origine conservée)
  * }
  * Le script REFUSE l'article (exit 1) s'il contient des tournures génériques, moins de 3 sources, ou une longueur hors plage.
@@ -171,10 +172,22 @@ function main() {
   const lines = src.split('\n');
   // "replace": true → réécriture d'un article déjà publié (même slug, date de publication conservée, "modified" = date de la réécriture)
   const slugStr = `slug: "/${a.lang}/${a.slug}.html"`;
-  const idx = a.replace
+  let idx = a.replace
     ? lines.findIndex((l) => l.includes(slugStr))
     : lines.findIndex((l) => l.includes(`date: "${a.date}"`) && l.includes(`lang: "${a.lang}"`) && /slug: null/.test(l));
-  if (idx < 0) fail([a.replace ? `aucun article publié avec le slug ${a.slug}` : `aucune entrée du SCHEDULE sans slug pour ${a.date} / ${a.lang} (déjà publiée ou date inconnue)`]);
+  // Publication pilotée par l'actualité : pas besoin d'entrée prévue à l'avance, elle est créée à la publication.
+  if (idx < 0) {
+    if (a.replace) fail([`aucun article publié avec le slug ${a.slug}`]);
+    const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(a.date) || a.date > today) fail([`date invalide ou future : ${a.date} (aujourd'hui : ${today})`]);
+    if (src.includes(slugStr) || fs.existsSync(path.join(ROOT, a.lang, `${a.slug}.html`))) fail([`le slug ${a.lang}/${a.slug} existe déjà (utiliser "replace": true pour une mise à jour)`]);
+    const same = lines.some((l) => l.includes(`date: "${a.date}"`) && l.includes(`lang: "${a.lang}"`));
+    if (same && !a.extra) fail([`un article ${a.lang} est déjà publié le ${a.date} (ajouter "extra": true seulement pour une actualité majeure)`]);
+    const end = lines.findIndex((l, i) => i > lines.findIndex((x) => x.includes('const SCHEDULE = [')) && /^\s*\];/.test(l));
+    if (end < 0) fail(['tableau SCHEDULE introuvable']);
+    lines.splice(end, 0, '');
+    idx = end;
+  }
   if (a.replace) { a.date = (lines[idx].match(/date: "([^"]+)"/) || [])[1] || a.date; }
   const old = lines[idx];
   const tag = (old.match(/tag: "([^"]*)"/) || [])[1] || '';
@@ -188,7 +201,7 @@ function main() {
   fs.writeFileSync(outPath, render(a, words, cat));
 
   const mins = Math.max(1, Math.round(words / 220));
-  lines[idx] = `    { date: ${JSON.stringify(a.date)}, title: ${JSON.stringify(a.title)}, lang: ${JSON.stringify(a.lang)}, slug: ${JSON.stringify(`/${a.lang}/${a.slug}.html`)}, tag: ${JSON.stringify(a.tagLabel || tag)}, cat: ${JSON.stringify(cat)}, min: ${mins}, desc: ${JSON.stringify(a.desc)} },`;
+  lines[idx] = `    { date: ${JSON.stringify(a.date)}, title: ${JSON.stringify(a.title)}, lang: ${JSON.stringify(a.lang)}, slug: ${JSON.stringify(`/${a.lang}/${a.slug}.html`)}, tag: ${JSON.stringify(a.tagLabel || tag || CATS.find((c) => c.id === cat)[a.lang].name)}, cat: ${JSON.stringify(cat)}, min: ${mins}, desc: ${JSON.stringify(a.desc)} },`;
   fs.writeFileSync(clockPath, lines.join('\n'));
   console.log(`✅ ${a.lang}/${a.slug}.html (${words} mots, ${mins} min) — SCHEDULE mis à jour`);
 }

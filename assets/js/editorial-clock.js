@@ -73,47 +73,6 @@
     // Lun 30 — Airbnb → residencemanager.online
     { date: "2026-11-30", title: "Check-in autonome Airbnb : ce que change le 20 novembre", lang: "fr", slug: "/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html", tag: "Gestion locative", cat: "hotes", min: 8, desc: "Check-in autonome Airbnb après le 20 novembre 2026 : appli imposée interdite, boîte à clés en copropriété, fiche de police et seuil de rentabilité à 287 €." },
     { date: "2026-11-30", title: "Airbnb Self Check-In After Nov. 20: What You Can Require", lang: "en", slug: "/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html", tag: "Airbnb", cat: "hotes", min: 6, desc: "Airbnb self check-in after Nov. 20, 2026: required apps and ID uploads are restricted. What to change this week and when a $299 keypad lock pays off." },
-    // Mar 1 déc — IA
-    { date: "2026-12-01", title: "Prospecter des chantiers par e-mail quand on est artisan : taux de réponse et limites légales", lang: "fr", slug: null, tag: "Prospection" },
-    { date: "2026-12-01", title: "Cold Email for Contractors in 2026: Reply Rates and Where CAN-SPAM Draws the Line", lang: "en", slug: null, tag: "Prospecting" },
-    // Mer 2 — Immobilier
-    { date: "2026-12-02", title: "Investir dans un Airbnb rural en 2026 : les villes qui surperforment", lang: "fr", slug: null, tag: "Investissement" },
-    { date: "2026-12-02", title: "Rural Airbnb Investing in 2026: The Markets That Are Still Growing", lang: "en", slug: null, tag: "Real Estate" },
-    // Jeu 3 — Contractors
-    { date: "2026-12-03", title: "CRM pour artisans : lequel choisir en 2026 (comparatif honnête)", lang: "fr", slug: null, tag: "Outils artisans" },
-    { date: "2026-12-03", title: "Best CRM for Small Contractors in 2026: Jobber vs Housecall Pro vs ServiceTitan", lang: "en", slug: null, tag: "Contractor Tools" },
-    // Ven 4 — Tech
-    { date: "2026-12-04", title: "Outils IA gratuits pour produire le contenu d'un SaaS : ce qui tient la route en 2026", lang: "fr", slug: null, tag: "Marketing SaaS" },
-    { date: "2026-12-04", title: "Free AI Tools for SaaS Content Marketing in 2026: What Holds Up", lang: "en", slug: null, tag: "SaaS Marketing" },
-    // Sam 5 — Business
-    { date: "2026-12-05", title: "Trouver ses premiers clients en freelance : ce qui marche vraiment en 2026", lang: "fr", slug: null, tag: "Freelance" },
-    { date: "2026-12-05", title: "How to Land Your First Freelance Clients in 2026 (No Fluff Guide)", lang: "en", slug: null, tag: "Freelance" },
-    // Dim 6 — Réseaux sociaux → MayaPilot
-    { date: "2026-12-06", title: "Fondateur de SaaS : une présence LinkedIn en 30 minutes par semaine", lang: "fr", slug: null, tag: "LinkedIn" },
-    { date: "2026-12-06", title: "SaaS Founder LinkedIn Presence in 30 Minutes a Week", lang: "en", slug: null, tag: "LinkedIn" },
-
-    // ── SEMAINE 50 (7–13 déc) ────────────────────────────────────────────────
-    // Lun 7 — Airbnb → residencemanager.online
-    { date: "2026-12-07", title: "Comment augmenter son taux d'occupation Airbnb en hiver 2026", lang: "fr", slug: null, tag: "Airbnb" },
-    { date: "2026-12-07", title: "How to Boost Your Airbnb Occupancy Rate in Winter 2026", lang: "en", slug: null, tag: "Airbnb" },
-    // Mar 8 — IA
-    { date: "2026-12-08", title: "Quel assistant IA pour un artisan : répondre aux clients et rédiger ses devis", lang: "fr", slug: null, tag: "IA & PME" },
-    { date: "2026-12-08", title: "Which AI Assistant for a Contractor: Replying to Leads and Writing Estimates", lang: "en", slug: null, tag: "AI" },
-    // Mer 9 — Immobilier
-    { date: "2026-12-09", title: "Location meublée non professionnelle (LMNP) en 2026 : guide fiscal complet", lang: "fr", slug: null, tag: "Fiscalité" },
-    { date: "2026-12-09", title: "Short-Term Rental Tax Guide for US Hosts in 2026", lang: "en", slug: null, tag: "Tax" },
-    // Jeu 10 — Contractors
-    { date: "2026-12-10", title: "Avis Google pour plombiers et électriciens : ce que montrent les données sur la visibilité locale", lang: "fr", slug: null, tag: "Artisans" },
-    { date: "2026-12-10", title: "Google Reviews for Contractors: What the Data Shows About Local Visibility and Conversions", lang: "en", slug: null, tag: "Contractors" },
-    // Ven 11 — Tech
-    { date: "2026-12-11", title: "Mesurer ce que rapporte le contenu d'un SaaS : les indicateurs qui comptent", lang: "fr", slug: null, tag: "Marketing SaaS" },
-    { date: "2026-12-11", title: "Measuring What SaaS Content Actually Earns: The Metrics That Matter", lang: "en", slug: null, tag: "SaaS Marketing" },
-    // Sam 12 — Business
-    { date: "2026-12-12", title: "Construire une offre à 1000€/mois récurrents : le modèle qui marche", lang: "fr", slug: null, tag: "Business" },
-    { date: "2026-12-12", title: "How to Build a $1,000/Month Recurring Revenue Stream as a Freelancer", lang: "en", slug: null, tag: "Business" },
-    // Dim 13 — Réseaux sociaux → MayaPilot
-    { date: "2026-12-13", title: "Instagram pour un SaaS : ce qui fonctionne et ce qui ne marche pas en 2026", lang: "fr", slug: null, tag: "Réseaux sociaux" },
-    { date: "2026-12-13", title: "Instagram for a SaaS Company in 2026: What Works and What Doesn't", lang: "en", slug: null, tag: "Social Media" },
   ];
 
   // ─── HELPERS ──────────────────────────────────────────────────────────────
@@ -230,10 +189,6 @@
           <div class="ec-stat">
             <span class="ec-stat-num">${streak > 0 ? streak + '🔥' : '0'}</span>
             <span class="ec-stat-label">jours actifs</span>
-          </div>
-          <div class="ec-stat">
-            <span class="ec-stat-num">${SCHEDULE.filter(a => a.slug === null).length}</span>
-            <span class="ec-stat-label">articles en cours</span>
           </div>
         </div>
         ${todayHtml}
