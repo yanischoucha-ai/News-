@@ -37,6 +37,17 @@ Une tâche planifiée distincte réagit aux seules actualités majeures des dern
 ### Ne pas se répéter
 Avant d'écrire, chercher dans le SCHEDULE un article qui répond déjà à la même requête. Si oui et qu'une actualité le modifie : le mettre à jour (`"replace": true`, `modified`) peut valoir mieux qu'un doublon ; la tâche du jour publie alors cette mise à jour et le dit dans son compte rendu.
 
+### Qualité ressentie par le lecteur (demande du propriétaire, 30 nov. 2026)
+Le lecteur doit repartir satisfait, revenir et en parler. Chaque article, neuf ou mis à jour, coche ces points :
+- **Réponse d'abord** : la réponse tient dans les deux premières phrases, en chiffres quand c'est possible.
+- **Donnée de première main** : citer le rapport, le texte officiel ou la page tarifs eux-mêmes, pas un blog qui les résume. Si seule une source secondaire existe, le dire.
+- **Au moins un tableau utile** : comparatif par cas, grille de calcul déjà faite (calculée par script, jamais de tête), ou seuils de décision.
+- **Un exemple chiffré refaisable** avec les hypothèses écrites, et le lien vers l'outil du site qui fait le calcul.
+- **Quelque chose à copier** : modèle de message, consigne, check-list, étapes datées.
+- **Les limites dites franchement** : qui finance l'étude, taille d'échantillon, ce qui n'est pas mesuré.
+- **Date de vérification** des prix et règles (« lu le … »). Un chiffre qui change (prix, taux, règle) est revérifié à chaque mise à jour.
+- Mettre à jour un ancien article faible vaut souvent mieux qu'en écrire un nouveau : `"replace": true` et `"modified"`.
+
 ### Visibilité (moteurs de recherche et réponses des IA) — vérifié le 30 nov. 2026
 Source Google : developers.google.com/search/docs/fundamentals/ai-optimization-guide. Pour apparaître dans les résultats et dans les réponses des IA, une page doit être indexée et apporter ce qu'on ne trouve pas ailleurs ; aucune astuce ni balise spéciale n'est nécessaire (Google n'utilise pas llms.txt).
 - Le build ajoute seul : données structurées (article, image, éditeur, fil d'Ariane), grandes images autorisées, flux RSS `/fr/feed.xml` et `/en/feed.xml`, plan du site avec date de mise à jour.
