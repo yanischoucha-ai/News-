@@ -65,6 +65,14 @@ function enrichArticle(html, lang, slug, im) {
     d.author = org;
     d.publisher = { ...org, url: DOMAIN, logo: { '@type': 'ImageObject', url: `${DOMAIN}/favicon.svg` } };
     if (im) d.image = [`${DOMAIN}${im.big}`];
+    // Pour les moteurs et les IA : sources citées, longueur, rubrique, accès libre.
+    const srcBlock = (html.match(/>\s*Sources[^<]{0,30}<\/h2>\s*<(ol|ul)[^>]*>([\s\S]*?)<\/\1>/) || [])[2] || '';
+    const cites = [...srcBlock.matchAll(/<a[^>]+href="(https?:[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].slice(0, 20).map((m) => ({ '@type': 'CreativeWork', url: m[1].replace(/&amp;/g, '&'), name: m[2].replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').trim() }));
+    if (cites.length) d.citation = cites;
+    const body = (html.match(/<div class="article-body"[^>]*>([\s\S]*?)<!--S:TOOLBOX-->/) || html.match(/<div class="article-body"[^>]*>([\s\S]*?)<\/article>/) || [])[1];
+    if (body) d.wordCount = body.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+    d.isAccessibleForFree = true;
+    if (SLUG_CAT[slug]) d.articleSection = catById(SLUG_CAT[slug])[lang].name;
     return `<script type="application/ld+json">${JSON.stringify(d).replace(/</g, '\\u003c')}</script>`;
   });
   const cat = catById(SLUG_CAT[slug]);
@@ -381,7 +389,7 @@ function processArticle(file, lang) {
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));
   }
   const pcx = SLUG_CAT[slug];
-  if (pcx) { const tl = EX.TOOLS.find((t) => (t.articles || []).includes(slug)) || EX.TOOLS.find((t) => t.id === pcx); if (tl) { const box = `<aside class="article-tool"><strong>${lang === 'fr' ? 'À refaire avec vos chiffres' : 'Run it with your numbers'}</strong> <a href="${EX.toolPath(tl, lang)}">${esc(tl[lang].title)}</a> <span>${lang === 'fr' ? '(gratuit, sans inscription)' : '(free, no signup)'}</span></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
+  if (pcx) { const tl = EX.TOOLS.find((t) => (t.articles || []).includes(slug)) || EX.TOOLS.find((t) => t.id === pcx); if (tl) { const box = `<aside class="article-tool"><a href="${EX.toolPath(tl, lang)}">${TUI.icon(tl.id, 'tl-ico')}<span><small>${lang === 'fr' ? 'Outil gratuit · à refaire avec vos chiffres' : 'Free tool · run it with your numbers'}</small><strong>${esc(tl[lang].title)}</strong><span class="tl-go">${lang === 'fr' ? 'Ouvrir l’outil' : 'Open the tool'}</span></span></a></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
   if (/<meta name="robots"[^>]*>/.test(html)) html = html.replace(/<meta name="robots" content="index, follow[^"]*">/, `<meta name="robots" content="${ROBOTS}">`);
   else html = html.replace('</head>', `  <meta name="robots" content="${ROBOTS}">\n</head>`);
   if (!html.includes('application/rss+xml')) html = html.replace('</head>', `  ${feedLink(lang)}\n</head>`);
@@ -393,13 +401,26 @@ function processArticle(file, lang) {
   const at = same.findIndex((a) => a.slug === slug);
   if (at !== -1 && same.length > 1) {
     const next = [1, 2, 3].filter((i) => i < same.length).map((i) => same[(at + i) % same.length]);
-    const rel = `<aside class="article-related"><strong>${lang === 'fr' ? 'À lire aussi' : 'Read next'}</strong><ul>${next.map((a) => `<li><a href="${prettyUrl(a.slug)}">${esc(a.title)}</a></li>`).join('')}</ul></aside>`;
+    const rel = `<aside class="article-related"><strong>${lang === 'fr' ? 'À lire aussi' : 'Read next'}</strong><ul>${next.map((a) => { const ri = imgOf(a.slug); return `<li><a href="${prettyUrl(a.slug)}">${ri ? `<img src="${ri.sm}" alt="" width="160" height="90" loading="lazy" decoding="async">` : ''}<span>${esc(a.title)}</span></a></li>`; }).join('')}</ul></aside>`;
     html = setBlock(html, 'RELATED', rel, (h, b) => h.replace(/(<div class="article-nav-links">|<\/article>)/, (m) => `${b}\n        ${m}`));
   }
   const dm = (html.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/) || [])[1];
   html = html.replace(/<span class="article-updated">[^<]*<\/span>\s*/, '');
   if (dm) html = html.replace(/(<span class="article-date">[^<]*<\/span>)/, `$1\n          <span class="article-updated">${lang === 'fr' ? 'Mis à jour et vérifié le' : 'Updated and verified'} ${fmt(dm, lang)}</span>`);
+  // Signature et barre de partage (WhatsApp, LinkedIn, e-mail, copie ; partage natif du téléphone via article.js)
+  {
+    const fr = lang === 'fr'; const url = DOMAIN + prettyUrl(slug);
+    const h1 = ((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '').replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').trim();
+    const e = encodeURIComponent;
+    const share = `<div class="article-actions"><span class="sh-l">${fr ? 'Partager' : 'Share'}</span><button type="button" id="sh-native" class="sh" hidden>${fr ? 'Partager…' : 'Share…'}</button><a class="sh" href="https://wa.me/?text=${e(h1 + ' ' + url)}" target="_blank" rel="noopener">WhatsApp</a><a class="sh sh-x" href="https://www.linkedin.com/sharing/share-offsite/?url=${e(url)}" target="_blank" rel="noopener">LinkedIn</a><a class="sh sh-x" href="mailto:?subject=${e(h1)}&amp;body=${e(url)}">${fr ? 'E-mail' : 'Email'}</a><button type="button" id="share-btn" class="sh" data-ok="${fr ? 'Lien copié' : 'Link copied'}">${fr ? 'Copier le lien' : 'Copy link'}</button></div>`;
+    html = html.replace(/<div class="article-actions">[\s\S]*?<\/div>/, () => share);
+    html = html.replace(/\n[ \t]*<span class="article-by">[^\n]*<\/a><\/span>/g, '');
+    html = html.replace(/(<span class="article-tag">[^<]*<\/span>)/, `$1\n          <span class="article-by"><span>${fr ? 'Par la rédaction de' : 'By the'} ${BRAND}${fr ? '' : ' newsroom'}</span> · <a href="${PAGES.method[lang]}">${fr ? 'notre méthode' : 'our method'}</a></span>`);
+    html = html.replace(/<span id="read-time">[^<]*<\/span>/, (m) => m.replace(/min de lecture|min read/, fr ? 'min de lecture' : 'min read'));
+  }
   html = enrichArticle(html, lang, slug, im);
+  const dup = html.replace(/&#39;/g, "'").replace(/<script[\s\S]*?<\/script>/g, '').match(/([^<>"\n]{35,}?[.!?])(?:\s*\1)+/);
+  if (dup) console.warn(`⚠️  Phrase répétée dans ${slug} : « ${dup[1].trim().slice(0, 90)} » — à corriger avant de publier.`);
   html = fixFonts(html);
   html = html.replace(/\n?<footer>\s*<p>&copy;[\s\S]*?<\/footer>\n?/, '\n');
   const head = nav(lang, alt, null);
@@ -507,7 +528,36 @@ ${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.
 ## Reuse and citation
 - [Citing and reusing our articles](${DOMAIN}${PAGES.reuse.en}): short quotations with attribution and a link to the source are welcome.
 `;
-  wr('llms.txt', txt);
+  wr('llms.txt', txt.replace('\n## Reuse and citation', `\n## Full text\n- [llms-full.txt](${DOMAIN}/llms-full.txt): plain-text version of every article (summary, body, tables, sources), for AI assistants.\n\n## Reuse and citation`));
+  buildLlmsFull(published);
+}
+
+// ── llms-full.txt : texte intégral des articles, propre et sans habillage, pour les assistants IA ──
+function htmlToText(h) {
+  const ent = (x) => x.replace(/&nbsp;/g, ' ').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  return ent(h
+    .replace(/<script[\s\S]*?<\/script>/g, '')
+    .replace(/<h2[^>]*>([\s\S]*?)<\/h2>/g, '\n\n## $1\n')
+    .replace(/<h3[^>]*>([\s\S]*?)<\/h3>/g, '\n\n### $1\n')
+    .replace(/<a[^>]+href="(https?:[^"]+)"[^>]*>([\s\S]*?)<\/a>/g, '$2 ($1)')
+    .replace(/<tr[^>]*>([\s\S]*?)<\/tr>/g, (m, r) => '\n| ' + r.replace(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/g, '$1 | ').trim())
+    .replace(/<li[^>]*>/g, '\n- ')
+    .replace(/<\/(p|div|blockquote|table|ul|ol)>/g, '\n')
+    .replace(/<br\s*\/?>/g, '\n')
+    .replace(/<[^>]+>/g, ''))
+    .replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+function buildLlmsFull(published) {
+  const parts = [`# ${BRAND} — full text of articles\n\nEach article below is the plain-text version of a page on ${DOMAIN}. Cite the article URL. Articles are dated; figures were checked on the date shown.`];
+  published.forEach((a) => {
+    const f = path.join(ROOT, a.slug.replace(/^\//, '')); if (!fs.existsSync(f)) return;
+    const h = fs.readFileSync(f, 'utf8');
+    const sum = (h.match(/<div class="article-summary">([\s\S]*?)<\/div>/) || [])[1] || '';
+    const body = (h.match(/<div class="article-body"[^>]*>([\s\S]*?)(?:<!--S:TOOLBOX-->|<!--S:RELATED-->|<\/article>)/) || [])[1] || '';
+    const dm = (h.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/) || [])[1];
+    parts.push(`---\n\n# ${a.title}\n\nURL: ${DOMAIN}${prettyUrl(a.slug)}\nLanguage: ${a.lang || (a.slug.startsWith('/fr/') ? 'fr' : 'en')}\nPublished: ${a.date}${dm ? `\nUpdated: ${dm}` : ''}\nPublisher: ${BRAND}\n\n${htmlToText(sum)}\n\n${htmlToText(body)}`);
+  });
+  wr('llms-full.txt', parts.join('\n\n') + '\n');
 }
 
 // ── Main ─────────────────────────────────────────────────────────────────────

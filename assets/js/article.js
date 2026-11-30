@@ -35,18 +35,20 @@
   toc.appendChild(list);
 })();
 
-// 3. Copy link button
+// 3. Partage : partage natif du téléphone si disponible, sinon copie du lien
 (function() {
   const btn = document.getElementById('share-btn');
+  const nat = document.getElementById('sh-native');
+  if (nat && navigator.share) {
+    nat.hidden = false; nat.parentNode.classList.add('has-native');
+    nat.addEventListener('click', () => navigator.share({ title: document.title, url: location.href }).catch(() => {}));
+  }
   if (!btn) return;
+  const label = btn.textContent;
   btn.addEventListener('click', () => {
-    navigator.clipboard.writeText(window.location.href).then(() => {
-      btn.textContent = '✓ Lien copié !';
-      btn.style.background = '#2d6a4f';
-      setTimeout(() => {
-        btn.textContent = '🔗 Copier le lien';
-        btn.style.background = '';
-      }, 2000);
+    navigator.clipboard.writeText(location.href).then(() => {
+      btn.textContent = '✓ ' + (btn.dataset.ok || 'OK');
+      setTimeout(() => { btn.textContent = label; }, 2000);
     });
   });
 })();
@@ -58,5 +60,5 @@
   const text = document.querySelector('.article-body')?.innerText || '';
   const words = text.trim().split(/\s+/).length;
   const mins = Math.max(1, Math.round(words / 220));
-  el.textContent = mins + ' min de lecture';
+  el.textContent = mins + (document.documentElement.lang.startsWith('fr') ? ' min de lecture' : ' min read');
 })();

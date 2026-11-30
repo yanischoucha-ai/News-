@@ -56,5 +56,8 @@
 ## Editorial method
 - [How we work](https://www.margebrief.com/en/editorial-method): who publishes, how articles are written and checked (AI-assisted, sourced, dated), rules and corrections. Français : [Comment nous travaillons](https://www.margebrief.com/fr/methode-editoriale).
 
+## Full text
+- [llms-full.txt](https://www.margebrief.com/llms-full.txt): plain-text version of every article (summary, body, tables, sources), for AI assistants.
+
 ## Reuse and citation
 - [Citing and reusing our articles](https://www.margebrief.com/en/content-reuse): short quotations with attribution and a link to the source are welcome.
