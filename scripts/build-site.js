@@ -46,6 +46,34 @@ const creditHtml = (im, lang) => {
   return `${lang === 'fr' ? 'Photo' : 'Photo'} : <a href="${esc(im.authorUrl || srcUrl)}" rel="noopener">${esc(im.author)}</a> / <a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>`;
 };
 
+const ROBOTS = 'index, follow, max-image-preview:large';
+const feedLink = (lang) => `<link rel="alternate" type="application/rss+xml" title="${BRAND} (${lang.toUpperCase()})" href="/${lang}/feed.xml">`;
+const modifiedOf = (a) => {
+  const f = path.join(ROOT, a.slug.replace(/^\//, ''));
+  if (!fs.existsSync(f)) return a.date;
+  const m = fs.readFileSync(f, 'utf8').match(/"dateModified":\s*"(\d{4}-\d{2}-\d{2})/);
+  return m && m[1] > a.date ? m[1] : a.date;
+};
+
+// Données structurées de l'article (image, auteur, éditeur) et fil d'Ariane
+function enrichArticle(html, lang, slug, im) {
+  html = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (m, raw) => {
+    let d; try { d = JSON.parse(raw); } catch (e) { return m; }
+    if (!['Article', 'BlogPosting', 'NewsArticle'].includes(d['@type'])) return m;
+    const org = { '@type': 'Organization', name: BRAND, url: DOMAIN + PAGES.about[lang] };
+    d.author = org;
+    d.publisher = { ...org, url: DOMAIN, logo: { '@type': 'ImageObject', url: `${DOMAIN}/favicon.svg` } };
+    if (im) d.image = [`${DOMAIN}${im.big}`];
+    return `<script type="application/ld+json">${JSON.stringify(d).replace(/</g, '\\u003c')}</script>`;
+  });
+  const cat = catById(SLUG_CAT[slug]);
+  const title = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1];
+  if (!SLUG_CAT[slug] || !title) return html;
+  const items = [[BRAND, `/${lang}`], [cat[lang].name, catPath(lang, cat.id)], [title.replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').trim(), prettyUrl(slug)]];
+  const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) };
+  return setBlock(html, 'CRUMBS', `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));
+}
+
 // ── Données ──────────────────────────────────────────────────────────────────
 function readSchedule() {
   const src = fs.readFileSync(path.join(ROOT, 'assets/js/editorial-clock.js'), 'utf8');
@@ -186,10 +214,11 @@ function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website'
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="${ROBOTS}">
+  ${feedLink(lang)}
   <link rel="canonical" href="${url}">
   <link rel="alternate" hreflang="fr" href="${DOMAIN}${alt.fr}">
-  <link rel="alternate" hreflang="en" href="${DOMAIN}${alt.en}">
+  <link rel="alternate" hreflang="en" href="${DOMAIN}${alt.en}">${urlPath === '/fr' || urlPath === '/en' ? `\n  <link rel="alternate" hreflang="x-default" href="${DOMAIN}/">` : ''}
   <meta property="og:site_name" content="${BRAND}">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(desc)}">
@@ -372,6 +401,10 @@ function processArticle(file, lang) {
   }
   const pcx = SLUG_CAT[slug];
   if (pcx) { const tl = EX.TOOLS.find((t) => (t.articles || []).includes(slug)) || EX.TOOLS.find((t) => t.id === pcx); if (tl) { const box = `<aside class="article-tool"><strong>${lang === 'fr' ? 'À refaire avec vos chiffres' : 'Run it with your numbers'}</strong> <a href="${EX.toolPath(tl, lang)}">${esc(tl[lang].title)}</a> <span>${lang === 'fr' ? '(gratuit, sans inscription)' : '(free, no signup)'}</span></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
+  if (/<meta name="robots"[^>]*>/.test(html)) html = html.replace(/<meta name="robots" content="index, follow[^"]*">/, `<meta name="robots" content="${ROBOTS}">`);
+  else html = html.replace('</head>', `  <meta name="robots" content="${ROBOTS}">\n</head>`);
+  if (!html.includes('application/rss+xml')) html = html.replace('</head>', `  ${feedLink(lang)}\n</head>`);
+  html = html.replace(/href="(\/(?:fr|en)\/[^"#?]+)\.html(?=["#?])/g, 'href="$1');
   const pc = SLUG_CAT[slug];
   if (pc) html = html.replace(/<span class="article-tag">[^<]*<\/span>/, `<span class="article-tag">${esc(catById(pc)[lang].name).replace(/&amp;/g, '&amp;')}</span>`);
   // À lire aussi : 3 articles indexables du même pilier et de la même langue (rotation, pour que chacun reçoive des liens)
@@ -385,6 +418,7 @@ function processArticle(file, lang) {
   const dm = (html.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/) || [])[1];
   html = html.replace(/<span class="article-updated">[^<]*<\/span>\s*/, '');
   if (dm) html = html.replace(/(<span class="article-date">[^<]*<\/span>)/, `$1\n          <span class="article-updated">${lang === 'fr' ? 'Mis à jour et vérifié le' : 'Updated and verified'} ${fmt(dm, lang)}</span>`);
+  html = enrichArticle(html, lang, slug, im);
   html = fixFonts(html);
   html = html.replace(/\n?<footer>\s*<p>&copy;[\s\S]*?<\/footer>\n?/, '\n');
   const head = nav(lang, alt, null);
@@ -445,10 +479,36 @@ function buildSitemap(published) {
   Object.values(PAGES).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], latest, 'yearly', '0.3', pg))));
   out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }));
   EX.TOOLS.forEach((t) => ['fr', 'en'].forEach((l) => out.push(url(EX.toolPath(t, l), latest, 'monthly', '0.7', { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }))));
-  published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), a.date, 'monthly', '0.8')));
+  published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), modifiedOf(a), 'monthly', '0.8')));
   wr('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${out.join('\n')}\n</urlset>\n`);
 }
 
+
+// ── Flux RSS (lecteurs, agrégateurs, suivi dans Google Discover) ──
+function buildFeeds(listed) {
+  ['fr', 'en'].forEach((lang) => {
+    const rfc = (d) => new Date(d + 'T06:00:00Z').toUTCString();
+    const items = listed.filter((a) => a.lang === lang).slice(0, 20).map((a) => `    <item>
+      <title>${esc(a.title)}</title>
+      <link>${DOMAIN}${prettyUrl(a.slug)}</link>
+      <guid isPermaLink="true">${DOMAIN}${prettyUrl(a.slug)}</guid>
+      <pubDate>${rfc(a.date)}</pubDate>
+      <description>${esc(a.desc || '')}</description>
+    </item>`);
+    wr(`${lang}/feed.xml`, `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>${BRAND} (${lang.toUpperCase()})</title>
+    <link>${DOMAIN}/${lang}</link>
+    <atom:link href="${DOMAIN}/${lang}/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>${esc(T[lang].siteDesc)}</description>
+    <language>${lang === 'fr' ? 'fr-FR' : 'en-US'}</language>
+${items.join('\n')}
+  </channel>
+</rss>
+`);
+  });
+}
 
 // ── llms.txt : plan du site lisible par les assistants IA (ChatGPT, Claude, Perplexity…) ──
 function buildLlms(allPublished) {
@@ -563,6 +623,7 @@ function build() {
 
   buildHome(listed);
   buildSitemap(published);
+  buildFeeds(listed);
   buildLlms(published);
   applyNoindex();
   versionAssets();

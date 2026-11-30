@@ -87,7 +87,7 @@ function main() {
   // Section "NOUVEAU" (articles publiés aujourd'hui)
   if (todayPub.length > 0) {
     const links = todayPub.map(a =>
-      `      <a href="${a.slug}" class="ec-today-link">${a.lang === 'fr' ? '🇫🇷' : '🇬🇧'} ${a.tag} · ${a.title.substring(0, 50)}${a.title.length > 50 ? '…' : ''}</a>`
+      `      <a href="${a.slug.replace(/\.html$/, '')}" class="ec-today-link">${a.lang === 'fr' ? '🇫🇷' : '🇬🇧'} ${a.tag} · ${a.title.substring(0, 50)}${a.title.length > 50 ? '…' : ''}</a>`
     ).join('\n');
 
     html = html.replace(

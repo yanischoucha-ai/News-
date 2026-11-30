@@ -4,8 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Marge Brief — Le brief quotidien pour développer son activité</title>
-  <meta name="description" content="Un article en français et un en anglais chaque jour pour les hôtes Airbnb, artisans et indépendants. Données vérifiées, cas réels, zéro généralité.">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="Un article en français et un en anglais chaque jour pour les hôtes, artisans et éditeurs de SaaS. Données sourcées, calculs refaisables, outils gratuits.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:url" content="https://www.margebrief.com/">
+  <meta property="og:image" content="https://www.margebrief.com/assets/img/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Marge Brief (FR)" href="/fr/feed.xml">
   <meta property="og:title" content="Marge Brief — Le brief quotidien pour développer son activité">
   <meta property="og:site_name" content="Marge Brief">
   <meta property="og:description" content="Un article FR et un EN chaque jour. Données vérifiées, cas réels, zéro généralité.">
@@ -13,34 +17,9 @@
   <link rel="canonical" href="https://www.margebrief.com/">
   <link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr">
   <link rel="alternate" hreflang="en" href="https://www.margebrief.com/en">
+  <link rel="alternate" hreflang="x-default" href="https://www.margebrief.com/">
   <link rel="stylesheet" href="assets/css/home.css?v=6e20e567">
-  <script>
-    // Détection langue navigateur → redirection automatique
-    (function() {
-      var lang = (navigator.language || navigator.userLanguage || 'fr').toLowerCase();
-      var isFr = lang.startsWith('fr');
-      var path = window.location.pathname;
-      // Ne redirige que depuis la racine exacte
-      if (path === '/' || path === '/index.html') {
-        window.location.replace(isFr ? '/fr/' : '/en/');
-      }
-    })();
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Marge Brief",
-    "url": "https://www.margebrief.com/",
-    "description": "Média indépendant : Airbnb, artisans, IA et business, en français et en anglais",
-    "inLanguage": ["fr-FR", "en"],
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://www.margebrief.com/search?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
-  }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.margebrief.com/#org","name":"Marge Brief","url":"https://www.margebrief.com/","logo":"https://www.margebrief.com/favicon.svg","parentOrganization":{"@type":"Organization","name":"AlturaCom","url":"https://alturacom-production.odoo.com"}},{"@type":"WebSite","name":"Marge Brief","url":"https://www.margebrief.com/","description":"Média indépendant pour les hôtes en location courte durée, les artisans et petites entreprises de services et les éditeurs de SaaS, en français et en anglais.","inLanguage":["fr-FR","en-US"],"publisher":{"@id":"https://www.margebrief.com/#org"}}]}</script>
   <link rel="stylesheet" href="assets/css/site.css?v=2a6575ad">
   <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/journal.css?v=c4dc673e">
@@ -92,12 +71,12 @@
     </div>
     <div class="ec-today">
       <span class="ec-new-badge">NOUVEAU</span>
-      <a href="/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html" class="ec-today-link">🇫🇷 Gestion locative · Check-in autonome Airbnb : ce que change le 20 nov…</a>
-      <a href="/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html" class="ec-today-link">🇬🇧 Airbnb · Airbnb Self Check-In After Nov. 20: What You Can R…</a>
+      <a href="/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026" class="ec-today-link">🇫🇷 Gestion locative · Check-in autonome Airbnb : ce que change le 20 nov…</a>
+      <a href="/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026" class="ec-today-link">🇬🇧 Airbnb · Airbnb Self Check-In After Nov. 20: What You Can R…</a>
     </div>
   </div>
 </div>
-<script src="assets/js/editorial-clock.js?v=43dde472"></script>
+<script src="assets/js/editorial-clock.js?v=fe4522f7"></script>
 
 <!--S:CATS-->
 

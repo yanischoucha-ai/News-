@@ -174,7 +174,7 @@
     let todayHtml = '';
     if (todayPub.length > 0) {
       const links = todayPub.map(a =>
-        `<a href="${a.slug}" class="ec-today-link">${a.lang === 'fr' ? '🇫🇷' : '🇬🇧'} ${a.title}</a>`
+        `<a href="${a.slug.replace(/\.html$/, '')}" class="ec-today-link">${a.lang === 'fr' ? '🇫🇷' : '🇬🇧'} ${a.title}</a>`
       ).join('');
       todayHtml = `<div class="ec-today"><span class="ec-new-badge">NOUVEAU</span>${links}</div>`;
     }

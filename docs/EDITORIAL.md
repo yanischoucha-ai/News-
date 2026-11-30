@@ -37,6 +37,13 @@ Une tâche planifiée distincte réagit aux seules actualités majeures des dern
 ### Ne pas se répéter
 Avant d'écrire, chercher dans le SCHEDULE un article qui répond déjà à la même requête. Si oui et qu'une actualité le modifie : le mettre à jour (`"replace": true`, `modified`) peut valoir mieux qu'un doublon ; la tâche du jour publie alors cette mise à jour et le dit dans son compte rendu.
 
+### Visibilité (moteurs de recherche et réponses des IA) — vérifié le 30 nov. 2026
+Source Google : developers.google.com/search/docs/fundamentals/ai-optimization-guide. Pour apparaître dans les résultats et dans les réponses des IA, une page doit être indexée et apporter ce qu'on ne trouve pas ailleurs ; aucune astuce ni balise spéciale n'est nécessaire (Google n'utilise pas llms.txt).
+- Le build ajoute seul : données structurées (article, image, éditeur, fil d'Ariane), grandes images autorisées, flux RSS `/fr/feed.xml` et `/en/feed.xml`, plan du site avec date de mise à jour.
+- Liens internes sans `.html`. Image d'illustration d'au moins 1200 px de large.
+- Après le push d'un article ou d'une mise à jour : attendre environ 2 minutes puis `node scripts/indexnow.js` (prévient Bing et les moteurs compatibles).
+- Ne pas créer de pages pour chaque variante d'une même requête, ne pas chercher de mentions artificielles.
+
 ### Compte rendu
 Ajouter pour chaque article : « actualité : événement, date, source » (ou « sujet durable »), « requête visée », sujets écartés et pourquoi.
 
