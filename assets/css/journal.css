@@ -636,10 +636,13 @@ body > .s-newsletter, main .s-newsletter { margin: 2.5rem auto; }
 html{scroll-padding-top:var(--mh-h,7.5rem)}
 .mh-new{display:inline-block;margin-right:.45rem;padding:.18rem .38rem .14rem;border:1px solid var(--ac);color:var(--ac);font:700 .58rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;vertical-align:.12em}
 /* Accueil */
-.j-dateline{border-bottom:1px solid var(--border)}
-.j-dateline .j-wrap{display:flex;flex-direction:column;gap:.15rem;padding-top:.6rem;padding-bottom:.6rem}
-.j-date{font:600 .82rem/1.3 var(--sans);color:var(--ink)}
-.j-date-tag{font:600 .68rem/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.j-daily{display:flex;align-items:center;justify-content:center;gap:.25rem .6rem;flex-wrap:wrap;background:var(--ac);color:#fff;padding:.75rem 1rem;text-align:center;font-size:.95rem;line-height:1.3}
+.j-daily strong{font-weight:800;font-size:1rem}
+.j-daily-sub{font-size:.88rem;opacity:.92;font-weight:500}
+.j-daily-dot{width:.6rem;height:.6rem;border-radius:50%;background:#fff;animation:jping 2s infinite;flex:none}
+.j-daily:hover{background:var(--ac-dim);color:#fff}
+@keyframes jping{0%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}70%,100%{box-shadow:0 0 0 .55rem rgba(255,255,255,0)}}
+@media (prefers-reduced-motion:reduce){.j-daily-dot{animation:none}}
 .j-cap{display:block;margin:-.75rem 0 1.1rem;font:.74rem/1.4 var(--sans);color:var(--muted)}
 .j-cap em{display:block;font:italic .95rem/1.45 var(--serif);color:var(--ink2);margin-bottom:.15rem}
 .j-grid{gap:2rem 1.8rem;background:none;border:0;border-radius:0;overflow:visible}
@@ -734,8 +737,8 @@ html{scroll-padding-top:var(--mh-h,7.5rem)}
 .pr-check input{margin-top:0;width:1.15rem;height:1.15rem}
 @media (max-width:420px){.calc-table{font-size:.8rem}.calc-table th,.calc-table td{padding:.35rem .3rem}}
 @media (min-width:761px){
-  .j-dateline .j-wrap{flex-direction:row;justify-content:space-between;align-items:baseline;gap:1rem}
-  .j-date-tag{text-align:right}
+  .j-daily{font-size:1.02rem;padding:.85rem 1.2rem;gap:.7rem}
+  .j-daily strong{font-size:1.1rem}
   .j-older ul,.tl-index{grid-template-columns:1fr 1fr}
   .tl-une{grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:2.6rem;align-items:start;padding-bottom:1.6rem}
   .tl-une-img{width:auto}
