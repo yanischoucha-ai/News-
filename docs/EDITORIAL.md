@@ -14,6 +14,9 @@ Les sujets ne sont plus planifiés à l'avance. Chaque article répond à une qu
 5. **Pilier** : celui du jour par défaut ; une actualité nettement plus importante dans un autre des 3 piliers passe devant (renseigner `cat`). Les mentions de produits restent soumises à `docs/PRODUITS.md` (jour ET sujet).
 6. **S'il n'y a aucune actualité utile** : écrire un article pratique durable qui répond à une question précise (voir `docs/SEO-PLAN.md`, réserve `docs/IDEES.md`). Ne pas fabriquer une actualité.
 
+### Veille de l'après-midi (13h47, Paris)
+Une tâche planifiée distincte réagit aux seules actualités majeures des dernières 24 heures : source primaire lue, conséquence concrète et rapide pour le lecteur, aucun article existant qui la traite. Au plus un article (`"extra": true`) ou une mise à jour par passage ; la plupart des jours, rien. Mêmes exigences de qualité que le matin.
+
 ### Écrire pour être trouvé et pour instruire
 - Titre : les mots de la requête en premier, 60 caractères environ. Slug construit sur la requête.
 - Les deux premières phrases donnent la réponse. Ensuite : qui est concerné, ce qui change et à partir de quand, un exemple chiffré refaisable, la marche à suivre étape par étape, les cas particuliers, ce qui reste incertain.
