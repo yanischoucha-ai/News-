@@ -23,8 +23,8 @@
   <link rel="stylesheet" href="/assets/css/blog.css?v=522a5c34">
   <link rel="stylesheet" href="/assets/css/site.css?v=6e1b1cc5">
   <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/journal.css?v=02a8719f">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Photo report PDF maker (job site, rental inspection)","alternateName":["job site photo report","construction photo report","contractor photo documentation","before and after photo report","service report with photos","rental property photo inspection","move-in / move-out photo checklist","Airbnb damage photo report","insurance claim photo report","combine photos into one PDF","JPG, PNG or HEIC to PDF","timestamp photos (date and time on photo)","mark up photos (circle, arrow)","free photo report app"],"featureList":["Dated, captioned photo PDF","Before / during / after or check-in / check-out stages","Date, time and GPS read from photos","Stamped timestamp","Finger markup","iPhone photos (HEIC)","Finger signature","SHA-256 fingerprint appendix","Draft kept on the device","Works offline, installable","No photo uploaded to a server"],"keywords":"job site photo report, construction photo report, contractor photo documentation, before and after photo report, service report with photos, rental property photo inspection, move-in / move-out photo checklist, Airbnb damage photo report, insurance claim photo report, combine photos into one PDF, JPG, PNG or HEIC to PDF, timestamp photos (date and time on photo), mark up photos (circle, arrow), free photo report app","description":"Turn job site or rental inspection photos into a dated, captioned PDF: markup, signature, works offline. Free, no account, photos stay on your device.","url":"https://www.margebrief.com/en/tools/photo-report-pdf","inLanguage":"en","isAccessibleForFree":true,"operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/"}}</script>
+  <link rel="stylesheet" href="/assets/css/journal.css?v=26d41a1a">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Photo report PDF maker (job site, rental inspection)","alternateName":["job site photo report","construction photo report","contractor photo documentation","before and after photo report","service report with photos","rental property photo inspection","move-in / move-out photo checklist","Airbnb damage photo report","insurance claim photo report","combine photos into one PDF","JPG, PNG or HEIC to PDF","timestamp photos (date and time on photo)","mark up photos (circle, arrow)","free photo report app"],"featureList":["Dated, captioned photo PDF","Before / during / after or check-in / check-out stages","Date, time and GPS read from photos","Stamped timestamp","Finger markup","iPhone photos (HEIC)","Finger signature","SHA-256 fingerprint appendix","Draft kept on the device","Works offline, installable","No photo uploaded to a server"],"keywords":"job site photo report, construction photo report, contractor photo documentation, before and after photo report, service report with photos, rental property photo inspection, move-in / move-out photo checklist, Airbnb damage photo report, insurance claim photo report, combine photos into one PDF, JPG, PNG or HEIC to PDF, timestamp photos (date and time on photo), mark up photos (circle, arrow), free photo report app","description":"Turn job site or rental inspection photos into a dated, captioned PDF: markup, signature, works offline. Free, no account, photos stay on your device.","url":"https://www.margebrief.com/en/tools/photo-report-pdf","inLanguage":"en","isAccessibleForFree":true,"operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/"},"screenshot":"https://www.margebrief.com/assets/img/og/tool-photo-en.png","image":"https://www.margebrief.com/assets/img/og/tool-photo-en.png","datePublished":"2026-11-30","dateModified":"2026-11-30","isPartOf":{"@type":"CollectionPage","name":"Free tools","url":"https://www.margebrief.com/en/tools"}}</script>
 </head>
 <body>
 <!--S:HEAD-->
@@ -51,17 +51,27 @@
 </header>
 <!--/S:HEAD-->
 <main id="contenu" class="s-page s-tool pr-tool" data-tool="photo" data-lang="en">
+<p class="tk-kick"><span class="tl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><span>Free tool · PDF maker</span></p>
 <h1>Free photo report PDF maker: job site, rental inspection, before and after photos</h1>
 <p class="s-intro">Take or drop your photos, add captions, circle a defect, sign: you get a clean, dated PDF report. <strong>Your photos never leave your device</strong>: everything runs in your browser, with no account, no upload to a server, and even no signal once the page is open.</p>
-<ul class="pr-badges"><li>Free, no limits</li><li>No signup</li><li>Works offline</li><li>iPhone photos (HEIC)</li><li>Finger signature</li><li>Draft saved on your device</li></ul>
+<ul class="tl-promise"><li>Free, no limits</li><li>No signup</li><li>Works offline</li><li>iPhone photos (HEIC)</li></ul>
 <p class="pr-install"><button type="button" id="pr-install" class="pr-secondary" hidden>⬇ Install the tool on this device</button><small id="pr-ioshint" hidden>On iPhone: tap Share, then “Add to Home Screen” to use it like an app.</small></p>
 <noscript><p class="pr-warn">This tool needs JavaScript.</p></noscript>
+<div class="pr-app">
 <section class="pr-step">
-<h2>1. Your details</h2>
+<h2>1. Your photos</h2>
+<label class="pr-drop" id="pr-drop" for="pr-files"><span>Drop your photos here or <u>choose them</u></span><small>JPG, PNG, WebP and iPhone photos (HEIC). Up to 150 photos.</small><input id="pr-files" type="file" accept="image/*,.heic,.heif" multiple></label>
+<p class="pr-cam"><label class="pr-secondary" for="pr-camera">📷 Take a photo</label><input id="pr-camera" type="file" accept="image/*" capture="environment"></p>
+<div class="pr-bar"><span id="pr-count">No photos yet.</span><button type="button" id="pr-sort" disabled>Sort by date taken</button><button type="button" id="pr-clear" disabled>Remove all</button></div>
+<ol class="pr-list" id="pr-list"></ol>
+</section>
+<section class="pr-step">
+<h2>2. The report</h2>
 <div class="pr-grid">
 <div class="s-field"><label for="pr-kind">Report type</label><select id="pr-kind"><option value="chantier" selected>Job site report (before / during / after)</option><option value="location">Rental property photo inspection</option><option value="simple">Photos to PDF, no header</option><option value="autre">Other photo report</option></select></div>
 <div class="s-field"><label for="pr-title">Report title</label><input id="pr-title" type="text" placeholder="Job site photo report" autocomplete="off"></div>
-<div class="pr-hdr">
+</div>
+<details class="tk-fold pr-hdr"><summary>Your details, customer, address, logo (optional)</summary><div class="pr-grid">
 <div class="s-field"><label for="pr-company">Your name or company</label><input id="pr-company" type="text" placeholder="Smith Plumbing LLC" autocomplete="off"></div>
 <div class="s-field"><label for="pr-contact">Phone, email, license number (optional)</label><input id="pr-contact" type="text" placeholder="(555) 010-0000 · office@example.com" autocomplete="off"></div>
 <div class="s-field"><label for="pr-client">Customer or guest</label><input id="pr-client" type="text" placeholder="John and Mary Miller" autocomplete="off"></div>
@@ -71,23 +81,17 @@
 <div class="s-field pr-wide"><label for="pr-notes">General notes</label><textarea id="pr-notes" rows="3" placeholder="Water heater replaced. Old unit hauled away."></textarea></div>
 <div class="s-field"><label for="pr-logo">Logo (optional)</label><input id="pr-logo" type="file" accept="image/png,image/jpeg,image/webp"><img id="pr-logo-prev" alt="" hidden><button type="button" id="pr-logo-rm" class="pr-link" hidden>Remove logo</button></div>
 </div>
-</div>
 <label class="pr-check"><input type="checkbox" id="pr-remember"> Remember my details and logo on this device (nothing is sent)</label>
+</details>
 </section>
 <section class="pr-step">
-<h2>2. Your photos</h2>
-<label class="pr-drop" id="pr-drop" for="pr-files"><span>Drop your photos here or <u>choose them</u></span><small>JPG, PNG, WebP and iPhone photos (HEIC). Up to 150 photos.</small><input id="pr-files" type="file" accept="image/*,.heic,.heif" multiple></label>
-<p class="pr-cam"><label class="pr-secondary" for="pr-camera">📷 Take a photo</label><input id="pr-camera" type="file" accept="image/*" capture="environment"></p>
-<div class="pr-bar"><span id="pr-count">No photos yet.</span><button type="button" id="pr-sort" disabled>Sort by date taken</button><button type="button" id="pr-clear" disabled>Remove all</button></div>
-<ol class="pr-list" id="pr-list"></ol>
-</section>
-<section class="pr-step">
-<h2>3. PDF options</h2>
+<h2>3. The PDF</h2>
 <div class="pr-grid">
 <div class="s-field"><label for="pr-per">Photos per page</label><select id="pr-per"><option value="1">1 large photo</option><option value="2" selected>2 photos</option><option value="4">4 photos</option><option value="6">6 photos</option></select></div>
 <div class="s-field"><label for="pr-size">Page size</label><select id="pr-size"><option value="letter" selected>US Letter</option><option value="a4">A4</option></select></div>
 <div class="s-field"><label for="pr-quality">PDF size</label><select id="pr-quality"><option value="std" selected>Standard (good quality)</option><option value="light">Light (for email)</option><option value="hd">High definition</option></select></div>
 </div>
+<details class="tk-fold"><summary>More options: timestamp, GPS, fingerprints, signature</summary>
 <label class="pr-check"><input type="checkbox" id="pr-odate" checked> Show the date and time each photo was taken</label>
 <label class="pr-check"><input type="checkbox" id="pr-ostamp"> Stamp the date and time onto the photo (visible timestamp)</label>
 <label class="pr-check"><input type="checkbox" id="pr-ogps"> Show GPS coordinates when the photo has them</label>
@@ -99,11 +103,13 @@
 <div class="pr-bar"><div class="s-field"><label for="pr-signname">Signer’s name</label><input id="pr-signname" type="text" placeholder="" autocomplete="off"></div><button type="button" id="pr-signclear">Clear signature</button></div>
 </div>
 <label class="pr-check"><input type="checkbox" id="pr-ocredit" checked> Small “Made with Marge Brief” line in the footer</label>
+</details>
+</section>
 <div class="pr-go"><button type="button" id="pr-go" class="pr-primary" disabled>Create the PDF</button><span id="pr-status" role="status" aria-live="polite"></span></div>
 <div id="pr-done" class="pr-done" hidden><a id="pr-dl" class="pr-primary" download>Download again</a><button type="button" id="pr-share" hidden>Share</button></div>
 <p class="s-form-note" id="pr-draftnote">Draft saved on this device only: you can close the page and come back later (for example to add the “after” photos a few days later).</p>
 <p class="s-form-note">Photos are processed by your browser and never uploaded. “New report” also erases the draft. <button type="button" id="pr-fresh" class="pr-link">New report (erase everything)</button></p>
-</section>
+</div>
 <dialog id="pr-ann" class="pr-ann" aria-labelledby="pr-ann-t">
 <div class="pr-ann-head"><strong id="pr-ann-t">Mark up the photo</strong> <small>Circle or draw arrows with your finger or mouse.</small></div>
 <canvas id="pr-ann-c"></canvas>
@@ -137,7 +143,7 @@
 <p>This report documents a condition; it does not replace a signed completion certificate, a lease inspection form required by your state, or an adjuster’s report. The date shown is the one recorded by the camera, so it is only as accurate as the phone’s clock. The draft stays only in this browser on this device: clearing browser data deletes it.</p>
 <h2>Going further</h2>
 <p><strong>Hosts:</strong> if you handle back-to-back checkouts, <a href="https://www.residencemanager.online/?utm_source=margebrief&amp;utm_medium=tool&amp;utm_campaign=photo-report-pdf">Résidence Manager</a>, a platform from the company that publishes this site, creates a cleaning task at each checkout with a checklist on the cleaner’s phone, and shows you in real time when it is done. The Solo plan is free for one property.</p>
-<script src="/assets/js/photo-report.js?v=dabf474a" defer></script>
+<script src="/assets/js/photo-report.js?v=81dcad0d" defer></script>
 <section class="s-tool-more">
 <h2>Frequently asked questions</h2>
 <h3>How do I make a job site photo report in PDF?</h3><p>Add your photos to the tool, pick the stage (before, during, after) and write a short caption for each. The PDF includes your details, the address, the date each photo was taken and an optional customer signature.</p>

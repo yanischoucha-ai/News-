@@ -5,10 +5,10 @@ const T = {
   fr: {
     h1: 'Rapport photo PDF gratuit : chantier, état des lieux, photos avant / après',
     intro: 'Prenez ou glissez vos photos, ajoutez une légende, entourez un défaut, signez : vous obtenez un rapport PDF propre et daté. <strong>Vos photos ne quittent jamais votre appareil</strong> : tout se fait dans votre navigateur, sans compte, sans envoi sur un serveur, et même sans réseau une fois la page ouverte.',
-    badges: ['Gratuit, sans limite', 'Sans inscription', 'Fonctionne hors ligne', 'Photos d’iPhone (HEIC)', 'Signature au doigt', 'Brouillon gardé sur l’appareil'],
+    badges: ['Gratuit, sans limite', 'Sans inscription', 'Fonctionne hors ligne', 'Photos d’iPhone (HEIC)'],
     install: 'Installer l’outil sur cet appareil', iosHint: 'Sur iPhone : touchez Partager puis « Sur l’écran d’accueil » pour l’avoir comme une appli.',
     kind: 'Type de rapport', kinds: [['chantier', 'Rapport de chantier (avant / pendant / après)'], ['location', 'État des lieux photo d’un logement loué'], ['simple', 'Photos en PDF, sans en-tête'], ['autre', 'Autre rapport photo']],
-    s1: '1. Vos informations', s2: '2. Vos photos', s3: '3. Options du PDF',
+    s1: '2. Le rapport', s2: '1. Vos photos', s3: '3. Le PDF', more: 'Vos coordonnées, client, adresse, logo (facultatif)', opts: 'Plus d’options : horodatage, GPS, empreintes, signature',
     f: { title: 'Titre du rapport', company: 'Votre nom ou entreprise', contact: 'Téléphone, e-mail, SIRET (facultatif)', client: 'Client ou voyageur', address: 'Adresse du chantier ou du logement', date: 'Date d’intervention ou du séjour', ref: 'Référence (n° de devis, de réservation…)', notes: 'Observations générales', logo: 'Logo (facultatif)' },
     ph: { title: 'Rapport de chantier', company: 'Dupont Plomberie', contact: '06 00 00 00 00 · contact@exemple.fr', client: 'M. et Mme Martin', address: '12 rue des Lilas, 69003 Lyon', ref: 'Devis n° 2026-118', notes: 'Remplacement du ballon d’eau chaude. Ancien ballon évacué.' },
     remember: 'Retenir mes coordonnées et mon logo sur cet appareil (rien n’est envoyé)',
@@ -27,10 +27,10 @@ const T = {
   en: {
     h1: 'Free photo report PDF maker: job site, rental inspection, before and after photos',
     intro: 'Take or drop your photos, add captions, circle a defect, sign: you get a clean, dated PDF report. <strong>Your photos never leave your device</strong>: everything runs in your browser, with no account, no upload to a server, and even no signal once the page is open.',
-    badges: ['Free, no limits', 'No signup', 'Works offline', 'iPhone photos (HEIC)', 'Finger signature', 'Draft saved on your device'],
+    badges: ['Free, no limits', 'No signup', 'Works offline', 'iPhone photos (HEIC)'],
     install: 'Install the tool on this device', iosHint: 'On iPhone: tap Share, then “Add to Home Screen” to use it like an app.',
     kind: 'Report type', kinds: [['chantier', 'Job site report (before / during / after)'], ['location', 'Rental property photo inspection'], ['simple', 'Photos to PDF, no header'], ['autre', 'Other photo report']],
-    s1: '1. Your details', s2: '2. Your photos', s3: '3. PDF options',
+    s1: '2. The report', s2: '1. Your photos', s3: '3. The PDF', more: 'Your details, customer, address, logo (optional)', opts: 'More options: timestamp, GPS, fingerprints, signature',
     f: { title: 'Report title', company: 'Your name or company', contact: 'Phone, email, license number (optional)', client: 'Customer or guest', address: 'Job site or property address', date: 'Date of work or stay', ref: 'Reference (estimate or booking number)', notes: 'General notes', logo: 'Logo (optional)' },
     ph: { title: 'Job site photo report', company: 'Smith Plumbing LLC', contact: '(555) 010-0000 · office@example.com', client: 'John and Mary Miller', address: '1200 Oak Street, Austin, TX', ref: 'Estimate #2026-118', notes: 'Water heater replaced. Old unit hauled away.' },
     remember: 'Remember my details and logo on this device (nothing is sent)',
@@ -55,17 +55,24 @@ const chk = (id, label, on) => `<label class="pr-check"><input type="checkbox" i
 function body(lang) {
   const t = T[lang]; const fr = lang === 'fr';
   return `<main class="s-page s-tool pr-tool" data-tool="photo" data-lang="${lang}">
-<h1>${t.h1}</h1>
-<p class="s-intro">${t.intro}</p>
-<ul class="pr-badges">${t.badges.map((b) => `<li>${b}</li>`).join('')}</ul>
+${require('./tools-ui').toolHead('photo', lang, t.h1, t.intro, t.badges)}
 <p class="pr-install"><button type="button" id="pr-install" class="pr-secondary" hidden>⬇ ${t.install}</button><small id="pr-ioshint" hidden>${t.iosHint}</small></p>
 <noscript><p class="pr-warn">${fr ? 'Cet outil a besoin de JavaScript.' : 'This tool needs JavaScript.'}</p></noscript>
+<div class="pr-app">
+<section class="pr-step">
+<h2>${t.s2}</h2>
+<label class="pr-drop" id="pr-drop" for="pr-files"><span>${t.drop} <u>${t.pick}</u></span><small>${t.dropHint}</small><input id="pr-files" type="file" accept="image/*,.heic,.heif" multiple></label>
+<p class="pr-cam"><label class="pr-secondary" for="pr-camera">${t.camera}</label><input id="pr-camera" type="file" accept="image/*" capture="environment"></p>
+<div class="pr-bar"><span id="pr-count">${t.empty}</span><button type="button" id="pr-sort" disabled>${t.sort}</button><button type="button" id="pr-clear" disabled>${t.clear}</button></div>
+<ol class="pr-list" id="pr-list"></ol>
+</section>
 <section class="pr-step">
 <h2>${t.s1}</h2>
 <div class="pr-grid">
 <div class="s-field"><label for="pr-kind">${t.kind}</label>${sel('kind', t.kinds, 'chantier')}</div>
 ${inp('title', t.f.title, t.ph.title)}
-<div class="pr-hdr">
+</div>
+<details class="tk-fold pr-hdr"><summary>${t.more}</summary><div class="pr-grid">
 ${inp('company', t.f.company, t.ph.company)}
 ${inp('contact', t.f.contact, t.ph.contact)}
 ${inp('client', t.f.client, t.ph.client)}
@@ -75,15 +82,8 @@ ${inp('ref', t.f.ref, t.ph.ref)}
 <div class="s-field pr-wide"><label for="pr-notes">${t.f.notes}</label><textarea id="pr-notes" rows="3" placeholder="${t.ph.notes}"></textarea></div>
 <div class="s-field"><label for="pr-logo">${t.f.logo}</label><input id="pr-logo" type="file" accept="image/png,image/jpeg,image/webp"><img id="pr-logo-prev" alt="" hidden><button type="button" id="pr-logo-rm" class="pr-link" hidden>${fr ? 'Retirer le logo' : 'Remove logo'}</button></div>
 </div>
-</div>
 ${chk('remember', t.remember, false)}
-</section>
-<section class="pr-step">
-<h2>${t.s2}</h2>
-<label class="pr-drop" id="pr-drop" for="pr-files"><span>${t.drop} <u>${t.pick}</u></span><small>${t.dropHint}</small><input id="pr-files" type="file" accept="image/*,.heic,.heif" multiple></label>
-<p class="pr-cam"><label class="pr-secondary" for="pr-camera">${t.camera}</label><input id="pr-camera" type="file" accept="image/*" capture="environment"></p>
-<div class="pr-bar"><span id="pr-count">${t.empty}</span><button type="button" id="pr-sort" disabled>${t.sort}</button><button type="button" id="pr-clear" disabled>${t.clear}</button></div>
-<ol class="pr-list" id="pr-list"></ol>
+</details>
 </section>
 <section class="pr-step">
 <h2>${t.s3}</h2>
@@ -92,6 +92,7 @@ ${chk('remember', t.remember, false)}
 <div class="s-field"><label for="pr-size">${t.size}</label>${sel('size', t.sizes, fr ? 'a4' : 'letter')}</div>
 <div class="s-field"><label for="pr-quality">${t.quality}</label>${sel('quality', t.qualities, 'std')}</div>
 </div>
+<details class="tk-fold"><summary>${t.opts}</summary>
 ${chk('odate', t.oDate, true)}
 ${chk('ostamp', t.oStamp, false)}
 ${chk('ogps', t.oGps, false)}
@@ -103,11 +104,13 @@ ${chk('osign', t.oSign, false)}
 <div class="pr-bar">${inp('signname', t.signName, '')}<button type="button" id="pr-signclear">${t.signClear}</button></div>
 </div>
 ${chk('ocredit', t.oCredit, true)}
+</details>
+</section>
 <div class="pr-go"><button type="button" id="pr-go" class="pr-primary" disabled>${t.go}</button><span id="pr-status" role="status" aria-live="polite"></span></div>
 <div id="pr-done" class="pr-done" hidden><a id="pr-dl" class="pr-primary" download>${t.again}</a><button type="button" id="pr-share" hidden>${t.share}</button></div>
 <p class="s-form-note" id="pr-draftnote">${t.draft}</p>
 <p class="s-form-note">${t.privacy} <button type="button" id="pr-fresh" class="pr-link">${t.fresh}</button></p>
-</section>
+</div>
 <dialog id="pr-ann" class="pr-ann" aria-labelledby="pr-ann-t">
 <div class="pr-ann-head"><strong id="pr-ann-t">${t.ann.title}</strong> <small>${t.ann.hint}</small></div>
 <canvas id="pr-ann-c"></canvas>

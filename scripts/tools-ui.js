@@ -16,19 +16,23 @@ const META = {
   tarif: { who: ['artisans'], fr: ['Chiffre d’affaires nécessaire', 'Heures vraiment facturables', 'Cotisations de micro-entreprise incluses'], en: ['Revenue you actually need', 'Truly billable hours', 'Self-employment tax included'] },
   saas: { who: ['saas'], fr: ['CAC et délai de récupération', 'LTV et ratio LTV / CAC', 'Avec vos propres chiffres'], en: ['CAC and payback period', 'LTV and LTV / CAC ratio', 'With your own numbers'] },
 };
+const KIND = { photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, _: { fr: 'Calculateur', en: 'Calculator' } };
+const kind = (t, lang) => (KIND[t.id] || KIND._)[lang];
 const go = (t, lang) => t[lang].go || (lang === 'fr' ? 'Ouvrir le calculateur →' : 'Open the calculator →');
 const whoTags = (t, lang) => (META[t.id] ? META[t.id].who : []).map((w) => `<span class="tl-who">${WHO[w][lang]}</span>`).join('');
 const pts = (t, lang) => (META[t.id] ? `<ul class="tl-pts">${META[t.id][lang].map((p) => `<li>${p}</li>`).join('')}</ul>` : '');
+const tag = (t, lang) => `<span class="tl-tag">${icon(t.id, 'tl-ico')}<span><b>${kind(t, lang)}</b><i>${whoTags(t, lang)}</i></span></span>`;
 
+// Carte d'outil (page Outils, rubriques) : icône, type, public, titre, description, bouton.
 function row(EX, t, lang, esc) {
   const who = META[t.id] ? META[t.id].who.join(' ') : '';
-  return `<li class="tl-row" data-who="${who}"><a href="${EX.toolPath(t, lang)}"><span>${whoTags(t, lang)}</span><strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-desc">${esc(t[lang].desc)}</span><span class="tl-read">${go(t, lang).replace(' →', '')}</span></a></li>`;
+  return `<li class="tl-card" data-who="${who}"><a href="${EX.toolPath(t, lang)}">${tag(t, lang)}<strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-desc">${esc(t[lang].desc)}</span><span class="tl-go">${go(t, lang).replace(' →', '')}</span></a></li>`;
 }
 const card = (EX, t, lang, esc) => row(EX, t, lang, esc);
 const doc = (lang, eager) => `<figure class="tl-sample"><img src="/assets/img/tools/rapport-photo-exemple-${lang}.jpg" srcset="/assets/img/tools/rapport-photo-exemple-${lang}-sm.jpg 400w, /assets/img/tools/rapport-photo-exemple-${lang}.jpg 640w" sizes="(max-width: 760px) 70vw, 320px" width="640" height="${lang === 'fr' ? 905 : 828}" alt="${lang === 'fr' ? 'Page d’un rapport photo PDF créé avec l’outil : deux photos datées et légendées, un défaut entouré en rouge' : 'Page of a photo report PDF made with the tool: two dated, captioned photos with a defect circled in red'}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"><figcaption>${lang === 'fr' ? 'Un vrai rapport créé avec l’outil (exemple). Photos : Unsplash.' : 'A real report made with the tool (sample). Photos: Unsplash.'}</figcaption></figure>`;
 function feature(EX, t, lang, esc, eager) {
   const fr = lang === 'fr';
-  return `<div class="tl-une" data-who="${META[t.id].who.join(' ')}"><div class="tl-une-txt"><span class="tl-kicker">${fr ? 'Nouveau' : 'New'}<em>${fr ? 'Outil gratuit' : 'Free tool'}</em></span><a class="tl-name" href="${EX.toolPath(t, lang)}">${esc(t[lang].title)}</a><span class="tl-desc">${esc(t[lang].desc)}</span>${pts(t, lang)}<a class="tl-btn" href="${EX.toolPath(t, lang)}">${go(t, lang).replace(' →', '')}</a></div><a class="tl-une-img" href="${EX.toolPath(t, lang)}" tabindex="-1" aria-hidden="true">${doc(lang, eager)}</a></div>`;
+  return `<div class="tl-une" data-who="${META[t.id].who.join(' ')}"><div class="tl-une-txt"><span class="tl-kicker">${fr ? 'Nouveau' : 'New'}</span>${tag(t, lang)}<a class="tl-name" href="${EX.toolPath(t, lang)}">${esc(t[lang].title)}</a><span class="tl-desc">${esc(t[lang].desc)}</span>${pts(t, lang)}<a class="tl-btn" href="${EX.toolPath(t, lang)}">${go(t, lang).replace(' →', '')}</a></div><a class="tl-une-img" href="${EX.toolPath(t, lang)}" tabindex="-1" aria-hidden="true">${doc(lang, eager)}</a></div>`;
 }
 
 const BADGES = { fr: ['Gratuit', 'Sans inscription', 'Rien n’est envoyé', 'Téléphone et ordinateur'], en: ['Free', 'No signup', 'Nothing is uploaded', 'Phone and computer'] };
@@ -55,9 +59,11 @@ function indexBody(EX, lang, esc) {
 <header class="tl-hero"><span class="tl-eyebrow">${fr ? 'La boîte à outils de la rédaction' : 'The newsroom toolbox'}</span>
 <h1>${fr ? 'Outils gratuits pour hôtes, artisans et éditeurs de SaaS' : 'Free tools for hosts, contractors and SaaS founders'}</h1>
 <p class="tl-lead">${fr ? 'Pour décider avec vos propres chiffres et produire des documents propres, en quelques minutes.' : 'To decide with your own numbers and produce clean documents, in minutes.'}</p>
-<p class="tl-promise">${BADGES[lang].map((b) => `<span>${b}</span>`).join('')}</p></header>
+<ul class="tl-promise">${BADGES[lang].map((b) => `<li>${b}</li>`).join('')}</ul></header>
 <div class="tl-filter" role="group" aria-label="${fr ? 'Filtrer par public' : 'Filter by audience'}"><span>${fr ? 'Pour' : 'For'}</span>${chips.map(([k, l], i) => `<button type="button" data-f="${k}"${i ? ' aria-pressed="false"' : ' aria-pressed="true"'}>${l}</button>`).join('')}</div>
-<div class="tl-top">${feature(EX, first, lang, esc, true)}<aside class="tl-side"><h2 class="j-side-h"><span>${fr ? 'Les calculateurs' : 'Calculators'}</span></h2><ol class="tl-index tl-compact">${rest.map((t) => row(EX, t, lang, esc)).join('')}</ol></aside></div>
+${feature(EX, first, lang, esc, true)}
+<h2 class="tl-h2">${fr ? 'Calculateurs : décidez avec vos chiffres' : 'Calculators: decide with your numbers'}</h2>
+<ul class="tl-cards">${rest.map((t) => row(EX, t, lang, esc)).join('')}</ul>
 <section class="tl-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
 <script>(function(){var b=document.querySelectorAll('.tl-filter button'),c=document.querySelectorAll('.tl-page [data-who]');b.forEach(function(x){x.addEventListener('click',function(){var f=x.getAttribute('data-f');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false');});c.forEach(function(e){e.hidden=f!=='all'&&(' '+e.getAttribute('data-who')+' ').indexOf(' '+f+' ')<0;});});});})();</script>
 </main>`;
@@ -73,8 +79,29 @@ function homeSection(EX, lang, esc) {
   return `<section class="tl-home" id="outils"><div class="j-wrap">
 <h2 class="j-side-h"><span>${fr ? 'Outils gratuits, sans inscription' : 'Free tools, no signup'}</span><a href="${home}">${fr ? 'Tous les outils →' : 'All tools →'}</a></h2>
 ${feature(EX, first, lang, esc)}
-<ol class="tl-index">${rest.map((t) => `<li class="tl-row"><a href="${EX.toolPath(t, lang)}"><strong class="tl-name">${esc(t[lang].title)}</strong><span>${whoTags(t, lang)}</span></a></li>`).join('')}</ol>
+<ul class="tl-cards tl-mini">${rest.map((t) => `<li class="tl-card"><a href="${EX.toolPath(t, lang)}">${tag(t, lang)}<strong class="tl-name">${esc(t[lang].title)}</strong><span class="tl-go">${go(t, lang).replace(' →', '')}</span></a></li>`).join('')}</ul>
 </div></section>`;
 }
 
-module.exports = { icon, card, feature, indexBody, indexLd, homeSection, META, WHO };
+// Champ numérique avec l'unité affichée dans la case (€, %, ans…), lue dans la parenthèse finale du libellé.
+const UNITS = /^(€|\$|%|€\/mois|€\/an|\$\/month|\$\/year|nuits|nights|années|ans|years|mois|months|heures|hours|h|jours|days)$/;
+function unitOf(label) {
+  const m = /\(([^()]*)\)\s*$/.exec(label); if (!m) return '';
+  const u = m[1].trim(); if (UNITS.test(u)) return u;
+  const first = u.split(/[ ,]/)[0]; return /^(€|\$|%)$/.test(first) ? first : '';
+}
+function numField(pre, name, label, val, step = 'any', hint = '') {
+  const u = unitOf(label);
+  const inp = `<input id="${pre}-${name}" name="${name}" type="number" inputmode="decimal" step="${step}" min="0" value="${val}">`;
+  return `<div class="s-field"><label for="${pre}-${name}">${label}</label>${u ? `<span class="tk-in">${inp}<span class="tk-u" aria-hidden="true">${u}</span></span>` : inp}${hint ? `<small>${hint}</small>` : ''}</div>`;
+}
+// En-tête commun des pages d'outil : type d'outil, titre, promesse.
+function toolHead(id, lang, h1, intro, badges) {
+  const fr = lang === 'fr'; const k = (KIND[id] || KIND._)[lang];
+  return `<p class="tk-kick">${icon(id, 'tl-ico')}<span>${fr ? 'Outil gratuit' : 'Free tool'} · ${k}</span></p>
+<h1>${h1}</h1>
+<p class="s-intro">${intro}</p>
+<ul class="tl-promise">${(badges || BADGES[lang]).map((b) => `<li>${b}</li>`).join('')}</ul>`;
+}
+
+module.exports = { numField, toolHead, icon, card, feature, indexBody, indexLd, homeSection, META, WHO };

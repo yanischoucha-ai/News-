@@ -1,5 +1,6 @@
 // Calculateur de rentabilité nette d'une location courte durée : HTML rendu au build (FR France / EN US).
 // Le calcul se fait côté navigateur avec assets/js/calc-lcd.js (aucune donnée envoyée).
+const TUI = require('./tools-ui');
 const num = (n, label, val, hint, step = 'any') => ({ n, label, val, hint, step });
 const CFG = {
   fr: {
@@ -57,7 +58,7 @@ const CFG = {
 
 const fieldHtml = (f) => {
   if (f.sel) return `<div class="s-field"><label for="c-${f.n}">${f.label}</label><select id="c-${f.n}" name="${f.n}">${f.sel.map((o) => `<option value="${o[0]}"${o[0] === f.val ? ' selected' : ''}>${o[1]}</option>`).join('')}</select>${f.hint ? `<small>${f.hint}</small>` : ''}</div>`;
-  return `<div class="s-field"><label for="c-${f.n}">${f.label}</label><input id="c-${f.n}" name="${f.n}" type="number" inputmode="decimal" step="${f.step}" min="0" value="${f.val}">${f.hint ? `<small>${f.hint}</small>` : ''}</div>`;
+  return TUI.numField('c', f.n, f.label, f.val, f.step, f.hint);
 };
 
 function body(lang, extra) {
@@ -90,11 +91,10 @@ function body(lang, extra) {
     ? `<p>Pour aller plus loin : <a href="/fr/investir-location-courte-duree-2026">investir en location courte durée en 2026</a> (plafonds, commission, exemple chiffré), <a href="/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027">DPE et travaux</a>.</p>`
     : `<p>Further reading: <a href="/en/airbnb-host-plateau-3-listings">going from 2 to 3 short-term rentals</a> (time cost, the IRS 7-day rule and personal-use days).</p>`;
   return `<main class="s-page s-tool s-calc" data-tool="calc-lcd" data-lang="${lang}">
-<h1>${title}</h1>
-<p class="s-intro">${intro}</p>
+${TUI.toolHead('hotes', lang, title, intro)}
 <div class="calc-grid">
 <form class="calc-form" aria-label="${fr ? 'Hypothèses' : 'Inputs'}">
-${c.groups.map((g) => `<fieldset><legend>${g.t}</legend>${g.f.map(fieldHtml).join('')}</fieldset>`).join('\n')}
+${c.groups.map((g, i) => i < 2 ? `<fieldset><legend>${g.t}</legend>${g.f.map(fieldHtml).join('')}</fieldset>` : `<details class="tk-fold"><summary>${g.t}<small>${fr ? 'Valeurs d’exemple : ouvrez pour mettre les vôtres' : 'Example values: open to enter yours'}</small></summary><fieldset aria-label="${g.t}">${g.f.map(fieldHtml).join('')}</fieldset></details>`).join('\n')}
 <div class="calc-actions"><button type="button" id="c-copy">${t.copy}</button><button type="button" id="c-print">${t.print}</button><button type="button" id="c-reset">${t.reset}</button><span id="c-msg" role="status"></span></div>
 </form>
 <div class="calc-out" aria-live="polite">

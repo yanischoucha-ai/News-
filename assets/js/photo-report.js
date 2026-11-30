@@ -130,13 +130,15 @@
     if (restoring) return; clearTimeout(saveT);
     saveT = setTimeout(function () { idb('readwrite', function (st) { return st.put(snapshot(), 'draft'); }).catch(function (e) { if (e && /quota/i.test(e.name + e.message)) status(L.quota); }); }, 700);
   }
+  // Ouvre les volets repliés qui contiennent déjà des valeurs (brouillon ou coordonnées retenues).
+  function unfold() { Array.prototype.forEach.call(document.querySelectorAll('.pr-tool .tk-fold'), function (d) { if (d.querySelector('input:not([type=checkbox]):not([type=file]):not([type=date]), textarea') && Array.prototype.some.call(d.querySelectorAll('input[type=text], textarea'), function (e) { return e.value; })) d.open = true; }); }
   function restore() {
     return idb('readonly', function (st) { return st.get('draft'); }).then(function (d) {
       if (!d || !d.items) return;
       restoring = true; pdfLib().catch(function () { });
       FIELDS.forEach(function (k) { if (d.f && d.f[k] != null && d.f[k] !== '') $(k).value = d.f[k]; });
       CHECKS.forEach(function (k) { if (d.o && k in d.o) $(k).checked = d.o[k]; });
-      $('signbox').hidden = !$('osign').checked; syncKind();
+      $('signbox').hidden = !$('osign').checked; syncKind(); unfold();
       var list = d.items.map(function (x) { x.taken = x.taken ? new Date(x.taken) : null; x.ann = x.ann || []; seq = Math.max(seq, x.id); return x; });
       return list.reduce(function (p, x) { return p.then(function () { return thumb(x).then(function () { items.push(x); }).catch(function () { }); }); }, Promise.resolve()).then(function () {
         restoring = false; renderList(); if (items.length) status(L.restored(items.length));
@@ -271,7 +273,7 @@
   var mem = load(MEM);
   if (mem) { $('remember').checked = true; $('company').value = mem.company || ''; $('contact').value = mem.contact || ''; if (mem.kind) $('kind').value = mem.kind; if (mem.logo) setLogo(mem.logo); }
   else { var lg = load(LOGO); if (lg) setLogo(lg); }
-  syncKind();
+  syncKind(); unfold();
   $('fresh').addEventListener('click', function () {
     if (!window.confirm(L.confirmFresh)) return;
     items.forEach(function (it) { URL.revokeObjectURL(it.thumb); }); items = [];

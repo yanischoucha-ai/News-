@@ -128,7 +128,7 @@ ${contactForm('en')}
 };
 
 // ── Outils gratuits (un par pilier) ──────────────────────────────────────────
-const F = (id, label, val, step = 'any') => `<div class="s-field"><label for="t-${id}">${label}</label><input id="t-${id}" name="${id}" type="number" inputmode="decimal" step="${step}" min="0" value="${val}"></div>`;
+const F = (id, label, val, step = 'any') => require('./tools-ui').numField('t', id, label, val, step);
 const TOOLS = [
   { id: 'hotes', slug: { fr: 'calculateur-rentabilite-location-courte-duree', en: 'short-term-rental-profit-calculator' },
     fr: { title: 'Calculateur de rentabilité nette d’une location courte durée', desc: 'Du tarif à la nuit au revenu net par mois et au rendement : refaites le calcul avec vos propres chiffres, sans inscription.',
@@ -344,9 +344,8 @@ function toolBody(t, lang, related = []) {
   if (t.id === 'hotes') return require('./calc-lcd').body(lang).replace(/<\/main>\s*$/, () => `${more}\n${ui}\n</main>`);
   if (t.id === 'photo') return require('./photo-report').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   const c = t[lang]; const fr = lang === 'fr';
-  return `<main class="s-page s-tool" data-tool="${t.id}" data-lang="${lang}">
-<h1>${c.title}</h1>
-<p class="s-intro">${c.intro}</p>
+  return require('./prerender-tools').inject(`<main class="s-page s-tool" data-tool="${t.id}" data-lang="${lang}">
+${require('./tools-ui').toolHead(t.id, lang, c.title, c.intro)}
 <form class="s-form-stack s-tool-form">
 ${c.fields.map((f) => F(f[0], f[1], f[2])).join('\n')}
 </form>
@@ -362,7 +361,7 @@ ${c.fields.map((f) => F(f[0], f[1], f[2])).join('\n')}
 ${more}
 <script src="/assets/js/tools.js" defer></script>
 ${ui}
-</main>`;
+</main>`, t.id, lang, c.fields);
 }
 
 module.exports = { PAGES, CONTENT, TOOLS, SEO, NAMES, toolPath, toolBody, contactForm };

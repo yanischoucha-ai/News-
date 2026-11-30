@@ -251,6 +251,9 @@ const kick = (cat, lang) => (SHORT[cat] && SHORT[cat][lang]) || catById(cat)[lan
 const jItem = (a, lang, withDesc) => `<a class="j-item${imgOf(a.slug) ? ' has-img' : ''}" href="${prettyUrl(a.slug)}">${thumb(a, lang)}<span class="j-kicker">${esc(kick(a.cat, lang))}</span><h3>${esc(a.title)}</h3>${withDesc && a.desc ? `<p>${esc(a.desc)}</p>` : ''}<span class="j-meta">${fmt(a.date, lang)}${a.min ? ` · ${a.min} ${T[lang].readMin}` : ''}</span></a>`;
 
 
+// Exemple chiffré d'un calculateur (valeurs par défaut), pour llms.txt.
+const toolExample = (t) => { if (t.custom || !t.en.fields || t.id === 'hotes') return ''; try { const v = require('./prerender-tools').prerender(t.id, 'en', t.en.fields).verdict; return v ? ` Worked example with the default inputs: ${v}` : ''; } catch (e) { return ''; } };
+const TOOLS_UPDATED = '2026-11-30'; // dernière refonte des outils : à changer quand un outil change vraiment
 const parisToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
 
 function buildLangIndex(lang, published, schedule) {
@@ -279,7 +282,7 @@ ${toolsSection(lang)}
 const TOOL_HOME = (lang) => `/${lang}/${lang === 'fr' ? 'outils' : 'tools'}`;
 const TUI = require('./tools-ui');
 function toolCards(lang, ids) {
-  return `<ol class="tl-index">${EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => TUI.card(EX, t, lang, esc)).join('')}</ol>`;
+  return `<ul class="tl-cards">${EX.TOOLS.filter((t) => !ids || ids.includes(t.id)).map((t) => TUI.card(EX, t, lang, esc)).join('')}</ul>`;
 }
 function toolsSection(lang) { return TUI.homeSection(EX, lang, esc); }
 function buildToolsIndex(lang) {
@@ -492,7 +495,7 @@ ${L('en').join('\n') || '- (coming)'}
 ${L('fr').join('\n') || '- (à venir)'}
 
 ## Free tools (run in the browser, no signup)
-${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.en.desc}${EX.NAMES[t.id] ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''} Français : [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')})${EX.NAMES[t.id] ? ' (aussi : ' + EX.NAMES[t.id].fr.slice(0, 6).join(' ; ') + ')' : ''}.`).join('\n')}
+${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.en.desc}${toolExample(t)}${EX.NAMES[t.id] ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''} Français : [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')})${EX.NAMES[t.id] ? ' (aussi : ' + EX.NAMES[t.id].fr.slice(0, 6).join(' ; ') + ')' : ''}.`).join('\n')}
 
 ## Community authors
 - [Community voices](${DOMAIN}/en/community): pieces by independent authors, published without editorial review, links marked nofollow.
@@ -559,7 +562,7 @@ function buildTool(t, lang, listed) {
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
     lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
-    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: EX.NAMES[t.id][lang].join(', ') } : {}), description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' } },
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: EX.NAMES[t.id][lang].join(', ') } : {}), description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: t.updated || TOOLS_UPDATED, isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
   }));
 }
 
