@@ -279,13 +279,13 @@ function buildToolsIndex(lang) {
   const fr = lang === 'fr'; const p = TOOL_HOME(lang);
   const alt = { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') };
   const title = fr ? 'Outils gratuits pour hôtes, artisans et éditeurs de SaaS' : 'Free tools for hosts, contractors and SaaS founders';
-  const desc = fr ? 'Calculateurs gratuits, sans inscription : rentabilité d’une location courte durée, coût d’un appel manqué, CAC et délai de récupération.' : 'Free calculators, no signup: short-term rental profitability, cost of a missed call, CAC and payback period.';
+  const desc = fr ? 'Calculateurs gratuits, sans inscription : rentabilité d’une location courte durée, coût d’un appel manqué, tarif horaire artisan, CAC.' : 'Free calculators, no signup: short-term rental profitability, missed call cost, contractor hourly rate, CAC.';
   wr(p.slice(1) + '/index.html', shell({ lang, title: `${title} | ${BRAND}`, desc, urlPath: p, alt, current: 'tools', body: `<main class="s-page"><h1>${title}</h1><p class="s-intro">${fr ? 'Chaque outil se calcule dans votre navigateur, rien n’est envoyé. Les valeurs affichées sont des exemples : remplacez-les par les vôtres.' : 'Every tool runs in your browser and nothing is sent. The values shown are examples: replace them with yours.'}</p><div class="tool-cards">${toolCards(lang)}</div></main>`, jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url: DOMAIN + p, inLanguage: T[lang].locale } }));
 }
 
 function pillarExtras(lang, cat, list) {
   const fr = lang === 'fr';
-  const tools = EX.TOOLS.filter((t) => t.id === cat.id);
+  const tools = EX.TOOLS.filter((t) => (t.cat || t.id) === cat.id);
   const src = new Map();
   list.forEach((a) => {
     const f = path.join(ROOT, a.slug.replace(/^\//, ''));
@@ -371,7 +371,7 @@ function processArticle(file, lang) {
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));
   }
   const pcx = SLUG_CAT[slug];
-  if (pcx) { const tl = EX.TOOLS.find((t) => t.id === pcx); if (tl) { const box = `<aside class="article-tool"><strong>${lang === 'fr' ? 'À refaire avec vos chiffres' : 'Run it with your numbers'}</strong> <a href="${EX.toolPath(tl, lang)}">${esc(tl[lang].title)}</a> <span>${lang === 'fr' ? '(gratuit, sans inscription)' : '(free, no signup)'}</span></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
+  if (pcx) { const tl = EX.TOOLS.find((t) => (t.articles || []).includes(slug)) || EX.TOOLS.find((t) => t.id === pcx); if (tl) { const box = `<aside class="article-tool"><strong>${lang === 'fr' ? 'À refaire avec vos chiffres' : 'Run it with your numbers'}</strong> <a href="${EX.toolPath(tl, lang)}">${esc(tl[lang].title)}</a> <span>${lang === 'fr' ? '(gratuit, sans inscription)' : '(free, no signup)'}</span></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
   const pc = SLUG_CAT[slug];
   if (pc) html = html.replace(/<span class="article-tag">[^<]*<\/span>/, `<span class="article-tag">${esc(catById(pc)[lang].name).replace(/&amp;/g, '&amp;')}</span>`);
   // À lire aussi : 3 articles indexables du même pilier et de la même langue (rotation, pour que chacun reçoive des liens)
@@ -524,7 +524,7 @@ function buildTool(t, lang) {
   const c = t[lang]; const urlPath = EX.toolPath(t, lang);
   const alt = { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
   wr(urlPath.slice(1) + '.html', shell({
-    lang, title: `${c.title} | ${BRAND}`, desc: c.desc, urlPath, alt, body: EX.toolBody(t, lang), current: t.id,
+    lang, title: `${c.title} | ${BRAND}`, desc: c.desc, urlPath, alt, body: EX.toolBody(t, lang), current: t.cat || t.id,
     jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, applicationCategory: 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' } },
   }));
 }

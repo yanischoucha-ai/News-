@@ -69,6 +69,8 @@ Les trois produits sont opérationnels et attendent leurs premiers clients (conf
 - Statut (confirmé par l'éditeur le 21 nov. 2026) : l'outil est opérationnel, y compris la publication, et peut être décrit au présent. Ne rien affirmer au-delà de ce qu'affichent les pages officielles de mayapilot.com ; en cas de doute sur une fonction (Facebook, paiement en ligne), ne pas la citer. Il n'a pas encore de clientèle : aucun client, résultat ou témoignage à citer.
 - Interdit : les chiffres des exemples du site (visiteurs, abonnés, MRR : ils sont fictifs), « Kinélys / Devisimo / Coachéo » comme cas réels, toute promesse de clients gagnés.
 
+- **Constat du 30 nov. 2026 (page officielle relue par le manager, prime sur la ligne « Statut » tant que la page n'a pas changé)** : la page affiche « Disponible » pour la lecture du site et la stratégie, « En construction » pour la rédaction des posts et la validation, « Instagram en construction, Facebook bientôt » pour la publication, et « Le paiement en ligne n'est pas encore ouvert ». LinkedIn n'est pas cité. Dans un article : ne présenter au présent que l'analyse de stratégie gratuite ; ne pas parler de rédaction ni de publication disponibles ; ne jamais le citer comme outil LinkedIn. Relire la page avant chaque mention.
+
 ### AlturaCom (AlturaCom) : https://alturacom-production.odoo.com
 - Agence de communication digitale : sites web et e-commerce, contenu et réseaux sociaux de marque, production vidéo, acquisition et SEO. Devis gratuit.
 - Contact : formulaire sur https://alturacom-production.odoo.com/contactus
