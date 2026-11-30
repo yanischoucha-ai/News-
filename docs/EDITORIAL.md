@@ -2,6 +2,16 @@
 
 Source unique de vérité pour les 7 tâches planifiées (une par jour de semaine, 7h00 Paris). Chaque exécution produit **2 articles : 1 FR + 1 EN**, avec pour objectif d'être les meilleurs articles possibles sur leur sujet : plus utiles, plus précis et mieux sourcés que ce que le lecteur trouve en première page de Google.
 
+## Cap fixé par le propriétaire (30 nov. 2026 — hyper important)
+
+Toujours des articles de qualité : c'est ce qui paye à court et à long terme. Le but est d'avoir du trafic, pour promouvoir gratuitement ses applications et potentiellement gagner de l'argent avec le site.
+
+- L'actualité seule ne suffit pas : sur une grosse actualité, les grands médias passent souvent devant un site récent.
+- La meilleure chance du site : expliquer ce que la nouveauté change concrètement. Pas « une nouvelle règle est sortie », mais « est-ce que je suis concerné, combien ça me coûte, que dois-je faire et avant quand ? ».
+- Les questions pratiques sont tapées pendant des mois, alors qu'une actualité s'essouffle vite. Quand une règle change, mettre à jour un ancien article peut valoir mieux que d'en écrire un nouveau.
+- La qualité avant la vitesse : un article rapide mais faux ou creux fait du tort. Les chiffres sont vérifiés à la source.
+- Le manager (8h) est autonome et autorisé à prendre des initiatives pour tenir ce cap. Restent au propriétaire : piliers, marchés, rythme, dépenses, publicité ou revenus, prises de contact ou publications hors du site.
+
 ## Actualité et recherche d'abord (consigne du propriétaire, 30 nov. 2026 — PRIME sur tout le reste, y compris les prompts des tâches planifiées)
 
 Les sujets ne sont plus planifiés à l'avance. Chaque article répond à une question que des gens tapent vraiment, de préférence parce que quelque chose vient de changer. Le tableau SCHEDULE n'enregistre que les articles publiés : l'absence d'entrée du jour avant publication est normale, `new-article.js` la crée.
