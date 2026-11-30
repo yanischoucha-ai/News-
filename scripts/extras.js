@@ -174,8 +174,8 @@ const TOOLS = [
       limits: 'Federal and state income tax, the half self-employment tax deduction, the 0.9% Additional Medicare Tax (over $200,000 for single filers), other wage income that uses up the wage base, materials and markup are not computed. This is a floor, not a market price. Figures are for 2026: check the wage base again for 2027. Information, not tax advice.',
       sources: [['https://www.irs.gov/taxtopics/tc554', 'Topic no. 554, Self-employment tax, Internal Revenue Service'], ['https://www.ssa.gov/oact/cola/cbb.html', 'Contribution and benefit base, Social Security Administration (2026: $184,500)'], ['https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes', 'Self-employment tax (Social Security and Medicare taxes), Internal Revenue Service']] } },
   { id: 'photo', cat: 'artisans', cats: ['artisans', 'hotes'], date: '2026-11-30', custom: true, slug: { fr: 'rapport-photo-pdf', en: 'photo-report-pdf' },
-    fr: { title: 'Rapport photo PDF (chantier, état des lieux)', desc: 'Vos photos en rapport PDF daté et légendé, avant / après, avec signature : gratuit, sans compte, les photos ne quittent pas votre appareil.', go: 'Créer un rapport →' },
-    en: { title: 'Photo report PDF maker (job site, rental inspection)', desc: 'Turn photos into a dated, captioned PDF report, before and after, with a signature: free, no account, photos never leave your device.', go: 'Make a report →' } },
+    fr: { title: 'Rapport photo PDF (chantier, état des lieux)', desc: 'Photos de chantier ou d’état des lieux en PDF daté et légendé : annotation, signature, hors ligne. Gratuit, sans compte, les photos restent sur votre appareil.', go: 'Créer un rapport →' },
+    en: { title: 'Photo report PDF maker (job site, rental inspection)', desc: 'Turn job site or rental inspection photos into a dated, captioned PDF: markup, signature, works offline. Free, no account, photos stay on your device.', go: 'Make a report →' } },
   { id: 'saas', slug: { fr: 'calculateur-cac-delai-recuperation', en: 'cac-payback-calculator' },
     fr: { title: 'Calculateur de CAC et de délai de récupération', desc: 'Coût d’acquisition client, délai de récupération et LTV/CAC d’un SaaS, calculés avec vos chiffres.',
       intro: 'Entrez vos chiffres (valeurs d’exemple à remplacer). Le calcul se fait dans votre navigateur.',
@@ -227,11 +227,21 @@ const SEO = {
     fr: { seo: 'Rapport photo PDF gratuit : chantier, état des lieux, avant/après', faq: [
       ['Comment faire un rapport photo de chantier en PDF ?', 'Ajoutez vos photos dans l’outil, choisissez l’étape (avant, pendant, après) et écrivez une légende courte pour chacune. Le PDF reprend vos coordonnées, l’adresse, la date de prise de vue de chaque photo et peut recevoir la signature du client.'],
       ['Mes photos sont-elles envoyées sur internet ?', 'Non. Le PDF est fabriqué par votre navigateur, sur votre téléphone ou votre ordinateur. Aucune photo n’est envoyée sur un serveur, et tout est effacé quand vous fermez la page.'],
-      ['La date affichée sous les photos est-elle fiable ?', 'C’est la date de prise de vue enregistrée par l’appareil photo dans le fichier. Elle est juste si l’horloge du téléphone l’était. Quand une photo n’en contient pas, l’outil le signale par un astérisque et affiche la date du fichier.']] },
+      ['La date affichée sous les photos est-elle fiable ?', 'C’est la date de prise de vue enregistrée par l’appareil photo dans le fichier. Elle est juste si l’horloge du téléphone l’était. Quand une photo n’en contient pas, l’outil le signale par un astérisque et affiche la date du fichier.'],
+      ['L’outil marche-t-il sans réseau sur un chantier ?', 'Oui. Une fois la page ouverte, tout fonctionne hors connexion. Vous pouvez aussi l’ajouter à l’écran d’accueil de votre téléphone pour l’ouvrir comme une appli.'],
+      ['Peut-on reprendre un rapport plus tard ?', 'Oui. Le brouillon (photos, légendes, informations) est gardé sur votre appareil, dans le navigateur. Vous pouvez prendre les photos « avant » le premier jour et ajouter les « après » à la fin du chantier.'],
+      ['Comment mettre plusieurs photos dans un seul PDF ?', 'Choisissez « Photos en PDF, sans en-tête », ajoutez vos photos JPG, PNG, WebP ou HEIC, réglez de 1 à 6 photos par page et cliquez sur « Créer le PDF ». Rien n’est envoyé sur internet.'],
+      ['Comment ajouter la date et l’heure sur une photo ?', 'Cochez « Incruster la date et l’heure dans la photo » : l’outil écrit dans l’image la date de prise de vue enregistrée par le téléphone. Une photo sans date enregistrée porte un astérisque.'],
+      ['Est-ce vraiment gratuit et sans limite ?', 'Oui : pas de compte, pas de filigrane imposé, pas de limite de rapports, jusqu’à 150 photos par rapport. Une petite mention « Créé avec Marge Brief » en bas de page peut être retirée d’un clic.']] },
     en: { seo: 'Free photo report PDF maker for contractors and hosts', faq: [
       ['How do I make a job site photo report in PDF?', 'Add your photos to the tool, pick the stage (before, during, after) and write a short caption for each. The PDF includes your details, the address, the date each photo was taken and an optional customer signature.'],
       ['Are my photos uploaded anywhere?', 'No. Your browser builds the PDF on your phone or computer. No photo is sent to a server, and everything is erased when you close the page.'],
-      ['Is the date shown under each photo reliable?', 'It is the date the camera stored in the file, so it is accurate if the phone clock was. When a photo has none, the tool marks it with an asterisk and shows the file date instead.']] },
+      ['Is the date shown under each photo reliable?', 'It is the date the camera stored in the file, so it is accurate if the phone clock was. When a photo has none, the tool marks it with an asterisk and shows the file date instead.'],
+      ['Does it work without signal on a job site?', 'Yes. Once the page is open, everything works offline. You can also add it to your phone’s home screen and open it like an app.'],
+      ['Can I finish a report later?', 'Yes. The draft (photos, captions, details) is kept on your device, in the browser. Shoot the “before” photos on day one and add the “after” photos when the job is done.'],
+      ['How do I combine several photos into one PDF?', 'Choose “Photos to PDF, no header”, add your JPG, PNG, WebP or HEIC photos, pick 1 to 6 photos per page and click “Create the PDF”. Nothing is uploaded.'],
+      ['How do I add the date and time to a photo?', 'Tick “Stamp the date and time onto the photo”: the tool writes the date the phone recorded into the image. A photo with no stored date gets an asterisk.'],
+      ['Is it really free with no limits?', 'Yes: no account, no forced watermark, no limit on reports, up to 150 photos per report. A small “Made with Marge Brief” footer line can be removed with one click.']] },
   },
   saas: {
     fr: { seo: 'Calculateur CAC, payback et LTV d’un SaaS (gratuit)', faq: [
@@ -247,6 +257,29 @@ const SEO = {
 TOOLS.find((t) => t.id === 'artisans').fr.fields.push(['service', 'Prix mensuel d’un service de réponse ou d’un outil que vous envisagez (€, 0 si aucun)', 0]);
 TOOLS.find((t) => t.id === 'artisans').en.fields.push(['service', 'Monthly price of an answering service or tool you are considering ($, 0 if none)', 0]);
 
+// Autres noms sous lesquels les gens cherchent chaque outil (affichés sur la page et déclarés aux moteurs) et fonctions clés.
+const NAMES = {
+  photo: {
+    fr: ['rapport photo de chantier', 'compte rendu de chantier avec photos', 'rapport d’intervention avec photos', 'photos avant / après travaux en PDF', 'état des lieux photo', 'état des lieux avec photos (location, Airbnb, conciergerie)', 'constat photo de dégâts', 'reportage photo de chantier', 'dossier photo PDF', 'mettre plusieurs photos dans un PDF', 'convertir des photos JPG, PNG ou HEIC en PDF', 'photo horodatée (date et heure sur la photo)', 'annoter une photo (entourer, flécher)', 'application rapport de chantier gratuite'],
+    en: ['job site photo report', 'construction photo report', 'contractor photo documentation', 'before and after photo report', 'service report with photos', 'rental property photo inspection', 'move-in / move-out photo checklist', 'Airbnb damage photo report', 'insurance claim photo report', 'combine photos into one PDF', 'JPG, PNG or HEIC to PDF', 'timestamp photos (date and time on photo)', 'mark up photos (circle, arrow)', 'free photo report app'],
+    feat: { fr: ['Photos en PDF daté et légendé', 'Étapes avant / pendant / après ou entrée / sortie', 'Date, heure et GPS lus dans les photos', 'Horodatage incrusté', 'Annotation au doigt', 'Photos d’iPhone (HEIC)', 'Signature au doigt', 'Annexe d’empreintes SHA-256', 'Brouillon gardé sur l’appareil', 'Fonctionne hors ligne, installable', 'Aucun envoi de photo sur un serveur'], en: ['Dated, captioned photo PDF', 'Before / during / after or check-in / check-out stages', 'Date, time and GPS read from photos', 'Stamped timestamp', 'Finger markup', 'iPhone photos (HEIC)', 'Finger signature', 'SHA-256 fingerprint appendix', 'Draft kept on the device', 'Works offline, installable', 'No photo uploaded to a server'] } },
+  hotes: {
+    fr: ['simulateur de rentabilité Airbnb', 'calcul de rentabilité d’une location saisonnière', 'calculateur de cash-flow location courte durée', 'rendement locatif d’un meublé de tourisme', 'micro-BIC ou régime réel : comparaison', 'seuil de rentabilité en taux d’occupation'],
+    en: ['Airbnb profit calculator', 'short-term rental cash flow calculator', 'vacation rental ROI calculator', 'Airbnb break-even occupancy calculator', 'STR net yield calculator'],
+    feat: { fr: ['Net mensuel et cash-flow avant et après impôt', 'Comparaison micro-BIC et réel', 'Seuil d’occupation', 'Scénarios « et si »'], en: ['Monthly net and cash flow before and after tax', 'Break-even occupancy', 'What-if scenarios'] } },
+  artisans: {
+    fr: ['coût d’un appel manqué', 'chiffre d’affaires perdu par les appels sans réponse', 'rentabilité d’une permanence téléphonique', 'rentabilité d’un secrétariat externalisé ou d’un standard IA'],
+    en: ['missed call revenue calculator', 'lost revenue from unanswered calls', 'answering service ROI calculator', 'AI receptionist break-even calculator'],
+    feat: { fr: ['Chantiers et marge perdus par an', 'Seuil de rentabilité d’un service de réponse'], en: ['Jobs and margin lost per year', 'Answering service break-even'] } },
+  tarif: {
+    fr: ['calcul du taux horaire artisan', 'combien facturer de l’heure', 'simulateur de prix de l’heure auto-entrepreneur', 'calculer son tarif horaire en micro-entreprise', 'tarif horaire minimum hors TVA'],
+    en: ['how much to charge per hour as a contractor', 'self-employed hourly rate calculator', 'handyman hourly rate calculator', 'contractor billing rate calculator'],
+    feat: { fr: ['Chiffre d’affaires nécessaire', 'Heures facturables', 'Cotisations micro-entreprise'], en: ['Revenue needed', 'Billable hours', 'Self-employment tax'] } },
+  saas: {
+    fr: ['calcul du CAC', 'coût d’acquisition client', 'ratio LTV / CAC', 'délai de récupération du CAC (payback)'],
+    en: ['customer acquisition cost calculator', 'LTV to CAC ratio calculator', 'CAC payback period calculator', 'SaaS unit economics calculator'],
+    feat: { fr: ['CAC', 'Payback', 'LTV', 'LTV/CAC'], en: ['CAC', 'Payback', 'LTV', 'LTV/CAC'] } },
+};
 // Bloc commun sous chaque outil : questions fréquentes, articles liés, autres outils
 function toolMore(t, lang, related) {
   const fr = lang === 'fr';
@@ -254,6 +287,7 @@ function toolMore(t, lang, related) {
   return `<section class="s-tool-more">
 <h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>
 ${SEO[t.id][lang].faq.map((f) => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
+${NAMES[t.id] ? `<p class="s-aka"><strong>${fr ? 'Vous le cherchiez peut-être sous un autre nom :' : 'You may know it by another name:'}</strong> ${NAMES[t.id][lang].join(' · ')}.</p>` : ''}
 ${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}</h2><ul>${related.map((a) => `<li><a href="${a.url}">${a.title}</a></li>`).join('')}</ul>` : ''}
 <h2>${fr ? 'Autres outils gratuits' : 'Other free tools'}</h2>
 <ul>${others.map((o) => `<li><a href="${toolPath(o, lang)}">${o[lang].title}</a></li>`).join('')}</ul>
@@ -289,4 +323,4 @@ ${ui}
 </main>`;
 }
 
-module.exports = { PAGES, CONTENT, TOOLS, SEO, toolPath, toolBody, contactForm };
+module.exports = { PAGES, CONTENT, TOOLS, SEO, NAMES, toolPath, toolBody, contactForm };

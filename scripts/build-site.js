@@ -528,6 +528,9 @@ ${L('en').join('\n') || '- (coming)'}
 ## Articles (Français)
 ${L('fr').join('\n') || '- (à venir)'}
 
+## Free tools (run in the browser, no signup)
+${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.en.desc}${EX.NAMES[t.id] ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''} Français : [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')})${EX.NAMES[t.id] ? ' (aussi : ' + EX.NAMES[t.id].fr.slice(0, 6).join(' ; ') + ')' : ''}.`).join('\n')}
+
 ## Community authors
 - [Community voices](${DOMAIN}/en/community): pieces by independent authors, published without editorial review, links marked nofollow.
 - [Tribune des auteurs](${DOMAIN}/fr/tribune)
@@ -593,7 +596,7 @@ function buildTool(t, lang, listed) {
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
     lang, title: `${seo.seo} | ${BRAND}`, desc: c.desc, urlPath, alt, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
-    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, applicationCategory: 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' } },
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: EX.NAMES[t.id][lang].join(', ') } : {}), description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' } },
   }));
 }
 
