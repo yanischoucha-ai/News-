@@ -294,6 +294,10 @@ const MORE = {
   },
 };
 Object.keys(MORE).forEach((id) => ['fr', 'en'].forEach((l) => { const m = MORE[id][l]; if (m.desc) SEO[id][l].desc = m.desc; if (m.faq) SEO[id][l].faq.push(...m.faq); }));
+// Lien discret vers un produit du réseau, seulement quand il colle au sujet de l'outil (faits autorisés de docs/PRODUITS.md).
+SEO.hotes.fr.promo = 'Vous louez déjà ? <a href="https://www.residencemanager.online/?utm_source=margebrief&amp;utm_medium=outil&amp;utm_campaign=calculateur-rentabilite">Résidence Manager</a>, une plateforme éditée par la même société que ce média, réunit Airbnb, Booking et le ménage au même endroit : une tâche et une checklist de ménage à chaque départ, un portail voyageur par QR code. La formule Solo est gratuite pour un logement.';
+SEO.hotes.en.promo = 'Already hosting? <a href="https://www.residencemanager.online/?utm_source=margebrief&amp;utm_medium=tool&amp;utm_campaign=str-profit-calculator">Résidence Manager</a>, a platform from the company that publishes this site, brings Airbnb, Booking.com and cleaning together: a cleaning task and checklist at each checkout and a guest portal by QR code. The Solo plan is free for one property.';
+SEO.saas.fr.promo = 'Pour faire baisser le CAC par le contenu : <a href="https://mayapilot.com/?utm_source=margebrief&amp;utm_medium=outil&amp;utm_campaign=calculateur-cac">Maya Pilot</a>, édité par la même société que ce média, lit le site de votre SaaS et propose une stratégie de contenu en environ 2 minutes, gratuitement, sans carte ni compte.';
 // Autres noms sous lesquels les gens cherchent chaque outil (affichés sur la page et déclarés aux moteurs) et fonctions clés.
 const NAMES = {
   photo: {
@@ -324,6 +328,7 @@ function toolMore(t, lang, related) {
   return `<section class="s-tool-more">
 <h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>
 ${SEO[t.id][lang].faq.map((f) => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
+${SEO[t.id][lang].promo ? `<h2>${fr ? 'Pour aller plus loin' : 'Going further'}</h2><p>${SEO[t.id][lang].promo}</p>` : ''}
 ${NAMES[t.id] ? `<p class="s-aka"><strong>${fr ? 'Vous le cherchiez peut-être sous un autre nom :' : 'You may know it by another name:'}</strong> ${NAMES[t.id][lang].join(' · ')}.</p>` : ''}
 ${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}</h2><ul>${related.map((a) => `<li><a href="${a.url}">${a.title}</a></li>`).join('')}</ul>` : ''}
 <h2>${fr ? 'Autres outils gratuits' : 'Other free tools'}</h2>
