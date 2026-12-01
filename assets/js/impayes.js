@@ -68,13 +68,13 @@
     if (!c.amt || !c.due) { $('out').innerHTML = '<p class="s-form-note">Entrez le reste à payer et la date d’échéance pour voir les montants dus et les étapes.</p>'; return; }
     var box = [['Reste à payer', D.eur(c.amt)]];
     if (j.type === 'pro') {
-      box.push(['Pénalités de retard', D.eur(c.pen.total) + '<small>' + (c.late > 0 ? c.late + ' jours de retard' + (c.fixed != null ? ' · taux ' + pc(c.fixed) : ' · taux BCE + 10 points') : 'pas encore en retard') + '</small>']);
-      box.push(['Indemnité forfaitaire', D.eur(c.ind) + '<small>40 € par facture, sans TVA</small>']);
+      box.push(['Pénalités de retard', D.eur(c.pen.total), (c.late > 0 ? c.late + ' jours de retard' + (c.fixed != null ? ' · taux ' + pc(c.fixed) : ' · taux BCE + 10 points') : 'pas encore en retard')]);
+      box.push(['Indemnité forfaitaire', D.eur(c.ind), '40 € par facture, sans TVA']);
     } else {
-      box.push(['Intérêts au taux légal', D.eur(c.int.total) + '<small>' + (j.md ? 'depuis la mise en demeure du ' + D.dayFr(j.md) : 'ne courent qu’après la mise en demeure') + '</small>']);
+      box.push(['Intérêts au taux légal', D.eur(c.int.total), (j.md ? 'depuis la mise en demeure du ' + D.dayFr(j.md) : 'ne courent qu’après la mise en demeure')]);
     }
-    box.push(['Total à réclamer', '<strong>' + D.eur(c.total) + '</strong>']);
-    h += '<div class="sh-score">' + box.map(function (b) { return '<div><span>' + b[0] + '</span><strong>' + b[1] + '</strong></div>'; }).join('') + '</div>';
+    box.push(['Total à réclamer', D.eur(c.total)]);
+    h += '<div class="sh-score">' + box.map(function (b) { return '<div><span>' + b[0] + '</span><strong>' + b[1] + '</strong>' + (b[2] ? '<small>' + b[2] + '</small>' : '') + '</div>'; }).join('') + '</div>';
     if (c.low) h += '<p class="pr-warn">Attention : un taux contractuel ne peut pas être inférieur à 3 fois le taux de l’intérêt légal, soit 8,25 % au 2e semestre 2026.</p>';
     var a = c.pen || c.int; if (a && a.missing) h += '<p class="pr-warn">' + a.missing + ' jours sont antérieurs aux taux intégrés : ' + (j.type === 'pro' ? 'saisissez votre taux pour les compter.' : 'les intérêts ne sont comptés qu’à partir de 2026.') + '</p>';
     if (a && a.prov) h += '<p class="s-form-note">Les jours de 2027 utilisent un taux provisoire : le taux du 1er semestre 2027 dépend de la décision de la BCE du 17 décembre 2026.</p>';

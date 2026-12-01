@@ -61,24 +61,47 @@ const IDX_FAQ = {
   ],
 };
 
+const AUD = {
+  hotes: { fr: ['Hôtes et conciergeries', 'Location courte durée : prix, frais des plateformes, livret, état des lieux, rentabilité.'], en: ['Hosts and co-hosts', 'Short-term rentals: pricing, platform fees, welcome book, inspections, profit, taxes.'] },
+  artisans: { fr: ['Artisans et entreprises de services', 'Devis, avenants, impayés, rapports photo, tarif horaire, appels manqués.'], en: ['Contractors and service businesses', 'Change orders, unpaid invoices, photo reports, hourly rate, missed calls.'] },
+  saas: { fr: ['Éditeurs de SaaS', 'Coût d’acquisition, délai de récupération et LTV avec vos chiffres.'], en: ['SaaS founders', 'Acquisition cost, payback period and LTV with your own numbers.'] },
+};
+const MARKET = {
+  fr: ['Outils pour la France : droit français, TVA, euros.', 'Vous êtes aux États-Unis ?', 'Tools for the US (English)'],
+  en: ['Tools for the US: IRS rules, state law, dollars.', 'Running a business in France?', 'Outils pour la France (français)'],
+};
+const pv = (t, lang) => `/assets/img/tools/pv-${t.id}-${lang}.jpg`;
+function appCard(EX, t, lang, esc, eager) {
+  const fr = lang === 'fr'; const href = EX.toolPath(t, lang);
+  return `<li class="tx-card"><a href="${href}"><span class="tx-shot"><img src="${pv(t, lang)}" width="720" height="450" alt="${fr ? 'Aperçu de l’outil avec un exemple : ' : 'Preview of the tool with an example: '}${esc(t[lang].title)}"${eager ? '' : ' loading="lazy"'} decoding="async"><span class="tx-kind">${icon(t.id, 'tx-ico')}${kind(t, lang)}</span>${t.fresh ? `<span class="tx-new">${fr ? 'Nouveau' : 'New'}</span>` : ''}</span><span class="tx-body"><strong class="tx-name">${esc(t[lang].title)}</strong><span class="tx-desc">${esc(t[lang].desc)}</span>${META[t.id] ? `<ul class="tx-pts">${META[t.id][lang].map((p) => `<li>${p}</li>`).join('')}</ul>` : ''}<span class="tx-go">${go(t, lang).replace(' →', '')}</span></span></a></li>`;
+}
 function indexBody(EX, lang, esc) {
-  const fr = lang === 'fr';
-  const [first, ...rest] = EX.toolsFor(lang);
-  const docs = rest.filter((t) => t.custom), calcs = rest.filter((t) => !t.custom);
-  const chips = [['all', fr ? 'Tous' : 'All'], ['artisans', WHO.artisans[lang]], ['hotes', WHO.hotes[lang]], ['saas', 'SaaS']];
-  return `<main class="tl-page">
-<header class="tl-hero"><span class="tl-eyebrow">${fr ? 'La boîte à outils de la rédaction' : 'The newsroom toolbox'}</span>
-<h1>${fr ? 'Outils gratuits pour hôtes, artisans et éditeurs de SaaS' : 'Free tools for hosts, contractors and SaaS founders'}</h1>
-<p class="tl-lead">${fr ? 'Pour décider avec vos propres chiffres et produire des documents propres, en quelques minutes.' : 'To decide with your own numbers and produce clean documents, in minutes.'}</p>
-<ul class="tl-promise">${BADGES[lang].map((b) => `<li>${b}</li>`).join('')}</ul></header>
-<div class="tl-filter" role="group" aria-label="${fr ? 'Filtrer par public' : 'Filter by audience'}"><span>${fr ? 'Pour' : 'For'}</span>${chips.map(([k, l], i) => `<button type="button" data-f="${k}"${i ? ' aria-pressed="false"' : ' aria-pressed="true"'}>${l}</button>`).join('')}</div>
-${feature(EX, first, lang, esc, true)}
-${docs.length ? `<h2 class="tl-h2">${fr ? 'Documents et suivis' : 'Documents and records'}</h2>
-<ul class="tl-cards">${docs.map((t) => row(EX, t, lang, esc)).join('')}</ul>` : ''}
-<h2 class="tl-h2">${fr ? 'Calculateurs : décidez avec vos chiffres' : 'Calculators: decide with your numbers'}</h2>
-<ul class="tl-cards">${calcs.map((t) => row(EX, t, lang, esc)).join('')}</ul>
-<section class="tl-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
-<script>(function(){var b=document.querySelectorAll('.tl-filter button'),c=document.querySelectorAll('.tl-page [data-who]');b.forEach(function(x){x.addEventListener('click',function(){var f=x.getAttribute('data-f');b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false');});c.forEach(function(e){e.hidden=f!=='all'&&(' '+e.getAttribute('data-who')+' ').indexOf(' '+f+' ')<0;});});});})();</script>
+  const fr = lang === 'fr'; const all = EX.toolsFor(lang);
+  const by = (a) => all.filter((t) => (META[t.id] ? META[t.id].who : []).includes(a));
+  const groups = ['hotes', 'artisans', 'saas'].map((a) => [a, by(a)]).filter((g) => g[1].length);
+  const other = fr ? '/en/tools' : '/fr/outils';
+  let first = true;
+  return `<main class="tl-page tx-page">
+<header class="tx-hero">
+<p class="tx-market"><span>${MARKET[lang][0]}</span> ${MARKET[lang][1]} <a href="${other}" hreflang="${fr ? 'en' : 'fr'}" lang="${fr ? 'en' : 'fr'}">${MARKET[lang][2]} →</a></p>
+<h1>${fr ? 'Outils gratuits pour faire tourner votre activité' : 'Free tools to run your business'}</h1>
+<p class="tx-lead">${fr ? 'Calculez avec vos chiffres, sortez un document propre, gardez le suivi. En quelques minutes, sur téléphone ou ordinateur.' : 'Run the numbers, produce a clean document, keep track. In minutes, on your phone or computer.'}</p>
+<ul class="tl-promise">${BADGES[lang].map((b) => `<li>${b}</li>`).join('')}</ul>
+</header>
+<p class="tx-lang" id="tx-lang" hidden></p>
+<nav class="tx-tabs" aria-label="${fr ? 'Choisir votre métier' : 'Choose your trade'}"><span>${fr ? 'Vous êtes' : 'You are'}</span>
+<button type="button" data-f="all" aria-pressed="true">${fr ? 'Tous les outils' : 'All tools'} <b>${all.length}</b></button>
+${groups.map(([a, l]) => `<button type="button" data-f="${a}" aria-pressed="false">${icon(a === 'artisans' ? 'tarif' : a, 'tx-ico')}${WHO[a][lang]} <b>${l.length}</b></button>`).join('')}
+</nav>
+${groups.map(([a, l]) => `<section class="tx-group" data-g="${a}" id="${fr ? 'pour-' : 'for-'}${a}">
+<h2>${AUD[a][lang][0]}</h2><p class="tx-sub">${AUD[a][lang][1]}</p>
+<ul class="tx-grid">${l.map((t) => { const c = appCard(EX, t, lang, esc, first); first = false; return c; }).join('')}</ul></section>`).join('\n')}
+<section class="tl-faq tx-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
+<script>(function(){var K='mb-tools-aud',b=document.querySelectorAll('.tx-tabs button'),g=document.querySelectorAll('.tx-group');function set(f,save){b.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false');});g.forEach(function(e){e.hidden=f!=='all'&&e.getAttribute('data-g')!==f;});if(save)try{localStorage.setItem(K,f);}catch(e){}}
+b.forEach(function(x){x.addEventListener('click',function(){set(x.getAttribute('data-f'),true);});});
+var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(f&&document.querySelector('.tx-tabs [data-f="'+f+'"]'))set(f,false);
+var L=document.documentElement.lang,n=(navigator.languages&&navigator.languages[0]||navigator.language||'').slice(0,2),p=null;try{p=localStorage.getItem('mb-lang');}catch(e){}
+if(!p&&n&&n!==L&&(n==='fr'||n==='en')){var t=document.getElementById('tx-lang');t.innerHTML=n==='en'?'This page is in French, for businesses in France. <a href="/en/tools" hreflang="en">See the US tools in English →</a>':'Cette page est en anglais, pour les entreprises américaines. <a href="/fr/outils" hreflang="fr">Voir les outils pour la France en français →</a>';t.hidden=false;}})();</script>
 </main>`;
 }
 function indexLd(EX, lang, DOMAIN, title) {

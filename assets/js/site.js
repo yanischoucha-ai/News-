@@ -78,3 +78,5 @@
   });
   if (location.hash === '#newsletter') { window.addEventListener('load', function () { go(false); }); setTimeout(function () { go(false); }, 60); }
 })();
+/* Langue choisie à la main (boutons FR / EN) : retenue pour ne plus proposer l'autre langue. */
+(function () { document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('.mh-lang a'); if (!a) return; try { localStorage.setItem('mb-lang', a.textContent.trim().toLowerCase()); } catch (er) { } }); })();
