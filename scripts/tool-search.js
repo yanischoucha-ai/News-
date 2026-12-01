@@ -4,6 +4,14 @@
 // Volumes non mesurés : à confirmer et compléter avec la Search Console.
 
 const QUERIES = {
+  social: {
+    fr: ['les réseaux sociaux sont-ils rentables pour un SaaS', 'combien de clients rapporte Instagram', 'calculer le ROI de ses posts', 'combien dépenser en réseaux sociaux pour une startup', 'mesurer les visites venant des réseaux sociaux', 'coût d’un community manager rapporté au nombre de clients'],
+    en: ['is social media worth it for a SaaS', 'how to calculate social media ROI', 'how many customers does Instagram bring', 'social media budget for a startup', 'track visits from social media posts', 'cost per customer from organic social'],
+  },
+  contenu: {
+    fr: ['le SEO est-il rentable pour un SaaS', 'combien de temps pour que le SEO rapporte', 'combien rapporte un article de blog', 'calculer le ROI de son contenu', 'combien d’articles publier par mois', 'budget rédaction web SaaS'],
+    en: ['is SEO worth it for a SaaS', 'how long does content marketing take to work', 'how much is one blog post worth', 'calculate content marketing ROI', 'how many blog posts per month for SaaS', 'content budget for an early-stage SaaS'],
+  },
   livret: {
     fr: ['livret d’accueil Airbnb gratuit à télécharger', 'modèle de livret d’accueil location saisonnière en PDF', 'que mettre dans un livret d’accueil', 'exemple de livret d’accueil gîte', 'livret d’accueil en anglais pour voyageurs étrangers', 'créer un QR code Wi-Fi gratuit', 'QR code pour se connecter au Wi-Fi sans mot de passe à taper', 'consignes de départ Airbnb exemple', 'règlement intérieur location saisonnière exemple', 'livret d’accueil à imprimer', 'faut-il mettre le code d’accès dans le livret', 'liste des numéros d’urgence pour voyageurs'],
     en: ['free Airbnb welcome book template', 'what to put in an Airbnb welcome book', 'Airbnb house manual examples', 'vacation rental house rules template', 'Airbnb checkout instructions template', 'printable Wi-Fi sign for Airbnb', 'Wi-Fi QR code for guests', 'how to make a QR code for Wi-Fi', 'welcome binder ideas for Airbnb', 'Airbnb guidebook template free', 'house manual for short-term rental PDF', 'emergency numbers to list for Airbnb guests'],

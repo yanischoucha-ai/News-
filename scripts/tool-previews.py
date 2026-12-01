@@ -54,12 +54,18 @@ async def main():
             calcs = {'hotes': ('calculateur-rentabilite-location-courte-duree', 'short-term-rental-profit-calculator', '.calc-out'),
                      'artisans': ('calculateur-cout-appel-manque', 'missed-call-cost-calculator', '.s-tool-out'),
                      'tarif': ('calculateur-tarif-horaire-artisan', 'contractor-hourly-rate-calculator', '.s-tool-out'),
-                     'saas': ('calculateur-cac-delai-recuperation', 'cac-payback-calculator', '.s-tool-out')}
+                     'saas': ('calculateur-cac-delai-recuperation', 'cac-payback-calculator', '.s-tool-out'),
+                     'social': ('calculateur-rentabilite-reseaux-sociaux-saas', 'saas-social-media-roi-calculator', '.s-tool-out'),
+                     'contenu': ('calculateur-roi-contenu-seo-saas', 'saas-content-roi-calculator', '.s-tool-out')}
             for tid, (fr, en, sel) in calcs.items():
                 ctx, pg = await page(); await pg.goto(B + base + (fr if lang == 'fr' else en) + '.html'); await pg.wait_for_timeout(600)
+                if tid == 'hotes' and lang == 'en':
+                    for k, v in (('rate', '210'), ('occ', '68')): await pg.fill(f'[name={k}]', v); await pg.dispatch_event(f'[name={k}]', 'input')
+                    await pg.wait_for_timeout(300)
                 await shot(pg, sel, f'pv-{tid}-{lang}.jpg'); await ctx.close()
             # frais
             ctx, pg = await page(); await pg.goto(B + base + ('prix-airbnb-booking-frais-hote' if lang == 'fr' else 'airbnb-vrbo-fee-calculator') + '.html'); await pg.wait_for_timeout(500)
+            await pg.set_viewport_size({'width': 900, 'height': 1100}); await pg.wait_for_timeout(300)
             await shot(pg, '#fp-out', f'pv-fees-{lang}.jpg'); await ctx.close()
             # livret
             ctx, pg = await page(); await pg.goto(B + base + ('livret-accueil-airbnb-gratuit' if lang == 'fr' else 'airbnb-welcome-book-template') + '.html'); await pg.wait_for_timeout(500)
@@ -100,7 +106,7 @@ async def main():
         ctx, pg = await page(); await pg.goto(B + 'en/tools/str-material-participation-tracker.html'); await pg.wait_for_timeout(500)
         try:
             await pg.fill('#sh-stays', '38'); await pg.fill('#sh-nights', '150')
-            for d_, h, t in (('2026-03-02', '3', 'Turnover inspection and restock'), ('2026-03-09', '2', 'Guest messages and pricing'), ('2026-03-16', '4', 'Hired and met a new cleaner')):
+            for d_, h, t in [('2026-%02d-%02d' % (1 + i // 3, 3 + (i % 3) * 9), str(4 + i % 4), 'Turnover inspection, guest messages and pricing') for i in range(30)]:
                 await pg.fill('#sh-date', d_); await pg.fill('#sh-hours', h); await pg.select_option('#sh-task', index=1 + len(d_) % 3); await pg.fill('#sh-note', t)
                 await pg.locator('#sh-form [type=submit], #sh-form button').first.click(); await pg.wait_for_timeout(200)
         except Exception as e: print('strhours input:', e)

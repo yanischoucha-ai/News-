@@ -350,6 +350,38 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator"/>
   </url>
   <url>
+    <loc>https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/saas-social-media-roi-calculator"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/saas-social-media-roi-calculator</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/saas-social-media-roi-calculator"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/saas-content-roi-calculator"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/saas-content-roi-calculator</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/saas-content-roi-calculator"/>
+  </url>
+  <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>

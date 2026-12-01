@@ -58,6 +58,31 @@
       var ok = ca > 0 && base > 0 && perDay > 0;
       verdict(ok ? (fr ? 'En dessous de ' + money2(ca / (base * perDay)) + ' de l’heure, vous n’atteignez pas le revenu visé avec ces hypothèses.' : 'Below ' + money2(ca / (base * perDay)) + ' an hour you will not reach your target pay with these inputs.') : '');
       table(fr ? 'Le tarif selon les heures réellement facturées' : 'Rate by hours actually billed', fr ? ['Heures facturées par jour', 'Tarif minimum'] : ['Billed hours per day', 'Minimum rate'], ok ? [3, 4, 5, 6, 7].map(function (h) { return [String(h), money2(ca / (base * h))]; }) : []);
+    } else if (id === 'social') {
+      var cost = v('posts') * v('hpost') * v('hour') + v('tools'), visits = v('posts') * v('visits');
+      var paid = visits * v('signup') / 100 * v('paid') / 100, gpS = v('arpa') * v('gm') / 100;
+      var cacS = paid > 0 ? cost / paid : 0;
+      set(0, cur.format(cost)); set(1, nf.format(paid)); set(2, paid > 0 ? cur.format(cacS) : na); set(3, paid > 0 && gpS > 0 ? nf.format(cacS / gpS) : na);
+      var needPaid = gpS > 0 ? cost / (12 * gpS) : 0, conv = v('signup') / 100 * v('paid') / 100, needVisits = conv > 0 && v('posts') > 0 ? needPaid / conv / v('posts') : 0;
+      verdict(!(gpS > 0) || !conv ? '' : (cacS && cacS / gpS <= 12
+        ? (fr ? 'Avec ces chiffres, un client venu des réseaux coûte ' + cur.format(cacS) + ' et se rembourse en ' + nf.format(cacS / gpS) + ' mois. Le seuil pour rester sous 12 mois : ' + nf.format(needVisits) + ' visites par post.' : 'With these numbers, a customer from social costs ' + cur.format(cacS) + ' and pays back in ' + nf.format(cacS / gpS) + ' months. The bar to stay under 12 months: ' + nf.format(needVisits) + ' visits per post.')
+        : (fr ? 'Avec ces chiffres, le canal ne se rembourse pas en 12 mois : il faudrait environ ' + nf.format(needVisits) + ' visites par post, ou un coût de production plus bas.' : 'With these numbers the channel does not pay back within 12 months: you would need about ' + nf.format(needVisits) + ' visits per post, or a lower production cost.')));
+      table(fr ? 'Selon les visites qu’apporte chaque post' : 'By visits each post brings', fr ? ['Visites par post', 'Clients payants par mois', 'Coût par client'] : ['Visits per post', 'Paying customers a month', 'Cost per customer'], gpS > 0 && conv > 0 ? [10, 25, 50, 100, 200].map(function (n) { var pd = v('posts') * n * conv; return [String(n), nf.format(pd), pd > 0 ? cur.format(cost / pd) : na]; }) : []);
+    } else if (id === 'contenu') {
+      var M = Math.max(1, Math.round(v('months'))), gpC = v('arpa') * v('gm') / 100, convC = v('signup') / 100 * v('paid') / 100, ch = v('churn') / 100;
+      var pub = 0, cust = 0, cumCost = 0, cumGp = 0, be = 0, res = null, rows = [];
+      for (var m = 1; m <= 36; m++) {
+        pub += v('arts'); cumCost += v('arts') * v('cost');
+        var live = Math.max(0, pub - v('arts') * v('delay')), visitsC = live * v('visits');
+        cust = cust * (1 - ch) + visitsC * convC; cumGp += cust * gpC;
+        if (!be && cumGp >= cumCost && cumCost > 0) be = m;
+        if (m === M) res = { cost: cumCost, mrr: cust * v('arpa'), cust: cust, visits: visitsC };
+        if (m === 6 || m === 12 || m === 18 || m === 24 || m === 36) rows.push([String(m), cur.format(cumCost), cur.format(cust * v('arpa')), cur.format(cumGp - cumCost)]);
+      }
+      if (!res) res = { cost: cumCost, mrr: cust * v('arpa'), cust: cust, visits: 0 };
+      set(0, cur.format(res.cost)); set(1, cur.format(res.mrr)); set(2, nf.format(res.cust)); set(3, be ? (fr ? 'mois ' : 'month ') + be : (fr ? 'au-delà de 36 mois' : 'beyond 36 months'));
+      verdict(be ? (fr ? 'La marge cumulée rattrape le coût cumulé du contenu au mois ' + be + '. Ensuite, chaque mois de publication rapporte plus qu’il ne coûte, tant que les articles gardent leur trafic.' : 'Cumulative gross profit catches up with cumulative content cost in month ' + be + '. After that, each month of publishing returns more than it costs, as long as the articles keep their traffic.') : (fr ? 'Sur 36 mois, la marge ne rattrape pas le coût du contenu avec ces chiffres : il faut plus de visites par article, un meilleur taux d’inscription ou des articles moins chers.' : 'Over 36 months, gross profit does not catch up with the content cost with these numbers: you need more visits per article, a better signup rate or cheaper articles.'));
+      table(fr ? 'Mois par mois' : 'Month by month', fr ? ['Mois', 'Coût cumulé', 'MRR', 'Marge cumulée − coût'] : ['Month', 'Cumulative cost', 'MRR', 'Cumulative gross profit − cost'], rows);
     } else if (id === 'saas') {
       var cac = v('new') > 0 ? v('spend') / v('new') : 0, gp = v('arpa') * v('gm') / 100;
       var ltv = v('churn') > 0 ? gp / (v('churn') / 100) : 0;

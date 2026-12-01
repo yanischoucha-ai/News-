@@ -1,5 +1,7 @@
 // Présentation des outils gratuits : icônes, publics, points forts, cartes, page « Outils », bandeau d'accueil.
 const ICON = {
+  social: '<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 11l7.6-3.8M8.2 13l7.6 3.8"/>',
+  contenu: '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h5"/>',
   livret: '<path d="M4 5a2 2 0 0 1 2-2h5v17H6a2 2 0 0 0-2 2z"/><path d="M20 5a2 2 0 0 0-2-2h-5v17h5a2 2 0 0 1 2 2z"/><path d="M7 8h1M16 8h1"/>',
   photo: '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
   hotes: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
@@ -15,6 +17,8 @@ const icon = (id, cls = 'tl-ico') => `<span class="${cls}" aria-hidden="true"><s
 
 const WHO = { artisans: { fr: 'Artisans', en: 'Contractors' }, hotes: { fr: 'Hôtes', en: 'Hosts' }, saas: { fr: 'SaaS', en: 'SaaS' } };
 const META = {
+  social: { who: ['saas'], fr: ['Coût réel de vos posts par mois', 'Clients payants et coût par client', 'Seuil de visites par post pour être rentable'], en: ['What your posts really cost a month', 'Paying customers and cost per customer', 'Visits per post needed to pay back'] },
+  contenu: { who: ['saas'], fr: ['MRR apporté par vos articles', 'Mois où le contenu se rembourse', 'Churn et délai de référencement inclus'], en: ['MRR your articles bring', 'Month content pays back', 'Churn and ranking delay included'] },
   livret: { who: ['hotes'], fr: ['Livret PDF en français ou en anglais', 'QR code Wi-Fi et affichette à imprimer', 'Texte prêt pour le manuel Airbnb'], en: ['Welcome book PDF in English or French', 'Wi-Fi QR code and printable sign', 'Text ready for the Airbnb house manual'] },
   photo: { who: ['artisans', 'hotes'], fr: ['Avant / après, état des lieux, constat de dégâts', 'Annotation, horodatage, signature au doigt', 'Hors ligne, photos jamais envoyées'], en: ['Before / after, rental inspection, damage report', 'Markup, timestamp, finger signature', 'Works offline, photos never uploaded'] },
   hotes: { who: ['hotes'], fr: ['Net mensuel et cash-flow après le prêt', 'Micro-BIC ou réel : lequel coûte le moins', 'Seuil d’occupation et scénarios « et si »'], en: ['Monthly net and cash flow after the mortgage', 'Estimated tax with depreciation', 'Break-even occupancy and what-if scenarios'] },
@@ -64,7 +68,7 @@ const IDX_FAQ = {
 const AUD = {
   hotes: { fr: ['Hôtes et conciergeries', 'Location courte durée : prix, frais des plateformes, livret, état des lieux, rentabilité.'], en: ['Hosts and co-hosts', 'Short-term rentals: pricing, platform fees, welcome book, inspections, profit, taxes.'] },
   artisans: { fr: ['Artisans et entreprises de services', 'Devis, avenants, impayés, rapports photo, tarif horaire, appels manqués.'], en: ['Contractors and service businesses', 'Change orders, unpaid invoices, photo reports, hourly rate, missed calls.'] },
-  saas: { fr: ['Éditeurs de SaaS', 'Coût d’acquisition, délai de récupération et LTV avec vos chiffres.'], en: ['SaaS founders', 'Acquisition cost, payback period and LTV with your own numbers.'] },
+  saas: { fr: ['Éditeurs de SaaS', 'Coût d’acquisition, rentabilité des réseaux sociaux et du contenu, avec vos chiffres.'], en: ['SaaS founders', 'Acquisition cost, social media and content ROI, with your own numbers.'] },
 };
 const MARKET = {
   fr: ['Outils pour la France : droit français, TVA, euros.', 'Vous êtes aux États-Unis ?', 'Tools for the US (English)'],
@@ -134,10 +138,11 @@ function numField(pre, name, label, val, step = 'any', hint = '') {
 // En-tête commun des pages d'outil : type d'outil, titre, promesse.
 function toolHead(id, lang, h1, intro, badges) {
   const fr = lang === 'fr'; const k = (KIND[id] || KIND._)[lang];
-  return `<p class="tk-kick">${icon(id, 'tl-ico')}<span>${fr ? 'Outil gratuit' : 'Free tool'} · ${k}</span></p>
+  const img = require('fs').existsSync(require('path').join(__dirname, '..', 'assets/img/tools', `pv-${id}-${lang}.jpg`));
+  return `<header class="tk-head${img ? ' has-pv' : ''}"><p class="tk-kick">${icon(id, 'tl-ico')}<span>${fr ? 'Outil gratuit' : 'Free tool'} · ${k}</span></p>
 <h1>${h1}</h1>
-<p class="s-intro">${intro}</p>
-<ul class="tl-promise">${(badges || BADGES[lang]).map((b) => `<li>${b}</li>`).join('')}</ul>`;
+<div class="tk-head-row"><div class="tk-head-txt"><p class="s-intro">${intro}</p>
+<ul class="tl-promise">${(badges || BADGES[lang]).map((b) => `<li>${b}</li>`).join('')}</ul></div>${img ? `<figure class="tk-head-pv"><img src="/assets/img/tools/pv-${id}-${lang}.jpg" width="720" height="450" alt="${fr ? 'Exemple de résultat de l’outil' : 'Example of what the tool produces'}" fetchpriority="high" decoding="async"><figcaption>${fr ? 'Exemple avec des chiffres fictifs' : 'Example with sample numbers'}</figcaption></figure>` : ''}</div></header>`;
 }
 
 module.exports = { numField, toolHead, icon, card, feature, indexBody, indexLd, homeSection, META, WHO };
