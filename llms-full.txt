@@ -274,6 +274,198 @@ Open questions include whether your platform meets the autodialer definition, ho
 
 ---
 
+# STR Loophole 2026: Is 100% Bonus Depreciation Worth It?
+
+URL: https://www.margebrief.com/en/str-loophole-2026-bonus-depreciation-cost-segregation-math
+Language: en
+Published: 2026-12-01
+Updated: 2026-12-01
+Publisher: Marge Brief
+
+In short: Yes, if guests stay 7 days or less on average, you materially participate and you have income to offset. On a $500,000 rental, a cost segregation study can add about $77,000 to $135,000 of first-year deductions in our example, partly given back as recapture when you sell.
+
+For a short-term rental you buy or finish setting up in 2026, the answer is usually yes only if three things line up: guests stay 7 days or less on average, you can document material participation, and you have other income for the loss to offset. With 100% bonus depreciation now permanent for property acquired after January 19, 2025, a cost segregation study on a $500,000 rental can move roughly $77,000 to $135,000 of deductions into the first year in our example, worth about $18,500 to $50,000 in federal tax depending on your bracket, before the study fee and before recapture when you sell.
+
+Key points (checked December 1, 2026)
+
+- The IRS says the One, Big, Beautiful Bill provides "a permanent 100-percent additional first year depreciation deduction" for property acquired after January 19, 2025 (IRS news release IR-2026-06, January 14, 2026, announcing Notice 2026-11).
+
+- A rental is not a "rental activity" under the passive loss rules when the average period of customer use is 7 days or less (IRS Publication 925).
+
+- To deduct the loss against wages, you must also materially participate, most often with more than 500 hours, or more than 100 hours and at least as much as any other individual (Publication 925).
+
+- For a 2026 deduction, the property has to be placed in service, meaning ready and available to rent, by December 31, 2026.
+
+## What changed for 2026 rental buyers
+
+Before the 2025 law, bonus depreciation was phasing down and would have been 20% for 2026, according to AirROI's July 2026 guide. The law restored 100% and made it permanent. On January 14, 2026, Treasury and the IRS issued Notice 2026-11, interim guidance taxpayers can rely on if they apply all of its rules consistently; RSM notes that proposed regulations are still to come.
+
+Two details matter for a host. First, the key date is acquisition: RSM's reading of the notice is that property under a written binding contract entered before January 20, 2025 generally does not get the 100% rate. Second, the deduction lands in the year the property is placed in service. If you close in December but the furniture, listing and photos are not ready until January, the deduction moves to 2027. That is the deadline to watch this month: 30 days.
+
+## Why the building itself does not qualify, and what cost segregation does
+
+Bonus depreciation applies to property with a recovery period of 20 years or less. A residential rental building is depreciated over 27.5 years, so the structure itself never qualifies. Furniture, appliances, carpeting and cabinetry (5-year property), and land improvements such as fencing, driveways, landscaping or a pool (15-year property) do. A cost segregation study is an engineering report that splits the purchase price into those categories.
+
+How much gets reclassified is where you should be most skeptical, because the people publishing the numbers sell the studies. AirROI cites practitioners for a typical 20% to 35% of depreciable basis in furnished short-term rentals and a study cost of about $5,000 to $15,000. Virtual Cost Segregation, which sells a flat-fee study at $2,200 per property, calls 25% "a typical outcome." We found no independent dataset. Treat the range as a hypothesis until a firm quotes your property.
+
+## The math on a $500,000 rental
+
+Assumptions to replace with yours: $500,000 purchase price, 20% allocated to land (not depreciable), so a $400,000 depreciable basis. For readability we compare full-year amounts and ignore the mid-month convention, which lowers the first-year straight-line figure.
+
+- Without a study: $400,000 ÷ 27.5 = $14,545 of depreciation in year one.
+
+- With a study reclassifying 25%: $100,000 deducted at once under 100% bonus, plus $300,000 ÷ 27.5 = $10,909, so $110,909.
+
+- Extra first-year deduction: $110,909 − $14,545 = $96,364.
+
+| Share reclassified | Extra year-one deduction | Tax value at 24% | At 32% | At 37% |
+
+| 20% | $77,091 | $18,502 | $24,669 | $28,524 |
+
+| 25% | $96,364 | $23,127 | $30,836 | $35,655 |
+
+| 35% | $134,909 | $32,378 | $43,171 | $49,916 |
+
+Now subtract the study. At 25% and a 24% bracket, a $2,200 study leaves about $20,900 of first-year tax value; a $15,000 study leaves about $8,100. Formula to rerun: (depreciable basis × share reclassified × (1 − 1 ÷ 27.5)) × your marginal rate − study fee. Our short-term rental profit calculator gives the operating side; this deduction does not change your cash flow from guests, only your tax bill.
+
+## The three conditions that decide whether you can use the loss
+
+A large depreciation deduction usually creates a tax loss on the rental. Whether that loss reduces tax on your salary depends on the passive activity rules in Publication 925.
+
+- Average stay of 7 days or less. Average = total days rented ÷ number of rentals in the year. A property with many 10-day winter stays can fail this test. A second exception covers averages of 30 days or less when you provide significant personal services; otherwise the property is a normal rental and its losses are passive unless you qualify as a real estate professional.
+
+- Material participation. The two tests hosts use most: more than 500 hours in the year, or more than 100 hours and at least as much as any other individual. Your cleaner counts as an individual: a cleaner who spends 2.5 hours on each of 52 turnovers logs 130 hours, so 101 hours is not enough. Your spouse's hours count as yours. Our short-term rental hours log checks the 7-day average and both hour tests as you go.
+
+- Income to offset. The deduction is worth your marginal rate only if you have that much other income in the same year. At-risk rules and other loss limits can still apply; a CPA should run your return.
+
+If condition 1 or 2 fails, the loss is generally passive: it is suspended and carried forward until you have passive income or sell. The study then buys you very little in year one.
+
+## What you give back when you sell
+
+Bonus depreciation is mostly a timing benefit. When you sell, gain on the 5- and 7-year components is recaptured as ordinary income under section 1245, at up to 37% per AirROI's summary, while depreciation on the structure is taxed as unrecaptured section 1250 gain at a maximum of 25%. If you sell within a few years at a gain, a large part of the first-year saving comes back. The real advantage is having the money earlier, plus any difference between the rate you deducted at and the rate you pay on recapture. AirROI also points to a 1031 exchange as a way to defer, which has its own rules and costs.
+
+## Our call: when to order a study, and when not to
+
+| Your situation | Decision |
+
+| Average stay under 7 days, 100+ hours documented and more than your cleaner, 32% bracket or higher, holding 5+ years | Get 2 or 3 quotes; the study likely pays |
+
+| Same, but 22-24% bracket and quotes above $10,000 | Run the formula; the margin may be thin |
+
+| Cleaner or co-host does more hours than you | Do not count on the loss offsetting wages |
+
+| Average stay above 7 days, or you plan to sell within 2 years | Usually not worth it |
+
+| Property not guest-ready by December 31, 2026 | The deduction moves to 2027; do not rush a bad setup |
+
+Questions to send a cost segregation firm: what share of basis it expects for your property type and why, the flat fee and what it includes, whether it is engineer-based or desk-based, and whether it will support the report if the IRS asks.
+
+Limits: federal tax only, no state conformity check (RSM notes some states do not follow federal bonus rules), simplified first-year math, reclassification shares from vendors. Rules checked December 1, 2026. This is general information, not tax advice.
+
+---
+
+# Contractor Deposit Limits by State: What You Can Ask
+
+URL: https://www.margebrief.com/en/contractor-deposit-limits-by-state-2026
+Language: en
+Published: 2026-12-01
+Updated: 2026-12-01
+Publisher: Marge Brief
+
+In short: California allows the lesser of $1,000 or 10% of a home improvement contract as a down payment; Maryland, Massachusetts and Pennsylvania allow up to one-third, with conditions. In California, fund materials with a payment due on delivery, which the statute permits.
+
+It depends on the state. California caps a home improvement down payment at $1,000 or 10% of the contract, whichever is less; Maryland, Massachusetts and Pennsylvania allow up to one-third, with conditions; many states set no percentage at all. On a $48,000 kitchen remodel, that is the difference between $1,000 and $16,000 in hand before you start, and it decides whether you finance the materials yourself.
+
+Key points (statutes read December 1, 2026)
+
+- California: the down payment "shall not exceed one thousand dollars ($1,000) or 10 percent of the contract amount, whichever amount is less" (Business and Professions Code 7159.5(a)(3)).
+
+- Maryland: no deposit of "more than one-third of the home improvement contract price" (Business Regulation 8-617). A 2026 bill to raise it to one-half (HB 1499) stalled after its hearing was canceled.
+
+- Massachusetts: the greater of one-third or the actual cost of special-order materials ordered in advance (G.L. c. 142A, section 2).
+
+- Pennsylvania: on contracts over $5,000, one-third, or one-third plus special-order materials designated in the contract (73 P.S. 517.9).
+
+## The four statutes we read, side by side
+
+These are residential home improvement rules: work on an existing home for a homeowner. New construction, commercial work and subcontracts follow other rules.
+
+| State | Maximum deposit | Applies to | Other rule to know |
+
+| California | Lesser of $1,000 or 10% | Home improvement contracts | After the down payment, you may not request or accept payment exceeding "the value of the work performed or material delivered" |
+
+| Maryland | One-third | Home improvement contracts | No payment at all before the contract is signed |
+
+| Massachusetts | Greater of one-third or special-order material cost | Residential contracting over $1,000 (must be written) | No final payment demanded until the work is completed to the satisfaction of the parties |
+
+| Pennsylvania | One-third, or one-third plus designated special-order materials | Contracts over $5,000 | No payment before the contract is signed |
+
+California is the strict one, and the penalties are real: violating the down payment or progress payment rules is a misdemeanor punishable by a fine of at least $100, up to one year in county jail, or both, with the maximum fine applying in a declared disaster area. The same section exempts a contractor who furnishes a performance and payment bond or an approved equivalent; that contractor may accept payment before completion.
+
+## What each cap means on real contract sizes
+
+| Contract | California | Maryland | Massachusetts | Pennsylvania |
+
+| $4,500 | $450 | $1,500 | $1,500 | No cap (under $5,000) |
+
+| $8,000 | $800 | $2,667 | $2,667 | $2,667 |
+
+| $25,000 | $1,000 | $8,333 | $8,333 | $8,333 |
+
+| $48,000 | $1,000 | $16,000 | $16,000 | $16,000 |
+
+| $120,000 | $1,000 | $40,000 | $40,000 | $40,000 |
+
+Massachusetts and Pennsylvania can go higher when special-order materials are involved, under the conditions above. Formula: California = min($1,000, 10% × contract); one-third states = contract ÷ 3.
+
+## How a California contractor pays for materials without breaking the rule
+
+Take the $48,000 kitchen with $14,000 of cabinets and appliances ordered in week one. In a one-third state, the $16,000 deposit covers them. In California, you collect $1,000 and the gap is $13,000.
+
+The statute itself points to the answer. Payments after the down payment are allowed when they do not exceed the value of work performed or material delivered, and the contract must list any such schedule "in dollars and cents," naming the work or materials each payment covers. So write a progress payment that falls due when the cabinets are delivered to the site, for their price. You carry the cost for days, not months. The other route is the bond exemption, which removes the down payment and schedule limits but costs a premium and paperwork.
+
+What does not work: calling a larger payment a "materials deposit" or a "design fee" collected before any work or delivery. In California, anything requested beyond the down payment ahead of the work or materials is exactly what the rule forbids.
+
+## States without a percentage cap: what to ask instead
+
+Secondary surveys from 2026 (Hyre Remodel, updated September 2026; BillRig, May 2026) list many states with no statutory percentage, including Texas, Florida and New York, but often with other rules: New York requires advance payments to be protected (deposited in escrow or covered by a bond), Florida ties deposits above 10% to deadlines for applying for permits and starting work, and Texas treats construction payments as trust funds. The same surveys report caps in Nevada ($1,000 or 10%), Maine (one-third on larger contracts) and Ohio (10% on contracts over $25,000). We did not read those statutes, and the surveys disagree on some details, so check your state's code or licensing board before relying on them.
+
+Where there is no cap, size the deposit to what you must spend before the first milestone: special-order materials and the first days of labor. Anything above that is cash you would have to justify to a customer comparing your contract with a competitor's, and in several states it triggers extra obligations such as escrow or permit deadlines.
+
+## A payment schedule you can copy
+
+For a $48,000 remodel. Adjust the first line to your state.
+
+- At signing: down payment of $1,000 (California) or up to $16,000 (one-third states).
+
+- On delivery of cabinets and appliances to the site: $14,000 (California: the value of material delivered).
+
+- Rough-in complete and inspected: $12,000.
+
+- Countertops installed: $12,000.
+
+- Final walkthrough and punch list complete: the balance.
+
+Each line names a milestone the customer can see. That matters most when the job changes: extra work goes on a signed change order with its own price and payment line, not into the next milestone. Our free change order form prints the new contract total and gets the customer's signature on your phone.
+
+## Before you send the next contract
+
+- Find your state's rule in the statute, not a blog. Search "[state] home improvement contract deposit statute".
+
+- Check the threshold: Pennsylvania's cap starts above $5,000; Massachusetts' contract rules above $1,000.
+
+- Collect nothing before the signature. Maryland and Pennsylvania say so explicitly.
+
+- Tie every later payment to delivered material or completed work.
+
+- Price change orders separately and get them signed before doing the work.
+
+Our call: in a one-third state, take the one-third only when materials justify it; a smaller deposit with delivery-based payments wins more jobs. In California, design the schedule around deliveries from the start, and consider the bond only if your volume pays for it.
+
+Limits: we read four statutes (California through a mirror of the official code updated January 1, 2024, the others on official or attorney general pages); the other states come from secondary surveys. Rules checked December 1, 2026. This is general information, not legal advice.
+
+---
+
 # Check-in autonome Airbnb : ce que change le 20 novembre
 
 URL: https://www.margebrief.com/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026

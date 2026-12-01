@@ -193,9 +193,9 @@ const TOOLS = [
 TOOLS.unshift(TOOLS.splice(TOOLS.findIndex((t) => t.id === 'photo'), 1)[0]); // outil phare en premier
 // Outils réservés à l'édition américaine (langs: ['en']) : pas de version française, pas de hreflang.
 TOOLS.splice(1, 0,
-  { id: 'co', cat: 'artisans', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'change-order-form' }, articles: ['/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html'],
+  { id: 'co', cat: 'artisans', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'change-order-form' }, articles: ['/en/contractor-deposit-limits-by-state-2026.html', '/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html'],
     en: { title: 'Change order form maker (signed on your phone)', desc: 'Price the extra work, update the contract total and completion date, add photos and get the customer’s finger signature: PDF in seconds. Free, no account.', go: 'Make a change order →' } },
-  { id: 'strhours', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'str-material-participation-tracker' }, articles: ['/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html', '/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html'],
+  { id: 'strhours', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'str-material-participation-tracker' }, articles: ['/en/str-loophole-2026-bonus-depreciation-cost-segregation-math.html', '/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html', '/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html'],
     en: { title: 'Short-term rental hours log (material participation tracker)', desc: 'Log your hours and your cleaner’s, check the IRS 7-day average stay rule and the 500- and 100-hour tests, export a PDF for your CPA. Free, no account, works offline.', go: 'Start my log →' } });
 const toolsFor = (lang) => TOOLS.filter((t) => !t.langs || t.langs.includes(lang));
 const langsOf = (t) => t.langs || ['fr', 'en'];
