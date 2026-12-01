@@ -4,7 +4,8 @@
 const inp = (id, label, ph = '', type = 'text', extra = '') => `<div class="s-field"><label for="gp-${id}">${label}</label><input id="gp-${id}" type="${type}" placeholder="${ph}" autocomplete="off"${extra}></div>`;
 const money = (id, label, ph = '') => `<div class="s-field"><label for="gp-${id}">${label}</label><span class="tk-in"><input id="gp-${id}" type="number" inputmode="decimal" min="0" step="0.01" placeholder="${ph}"><span class="tk-u" aria-hidden="true">$</span></span></div>`;
 
-function body() {
+function body(lang) {
+  if (lang === 'fr') return bodyFr();
   return `<main class="s-page s-tool pr-tool gp-tool" data-tool="lien" data-lang="en">
 ${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadline calculator and payment letters', 'Customer holding back the final payment? Enter the job and the date you finished: the tool computes your lien deadlines in California, Texas, Florida or New York from the statutes, tells you whom to serve and when, writes the reminder, past-due and final notice letters as PDFs, and keeps a list of every unpaid job with its next deadline. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Deadlines from the statutes', 'Letters in PDF', 'Unpaid jobs saved on your device'])}
 <noscript><p class="pr-warn">This tool needs JavaScript.</p></noscript>
@@ -105,5 +106,86 @@ const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
 <li><a href="https://www.flsenate.gov/Laws/Statutes/2025/713.08" rel="noopener">Florida Statutes 713.08, Florida Senate</a> and <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0700-0799%2F0713%2FSections%2F0713.06.html" rel="noopener">713.06</a></li>
 <li><a href="https://legislation.nysenate.gov/pdf/laws/LIE10" rel="noopener">New York Lien Law 10, New York State Senate</a>; Lien Law <a href="https://law.onecle.com/new-york/lien/LIE011_11.html" rel="noopener">11</a> and <a href="https://law.onecle.com/new-york/lien/LIE017_17.html" rel="noopener">17</a></li>
 </ul>`;
+
+
+const inF = (id, label, ph = '', type = 'text', extra = '') => `<div class="s-field"><label for="ip-${id}">${label}</label><input id="ip-${id}" type="${type}" placeholder="${ph}" autocomplete="off"${extra}></div>`;
+function bodyFr() {
+  return `<main class="s-page s-tool pr-tool gp-tool ip-tool" data-tool="lien" data-lang="fr">
+${require('./tools-ui').toolHead('lien', 'fr', 'Facture impayée : pénalités de retard, lettres de relance et mise en demeure', 'Un client ne paie pas ? Entrez la facture : l’outil calcule les pénalités de retard et l’indemnité de 40 € entre professionnels, ou les intérêts au taux légal pour un particulier, vous dit quand relancer, quand envoyer la mise en demeure et quel recours choisir, écrit les lettres en PDF et garde la liste de toutes vos factures impayées. <strong>Sans compte, rien n’est envoyé.</strong>', ['Gratuit, sans inscription', 'Taux 2026 officiels', 'Lettres en PDF', 'Impayés gardés sur votre appareil'])}
+<noscript><p class="pr-warn">Cet outil a besoin de JavaScript.</p></noscript>
+<div class="pr-app">
+<section class="pr-step gp-dash" aria-live="polite">
+<h2>Factures impayées</h2>
+<div id="ip-dash"></div>
+<div class="pr-bar"><button type="button" id="ip-new">+ Nouvelle facture impayée</button></div>
+</section>
+
+<section class="pr-step">
+<h2>1. La facture</h2>
+<div class="pr-grid">
+<div class="s-field"><label for="ip-type">Votre client est</label><select id="ip-type"><option value="pro">un professionnel (entreprise, artisan, commerçant)</option><option value="part">un particulier</option></select></div>
+${inF('client', 'Nom du client', 'SARL Bâtir Plus')}
+${inF('address', 'Adresse du client', '15 rue Victor-Hugo, 33000 Bordeaux')}
+${inF('ref', 'Numéro et objet de la facture', 'Facture F-2026-118, rénovation de la salle de bains')}
+<div class="s-field"><label for="ip-amount">Reste à payer (TTC)</label><span class="tk-in"><input id="ip-amount" type="number" inputmode="decimal" min="0" step="0.01" placeholder="3 600"><span class="tk-u" aria-hidden="true">€</span></span></div>
+${inF('inv', 'Date de la facture', '', 'date')}
+${inF('due', 'Date d’échéance (date limite de paiement)', '', 'date')}
+<div class="s-field ip-only" data-t="pro"><label for="ip-rate">Taux de pénalités prévu dans vos conditions (laisser vide si aucun)</label><span class="tk-in"><input id="ip-rate" type="number" inputmode="decimal" min="0" step="0.01" placeholder="taux légal par défaut"><span class="tk-u" aria-hidden="true">%</span></span></div>
+${inF('md', 'Date de la mise en demeure, si déjà envoyée', '', 'date')}
+</div>
+<details class="tk-fold"><summary>Votre entreprise (gardé sur cet appareil)</summary><div class="pr-grid">
+${inF('company', 'Raison sociale', 'Dupont Rénovation')}
+${inF('siret', 'SIRET', '123 456 789 00012')}
+${inF('caddr', 'Adresse', '12 av. Jean-Jaurès, 69007 Lyon')}
+${inF('contact', 'Téléphone et e-mail', '06 12 34 56 78 · contact@exemple.fr')}
+${inF('signer', 'Nom et qualité du signataire', 'Paul Dupont, gérant')}
+${inF('iban', 'IBAN pour le virement (facultatif)', 'FR76 …')}
+</div></details>
+<div class="pr-bar"><button type="button" id="ip-save" class="pr-primary">Enregistrer cette facture</button><button type="button" id="ip-paidall">Marquer comme payée</button><button type="button" id="ip-del">Supprimer</button><span id="ip-msg" role="status"></span></div>
+</section>
+
+<section class="pr-step sh-res" aria-live="polite">
+<h2>2. Ce qui vous est dû et la marche à suivre</h2>
+<div id="ip-out"></div>
+</section>
+
+<section class="pr-step">
+<h2>3. Les lettres</h2>
+<div class="pr-grid"><div class="s-field"><label for="ip-kind">Lettre</label><select id="ip-kind"><option value="r1">Relance amiable</option><option value="r2">Deuxième relance</option><option value="r3">Mise en demeure (lettre recommandée avec accusé de réception)</option></select></div>
+${inF('by', 'Payer avant le (date dans la lettre)', '', 'date')}</div>
+<div class="s-field"><label for="ip-letter">Texte de la lettre (modifiable)</label><textarea id="ip-letter" rows="16"></textarea></div>
+<div class="pr-go"><button type="button" id="ip-pdf" class="pr-primary">Télécharger la lettre en PDF</button><button type="button" id="ip-copy">Copier le texte</button><span id="ip-status" role="status" aria-live="polite"></span></div>
+<p class="pr-done"><a id="ip-dl" class="pr-secondary" hidden>Télécharger à nouveau</a><button type="button" id="ip-share" hidden>Partager</button></p>
+<details class="tk-fold"><summary>Sauvegarde, autre appareil, effacer</summary>
+<p>Vos factures sont gardées dans ce navigateur uniquement. Téléchargez une sauvegarde pour garder une copie ou passer sur un autre appareil.</p>
+<div class="pr-bar"><button type="button" id="ip-backup">Télécharger une sauvegarde</button><label class="pr-secondary" for="ip-restore">Ouvrir une sauvegarde</label><input id="ip-restore" type="file" accept="application/json,.json" class="s-sr"><button type="button" id="ip-wipe">Tout effacer sur cet appareil</button></div>
+</details>
+</section>
+</div>
+${HELP_FR}
+<script src="/assets/js/mb-doc.js" defer></script>
+<script src="/assets/js/impayes.js" defer></script>
+</main>`;
+}
+
+const HELP_FR = `<h2 id="pro">Client professionnel : pénalités de retard et 40 €</h2>
+<ul>
+<li><strong>Délai de paiement :</strong> en principe 30 jours après la réception de la marchandise ou la réalisation de la prestation ; un délai convenu ne peut dépasser 60 jours à compter de la facture, ou 45 jours fin de mois.</li>
+<li><strong>Pénalités :</strong> sauf taux prévu dans vos conditions, le taux de la BCE majoré de 10 points : 12,15 % au 1er semestre 2026 et 12,40 % au 2e semestre 2026. Un taux contractuel ne peut pas être inférieur à 3 fois le taux de l’intérêt légal, soit 8,25 % au 2e semestre 2026. Les pénalités courent dès le lendemain de l’échéance, sans relance préalable.</li>
+<li><strong>Indemnité forfaitaire pour frais de recouvrement :</strong> 40 € par facture, sans TVA.</li>
+</ul>
+<p>Source : <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23211" rel="noopener">Entreprendre Service-Public, délais de paiement et pénalités (vérifié le 7 août 2026)</a>, qui reprend les articles L441-10 et D441-5 du Code de commerce. Le taux du 1er semestre 2027 sera celui de la BCE au 1er janvier 2027 ; la BCE décide le 17 décembre 2026. L’outil affiche 12,65 % (2,65 % + 10) à titre provisoire pour 2027.</p>
+<h2 id="particulier">Client particulier : intérêts au taux légal</h2>
+<p>Pas de pénalités de 40 € avec un particulier. Les intérêts de retard au taux légal courent en principe à compter de la mise en demeure (article 1231-6 du Code civil). Pour un créancier professionnel, le taux légal est de 2,62 % au 1er semestre 2026 et de 2,75 % au 2e semestre 2026 (<a href="https://www.service-public.gouv.fr/entreprendre/actualites/A15398" rel="noopener">arrêté du 26 juin 2026, Service-Public</a>). C’est pourquoi la mise en demeure compte : sans elle, les intérêts ne démarrent pas.</p>
+<h2 id="etapes">Les étapes et les recours</h2>
+<ol>
+<li><strong>Relance amiable</strong> dès le lendemain de l’échéance : courriel ou appel, avec la facture.</li>
+<li><strong>Deuxième relance</strong> environ 15 jours après, plus ferme.</li>
+<li><strong>Mise en demeure</strong> environ 30 jours après l’échéance, par lettre recommandée avec accusé de réception, en termes clairs : somme, délai, suite prévue (<a href="https://entreprendre.service-public.gouv.fr/vosdroits/F38586" rel="noopener">Entreprendre Service-Public</a>).</li>
+<li><strong>Recours :</strong> jusqu’à 5 000 € intérêts compris, la procédure simplifiée de recouvrement des petites créances, confiée à un commissaire de justice ; le débiteur a 1 mois pour répondre. Sinon, ou en cas de refus, l’<strong>injonction de payer</strong> : requête gratuite au tribunal judiciaire (Cerfa n° 12948), ou au tribunal de commerce entre commerçants (Cerfa n° 12946, 33,47 € de frais de greffe), auprès du tribunal du lieu où demeure le débiteur (<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1746" rel="noopener">Service-Public, vérifié le 1er septembre 2026</a>).</li>
+</ol>
+<p>Ces délais de 15 et 30 jours sont notre suggestion, pas une obligation. Ne laissez pas traîner : l’action d’un professionnel contre un consommateur se prescrit par 2 ans, et entre commerçants par 5 ans (<a href="https://entreprendre.service-public.gouv.fr/vosdroits/F38432" rel="noopener">Entreprendre Service-Public</a>). L’outil affiche ces durées comptées depuis l’échéance, à titre de repère : le point de départ exact dépend du cas.</p>
+<h2 id="limites">Limites</h2>
+<p>Information, pas un conseil juridique. Les pénalités sont calculées en intérêts simples, jour par jour, avec le taux de chaque semestre ; les retards antérieurs au 1er juillet 2025 demandent de saisir un taux. Les intérêts d’un particulier ne sont calculés qu’à partir de 2026. Pour un montant important ou un client qui conteste les travaux, demandez conseil à un avocat ou à un commissaire de justice. Taux lus le 1er décembre 2026.</p>`;
 
 module.exports = { body };

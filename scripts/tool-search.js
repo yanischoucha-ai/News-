@@ -29,15 +29,18 @@ const QUERIES = {
     en: ['CAC formula for SaaS', 'LTV to CAC ratio calculator', 'CAC payback formula', 'how to calculate customer lifetime value for SaaS', 'SaaS unit economics calculator', 'good LTV to CAC ratio', 'months to recover CAC'],
   },
   co: {
+    fr: ['modèle avenant travaux supplémentaires gratuit', 'comment facturer des travaux supplémentaires', 'client refuse de payer les travaux supplémentaires', 'travaux supplémentaires sans devis signé', 'faire signer un avenant au client', 'avenant ou nouveau devis', 'TVA sur un avenant de travaux', 'travaux imprévus pendant le chantier : que faire', 'article 1793 travaux supplémentaires', 'avenant pour moins-value'],
     en: ['change order template free', 'how to write a change order', 'change order form PDF', 'customer wants extra work: how to charge', 'construction change order example', 'change order request form', 'how to get a change order signed', 'remodeling change order', 'change order vs contract addendum', 'scope change form for contractors'],
   },
   strhours: {
     en: ['how to track hours for the STR loophole', 'material participation log template', 'what counts as material participation for an Airbnb', 'STR loophole hours tracking app', '100-hour rule for Airbnb', '7-day average stay rule calculator', 'material participation spreadsheet', 'do my cleaner’s hours count against me', 'material participation log for an IRS audit'],
   },
   lien: {
+    fr: ['client qui ne paie pas sa facture que faire', 'comment calculer les pénalités de retard', 'pénalités de retard taux BCE plus 10 points', 'indemnité de 40 euros facture impayée', 'mise en demeure facture impayée modèle', 'relancer une facture impayée sans se fâcher', 'délai de paiement entre professionnels 30 ou 60 jours', 'facture impayée particulier artisan', 'procédure petites créances commissaire de justice', 'injonction de payer formulaire', 'combien de temps pour réclamer une facture impayée', 'intérêts de retard particulier taux légal'],
     en: ['how long do I have to file a mechanics lien', 'California mechanics lien deadline for a contractor', 'Texas lien deadline for residential work', 'Florida lien deadline 90 days', 'New York mechanics lien filing deadline', 'customer won’t pay contractor: what to do', 'how to get paid by a homeowner', 'final notice before lien template', 'intent to lien letter', 'payment reminder letter for contractors', 'collect an unpaid construction invoice'],
   },
   fees: {
+    fr: ['combien prend Airbnb sur une réservation', 'frais Airbnb hôte 15,5 % : de combien augmenter mon prix', 'nouveaux frais Airbnb 2026 hôte', 'commission Booking.com location saisonnière', 'commission Abritel propriétaire', 'Airbnb ou Booking : lequel prend le moins', 'prix différent sur Airbnb et Booking', 'calculer son prix de nuitée après commission', 'frais de ménage Airbnb commission', 'réservation directe location saisonnière économie'],
     en: ['how much does Airbnb take from hosts', 'Airbnb 15.5% host fee: how to adjust my price', 'how much to raise my Airbnb price for the new fee', 'Vrbo 12% commission', 'Vrbo host fees 2026', 'Booking.com commission for vacation rentals', 'how to price a vacation rental on several platforms', 'Airbnb vs Vrbo fees for hosts', 'direct booking vs Airbnb fees', 'Airbnb price after host-only fee'],
   },
 };

@@ -232,10 +232,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
   </url>
   <url>
+    <loc>https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/change-order-form"/>
+  </url>
+  <url>
     <loc>https://www.margebrief.com/en/tools/change-order-form</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/change-order-form"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/str-material-participation-tracker</loc>
@@ -244,16 +254,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator"/>
+  </url>
+  <url>
     <loc>https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit</loc>

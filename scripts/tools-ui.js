@@ -21,9 +21,9 @@ const META = {
   artisans: { who: ['artisans'], fr: ['Chantiers et marge perdus par an', 'Ce que coûte vraiment un appel sans réponse', 'Rentabilité d’un service de réponse'], en: ['Jobs and margin lost per year', 'What one unanswered call really costs', 'Break-even of an answering service'] },
   tarif: { who: ['artisans'], fr: ['Chiffre d’affaires nécessaire', 'Heures vraiment facturables', 'Cotisations de micro-entreprise incluses'], en: ['Revenue you actually need', 'Truly billable hours', 'Self-employment tax included'] },
   strhours: { who: ['hotes'], en: ['IRS 7-day average stay check', '500- and 100-hour tests as you log', 'PDF and spreadsheet for your CPA'] },
-  co: { who: ['artisans'], en: ['Line items, markup, new contract total', 'Customer signs on your phone', 'Photos and new completion date in the PDF'] },
-  lien: { who: ['artisans'], en: ['Lien deadlines for CA, TX, FL and NY', 'Reminder and final notice letters in PDF', 'Every unpaid job and its next deadline'] },
-  fees: { who: ['hotes'], en: ['Airbnb 15.5% and Vrbo 12% built in', 'Price and cleaning fee per channel', 'What a direct booking saves'] },
+  co: { who: ['artisans'], fr: ['Lignes HT, TVA et nouveau montant du marché', 'Le client signe sur votre téléphone', 'Photos et nouveau délai dans le PDF'], en: ['Line items, markup, new contract total', 'Customer signs on your phone', 'Photos and new completion date in the PDF'] },
+  lien: { who: ['artisans'], fr: ['Pénalités de retard et indemnité de 40 €', 'Relances et mise en demeure en PDF', 'Toutes vos factures impayées et la prochaine étape'], en: ['Lien deadlines for CA, TX, FL and NY', 'Reminder and final notice letters in PDF', 'Every unpaid job and its next deadline'] },
+  fees: { who: ['hotes'], fr: ['Airbnb 15,5 %, Abritel et Booking intégrés', 'Prix et frais de ménage par plateforme', 'Ce que rapporte la réservation directe'], en: ['Airbnb 15.5% and Vrbo 12% built in', 'Price and cleaning fee per channel', 'What a direct booking saves'] },
   saas: { who: ['saas'], fr: ['CAC et délai de récupération', 'LTV et ratio LTV / CAC', 'Avec vos propres chiffres'], en: ['CAC and payback period', 'LTV and LTV / CAC ratio', 'With your own numbers'] },
 };
 const KIND = { livret: { fr: 'Générateur de PDF', en: 'PDF maker' }, photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, lien: { fr: 'Suivi des impayés', en: 'Deadlines + letters' }, _: { fr: 'Calculateur', en: 'Calculator' } };

@@ -2,7 +2,8 @@
 // Tout se passe dans le navigateur (assets/js/fee-price.js) : rien n'est envoyé, réglages gardés sur l'appareil.
 const num = (id, label, ph, unit = '$', extra = '') => `<div class="s-field"><label for="fp-${id}">${label}</label><span class="tk-in"><input id="fp-${id}" type="number" inputmode="decimal" min="0" step="0.01" placeholder="${ph}"${extra}><span class="tk-u" aria-hidden="true">${unit}</span></span></div>`;
 
-function body() {
+function body(lang) {
+  if (lang === 'fr') return bodyFr();
   return `<main class="s-page s-tool pr-tool fp-tool" data-tool="fees" data-lang="en">
 ${require('./tools-ui').toolHead('fees', 'en', 'Airbnb, Vrbo and Booking.com fee calculator: the price to list to keep your payout', 'Airbnb moved hosts to a 15.5% host-only fee in 2026 and Vrbo switched to a flat 12% commission on October 29, 2026. Enter what you want to receive per night and for cleaning: the calculator gives the nightly price and cleaning fee to list on each channel, what each one keeps, and what a direct booking saves you. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Fee rates checked Dec 1, 2026', 'Season price grid', 'Saved on your device'])}
 <noscript><p class="pr-warn">This tool needs JavaScript.</p></noscript>
@@ -74,6 +75,79 @@ const HELP = `<h2 id="how">How the prices are calculated</h2>
 <li><a href="https://www.expedia.com/newsroom/vrbo-compensation-model-changes/" rel="noopener">Vrbo compensation model changes, Expedia Group</a> (Oct. 1, 2026)</li>
 <li><a href="https://www.hostfully.com/blog/booking-com-host-fees/" rel="noopener">How much does Booking.com charge hosts, Hostfully</a> (Nov. 4, 2026)</li>
 <li><a href="https://checkoutpage.com/blog/stripe-processing-fees" rel="noopener">Stripe fees 2026, Checkout Page</a></li>
+</ul>`;
+
+function bodyFr() {
+  return `<main class="s-page s-tool pr-tool fp-tool" data-tool="fees" data-lang="fr">
+${require('./tools-ui').toolHead('fees', 'fr', 'Prix Airbnb, Booking et Abritel : le tarif à afficher pour garder le même versement', 'Airbnb fait passer les hôtes à des frais de service uniques de 15,5 % payés par l’hôte, Booking.com prend une commission qui varie selon l’établissement, et Vrbo (Abritel) a changé sa commission le 29 octobre 2026. Indiquez ce que vous voulez toucher par nuit et pour le ménage : le calculateur donne le prix et les frais de ménage à afficher sur chaque plateforme, ce que chacune garde, et ce que vous économisez en direct. <strong>Sans compte, rien n’est envoyé.</strong>', ['Gratuit, sans inscription', 'Taux lus le 1er déc. 2026', 'Grille par saison', 'Gardé sur votre appareil'])}
+<noscript><p class="pr-warn">Cet outil a besoin de JavaScript.</p></noscript>
+<div class="pr-app">
+<section class="pr-step">
+<h2>1. Ce que vous voulez toucher</h2>
+<div class="pr-grid">
+${num('night', 'Versement voulu par nuit', '90', '€')}
+${num('clean', 'Versement voulu pour le ménage (par séjour)', '50', '€')}
+${num('stay', 'Nombre moyen de nuits par séjour', '3', 'nuits', ' step="0.1"')}
+${num('nights', 'Nuits réservées par an', '150', 'nuits', ' step="1"')}
+</div>
+<details class="tk-fold"><summary>J’étais aux frais partagés d’Airbnb : voir la hausse de prix nécessaire</summary>
+<div class="pr-grid">${num('old', 'Prix par nuit affiché avec les frais partagés', '90', '€')}${num('oldfee', 'Vos anciens frais hôte Airbnb', '3', '%', ' step="0.1"')}</div>
+<p class="s-form-note">Avec les frais partagés, la plupart des hôtes payaient 3 % et les voyageurs payaient leurs propres frais de service, de 14,1 à 16,5 % selon Airbnb.</p>
+</details>
+</section>
+
+<section class="pr-step">
+<h2>2. Frais des plateformes (modifiez-les si les vôtres diffèrent)</h2>
+<div class="pr-grid">
+${num('fa', 'Frais hôte Airbnb', '15.5', '%', ' step="0.1"')}
+${num('fv', 'Commission Abritel (Vrbo)', '12', '%', ' step="0.1"')}
+${num('fb', 'Commission Booking.com (exemple, voir votre extranet)', '15', '%', ' step="0.1"')}
+${num('fbp', 'Frais de paiement Booking.com (si Booking encaisse)', '0', '%', ' step="0.1"')}
+${num('fd', 'Réservation directe : frais de carte', '1.5', '%', ' step="0.1"')}
+${num('fdx', 'Réservation directe : partie fixe par paiement', '0.25', '€')}
+</div>
+<p class="s-form-note">Valeurs par défaut : Airbnb 15,5 % (la plupart des hôtes, frais uniques) ; si vous êtes encore aux frais partagés, entrez 3. Vrbo annonce 12 % depuis le 29 octobre 2026, avec des taux de 12 à 15 % selon les régions et ses marques, dont Abritel : vérifiez le vôtre dans votre espace propriétaire. Booking.com : la commission varie selon le pays et l’établissement. Stripe : 1,5 % + 0,25 € pour une carte standard de l’Espace économique européen. Taxe de séjour exclue partout.</p>
+</section>
+
+<section class="pr-step fp-res" aria-live="polite">
+<h2>3. Le prix à afficher sur chaque plateforme</h2>
+<div id="fp-out"></div>
+<div class="calc-actions"><button type="button" id="fp-copy">Copier le tableau</button><button type="button" id="fp-link">Copier un lien avec mes chiffres</button><button type="button" id="fp-print">Imprimer ou enregistrer en PDF</button><span id="fp-msg" role="status"></span></div>
+</section>
+
+<section class="pr-step">
+<h2>4. Grille de prix par saison</h2>
+<p>Indiquez le versement voulu par nuit pour chaque saison ou type de jour. La grille donne le prix à saisir sur chaque plateforme, prêt à copier dans votre calendrier ou votre outil de tarification.</p>
+<div id="fp-seasons"></div>
+<button type="button" id="fp-addseason">+ Ajouter une saison</button>
+<div id="fp-grid"></div>
+</section>
+</div>
+${HELP_FR}
+<script src="/assets/js/mb-doc.js" defer></script>
+<script src="/assets/js/fee-price.js" defer></script>
+</main>`;
+}
+
+const HELP_FR = `<h2 id="calcul">Comment les prix sont calculés</h2>
+<p>Chaque plateforme prélève ses frais en pourcentage de ce que vous facturez au voyageur, hors taxes. Pour garder un versement <em>V</em> avec des frais <em>f</em>, le prix à afficher est <strong>V ÷ (1 − f)</strong>. Augmenter son prix de 15,5 % ne couvre donc pas des frais de 15,5 % : il faut environ 18,3 % de plus que le versement voulu. Exemple : pour garder 100 €, affichez 100 ÷ 0,845 = 118,34 €.</p>
+<ul>
+<li><strong>Airbnb :</strong> « Pour la plupart des hôtes, les frais s’élèvent à 15,5 % », et Airbnb indique faire « actuellement passer tous les hôtes de logements à des frais de service uniques » (centre d’aide). Avec les anciens frais partagés, la plupart des hôtes payaient 3 %. Votre taux exact figure sur votre relevé de versement.</li>
+<li><strong>Abritel (Vrbo) :</strong> Vrbo annonce une commission fixe de 12 %, frais de paiement compris, entrée en vigueur à partir du 29 octobre 2026, en précisant que les taux peuvent aller de 12 à 15 % selon les régions et ses marques. Abritel n’est pas nommé : vérifiez votre taux.</li>
+<li><strong>Booking.com :</strong> « Le pourcentage de commission varie selon les pays et en fonction de votre type d’établissement ou de votre emplacement » (Booking.com pour les partenaires). Entrez le taux de votre extranet ; les 15 % proposés sont un exemple.</li>
+<li><strong>Réservation directe :</strong> Stripe facture 1,5 % + 0,25 € par paiement avec une carte standard de l’Espace économique européen, 2,8 % + 0,25 € pour une carte premium et 3,15 % + 0,25 € pour une carte internationale. La partie fixe est comptée une fois par séjour.</li>
+</ul>
+<h2 id="taxe">Et la taxe de séjour ?</h2>
+<p>Elle n’entre pas dans le calcul : collectée pour la commune puis reversée, elle ne change ni vos recettes ni les frais des plateformes. Pour le revenu net de votre location, une fois les frais connus, passez au <a href="/fr/outils/calculateur-rentabilite-location-courte-duree">calculateur de rentabilité d’une location courte durée</a>.</p>
+<h2 id="limites">Limites</h2>
+<p>Le calculateur ne compte ni les taxes, ni vos logiciels, ni les réductions (semaine, Genius, promotions), ni les programmes payants de Booking.com. Les taux d’Airbnb, de Vrbo, de Booking.com et de Stripe ont été lus sur leurs propres pages le 1er décembre 2026 ; ils changent, et votre contrat prime.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.airbnb.fr/help/article/1857" rel="noopener">Frais de service d’Airbnb, centre d’aide Airbnb</a></li>
+<li><a href="https://www.airbnb.fr/resources/hosting-homes/a/how-much-does-airbnb-charge-hosts-288" rel="noopener">Combien Airbnb facture-t-il aux hôtes, Airbnb</a> (13 oct. 2026)</li>
+<li><a href="https://www.expedia.com/newsroom/vrbo-compensation-model-changes/" rel="noopener">Vrbo compensation model changes, Expedia Group</a> (1er oct. 2026)</li>
+<li><a href="https://partner.booking.com/fr/aide/commission-factures-et-taxes/commission/comprendre-notre-commission" rel="noopener">Comprendre notre commission, Booking.com pour les partenaires</a></li>
+<li><a href="https://stripe.com/fr/pricing" rel="noopener">Tarifs, Stripe France</a></li>
 </ul>`;
 
 module.exports = { body };
