@@ -2724,7 +2724,7 @@ It does not cover state and local rules, which vary by city: registration, permi
 URL: https://www.margebrief.com/en/honest-guide-ai-tools-contractors-2026
 Language: en
 Published: 2026-11-18
-Updated: 2026-11-30
+Updated: 2026-12-01
 Publisher: Marge Brief
 
 In short: Instead of claims, this guide uses published prices: Jobber's AI Receptionist add-on at $99 a month and Smith.ai's human-first plans from $300 for 30 calls. It shows how to compute break-even from your own job value, margin and booking rate.
@@ -2791,7 +2791,7 @@ Per-call plans charge for every call answered, including the ones that are not l
 
 ## The consent rule for AI voices
 
-The FCC ruled in 2024 that the Telephone Consumer Protection Act's restrictions on an "artificial or prerecorded voice" apply to current AI technologies that generate human voices, so calls using them require the called party's prior express consent. That matters if a tool places outbound calls or sends automated texts, for instance to follow up on a lead. It is a reason to ask a vendor how it handles consent, and to ask an attorney about your own follow-up messages, before turning on any automated outreach.
+The FCC ruled in 2024 that the Telephone Consumer Protection Act's restrictions on an "artificial or prerecorded voice" apply to current AI technologies that generate human voices, so calls using them require the called party's prior express consent. That matters if a tool places outbound calls or sends automated texts, for instance to follow up on a lead. It is a reason to ask a vendor how it handles consent, and to ask an attorney about your own follow-up messages, before turning on any automated outreach. For texts that go to existing contacts, see the opt-out rules that took effect on November 25, 2026.
 
 ## What this comparison leaves out
 
@@ -3087,7 +3087,7 @@ Mesurez ensuite pendant un mois le nombre de messages de voyageurs avant l'arriv
 URL: https://www.margebrief.com/en/airbnb-host-concierge-app-2026
 Language: en
 Published: 2026-11-10
-Updated: 2026-11-25
+Updated: 2026-12-01
 Publisher: Marge Brief
 
 In short: Airbnb says the host-only fee, about 15.5% of the price, is mandatory for most hosts, including those using property management software. On a $150 night, keeping the same $145.50 payout means raising the displayed price about 15% to $172.19. Software pays off only if the time it saves exceeds its monthly cost.
@@ -3126,7 +3126,7 @@ Software pays when the time it saves is worth more than its monthly cost. Formul
 
 Example with hypotheses you should replace: 6 bookings a month, 17 minutes saved per booking (messages, check-in questions, review reminders), an hourly value of $25. Saving: 6 × 17 ÷ 60 × $25 = $42.50 per month. Against a €10.50 plan, that is a gain. Against a €29 plan plus €12.99 for dynamic pricing, it is a loss on time alone, so the dynamic pricing add-on has to earn its keep through higher nightly rates.
 
-Measure the minutes instead of guessing: for two weeks, note the time spent per booking on messages and coordination. If the total stays under 10 minutes per booking, the tool will not pay for itself on time.
+Measure the minutes instead of guessing: for two weeks, note the time spent per booking on messages and coordination. Then compare it with the threshold for your volume: at 6 bookings a month and $25 an hour, software must save at least 4.2 minutes per booking to cover a €10.50 plan, 11.6 minutes for €29, and 16.8 minutes for €29 plus the €12.99 pricing add-on (counting €1 as $1, so the real thresholds are higher once you apply the exchange rate; calculation corrected December 1, 2026).
 
 ## What to automate first, and what to leave in your hands
 
