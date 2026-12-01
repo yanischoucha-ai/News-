@@ -318,5 +318,25 @@
       "fr": "Un clavier à code métallique fixé sur un mur",
       "en": "A metal numeric keypad mounted on a wall"
     }
+  },
+  "/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe.html": {
+    "photo": "photo-1581309558346-f325181f9df6",
+    "page": "https://unsplash.com/photos/white-and-black-ip-desk-phone-_geAgtjqLzY",
+    "author": "Giorgio Trovato",
+    "authorUrl": "https://unsplash.com/@giorgiotrovato",
+    "alt": {
+      "fr": "Un téléphone fixe de bureau clair, au cordon torsadé, posé sur une table près d'une fenêtre",
+      "en": "A cream desk phone with a coiled cord on a table near a window"
+    }
+  },
+  "/en/fcc-text-opt-out-rules-november-25-2026-contractors.html": {
+    "photo": "photo-1448038381486-cdc73f604609",
+    "page": "https://unsplash.com/photos/man-in-white-shirt-holding-smartphone-sitting-near-chest-cooler-0O1K6kDPWDM",
+    "author": "Gaetan Boutet",
+    "authorUrl": "https://unsplash.com/@lobster",
+    "alt": {
+      "fr": "Un vendeur assis contre son camion-restaurant consulte son téléphone",
+      "en": "A food truck worker sitting on the trailer step checks his phone"
+    }
   }
 }

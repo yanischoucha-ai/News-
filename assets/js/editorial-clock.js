@@ -73,6 +73,8 @@
     // Lun 30 — Airbnb → residencemanager.online
     { date: "2026-11-30", title: "Check-in autonome Airbnb : ce que change le 20 novembre", lang: "fr", slug: "/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html", tag: "Gestion locative", cat: "hotes", min: 8, desc: "Check-in autonome Airbnb après le 20 novembre 2026 : appli imposée interdite, boîte à clés en copropriété, fiche de police et seuil de rentabilité à 287 €." },
     { date: "2026-11-30", title: "Airbnb Self Check-In After Nov. 20: What You Can Require", lang: "en", slug: "/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html", tag: "Airbnb", cat: "hotes", min: 6, desc: "Airbnb self check-in after Nov. 20, 2026: required apps and ID uploads are restricted. What to change this week and when a $299 keypad lock pays off." },
+    { date: "2026-12-01", title: "Fin du cuivre au 31 janvier 2027 : garder vos appels", lang: "fr", slug: "/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe.html", tag: "Téléphonie pro", cat: "artisans", min: 8, desc: "Artisans : vérifiez si votre ligne cuivre s'arrête le 31 janvier 2027, gardez votre numéro fixe, évitez la coupure et chiffrez le coût des appels perdus." },
+    { date: "2026-12-01", title: "FCC Opt-Out Rules Nov. 25: What Contractors Must Fix", lang: "en", slug: "/en/fcc-text-opt-out-rules-november-25-2026-contractors.html", tag: "SMS compliance", cat: "artisans", min: 7, desc: "The FCC's new text and robocall opt-out rule took effect Nov. 25, 2026. What contractors must change: STOP words, 10-day deadline, templates and exposure." },
   ];
 
   // ─── HELPERS ──────────────────────────────────────────────────────────────

@@ -4,6 +4,276 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Fin du cuivre au 31 janvier 2027 : garder vos appels
+
+URL: https://www.margebrief.com/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe
+Language: fr
+Published: 2026-12-01
+Updated: 2026-12-01
+Publisher: Marge Brief
+
+En résumé : Dans les communes visées, les services sur cuivre s'arrêtent à la fermeture technique, prévue le 31 janvier 2027. Vérifiez votre commune et vos équipements, puis commandez la nouvelle offre avec votre RIO sans résilier l'ancienne ligne.
+
+Si votre ligne professionnelle passe encore par la prise téléphonique en T, vérifiez votre commune aujourd'hui : dans les communes des lots concernés, les services sur cuivre s'arrêtent à la fermeture technique, prévue le 31 janvier 2027, soit 61 jours après ce 1er décembre. Pour garder votre numéro, ne résiliez rien vous-même : souscrivez la nouvelle offre avec votre code RIO, et c'est le nouvel opérateur qui demande la portabilité.
+
+À retenir
+
+- Lot 3 : 2 138 communes, environ 2,5 millions de locaux, fermeture technique au 31 janvier 2027 sauf reports (Arcep, calendrier mis à jour en janvier 2026).
+
+- 64 communes du lot 2 ont vu leur fermeture technique reportée à la même date (Arcep).
+
+- La migration d'un professionnel peut prendre plusieurs mois (Arcep, FAQ professionnels).
+
+- L'aide au raccordement fibre des TPE se demande jusqu'au 31 janvier 2027, sous conditions (ASP, page mise à jour le 3 avril 2026).
+
+## Votre atelier est-il concerné par le 31 janvier 2027 ?
+
+Deux conditions se vérifient en quelques minutes. D'abord la commune : le ministère de l'Économie propose une recherche par commune (https://www.economie.gouv.fr/treshautdebit/la-fermeture-du-reseau-cuivre-dans-votre-commune). Ensuite la ligne : vous êtes concerné si votre téléphone ou votre box passe par une prise en T (ou un boîtier DTI), même si votre opérateur n'est pas Orange. Vous ne l'êtes pas si vous êtes déjà raccordé en fibre, par satellite ou par une box 4G/5G (Bercy).
+
+La fermeture se déroule en deux temps. La fermeture commerciale interdit de souscrire un nouvel abonnement cuivre. La fermeture technique coupe les services, chez tous les opérateurs. Voici le calendrier publié par l'Arcep.
+
+| Lot | Périmètre | Fermeture technique prévue |
+
+| Lot 1 | 162 communes, 209 000 locaux | Janvier 2025 (3 communes reportées en juin 2025) |
+
+| Lot 2 | 829 communes, environ 1 million de locaux | 27 janvier 2026 ; 64 communes reportées au 31 janvier 2027 |
+
+| Lot 3 | 2 138 communes, environ 2,5 millions de locaux | 31 janvier 2027 ; communes reportées en 2028 |
+
+| Lot 4 | 6 894 communes, environ 8,3 millions de locaux | Janvier, mai ou octobre 2028 |
+
+| Lot 5 | 10 470 communes, environ 11,7 millions de locaux | 2029 |
+
+| Lots 6 et 7 | Solde du territoire | À préciser, d'ici 2030 |
+
+Dans le lot 3, la fermeture commerciale a eu lieu le 31 janvier 2026 pour 2 097 communes. En ajoutant les 64 communes reportées du lot 2, on obtient 2 161 communes visées au 31 janvier prochain (notre addition). Une réserve : la page de l'Arcep évoque 44 communes reportées dans le lot 3, alors que 2 138 moins 2 097 donne 41. Ne vous fiez donc pas au total, mais à la fiche de votre commune. Toutes ces dates restent conditionnées au respect des critères fixés par l'Arcep, et le cuivre n'est pas fermé pour un local non éligible à la fibre hors cas encadrés, avec alors une solution très haut débit de remplacement (Bercy).
+
+## Qu'est-ce qui s'arrête, au-delà du téléphone du bureau ?
+
+La liste de l'Arcep dépasse largement la box : ADSL, VDSL et SDSL, lignes analogiques ou numériques et standards raccordés au réseau téléphonique commuté, téléalarmes d'ascenseur, alarmes et télésurveillance, terminaux de paiement, lignes d'appel d'urgence, fax et liaisons entre sites. Ce qui n'est pas migré est coupé.
+
+- Standard téléphonique : un autocommutateur non compatible IP demande un plan à part (remplacement ou adaptation). Interrogez votre installateur avant de commander la fibre.
+
+- Terminal de paiement : les modèles installés depuis le 1er janvier 2016 sont capables de fonctionner en IP, selon l'Arcep. Vérifiez quand même le réglage avec votre banque ou votre prestataire.
+
+- Alarme : demandez à votre télésurveilleur comment le transmetteur communiquera après la bascule, et faites un test réel.
+
+- Coupure de courant : un téléphone sur fibre a besoin d'électricité. Prévoyez un onduleur ou une batterie si vous recevez du public ou si une ligne d'alerte en dépend.
+
+- Solution mobile : les opérateurs ferment aussi la 2G et la 3G. Choisissez un équipement sur une technologie récente (Bercy).
+
+## Comment garder votre numéro fixe sans trou dans les appels ?
+
+Votre numéro figure sur le fourgon, les devis, les panneaux de chantier et votre fiche en ligne. La règle de la portabilité est simple : ne résiliez pas l'ancien contrat. Vous donnez au nouvel opérateur votre RIO, un code de 12 caractères obligatoire dans la plupart des cas (numéro unique ou offre box pour petit professionnel), et il s'occupe du transfert et de la résiliation. Certaines offres professionnelles à plusieurs numéros sur un même accès font exception.
+
+- Le délai minimal fixé pour un numéro fixe est de 7 jours ouvrables.
+
+- La coupure liée au transfert est encadrée à 4 heures maximum.
+
+- Aucun portage n'a lieu le dimanche ni les jours fériés.
+
+- L'ancien opérateur peut facturer la fin d'un engagement, mais ne peut ni bloquer ni facturer le portage.
+
+- Un numéro reste portable jusqu'à 40 jours calendaires après une résiliation.
+
+- Seule une option payante de qualité de service renforcée permet d'éviter toute coupure.
+
+Attention : l'Arcep précise que cette procédure ne s'applique pas à un déménagement ni à un changement d'offre chez le même opérateur. Si vous restez chez votre fournisseur, faites-vous confirmer par écrit la conservation du numéro et la date de bascule.
+
+Le calendrier à rebours est trompeur. Le 31 janvier 2027 tombe un dimanche. En remontant de 7 jours ouvrables depuis le vendredi 29 janvier, on arrive au mercredi 20 janvier (calcul sans autre jour férié). Ce n'est pas votre échéance : ce délai n'inclut ni le raccordement, qui peut demander plusieurs semaines, ni le remplacement d'un standard. Notre recommandation : passer commande au plus tard le mardi 15 décembre, et plus tôt si vous avez un standard ou un local difficile à raccorder.
+
+## Combien coûte une semaine de ligne muette ?
+
+Prenons des hypothèses à remplacer par les vôtres : 4 appels de prospects par jour ouvré, 60 % qui vont voir ailleurs sans réponse, 30 % de ces contacts qui seraient devenus des chantiers, un chantier moyen à 1 800 € et 30 % de marge. Le calcul : 4 × 0,60 × 0,30 × 1 800 × 0,30 = 388,80 € de marge perdue par jour, soit 97,20 € par appel de prospect manqué.
+
+| Appels de prospects par jour | 1 jour | 5 jours | 10 jours |
+
+| 2 | 194,40 € | 972 € | 1 944 € |
+
+| 4 | 388,80 € | 1 944 € | 3 888 € |
+
+| 8 | 777,60 € | 3 888 € | 7 776 € |
+
+Ce tableau ne compte ni les clients en cours qui n'arrivent pas à vous joindre ni les paiements bloqués par un terminal hors service. À l'inverse, une partie des appelants rappellera : baissez le taux de perte si c'est votre cas. Refaites l'opération avec notre calculateur du coût d'un appel manqué, qui raisonne en appels par semaine, puis comparez le résultat au prix de l'option sans coupure ou d'un renvoi vers un mobile pendant la bascule (demandez à l'opérateur si ce renvoi est possible et à quel moment l'activer).
+
+## Fibre impossible à raccorder : ce que l'aide aux TPE couvre
+
+Depuis le 9 mars 2026, l'aide au raccordement gérée par l'Agence de services et de paiement vaut dans toutes les communes. Pour une entreprise, les conditions publiées sont les suivantes : chiffre d'affaires inférieur à 2 millions d'euros, moins de 10 salariés, au moins un an d'existence, pas de liquidation, local individuel et aucune aide de ce type déjà reçue. Les logements collectifs et copropriétés ne sont pas éligibles.
+
+Il faut une attestation d'échec de raccordement datée entre le 1er septembre 2025 et le 31 janvier 2027. La demande doit être déposée au plus tard le 31 janvier 2027 et les travaux terminés au 31 mai 2027. Le forfait est plafonné, selon le cas, à 400, 800 ou 1 200 € par attestation et déduit de la facture. Un numéro d'assistance est indiqué par l'ASP : 0 806 806 930, du lundi au jeudi de 9 h à 12 h. Lisez la page officielle avant de signer des travaux : l'aide ne couvre pas forcément toute la facture.
+
+## Ce qu'il faut faire cette semaine, à 61 jours de l'échéance
+
+Le 30 novembre, la presse spécialisée rappelait qu'il restait deux mois aux communes concernées (Journal du Geek). Nous n'avons pas trouvé, dans les pages consultées, de nouveau texte officiel publié depuis début octobre : le calendrier de référence reste celui de l'Arcep. Ce qui change, c'est votre marge de manœuvre.
+
+- Vérifiez la commune de chaque local : atelier, bureau, dépôt, boutique.
+
+- Listez tout ce qui est branché sur une prise téléphonique : téléphones, standard, fax, terminal de paiement, alarme.
+
+- Testez l'éligibilité fibre sur maconnexioninternet.arcep.fr (https://maconnexioninternet.arcep.fr/).
+
+- Demandez deux offres, et lisez le résumé contractuel. Pour une microentreprise ou une petite entreprise, l'engagement maximal est de 24 mois, sauf renonciation volontaire (Bercy).
+
+- Distinguez la garantie de temps d'intervention de la garantie de temps de rétablissement : la seconde, souvent de 4 heures lorsqu'elle est proposée, vise la remise en service.
+
+- Obtenez votre RIO et commandez, sans résilier l'ancienne ligne.
+
+Le message à copier et envoyer à l'opérateur :
+
+« Bonjour, mon local situé [adresse] est concerné par la fermeture du cuivre. Je souhaite conserver le(s) numéro(s) [numéros], RIO [code]. Merci de me confirmer par écrit : la technologie proposée, la date de raccordement envisagée, la date et le créneau du portage, la durée de coupure prévue, la possibilité d'un renvoi vers le [mobile] pendant la bascule, la durée d'engagement, le délai de rétablissement garanti et le prix total sur la durée du contrat. J'ai aussi [standard / terminal de paiement / alarme] à maintenir en service. »
+
+Pendant la bascule, annoncez un numéro mobile sur votre messagerie, vos devis en cours et votre fiche en ligne, puis appelez votre fixe depuis un autre téléphone le jour du portage. Les demandes arrivées pendant ces jours-là méritent une réponse rapide : voyez comment répondre vite aux devis sans y passer deux heures par jour. Si vous profitez du changement pour installer un répondeur automatisé, lisez d'abord par où commencer avec l'IA quand on est artisan.
+
+## Quand cette méthode ne suffit pas
+
+Recommandation tranchée : si votre commune ferme au 31 janvier et que votre local est éligible à la fibre, commandez maintenant plutôt que d'attendre l'appel de votre opérateur, même si les opérateurs doivent prévenir leurs clients des mois à l'avance. Deux exceptions. Si votre local n'est pas éligible, faites constater l'échec, vérifiez le traitement prévu pour votre adresse et comparez 4G/5G et satellite avec un essai sur place. Si vous avez un standard, un ascenseur ou une alarme, ne basculez pas avant que chaque prestataire ait validé sa solution.
+
+Limites de cet article : calendrier et conditions vérifiés le 1er décembre 2026, susceptibles de reports ; tarifs des opérateurs non comparés ; coûts de perte calculés sur des hypothèses. Il s'agit d'information générale, pas d'un conseil juridique : votre contrat et la fiche officielle de votre commune priment.
+
+---
+
+# FCC Opt-Out Rules Nov. 25: What Contractors Must Fix
+
+URL: https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors
+Language: en
+Published: 2026-12-01
+Updated: 2026-12-01
+Publisher: Marge Brief
+
+In short: Since November 25, 2026, businesses covered by the TCPA revocation rule may designate specific opt-out methods if they disclose them; otherwise any reasonable request counts. Requests must be honored within 10 business days at most.
+
+Since November 25, 2026, a business that sends autodialed or artificial-voice calls and texts under the TCPA may name specific opt-out methods as the only ones it must process, as long as it discloses them clearly. A small contractor who does not set that up still has to honor any reasonable opt-out request, and in both cases the deadline is no more than 10 business days.
+
+Key points
+
+- The FCC rule was published October 26, 2026 and took effect November 25, 2026 (91 FR 67214).
+
+- Reply words that can be designated: stop, quit, end, revoke, opt out, cancel, unsubscribe.
+
+- An opt-out sent in response to an ad or telemarketing message ends all future ad and telemarketing messages from that caller.
+
+- The statute allows actual loss or $500 per violation, whichever is greater, up to triple if willful or knowing (47 U.S.C. 227).
+
+## Does this reach a three-truck shop texting customers?
+
+It can. The rewritten section covers revocation of consent for calls and texts governed by paragraphs (a)(1) through (a)(3) and (c)(2) of 47 CFR 64.1200: broadly, autodialed or artificial and prerecorded voice contacts, plus solicitations tied to the Do Not Call rules.
+
+Three details decide how exposed you are. First, the Supreme Court held in Facebook v. Duguid (2021) that an autodialer must have the capacity to store or produce numbers using a random or sequential number generator. Many CRMs that text a stored customer list may fall outside that definition, but that is a technical and legal question about your actual platform. Second, the FCC ruled on February 8, 2024 that AI-generated voices count as artificial voices, so an AI voice agent that places outbound calls needs prior express consent. Third, "my software is not an autodialer" does not answer Do Not Call or state-law questions.
+
+Consent level also depends on content. For autodialed or artificial-voice contacts to a cell phone, federal rules require prior express consent, and prior express written consent when the message is advertising or telemarketing.
+
+## What changed on November 25, in one table
+
+One trap when you look it up: when we checked on December 1, Cornell's online copy of 47 CFR 64.1200 flagged the amendment but still displayed the older "any reasonable method" wording. Read the Federal Register text.
+
+| Question | Older text | Text effective November 25, 2026 |
+
+| Can you limit how people opt out? | Consumers could use any reasonable method | Yes, if you designate allowed methods and disclose them |
+
+| Allowed designated methods | No exclusive method | Automated voice or keypress on a call; one of seven reply words; a designated website or phone number |
+
+| If you designate nothing | Any reasonable method | Any reasonable method |
+
+| Deadline | 10 business days at most | 10 business days at most |
+
+The new text also spells out scope. An opt-out answering an informational call or text may be applied only to that category of informational messages. One answering an advertisement or telemarketing message ends all future ad and telemarketing messages from you.
+
+A vendor summary from ClickPoint notes that this action replaces a delayed January 31, 2027 date attached to the earlier, broader revocation requirement. The FCC also opened a further rulemaking the same day, so more changes may follow.
+
+## Should you name an official opt-out method?
+
+If you send texts through a platform at volume, designating reply words (and optionally a web form) is usually worth it. It gives your office one pipeline to monitor. The price is precision:
+
+- Disclose the method clearly and conspicuously on each call or in each text. A reply-word designator may show just one word, such as "Reply STOP to opt out," but must honor all seven.
+
+- Test every one of the seven words in your platform. Do not assume a default keyword list includes "revoke" or "end."
+
+- If your texting protocol cannot receive replies, say in each text that two-way texting is not available for technical reasons and give reasonable alternatives.
+
+If a crew lead texts customers by hand from a work phone, designation adds little. Honor the request however it arrives. Without a designation, the use of a method outside the listed ones creates a rebuttable presumption of revocation once the consumer shows the request was made. Even with a designation, which lets you ignore other channels under this federal rule, we recommend acting on a plain "please stop texting me" voicemail: it costs a minute, and state law may differ.
+
+## Which of your messages count as marketing?
+
+The federal definitions are broad: an advertisement is material advertising the commercial availability or quality of property, goods or services, and telemarketing is a call or message meant to encourage a purchase, rental or investment. The sorting below is our reading, not an FCC list.
+
+| Message | Likely category (our reading) | Practical step |
+
+| Appointment reminder, "tech is 20 minutes away" | Informational | Keep promotional lines out |
+
+| Invoice or payment link for completed work | Informational | No upsell in the same text |
+
+| Follow-up on an open estimate | Likely telemarketing | Confirm written consent before automating |
+
+| Seasonal tune-up promotion | Telemarketing | Written consent and an opt-out line |
+
+| Reminder with a discount added | Treat as marketing | Split it into two flows or drop the offer |
+
+| Review request | Unclear | Ask counsel; apply marketing rules until then |
+
+This split matters because a "STOP" on an arrival text may be applied only to that informational category, while a "STOP" on a promotion shuts off all your marketing contacts. If your system cannot separate categories reliably, suppress everything for that number. For the sending side, compare the options in our guide to estimate follow-up by Zapier, Make or by hand.
+
+## What can one missed STOP cost?
+
+Under 47 U.S.C. 227(b)(3), a person may recover actual loss or $500 per violation, whichever is greater, and a court may award up to three times that amount for willful or knowing violations. The Do Not Call private action in 227(c)(5) is separate, allows up to $500 per violation and requires more than one call within 12 months.
+
+The table below is arithmetic on an assumption: each contact receives three covered messages after a valid opt-out, and each counts as a violation at the (b)(3) amounts.
+
+| Contacts affected | Messages | At $500 each | If trebled |
+
+| 1 | 3 | $1,500 | $4,500 |
+
+| 3 | 9 | $4,500 | $13,500 |
+
+| 10 | 30 | $15,000 | $45,000 |
+
+| 50 | 150 | $75,000 | $225,000 |
+
+Redo it as contacts × messages after opt-out × $500. It is not a prediction: liability depends on whether the message and technology are covered, on consent and on evidence. The usual cause to hunt for is boring: two tools holding the same number, with only one of them updated.
+
+## The checklist to run before December 15
+
+A request received today, December 1, reaches the 10-business-day limit on Tuesday, December 15 (holidays not considered). Treat that as an outer limit and suppress the same day.
+
+- List every system that can call or text: CRM, field service app, review tool, AI receptionist, personal work phones.
+
+- Pick one master suppression list and name who updates it.
+
+- Text each of the seven words from a test phone to every sending number and confirm the next scheduled message is blocked.
+
+- Check that opt-outs sync between tools, including exports uploaded by hand.
+
+- Decide whether to designate methods, then edit templates to disclose them.
+
+- Strip offers from informational templates.
+
+- Keep a log: number, date and time received, channel, exact words, category, systems updated, date confirmed, initials.
+
+Templates you can copy and adapt:
+
+"[Company]: Your technician is scheduled for [day, time window]. Reply STOP to opt out."
+
+"[Company]: Following up on estimate #[number] for [job]. Questions? Call [phone]. Reply STOP to opt out."
+
+"[Company]: Your opt-out request is received. You will no longer receive these messages."
+
+A confirmation text is allowed if it only confirms the request, with no marketing. Sent within five minutes, it is presumed to fall within the earlier consent; later than that, you have to show the delay was reasonable. Do not use it to win the customer back.
+
+If you are also adding an AI tool to answer or place calls, read our guide to AI tools for contractors, and size the value of answering at all with the missed call cost calculator.
+
+## Why Pennsylvania contractors have a second deadline already behind them
+
+Federal compliance is a floor for this exercise, not the whole of it. Pennsylvania's Act 47 of 2026, approved July 20 and effective 90 days later in mid-October, defines telephone solicitation to include calls, voicemail, ringless voicemail and texts to residential, business and wireless subscribers about consumer goods or services. It bars solicitations on Sundays and legal holidays, and before 9 a.m. or after 7 p.m., stricter than the federal 8 a.m. to 9 p.m. window for residential subscribers. It requires prior express written consent for robocalls and lists the same seven reply words.
+
+The definition has exclusions, including contacts made with prior express written consent, about an existing debt or contract, or within an established business relationship in the preceding 12 months. Some registration exemptions also exist. If you serve Pennsylvania, check the act against your own list; if you serve other states, check each one, since we reviewed only Pennsylvania.
+
+## Our call, and what remains uncertain
+
+For most small contractors the sensible setup is: honor any clear opt-out the same day, designate the seven reply words on platform-sent texts, disclose "Reply STOP" in each one, and keep a single suppression list. The exception is a shop with high call volume and counsel who can document a narrower designated process.
+
+Open questions include whether your platform meets the autodialer definition, how review requests are classified, and how courts will read the new text. The further notice published October 26 asks about further changes; according to ClickPoint, comments were due November 25 and replies are due December 28, 2026. This article was verified on December 1, 2026. It is general information, not legal advice.
+
+---
+
 # Check-in autonome Airbnb : ce que change le 20 novembre
 
 URL: https://www.margebrief.com/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026
@@ -1360,7 +1630,7 @@ La limite de ce calcul : les 5 minutes, les 6 heures d'installation et les 45 �
 URL: https://www.margebrief.com/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026
 Language: en
 Published: 2026-11-24
-Updated: 2026-11-24
+Updated: 2026-12-01
 Publisher: Marge Brief
 
 In short: Automating estimate follow-ups pays off from about 6 to 8 estimates a month (3 follow-ups of 5 minutes, $60 an hour, 6 hours of setup). Make's free plan covers 25 estimates a month; your time costs more than the subscription.
@@ -1409,7 +1679,7 @@ At 25 estimates a month, Make's free plan covers the job and Zapier Professional
 
 ## What changed in the last 60 days: the FCC's October texting order
 
-The FCC adopted a Report and Order on Sept. 30, 2026 and released it Oct. 1, 2026 (CG Docket 02-278). It replaces the "revoke all" opt-out rule that was waived until Jan. 31, 2027. Per law firm Mintz's Nov. 16 summary, callers may now read an opt-out as covering only the category of informational texts it responded to, and may designate exclusive opt-out methods: a reply such as STOP, END, CANCEL or UNSUBSCRIBE, a key-press, or a stated website or phone number, as long as the method is clearly disclosed. The rules take effect 30 days after Federal Register publication; we did not confirm that publication date.
+The FCC adopted a Report and Order on Sept. 30, 2026 and released it Oct. 1, 2026 (CG Docket 02-278). It replaces the "revoke all" opt-out rule that was waived until Jan. 31, 2027. Per law firm Mintz's Nov. 16 summary, callers may now read an opt-out as covering only the category of informational texts it responded to, and may designate exclusive opt-out methods: a reply such as STOP, END, CANCEL or UNSUBSCRIBE, a key-press, or a stated website or phone number, as long as the method is clearly disclosed. Update, Dec. 1, 2026: the final rule was published in the Federal Register on Oct. 26 (https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls) and took effect Nov. 25, 2026. See what contractors need to fix.
 
 The same document opens a comment round on proposals including requiring two-way texting, so one-way text platforms could lose their alternative opt-out. For a contractor, this week's consequence is concrete: if an automation sends texts, it needs a reply-STOP path that stops the sequence, and the first message should say how to opt out. The order's own footnote notes that texts sent with an autodialer require prior express consent; whether a given Zapier or Make text setup counts as an autodialer is a legal question this article does not settle. Talk to a lawyer before building a text step. Email steps sit under different rules and are the lower-risk place to start.
 
