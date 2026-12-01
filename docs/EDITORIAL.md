@@ -22,7 +22,7 @@ Les sujets ne sont plus planifiés à l'avance. Chaque article répond à une qu
 3. **Contrôle de la demande** : lancer la requête dans la recherche web. Regarder qui répond, ce qui manque (calcul, exemple, tableau, démarche, date) et les questions associées. Ne jamais inventer un volume de recherche : dire « non mesuré ».
 4. **Choix**, dans cet ordre : (a) conséquence concrète pour le lecteur (argent, obligation, délai) ; (b) fraîcheur ; (c) première page incomplète ou confuse ; (d) source primaire disponible. Écarter l'actualité sans conséquence pratique et les rumeurs non confirmées.
 5. **Pilier** : celui du jour par défaut ; une actualité nettement plus importante dans un autre des 3 piliers passe devant (renseigner `cat`). Les mentions de produits restent soumises à `docs/PRODUITS.md` (jour ET sujet).
-6. **S'il n'y a aucune actualité utile** : écrire un article pratique durable qui répond à une question précise (voir `docs/SEO-PLAN.md`, réserve `docs/IDEES.md`). Ne pas fabriquer une actualité.
+6. **S'il n'y a aucune actualité utile** : écrire un article pratique durable qui répond à une question précise (voir `docs/SEO-PLAN.md`, réserve `docs/IDEES.md` ; pour l'article EN, lire d'abord `docs/ETUDE-US.md`, qui classe les questions des lecteurs américains par pilier). Ne pas fabriquer une actualité.
 
 ### Veille de l'après-midi (13h47, Paris)
 Une tâche planifiée distincte réagit aux seules actualités majeures des dernières 24 heures : source primaire lue, conséquence concrète et rapide pour le lecteur, aucun article existant qui la traite. Au plus un article (`"extra": true`) ou une mise à jour par passage ; la plupart des jours, rien. Mêmes exigences de qualité que le matin.
