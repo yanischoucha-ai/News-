@@ -460,6 +460,8 @@ Each line names a milestone the customer can see. That matters most when the job
 
 - Price change orders separately and get them signed before doing the work.
 
+- If the final payment does not come, track your lien deadline from the day you finish: our mechanics lien deadline calculator covers California, Texas, Florida and New York and writes the reminder letters.
+
 Our call: in a one-third state, take the one-third only when materials justify it; a smaller deposit with delivery-based payments wins more jobs. In California, design the schedule around deliveries from the start, and consider the bond only if your volume pays for it.
 
 Limits: we read four statutes (California through a mirror of the official code updated January 1, 2024, the others on official or attorney general pages); the other states come from secondary surveys. Rules checked December 1, 2026. This is general information, not legal advice.
@@ -3287,6 +3289,8 @@ In short: Airbnb says the host-only fee, about 15.5% of the price, is mandatory 
 ## The fee switch that comes with connecting software
 
 Airbnb's Help Center (https://www.airbnb.com/help/article/63) (read November 18, 2026) describes two fee structures. In the split-fee structure, the host pays 3% for most hosts and guests pay 14.1% to 16.5% of the booking subtotal; Airbnb says this structure is being phased out. In the host-only structure, the entire fee comes out of the host's payout: most hosts pay 15.5%, others typically 14% to 16%. Airbnb states that the host-only structure is mandatory for most hosts, and its list explicitly includes hosts using property management software. Once a host moves to host-only, they cannot move back, and the change applies only to bookings made after the switch.
+
+Update, December 1, 2026: the switch is no longer optional for most hosts. Airbnb set September 15, 2026 as the deadline for hosts outside the European Economic Area to move to the single fee (15.5% for most hosts), and Vrbo moved to a flat 12% commission on October 29, 2026. Our Airbnb, Vrbo and Booking.com fee calculator gives the nightly price and cleaning fee to list on each channel to keep the same payout.
 
 That matters before you pay for any tool. If connecting a channel manager moves your account to host-only pricing, your nightly rate and your payout change even if your software bill is zero.
 

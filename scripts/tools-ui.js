@@ -6,6 +6,8 @@ const ICON = {
   tarif: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/>',
   strhours: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/>',
   co: '<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><path d="M8 17c1.5-2 2.5-2 3 0s1.5 1 2.5-1"/>',
+  lien: '<path d="M7 3h10v18l-5-3-5 3z"/><path d="M12 7v6"/><circle cx="12" cy="15.6" r=".6"/>',
+  fees: '<path d="M20 12l-8 8-8-8V4h8z"/><circle cx="8" cy="8" r="1.4"/><path d="M11 14l4-4"/>',
   saas: '<path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/>',
 };
 const icon = (id, cls = 'tl-ico') => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[id] || ICON.saas}</svg></span>`;
@@ -18,9 +20,11 @@ const META = {
   tarif: { who: ['artisans'], fr: ['Chiffre d’affaires nécessaire', 'Heures vraiment facturables', 'Cotisations de micro-entreprise incluses'], en: ['Revenue you actually need', 'Truly billable hours', 'Self-employment tax included'] },
   strhours: { who: ['hotes'], en: ['IRS 7-day average stay check', '500- and 100-hour tests as you log', 'PDF and spreadsheet for your CPA'] },
   co: { who: ['artisans'], en: ['Line items, markup, new contract total', 'Customer signs on your phone', 'Photos and new completion date in the PDF'] },
+  lien: { who: ['artisans'], en: ['Lien deadlines for CA, TX, FL and NY', 'Reminder and final notice letters in PDF', 'Every unpaid job and its next deadline'] },
+  fees: { who: ['hotes'], en: ['Airbnb 15.5% and Vrbo 12% built in', 'Price and cleaning fee per channel', 'What a direct booking saves'] },
   saas: { who: ['saas'], fr: ['CAC et délai de récupération', 'LTV et ratio LTV / CAC', 'Avec vos propres chiffres'], en: ['CAC and payback period', 'LTV and LTV / CAC ratio', 'With your own numbers'] },
 };
-const KIND = { photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, _: { fr: 'Calculateur', en: 'Calculator' } };
+const KIND = { photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, lien: { fr: 'Suivi des impayés', en: 'Deadlines + letters' }, _: { fr: 'Calculateur', en: 'Calculator' } };
 const kind = (t, lang) => (KIND[t.id] || KIND._)[lang];
 const go = (t, lang) => t[lang].go || (lang === 'fr' ? 'Ouvrir le calculateur →' : 'Open the calculator →');
 const whoTags = (t, lang) => (META[t.id] ? META[t.id].who : []).map((w) => `<span class="tl-who">${WHO[w][lang]}</span>`).join('');

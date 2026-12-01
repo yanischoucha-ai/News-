@@ -893,3 +893,9 @@ html{scroll-padding-top:var(--mh-h,7.5rem)}
 .co-auth{font-size:.95rem;background:#fff;border-left:4px solid #0a7a44;padding:.5rem .8rem}
 .tl-card .tl-kicker{align-self:flex-start;margin-bottom:.3rem}
 .sh-tool .pr-go{position:static;background:none}
+.gp-past td{color:#888}.gp-hot td{background:#fdf0ef}.gp-soon td{background:#fff8ec}
+.sh-people li.gp-cur{border-color:#0a7a44}
+.pr-tool .pr-link{background:none;border:0;padding:0 .2rem;color:#0a7a44;text-decoration:underline;cursor:pointer;font:inherit;font-weight:600}
+.pr-tool textarea{width:100%;box-sizing:border-box;font:inherit;line-height:1.45;padding:.6rem .7rem;border:1px solid #cfd6cc;border-radius:8px;background:#fff}
+.fp-season{align-items:end}.fp-table td small{display:block;color:#666;font-size:.8rem}
+@media print{.fp-tool .pr-step:not(.fp-res):not(:last-of-type),.calc-actions,#fp-addseason{display:none}}

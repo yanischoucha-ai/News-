@@ -196,7 +196,11 @@ TOOLS.splice(1, 0,
   { id: 'co', cat: 'artisans', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'change-order-form' }, articles: ['/en/contractor-deposit-limits-by-state-2026.html', '/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html'],
     en: { title: 'Change order form maker (signed on your phone)', desc: 'Price the extra work, update the contract total and completion date, add photos and get the customer’s finger signature: PDF in seconds. Free, no account.', go: 'Make a change order →' } },
   { id: 'strhours', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'str-material-participation-tracker' }, articles: ['/en/str-loophole-2026-bonus-depreciation-cost-segregation-math.html', '/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html', '/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html'],
-    en: { title: 'Short-term rental hours log (material participation tracker)', desc: 'Log your hours and your cleaner’s, check the IRS 7-day average stay rule and the 500- and 100-hour tests, export a PDF for your CPA. Free, no account, works offline.', go: 'Start my log →' } });
+    en: { title: 'Short-term rental hours log (material participation tracker)', desc: 'Log your hours and your cleaner’s, check the IRS 7-day average stay rule and the 500- and 100-hour tests, export a PDF for your CPA. Free, no account, works offline.', go: 'Start my log →' } },
+  { id: 'lien', cat: 'artisans', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'mechanics-lien-deadline-calculator' }, articles: ['/en/contractor-deposit-limits-by-state-2026.html', '/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html'],
+    en: { title: 'Get paid: mechanics lien deadline calculator and payment letters', desc: 'Lien deadlines in California, Texas, Florida and New York from the statutes, reminder and final notice letters in PDF, and a list of every unpaid job. Free, no account.', go: 'Track an unpaid job →' } },
+  { id: 'fees', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'airbnb-vrbo-fee-calculator' }, articles: ['/en/airbnb-host-concierge-app-2026.html', '/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html'],
+    en: { title: 'Airbnb, Vrbo and Booking.com fee calculator (price to keep your payout)', desc: 'Airbnb’s 15.5% host-only fee and Vrbo’s 12% commission: the nightly price and cleaning fee to list on each channel, fees per year, and a season price grid. Free, no account.', go: 'Reprice my listing →' } });
 const toolsFor = (lang) => TOOLS.filter((t) => !t.langs || t.langs.includes(lang));
 const langsOf = (t) => t.langs || ['fr', 'en'];
 // Titre pour les moteurs, questions fréquentes (réponses calculées avec les valeurs d'exemple) par outil
@@ -250,6 +254,23 @@ const SEO = {
       ['How do I combine several photos into one PDF?', 'Choose “Photos to PDF, no header”, add your JPG, PNG, WebP or HEIC photos, pick 1 to 6 photos per page and click “Create the PDF”. Nothing is uploaded.'],
       ['How do I add the date and time to a photo?', 'Tick “Stamp the date and time onto the photo”: the tool writes the date the phone recorded into the image. A photo with no stored date gets an asterisk.'],
       ['Is it really free with no limits?', 'Yes: no account, no forced watermark, no limit on reports, up to 150 photos per report. A small “Made with Marge Brief” footer line can be removed with one click.']] },
+  },
+  lien: {
+    en: { seo: 'Mechanics lien deadline calculator (CA, TX, FL, NY)', desc: 'Free mechanics lien deadline calculator for contractors in California, Texas, Florida and New York, with reminder and final notice letters in PDF and an unpaid jobs list.', faq: [
+      ['How long does a contractor have to file a mechanics lien in California?', 'A direct contractor must record the lien before the earlier of 90 days after completion of the work of improvement or 60 days after the owner records a notice of completion or cessation (Civil Code 8412), then sue within 90 days after recording (8460).'],
+      ['What is the Texas lien deadline for residential work?', 'An original contractor files the lien affidavit no later than the 15th day of the third month after the month the work was completed, terminated or abandoned (Property Code 53.052), sends the owner a copy within 5 days, and sues by the first anniversary of the filing deadline.'],
+      ['How long do I have to file a lien in Florida?', 'Record the claim of lien no later than 90 days after your final furnishing of labor or materials, and serve the owner before recording or within 15 days after (Florida Statutes 713.08). Deliver your final payment affidavit at least 5 days before suing.'],
+      ['How long do I have to file a mechanic’s lien in New York?', 'Eight months after completion, or four months for a single-family dwelling (Lien Law 10). Serve the owner within 5 days before or 30 days after filing and file proof of service within 35 days, or the lien ends (Lien Law 11).'],
+      ['Should I send a letter before filing a lien?', 'It is not required for a direct contractor in these four states, but most balances are paid after a clear written notice. The tool suggests a reminder when payment is due, a past-due notice two weeks later and a final notice about three weeks before the lien deadline.'],
+      ['Is my data stored online?', 'No. Your jobs and letters stay in this browser; nothing is uploaded. Download a backup file to keep a copy or move to another device.']] },
+  },
+  fees: {
+    en: { seo: 'Airbnb, Vrbo and Booking.com fee calculator (2026)', desc: 'Free calculator for Airbnb’s 15.5% host-only fee and Vrbo’s 12% commission: the nightly price and cleaning fee to list on each channel to keep the same payout.', faq: [
+      ['How much should I raise my Airbnb price for the 15.5% host-only fee?', 'To keep a payout P, list P ÷ 0.845, about 18.3% above the payout you want. If you were on the 3% split fee, list 0.97 ÷ 0.845 = 1.148 times your old price, about 14.8% more.'],
+      ['What does Vrbo charge hosts since October 29, 2026?', 'A 12% commission on the rental amount and host fees such as cleaning and pet fees, not on taxes, refundable deposits or Vrbo’s traveler service fee. Hosts for whom Vrbo collects payment no longer pay a separate processing fee.'],
+      ['Is Airbnb’s fee charged on the cleaning fee?', 'Airbnb says its service fees are a percentage of the nightly price and any fees charged by the host, excluding taxes and the guest service fee. The calculator applies the fee to cleaning too.'],
+      ['How much does a direct booking save?', 'With the default rates, a $540 stay costs about $99 in Airbnb fees and about $16.40 in Stripe card fees, so each stay moved to direct saves about $82.60 before your website and time.'],
+      ['Are the fee rates up to date?', 'Airbnb and Vrbo rates were read on their own pages on December 1, 2026. Booking.com commission varies by property: enter yours.']] },
   },
   strhours: {
     en: { seo: 'STR material participation tracker: free hours log', desc: 'Free short-term rental hours log: checks the IRS 7-day average stay rule and the 500- and 100-hour material participation tests, exports a PDF for your CPA.', faq: [
@@ -345,6 +366,12 @@ const NAMES = {
     fr: ['calcul du taux horaire artisan', 'combien facturer de l’heure', 'simulateur de prix de l’heure auto-entrepreneur', 'calculer son tarif horaire en micro-entreprise', 'tarif horaire minimum hors TVA'],
     en: ['how much to charge per hour as a contractor', 'self-employed hourly rate calculator', 'handyman hourly rate calculator', 'contractor billing rate calculator'],
     feat: { fr: ['Chiffre d’affaires nécessaire', 'Heures facturables', 'Cotisations micro-entreprise'], en: ['Revenue needed', 'Billable hours', 'Self-employment tax'] } },
+  lien: {
+    en: ['mechanics lien deadline calculator', 'lien deadline calculator', 'contractor lien calculator', 'California mechanics lien deadline', 'Texas lien affidavit deadline', 'Florida claim of lien deadline', 'New York mechanics lien deadline', 'final notice before lien letter', 'past due invoice letter for contractors', 'notice of intent to lien template'],
+    feat: { en: ['Lien deadlines for California, Texas, Florida and New York', 'Owner service and suit deadlines', 'Notice of completion and single-family rules', 'Weekend and federal holiday roll-over for Texas', 'Reminder, past-due and final notice letters in PDF', 'Unpaid jobs list with next deadline', 'Backup file', 'Works offline', 'Nothing uploaded'] } },
+  fees: {
+    en: ['Airbnb fee calculator', 'Airbnb host-only fee calculator', 'Airbnb 15.5% fee calculator', 'Vrbo fee calculator', 'Vrbo 12% commission calculator', 'Booking.com commission calculator', 'vacation rental pricing calculator', 'direct booking savings calculator', 'Airbnb price increase calculator'],
+    feat: { en: ['Price to list on Airbnb, Vrbo, Booking.com and direct', 'Cleaning fee per channel', 'Fees per stay and per year', 'Split-fee to host-only repricing', 'Season price grid', 'Shareable link and copyable table', 'Saved on your device'] } },
   strhours: {
     en: ['material participation log', 'material participation tracker', 'STR loophole hours log', 'Airbnb hours log for taxes', 'short-term rental time log', 'rental property hours tracker', 'IRS 7-day rule average stay calculator', '100-hour test tracker', '500-hour test tracker', 'vacation rental material participation spreadsheet'],
     feat: { en: ['IRS 7-day average stay check', '14-day / 10% personal use check', 'Test 1 (500 hours) and Test 3 (100 hours and more than anyone) as you log', 'Spouse hours pooled', 'Cleaner and co-host hours, with an estimate from turnovers', 'Several properties', 'PDF log and CSV spreadsheet for your CPA', 'Backup file to move devices', 'Works offline', 'Nothing uploaded'] } },
@@ -379,6 +406,8 @@ function toolBody(t, lang, related = []) {
   if (t.id === 'hotes') return require('./calc-lcd').body(lang).replace(/<\/main>\s*$/, () => `${more}\n${ui}\n</main>`);
   if (t.id === 'photo') return require('./photo-report').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   if (t.id === 'strhours') return require('./str-hours').body().replace(/<\/main>\s*$/, () => `${more}\n</main>`);
+  if (t.id === 'lien') return require('./get-paid').body().replace(/<\/main>\s*$/, () => `${more}\n</main>`);
+  if (t.id === 'fees') return require('./fee-price').body().replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   if (t.id === 'co') return require('./change-order').body().replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   const c = t[lang]; const fr = lang === 'fr';
   return require('./prerender-tools').inject(`<main class="s-page s-tool" data-tool="${t.id}" data-lang="${lang}">
