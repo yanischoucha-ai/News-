@@ -343,12 +343,33 @@ ${newsletter(lang, cat.id)}`);
   }));
 }
 
+
+// Page À propos : qui édite le média et quels produits la même société publie (déclaré, factuel : docs/PRODUITS.md).
+const PUBLISHER_PRODUCTS = [
+  { name: 'Résidence Manager', url: 'https://www.residencemanager.online', cat: 'BusinessApplication',
+    fr: 'Plateforme pour hôtes et conciergeries de location courte durée : Airbnb, Booking et le ménage au même endroit, checklist de ménage sur téléphone à chaque départ, portail voyageur par QR code (code d’accès, Wi-Fi, guide du logement) en 5 langues. Formule Solo gratuite pour 1 logement.',
+    en: 'Platform for short-term rental hosts and co-hosts: Airbnb, Booking.com and cleaning in one place, a cleaning checklist on the cleaner’s phone at each checkout, and a guest portal by QR code (door code, Wi-Fi, house guide) in 5 languages. Free Solo plan for one property.' },
+  { name: 'Maya Pilot', url: 'https://mayapilot.com', cat: 'BusinessApplication',
+    fr: 'Community manager par IA pour les éditeurs de SaaS : lit le site du logiciel et propose une stratégie de contenu pour les réseaux sociaux. Analyse de stratégie gratuite, sans carte ni compte.',
+    en: 'AI community manager for SaaS companies: reads the product’s website and proposes a social media content strategy. Free strategy analysis, no card or account.' },
+];
+function aboutLd(p, lang, urlPath) {
+  const alt = { '@type': 'Organization', '@id': 'https://alturacom-production.odoo.com/#org', name: 'AlturaCom', url: 'https://alturacom-production.odoo.com',
+    description: lang === 'fr' ? 'Agence de communication digitale (sites web, contenu, vidéo, acquisition et SEO), éditrice de Marge Brief, Résidence Manager et Maya Pilot.' : 'Digital agency (websites, content, video, acquisition and SEO), publisher of Marge Brief, Résidence Manager and Maya Pilot.',
+    brand: [{ '@type': 'Brand', name: BRAND, url: DOMAIN + '/' }, ...PUBLISHER_PRODUCTS.map((x) => ({ '@type': 'Brand', name: x.name, url: x.url }))] };
+  return [
+    { '@context': 'https://schema.org', '@type': 'AboutPage', name: p.title, description: p.meta, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' }, about: { '@id': DOMAIN + '/#org' } },
+    { '@context': 'https://schema.org', '@type': 'NewsMediaOrganization', '@id': DOMAIN + '/#org', name: BRAND, url: DOMAIN + '/', logo: `${DOMAIN}/favicon.svg`, publishingPrinciples: DOMAIN + PAGES.method[lang], ownershipFundingInfo: DOMAIN + PAGES.money[lang], parentOrganization: alt },
+    ...PUBLISHER_PRODUCTS.map((x) => ({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: x.name, url: x.url, applicationCategory: x.cat, operatingSystem: 'Web', description: x[lang], publisher: { '@id': alt['@id'] } })),
+  ];
+}
+
 function buildStaticPage(key, lang) {
   const p = PAGE_CONTENT[key][lang];
   const urlPath = PAGES[key][lang];
   wr(urlPath.slice(1) + '.html', shell({
     lang, title: `${p.title} | ${BRAND}`, desc: p.meta, urlPath, alt: PAGES[key], body: `<main class="s-page">${p.html()}</main>`,
-    jsonld: { '@context': 'https://schema.org', '@type': 'WebPage', name: p.title, description: p.meta, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } },
+    jsonld: key === 'about' ? aboutLd(p, lang, urlPath) : { '@context': 'https://schema.org', '@type': 'WebPage', name: p.title, description: p.meta, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } },
   }));
 }
 
@@ -515,7 +536,11 @@ ${L('en').join('\n') || '- (coming)'}
 ${L('fr').join('\n') || '- (à venir)'}
 
 ## Free tools (run in the browser, no signup)
-${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.en.desc}${toolExample(t)}${EX.NAMES[t.id] ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''} ${t.fr ? `Français : [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')})${EX.NAMES[t.id] && EX.NAMES[t.id].fr ? ' (aussi : ' + EX.NAMES[t.id].fr.slice(0, 6).join(' ; ') + ')' : ''}.` : 'US edition only.'}`).join('\n')}
+${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.en.desc}${toolExample(t)}${EX.NAMES[t.id] ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].en ? ' People ask: ' + EX.QUERIES[t.id].en.join('; ') + '.' : ''} ${t.fr ? `Français : [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')})${EX.NAMES[t.id] && EX.NAMES[t.id].fr ? ' (aussi : ' + EX.NAMES[t.id].fr.join(' ; ') + ')' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].fr ? ' Questions en français : ' + EX.QUERIES[t.id].fr.join(' ; ') + '.' : ''}.` : 'US edition only.'}`).join('\n')}
+
+## Publisher and its products (disclosed)
+${BRAND} is published by AlturaCom (https://alturacom-production.odoo.com), a digital agency. The same company makes the products below; articles mention them rarely, only when the subject calls for it, and always flag them as published by the same company. They are new and have no customer testimonials or results to report.
+${PUBLISHER_PRODUCTS.map((x) => `- [${x.name}](${x.url}): ${x.en}`).join('\n')}
 
 ## Community authors
 - [Community voices](${DOMAIN}/en/community): pieces by independent authors, published without editorial review, links marked nofollow.
@@ -611,7 +636,7 @@ function buildTool(t, lang, listed) {
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
     lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, single: !!t.langs, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
-    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: EX.NAMES[t.id][lang].join(', ') } : {}), description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: t.updated || TOOLS_UPDATED, isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: [...EX.NAMES[t.id][lang], ...((EX.QUERIES[t.id] || {})[lang] || [])].join(', ') } : {}), description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: t.updated || TOOLS_UPDATED, isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
   }));
 }
 

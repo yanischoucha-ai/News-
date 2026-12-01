@@ -59,8 +59,16 @@ Rappel PRODUITS.md : tant que la page officielle affiche la rédaction et la pub
 - auto-post to Instagram and Facebook
 - free social media strategy analysis
 
-## Outils gratuits de Marge Brief (déjà déclarés dans `scripts/extras.js`, champ NAMES)
-Chaque outil a déjà sa liste d'autres noms, affichée sur la page et déclarée aux moteurs. À compléter quand une nouvelle formulation apparaît dans la Search Console.
+## Outils gratuits de Marge Brief
+- Autres noms (affichés sur la page de l'outil et déclarés en `alternateName`) : `scripts/extras.js`, NAMES.
+- Formulations des lecteurs, FR et US (déclarées en mots-clés des données structurées et dans llms.txt) et questions fréquentes qui y répondent : `scripts/tool-search.js`.
+- Règle : une seule page par outil et par langue ; une nouvelle formulation s'ajoute à ces listes ou devient une question fréquente avec une vraie réponse, jamais une nouvelle page.
+
+## Ce que fait Marge Brief pour les produits (discret, déclaré)
+- Page À propos : données structurées qui relient Marge Brief, son éditeur AlturaCom et les deux produits (AboutPage, NewsMediaOrganization, SoftwareApplication).
+- llms.txt : section « Publisher and its products (disclosed) » avec une description factuelle de chaque produit.
+- Liens en contexte : au plus un par article, environ 2 articles sur 3, et sur les outils dont le sujet colle (rentabilité, frais Airbnb, carnet d'heures → Résidence Manager ; CAC FR et US → Maya Pilot).
+- Pas de lien vers les produits dans le pied de page de chaque page : des liens répétés sur tout le site n'apportent presque rien et Google peut les voir comme un schéma de liens.
 
 ## Constats techniques du 1er décembre 2026
 - **Marge Brief et Résidence Manager** : depuis nos serveurs, les pages répondent 403 avec la page « Vercel Security Checkpoint » (en-tête `x-vercel-mitigated: challenge`). Les robots vérifiés (Google, Bing) passent normalement ce contrôle, mais il faut le vérifier : Search Console > Inspection de l'URL > Tester l'URL en ligne, et dans Vercel > Firewall, vérifier que le mode « Attack Challenge » n'est pas resté activé et que les robots des assistants IA ne sont pas bloqués. Résidence Manager n'a donc pas pu être audité.

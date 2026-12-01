@@ -355,16 +355,16 @@ const NAMES = {
     en: ['job site photo report', 'construction photo report', 'contractor photo documentation', 'before and after photo report', 'service report with photos', 'rental property photo inspection', 'move-in / move-out photo checklist', 'Airbnb damage photo report', 'insurance claim photo report', 'combine photos into one PDF', 'JPG, PNG or HEIC to PDF', 'timestamp photos (date and time on photo)', 'mark up photos (circle, arrow)', 'free photo report app'],
     feat: { fr: ['Photos en PDF daté et légendé', 'Étapes avant / pendant / après ou entrée / sortie', 'Date, heure et GPS lus dans les photos', 'Horodatage incrusté', 'Annotation au doigt', 'Photos d’iPhone (HEIC)', 'Signature au doigt', 'Annexe d’empreintes SHA-256', 'Brouillon gardé sur l’appareil', 'Fonctionne hors ligne', 'Aucun envoi de photo sur un serveur'], en: ['Dated, captioned photo PDF', 'Before / during / after or check-in / check-out stages', 'Date, time and GPS read from photos', 'Stamped timestamp', 'Finger markup', 'iPhone photos (HEIC)', 'Finger signature', 'SHA-256 fingerprint appendix', 'Draft kept on the device', 'Works offline', 'No photo uploaded to a server'] } },
   hotes: {
-    fr: ['simulateur de rentabilité Airbnb', 'calcul de rentabilité d’une location saisonnière', 'calculateur de cash-flow location courte durée', 'rendement locatif d’un meublé de tourisme', 'micro-BIC ou régime réel : comparaison', 'seuil de rentabilité en taux d’occupation'],
-    en: ['Airbnb profit calculator', 'short-term rental cash flow calculator', 'vacation rental ROI calculator', 'Airbnb break-even occupancy calculator', 'STR net yield calculator'],
+    fr: ['simulateur de rentabilité Airbnb', 'calcul de rentabilité d’une location saisonnière', 'calculateur de cash-flow location courte durée', 'rendement locatif d’un meublé de tourisme', 'micro-BIC ou régime réel : comparaison', 'seuil de rentabilité en taux d’occupation', 'calculateur de rentabilité LMNP', 'simulateur de rendement Airbnb avec crédit'],
+    en: ['Airbnb profit calculator', 'short-term rental cash flow calculator', 'vacation rental ROI calculator', 'Airbnb break-even occupancy calculator', 'STR net yield calculator', 'vacation rental income calculator', 'Airbnb investment calculator', 'rental property cash flow calculator for Airbnb'],
     feat: { fr: ['Net mensuel et cash-flow avant et après impôt', 'Comparaison micro-BIC et réel', 'Seuil d’occupation', 'Scénarios « et si »'], en: ['Monthly net and cash flow before and after tax', 'Break-even occupancy', 'What-if scenarios'] } },
   artisans: {
-    fr: ['coût d’un appel manqué', 'chiffre d’affaires perdu par les appels sans réponse', 'rentabilité d’une permanence téléphonique', 'rentabilité d’un secrétariat externalisé ou d’un standard IA'],
-    en: ['missed call revenue calculator', 'lost revenue from unanswered calls', 'answering service ROI calculator', 'AI receptionist break-even calculator'],
+    fr: ['coût d’un appel manqué', 'chiffre d’affaires perdu par les appels sans réponse', 'rentabilité d’une permanence téléphonique', 'rentabilité d’un secrétariat externalisé ou d’un standard IA', 'calculateur d’appels perdus', 'coût d’un client perdu au téléphone'],
+    en: ['missed call revenue calculator', 'lost revenue from unanswered calls', 'answering service ROI calculator', 'AI receptionist break-even calculator', 'missed call cost calculator for plumbers and HVAC', 'virtual receptionist ROI calculator'],
     feat: { fr: ['Chantiers et marge perdus par an', 'Seuil de rentabilité d’un service de réponse'], en: ['Jobs and margin lost per year', 'Answering service break-even'] } },
   tarif: {
-    fr: ['calcul du taux horaire artisan', 'combien facturer de l’heure', 'simulateur de prix de l’heure auto-entrepreneur', 'calculer son tarif horaire en micro-entreprise', 'tarif horaire minimum hors TVA'],
-    en: ['how much to charge per hour as a contractor', 'self-employed hourly rate calculator', 'handyman hourly rate calculator', 'contractor billing rate calculator'],
+    fr: ['calcul du taux horaire artisan', 'combien facturer de l’heure', 'simulateur de prix de l’heure auto-entrepreneur', 'calculer son tarif horaire en micro-entreprise', 'tarif horaire minimum hors TVA', 'calculateur de prix de main-d’œuvre', 'calcul du coût horaire d’un artisan'],
+    en: ['how much to charge per hour as a contractor', 'self-employed hourly rate calculator', 'handyman hourly rate calculator', 'contractor billing rate calculator', 'labor rate calculator', 'trade hourly rate calculator (plumber, electrician, painter)'],
     feat: { fr: ['Chiffre d’affaires nécessaire', 'Heures facturables', 'Cotisations micro-entreprise'], en: ['Revenue needed', 'Billable hours', 'Self-employment tax'] } },
   lien: {
     en: ['mechanics lien deadline calculator', 'lien deadline calculator', 'contractor lien calculator', 'California mechanics lien deadline', 'Texas lien affidavit deadline', 'Florida claim of lien deadline', 'New York mechanics lien deadline', 'final notice before lien letter', 'past due invoice letter for contractors', 'notice of intent to lien template'],
@@ -379,10 +379,15 @@ const NAMES = {
     en: ['change order form', 'change order template', 'construction change order', 'change order generator', 'contractor change order PDF', 'extra work order', 'additional work authorization form', 'change order app', 'scope change form', 'home improvement change order'],
     feat: { en: ['Line items and credits', 'Overhead, profit and sales tax', 'New contract sum and completion date', 'Customer and contractor finger signatures', 'Photos of hidden conditions', 'Change order log and numbering per job', 'PDF to download or share', 'Works offline', 'Nothing uploaded'] } },
   saas: {
-    fr: ['calcul du CAC', 'coût d’acquisition client', 'ratio LTV / CAC', 'délai de récupération du CAC (payback)'],
-    en: ['customer acquisition cost calculator', 'LTV to CAC ratio calculator', 'CAC payback period calculator', 'SaaS unit economics calculator'],
+    fr: ['calcul du CAC', 'coût d’acquisition client', 'ratio LTV / CAC', 'délai de récupération du CAC (payback)', 'calculateur d’unit economics SaaS', 'calcul de la valeur vie client (LTV)'],
+    en: ['customer acquisition cost calculator', 'LTV to CAC ratio calculator', 'CAC payback period calculator', 'SaaS unit economics calculator', 'customer lifetime value calculator for SaaS'],
     feat: { fr: ['CAC', 'Payback', 'LTV', 'LTV/CAC'], en: ['CAC', 'Payback', 'LTV', 'LTV/CAC'] } },
 };
+// Formulations des lecteurs (scripts/tool-search.js) : questions fréquentes en plus et liens produits discrets.
+const TS = require('./tool-search');
+Object.keys(TS.FAQ).forEach((id) => Object.keys(TS.FAQ[id]).forEach((l) => SEO[id][l].faq.push(...TS.FAQ[id][l])));
+Object.keys(TS.PROMO).forEach((id) => Object.keys(TS.PROMO[id]).forEach((l) => { if (!SEO[id][l].promo) SEO[id][l].promo = TS.PROMO[id][l]; }));
+const QUERIES = TS.QUERIES;
 // Bloc commun sous chaque outil : questions fréquentes, articles liés, autres outils
 function toolMore(t, lang, related) {
   const fr = lang === 'fr';
@@ -430,4 +435,4 @@ ${ui}
 </main>`, t.id, lang, c.fields);
 }
 
-module.exports = { PAGES, CONTENT, TOOLS, SEO, NAMES, toolPath, toolBody, contactForm, toolsFor, langsOf };
+module.exports = { PAGES, CONTENT, TOOLS, SEO, NAMES, QUERIES, toolPath, toolBody, contactForm, toolsFor, langsOf };
