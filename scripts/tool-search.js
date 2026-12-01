@@ -58,4 +58,13 @@ const PROMO = {
   fees: { en: 'Listing on both Airbnb and Booking.com? <a href="https://www.residencemanager.online/?utm_source=margebrief&amp;utm_medium=tool&amp;utm_campaign=airbnb-vrbo-fee-calculator">Résidence Manager</a>, a platform from the company that publishes this site, brings Airbnb, Booking.com and cleaning into one place, with a cleaning checklist on the cleaner’s phone at each checkout. The Solo plan is free for one property.' },
 };
 
-module.exports = { QUERIES, FAQ, PROMO };
+// Ajouts du 1er décembre 2026 (recherche web, titres et forums ; volumes non mesurés) : scripts/tool-phrasings.json.
+const MORE = require('./tool-phrasings.json');
+const norm = (x) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+Object.keys(MORE).forEach((id) => Object.keys(MORE[id]).forEach((l) => {
+  QUERIES[id] = QUERIES[id] || {}; const cur = QUERIES[id][l] = QUERIES[id][l] || [];
+  const seen = new Set(cur.map(norm));
+  MORE[id][l].queries.forEach((q) => { if (!seen.has(norm(q))) { seen.add(norm(q)); cur.push(q); } });
+}));
+
+module.exports = { QUERIES, FAQ, PROMO, MORE, norm };

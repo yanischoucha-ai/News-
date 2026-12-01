@@ -195,11 +195,11 @@ TOOLS.unshift(TOOLS.splice(TOOLS.findIndex((t) => t.id === 'photo'), 1)[0]); // 
 TOOLS.splice(1, 0,
   { id: 'co', cat: 'artisans', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'change-order-form' }, articles: ['/en/contractor-deposit-limits-by-state-2026.html', '/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html'],
     en: { title: 'Change order form maker (signed on your phone)', desc: 'Price the extra work, update the contract total and completion date, add photos and get the customer’s finger signature: PDF in seconds. Free, no account.', go: 'Make a change order →' } },
-  { id: 'strhours', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'str-material-participation-tracker' }, articles: ['/en/str-loophole-2026-bonus-depreciation-cost-segregation-math.html', '/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html', '/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html'],
+  { id: 'strhours', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'str-material-participation-tracker' }, articles: ['/en/str-loophole-2026-bonus-depreciation-cost-segregation-math.html', '/en/airbnb-cleaning-app-turnover-software-cost-2026.html', '/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html', '/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html'],
     en: { title: 'Short-term rental hours log (material participation tracker)', desc: 'Log your hours and your cleaner’s, check the IRS 7-day average stay rule and the 500- and 100-hour tests, export a PDF for your CPA. Free, no account, works offline.', go: 'Start my log →' } },
   { id: 'lien', cat: 'artisans', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'mechanics-lien-deadline-calculator' }, articles: ['/en/contractor-deposit-limits-by-state-2026.html', '/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html'],
     en: { title: 'Get paid: mechanics lien deadline calculator and payment letters', desc: 'Lien deadlines in California, Texas, Florida and New York from the statutes, reminder and final notice letters in PDF, and a list of every unpaid job. Free, no account.', go: 'Track an unpaid job →' } },
-  { id: 'fees', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'airbnb-vrbo-fee-calculator' }, articles: ['/en/airbnb-host-concierge-app-2026.html', '/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html'],
+  { id: 'fees', cat: 'hotes', langs: ['en'], date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { en: 'airbnb-vrbo-fee-calculator' }, articles: ['/en/airbnb-cleaning-app-turnover-software-cost-2026.html', '/en/airbnb-host-concierge-app-2026.html', '/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html'],
     en: { title: 'Airbnb, Vrbo and Booking.com fee calculator (price to keep your payout)', desc: 'Airbnb’s 15.5% host-only fee and Vrbo’s 12% commission: the nightly price and cleaning fee to list on each channel, fees per year, and a season price grid. Free, no account.', go: 'Reprice my listing →' } });
 const toolsFor = (lang) => TOOLS.filter((t) => !t.langs || t.langs.includes(lang));
 const langsOf = (t) => t.langs || ['fr', 'en'];
@@ -388,6 +388,10 @@ const TS = require('./tool-search');
 Object.keys(TS.FAQ).forEach((id) => Object.keys(TS.FAQ[id]).forEach((l) => SEO[id][l].faq.push(...TS.FAQ[id][l])));
 Object.keys(TS.PROMO).forEach((id) => Object.keys(TS.PROMO[id]).forEach((l) => { if (!SEO[id][l].promo) SEO[id][l].promo = TS.PROMO[id][l]; }));
 const QUERIES = TS.QUERIES;
+Object.keys(TS.MORE).forEach((id) => Object.keys(TS.MORE[id]).forEach((l) => {
+  if (!NAMES[id] || !NAMES[id][l]) return; const seen = new Set(NAMES[id][l].map(TS.norm));
+  TS.MORE[id][l].names.forEach((x) => { if (!seen.has(TS.norm(x))) { seen.add(TS.norm(x)); NAMES[id][l].push(x); } });
+}));
 // Bloc commun sous chaque outil : questions fréquentes, articles liés, autres outils
 function toolMore(t, lang, related) {
   const fr = lang === 'fr';

@@ -62,9 +62,11 @@ Rappel PRODUITS.md : tant que la page officielle affiche la rédaction et la pub
 ## Outils gratuits de Marge Brief
 - Autres noms (affichés sur la page de l'outil et déclarés en `alternateName`) : `scripts/extras.js`, NAMES.
 - Formulations des lecteurs, FR et US (déclarées en mots-clés des données structurées et dans llms.txt) et questions fréquentes qui y répondent : `scripts/tool-search.js`.
+- Ajouts du 1er décembre 2026 (environ 280 noms et formulations FR et US, tirés de titres de résultats et de sujets de forums, sans volume mesuré) : `scripts/tool-phrasings.json`, fusionnés sans doublon dans NAMES et QUERIES au build.
 - Règle : une seule page par outil et par langue ; une nouvelle formulation s'ajoute à ces listes ou devient une question fréquente avec une vraie réponse, jamais une nouvelle page.
 
 ## Ce que fait Marge Brief pour les produits (discret, déclaré)
+- Guides d'achat honnêtes (1er décembre 2026, à la demande du propriétaire) : chaque produit est présenté une fois, avec la mention de l'éditeur, au milieu de concurrents réels dont les prix sont lus sur leur page officielle. FR hôtes : /fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026 ; US hôtes : /en/airbnb-cleaning-app-turnover-software-cost-2026 ; FR SaaS : /fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026 ; US SaaS : /en/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026. Ces guides sont à mettre à jour quand un prix change, plutôt qu'à doubler.
 - Page À propos : données structurées qui relient Marge Brief, son éditeur AlturaCom et les deux produits (AboutPage, NewsMediaOrganization, SoftwareApplication).
 - llms.txt : section « Publisher and its products (disclosed) » avec une description factuelle de chaque produit.
 - Liens en contexte : au plus un par article, environ 2 articles sur 3, et sur les outils dont le sujet colle (rentabilité, frais Airbnb, carnet d'heures → Résidence Manager ; CAC FR et US → Maya Pilot).

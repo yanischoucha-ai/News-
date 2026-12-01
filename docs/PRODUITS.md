@@ -39,6 +39,8 @@ Objectif : la majorité des articles envoient un lien normal vers un site du ré
 - **Placement** : dans le corps, à l'endroit où le lecteur en a besoin, pas dans la conclusion ni dans un bloc à part, pas de bouton. Le lien reste un renvoi, pas un argumentaire : pas de superlatif ni de promesse. Les faits sur le produit restent limités à « Faits autorisés ». Un simple lien de référence n'exige pas de mention de l'éditeur dans la phrase (le pied de page indique « Marge Brief est édité par AlturaCom ») ; une phrase qui présente l'outil, elle, garde la transparence naturelle.
 - **Compte rendu** : « backlink : oui/non, URL, ancre ».
 
+**Exception du 1er décembre 2026 (demande explicite du propriétaire)** : quatre guides d'achat FR/US (voir `docs/NOMS-ET-REFORMULATIONS.md`) présentent Résidence Manager ou Maya Pilot hors du planning ci-dessus, avec les mêmes règles d'honnêteté. Ce n'est pas une règle nouvelle pour les articles du jour : le planning reste la règle.
+
 ## Comment mentionner
 
 - Dans le corps de l'article, dans la section où le besoin apparaît, **1 à 2 phrases maximum**, avec **un seul lien** (inline, pas de bouton, pas de `cta-box`, pas de bloc séparé, pas de conclusion promotionnelle).

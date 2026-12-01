@@ -468,6 +468,238 @@ Limits: we read four statutes (California through a mirror of the official code 
 
 ---
 
+# Logiciel conciergerie Airbnb : lequel selon vos logements
+
+URL: https://www.margebrief.com/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026
+Language: fr
+Published: 2026-12-01
+Updated: 2026-12-01
+Publisher: Marge Brief
+
+En résumé : Avec un seul logement loué uniquement sur Airbnb, les outils gratuits d'Airbnb et une formule gratuite suffisent. Dès que vous louez aussi sur Booking, la synchronisation iCal d'Airbnb, mise à jour toutes les 3 heures, laisse une fenêtre de double réservation : c'est là qu'un logiciel payant se justifie. À 20 € de l'heure, un abonnement de 27,80 € par mois pour 3 logements se rembourse si vous gagnez 83 minutes par mois.
+
+Pour un seul logement loué uniquement sur Airbnb, vous n'avez pas besoin d'un logiciel payant : Airbnb fournit déjà les messages programmés, le guide d'arrivée et les co-hôtes, et plusieurs outils ont une formule gratuite pour un logement. Le logiciel payant devient utile au moment où vous louez sur deux plateformes ou déléguez le ménage, et il se rembourse dès qu'il vous fait gagner environ une heure et demie par mois pour 3 logements.
+À retenir (prix lus le 1er décembre 2026)
+
+- Beds24 facture 14,90 € par mois et par compte, plus 3 € par logement et 0,65 € par lien vers une plateforme, soit 27,80 € par mois pour 3 logements sur Airbnb et Booking (Beds24 (https://beds24.com/en/pricing/pricing)).
+- Smoobu affiche 29 € par mois plus 0,9 % de commission par réservation pour sa formule Professional Flex, avec 14 jours d'essai sans carte (Smoobu (https://www.smoobu.com/fr/tarifs/)).
+- Le calendrier Airbnb importe les calendriers externes automatiquement toutes les 3 heures (aide Airbnb (https://www.airbnb.fr/help/article/99)).
+
+## Ce qu'Airbnb fait déjà sans logiciel
+Avant de payer, faites l'inventaire de ce qui est déjà dans votre compte. Les réponses rapides programmées partent seules avant ou après la réservation, à l'arrivée et au départ, avec des champs remplis automatiquement comme l'adresse, le Wi-Fi ou l'heure d'arrivée ; rien n'est programmé par défaut, il faut les créer (aide Airbnb, messages programmés (https://www.airbnb.fr/help/article/2897)). Le guide d'arrivée regroupe le mode d'entrée, l'itinéraire, le Wi-Fi et le manuel de la maison, que seuls les voyageurs avec une réservation confirmée voient (aide Airbnb, manuel de la maison (https://www.airbnb.fr/help/article/1255)).
+Pour déléguer, Airbnb propose trois niveaux d'accès de co-hôte : accès complet, calendrier et messages, ou calendrier seul (aide Airbnb, co-hôtes (https://www.airbnb.com/help/article/1534)). Une personne de confiance qui gère le ménage peut donc voir le calendrier sans toucher aux prix ni aux versements.
+Ce qu'Airbnb ne fait pas : prévenir la personne de ménage à chaque départ avec une liste de tâches, vous dire quand le logement est prêt, et bloquer instantanément une date réservée ailleurs. Ce sont les trois raisons d'acheter un logiciel. Si aucune ne vous concerne, gardez votre argent.
+
+## Deux plateformes : pourquoi la synchronisation iCal ne suffit plus
+Relier Airbnb et Booking par un lien de calendrier iCal est gratuit. Le défaut est le délai : Airbnb récupère les calendriers externes toutes les 3 heures, et vous pouvez forcer une mise à jour, en nombre limité (aide Airbnb (https://www.airbnb.fr/help/article/99)). La même page prévient que les temps de préparation et délais de réservation réglés sur l'autre calendrier ne sont pas forcément bloqués.
+Concrètement : un voyageur réserve votre samedi sur Booking à 14 h, un autre le même samedi sur Airbnb à 15 h, avant la prochaine synchronisation. Vous devez annuler l'un des deux, et une annulation par l'hôte coûte cher en frais et en visibilité. Un « channel manager » relié aux plateformes par leurs interfaces officielles réduit ce délai : c'est le cœur de Beds24, Smoobu ou Hospitable. Plus vous avez de nuits réservées à la dernière minute, plus ce risque compte.
+
+## Les prix réels à 1, 3 et 10 logements
+Les éditeurs ne facturent pas la même chose : par compte, par logement, par lien ou par réservation. Le tableau ramène tout à un coût mensuel, calculé pour des logements loués sur Airbnb et Booking. Les prix d'Hospitable sont en dollars, sans prix en euros publiés ; la TVA peut s'ajouter selon votre situation.
+
+| Outil | Règle de prix (page officielle) | 1 logement | 3 logements | 10 logements |
+| Beds24 (https://beds24.com/en/pricing/pricing) | 14,90 € par compte + 3 € par logement + 0,65 € par lien de plateforme | 19,20 € | 27,80 € | 57,90 € |
+| Smoobu (https://www.smoobu.com/fr/tarifs/) | Professional Flex : 29 € par mois + 0,9 % par réservation ; 9,60 € par logement supplémentaire selon la FAQ | 29 € + 0,9 % | prix selon le nombre de logements choisi sur la page |
+| Hospitable (https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs) | Essentials gratuit ; Professional 59 $ avec 2 logements inclus, +15 $ par logement ; Mogul 99 $ avec 3 inclus, +30 $ | 0 $ (Essentials) | 74 $ (Professional) | 179 $ (Professional) |
+| SuperHote (https://www.superhote.com/pricing) | Pas de prix public : devis après un appel | sur devis ; garantie satisfait ou remboursé de 60 jours |
+Calculs : Beds24 à 3 logements = 14,90 + 3 × 3 + 0,65 × 6 liens = 27,80 €. Hospitable Professional à 10 logements = 59 + 15 × 8 = 179 $. La formule Essentials d'Hospitable est gratuite avec des logements illimités, mais elle prend 2,5 % sur chaque ménage payé par son service, contre 1,5 % sur les formules payantes, avec un plafond de 5 $ (page tarifs Hospitable (https://hospitable.com/pricing)). Lodgify n'a pas pu être lu le 1er décembre : nous ne citons pas son prix.
+
+## Le ménage, vrai poste de temps des hôtes
+Les comparatifs parlent surtout de calendrier. Sur le terrain, le temps part dans la coordination du ménage : prévenir, vérifier, relancer quand une serviette manque. Parmi les pages lues, Hospitable liste des tâches dès sa formule gratuite, et SuperHote une gestion automatisée des équipes et des paiements des prestataires. Smoobu et Beds24 ne détaillent pas de checklist de ménage dans leurs formules.
+Résidence Manager, une plateforme éditée par la même société que ce média, se place précisément sur ce point : chaque départ crée une tâche de ménage, la personne de ménage reçoit une checklist sur son téléphone, et vous voyez en temps réel quand c'est terminé. Il réunit aussi Airbnb, Booking et le ménage au même endroit, avec un livret d'accueil par QR code (code d'accès, Wi-Fi, guide, en 5 langues, sans application à télécharger). Sa formule Solo est gratuite pour un logement, sans carte bancaire, et les formules payantes ont 30 jours d'essai : son planning ménage pour location saisonnière (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026&utm_content=planning-menage-location-saisonniere) se teste donc sans frais sur un logement, comme les autres outils gratuits du tableau.
+
+## Le calcul : combien de minutes l'abonnement doit vous faire gagner
+Formule : minutes à gagner par mois = prix mensuel ÷ valeur de votre heure × 60. Divisez ensuite par le nombre de départs du mois pour savoir ce que l'outil doit économiser à chaque rotation.
+
+| Abonnement mensuel | Heure à 15 € | Heure à 20 € | Heure à 30 € |
+| 19,20 € (Beds24, 1 logement) | 77 min | 58 min | 38 min |
+| 27,80 € (Beds24, 3 logements) | 111 min | 83 min | 56 min |
+| 29 € (Smoobu Flex, hors commission) | 116 min | 87 min | 58 min |
+| 57,90 € (Beds24, 10 logements) | 232 min | 174 min | 116 min |
+Exemple : 3 logements, 6 départs par logement et par mois, soit 18 rotations. À 20 € de l'heure, les 27,80 € de Beds24 se remboursent si l'outil vous fait gagner 4,6 minutes par rotation. Pour 1 logement et 6 départs, Smoobu Flex demande 14,5 minutes par départ, commission non comprise : à cette taille, une formule gratuite gagne presque toujours. Pour vérifier la rentabilité de l'ensemble de votre location, refaites le compte avec notre calculateur de rentabilité de location courte durée.
+
+## Notre recommandation selon votre cas
+Si vous avez 1 logement sur Airbnb seul : messages programmés et guide d'arrivée d'Airbnb, plus une formule gratuite si le ménage est délégué. Si vous avez 1 à 3 logements sur Airbnb et Booking : un channel manager au logement, de type Beds24, coûte moins de 30 € par mois et supprime le risque de double réservation ; ajoutez un outil de ménage seulement si vous relancez la personne de ménage chaque semaine. Si vous gérez 10 logements ou plus, ou pour des propriétaires, comparez les devis de SuperHote et les formules hautes d'Hospitable : à ce niveau, les paiements de prestataires et les accès par équipe pèsent plus que le prix.
+Dans tous les cas, testez deux semaines en notant vos minutes avant et après, comme le propose notre article conciergerie ou gestion seul : le seuil en euros par heure. Et avant de changer votre accueil, relisez les règles Airbnb du 20 novembre sur les applications d'accès, détaillées dans notre article sur le check-in autonome : un outil qui impose une inscription au voyageur pour entrer doit prévoir un autre moyen d'accès sur demande.
+
+## Ce que ce comparatif ne mesure pas
+Nous n'avons pas testé ces logiciels pendant des mois : le comparatif s'appuie sur leurs pages officielles, lues le 1er décembre 2026, et ces prix changent. Smoobu affiche 29 € sur sa carte de prix et « 28 € » dans sa FAQ : nous retenons la carte. La qualité de la synchronisation, du support et des applications mobiles varie selon les comptes ; seul un essai sur vos propres réservations la mesure.
+
+---
+
+# Airbnb Cleaning App: What Turnover Software Costs
+
+URL: https://www.margebrief.com/en/airbnb-cleaning-app-turnover-software-cost-2026
+Language: en
+Published: 2026-12-01
+Updated: 2026-12-01
+Publisher: Marge Brief
+
+In short: For one listing, every turnover app we checked has a free tier, so start there. At three listings, paid plans run from $0 (Turno with marketplace cleaners only) to about $74 a month (Hospitable Professional). At $25 an hour, a $30 monthly plan pays for itself if it saves you 4 minutes per turnover across 18 turnovers.
+
+For a single Airbnb, you do not need to pay for a cleaning app: Turno, Breezeway and Hospitable all have a free tier for one property, and Airbnb itself handles scheduled messages and co-host access. Paying starts to make sense at two or more listings with your own cleaner, and a plan around $30 a month earns its keep if it saves you about 4 minutes on each of 18 monthly turnovers.
+Key numbers (pricing pages read December 1, 2026)
+
+- Turno is free for one property, and free for unlimited properties if you use only cleaners from its marketplace; with your own cleaners it costs $10 per property per month, or $96 per property per year (Turno pricing (https://turno.com/pricing/)).
+- Breezeway runs your first property free; its Host Essentials plan, for hosts with under 5 properties, is $19.99 per unit per month (Breezeway pricing (https://www.breezeway.io/breezeway-pricing)).
+- Since October 29, 2026, Vrbo charges hosts a 12% commission on the rental amount and host fees such as cleaning (Vrbo Help (https://help.vrbo.com/articles/How-is-the-booking-fee-calculated)), so every minute and dollar a turnover costs comes out of a thinner margin.
+
+## What Airbnb already does before you buy anything
+Scheduled messages go out on their own before or after booking, at check-in and at checkout, with fields that fill in the address, Wi-Fi and check-in time; nothing is scheduled by default, so you have to set them up (Airbnb Help, scheduled messages (https://www.airbnb.com/help/article/2897)). Co-host access comes in three levels: full access, calendar and messages, or calendar only (Airbnb Help, co-hosts (https://www.airbnb.com/help/article/1534)). A cleaner you trust can see the calendar without touching prices or payouts.
+What Airbnb does not do is the turnover itself: sending the cleaner a job at each checkout, a checklist with photos, a signal when the unit is ready, and a record of who cleaned when. Those four things are what you pay a turnover app for. If you clean yourself, none of them matter much.
+
+## Cleaning app or cleaning company: two different purchases
+Many hosts searching for an "Airbnb cleaning app" really want a cleaner. The two overlap on Turno, which runs a marketplace of independent cleaners: if you hire only through it, the subscription is free and you pay per job, plus payment and service fees that the pricing page lists separately, with a minimum of $1.50 per payment for off-marketplace projects (Turno Help (https://help.turno.com/en/articles/2142069-what-are-the-fees-for-using-turno-as-a-host)). If you already have a cleaner you like, the question is different: you are buying scheduling and proof of work, and every app below charges for that once you pass one property.
+
+## What turnover software costs at 1, 3 and 10 listings
+Each company bills a different unit: per property, per unit, per plan with included properties. The table converts everything to a monthly cost, in US dollars, before payment fees.
+
+| App | Pricing rule (official page) | 1 listing | 3 listings | 10 listings |
+| Turno (https://turno.com/pricing/), your own cleaners | Free for 1 property; $10 per property per month, or $96 a year | $0 | $30 ($24 billed yearly) | $100 ($80 billed yearly) |
+| Turno (https://turno.com/pricing/), marketplace cleaners only | Free subscription, unlimited properties; pay per job | $0 | $0 | $0 |
+| Breezeway (https://www.breezeway.io/breezeway-pricing) | First property free; Host Essentials $19.99 per unit per month, under 5 properties | $0 | $59.97 | quote (5+ properties) |
+| Hospitable (https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs) | Essentials $0; Professional $59 with 2 included, +$15 each; Mogul $99 with 3 included, +$30 each | $0 | $74 (Professional) | $179 (Professional) |
+How we counted: Turno at 3 listings assumes all three use your own cleaners, which the pricing page bills at $10 each; it says the free tier covers only one property and does not state that the first one stays free on a paid plan. Breezeway at 3 units bills all three at $19.99; if your first stays on the free plan, it is $39.98. Hospitable Professional at 10 listings = $59 + 8 × $15 = $179. Hospitable's free Essentials plan includes tasks and its cleaning marketplace, with a 2.5% fee on each paid cleaning, against 1.5% on paid plans, capped at $5 (Hospitable pricing (https://hospitable.com/pricing)). Hospitable also syncs Airbnb, Vrbo and Booking.com as a channel manager; the Turno and Breezeway pricing pages we read do not list channel management.
+
+## The math: minutes an app must save per turnover
+Formula: minutes to save per month = monthly price ÷ your hourly value × 60. Divide by monthly turnovers to get the target per clean.
+
+| Monthly cost | Minutes per month at $25/hour | Per turnover, 18 turnovers (3 listings) | Per turnover, 60 turnovers (10 listings) |
+| $24 (Turno, 3 listings, yearly) | 58 | 3.2 | n/a |
+| $30 (Turno, 3 listings, monthly) | 72 | 4.0 | n/a |
+| $59.97 (Breezeway, 3 units) | 144 | 8.0 | n/a |
+| $74 (Hospitable Professional, 3) | 178 | 9.9 | n/a |
+| $100 (Turno, 10 listings, monthly) | 240 | n/a | 4.0 |
+| $179 (Hospitable Professional, 10) | 430 | n/a | 7.2 |
+Four minutes per turnover is one fewer "are you done?" text and one fewer drive to check towels. Ten minutes is a real change in how you work, which is why the all-in-one plans make more sense once they also replace your channel manager. To see how cleaning costs and platform fees move your yearly profit, run the short-term rental profit calculator, and the Airbnb and Vrbo fee calculator to reprice the cleaning fee after the new host fees.
+
+## Where Résidence Manager fits
+Résidence Manager, a platform from the company that publishes this site, is built around the same turnover problem: each checkout creates a cleaning task, the cleaner gets a checklist on their phone, and you see in real time when the clean is done. It also brings Airbnb, Booking.com and cleaning into one place, and adds a guest portal opened by a QR code in the home, with the door code, Wi-Fi and house guide in 5 languages and no app to download. Its Solo plan is free for one property with no card, and paid plans come with a 30-day trial, so its cleaner scheduling for Airbnb (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=airbnb-cleaning-app-turnover-software-cost-2026&utm_content=cleaner-scheduling-app) can be tested on one listing at no cost, like the free tiers above. We have no customer results to cite, so judge it with the same two-week test.
+
+## Which one to pick, by situation
+If you have one listing and clean it yourself: Airbnb's scheduled messages are enough. If you have one listing and a cleaner: any free tier above, chosen on which checklist your cleaner finds easiest. If you have 2 to 4 listings and no reliable cleaner: Turno's marketplace, where the subscription stays free. If you have 2 to 4 listings and your own cleaner: compare Turno at $10 a property with Breezeway at $19.99 a unit on a two-week trial. If you list on Airbnb, Vrbo and Booking.com: an all-in-one such as Hospitable, because a sync gap between platforms costs more than any subscription.
+Whatever you choose, the cleaner's hours can matter at tax time: if you rely on the short-term rental tax rules, a dated record of who did each turnover feeds the material participation hours log. And if you change how guests get in, check Airbnb's November 20 rules on access apps in our self check-in guide.
+
+## What this comparison does not measure
+We did not run these apps for months: the prices come from each company's own page on December 1, 2026, and they change. Breezeway's card shows both "$19.99/unit/month" and "Starts at $19 / month"; we used $19.99. Hostaway, Properly and OwnerRez were not re-checked that day and are left out rather than quoted from memory. Payment processing fees vary by method and are not in the totals.
+
+---
+
+# Community manager SaaS : fondateur, freelance ou IA ?
+
+URL: https://www.margebrief.com/fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026
+Language: fr
+Published: 2026-12-01
+Updated: 2026-12-01
+Publisher: Marge Brief
+
+En résumé : Pour 12 posts par mois, le fondateur qui y passe 45 minutes par post y met 9 heures, soit 450 à 720 € de son temps valorisé à 50 ou 80 € de l'heure. Un social media manager freelance facture en moyenne 140 € par jour sur Codeur (relevé de novembre 2026). Un outil de programmation coûte de 0 à 20 € par mois, mais n'écrit pas la stratégie à votre place.
+
+Pour un SaaS de moins de 10 000 € de revenu mensuel, le fondateur reste le meilleur auteur de ses posts, à condition de ne pas y passer plus de 9 heures par mois ; au-delà, un freelance à la journée coûte moins cher que son temps. Une agence ne se justifie qu'avec un budget de plusieurs centaines d'euros par mois et un message déjà validé par des clients.
+À retenir (tarifs lus le 1er décembre 2026)
+
+- Codeur.com relève en novembre 2026 un tarif journalier moyen de 140 € pour un social media manager, soit 20 € de l'heure (Codeur (https://www.codeur.com/social-media-manager/tarif)).
+- Metricool est gratuit pour 1 marque et 20 posts programmés par mois, hors LinkedIn et X ; sa formule Starter commence à 16 € par mois en annuel et 20 € en mensuel (Metricool (https://metricool.com/fr/pricing/)).
+- Meta n'autorise la publication automatique sur Instagram par une application tierce que pour les comptes professionnels (documentation Meta (https://developers.facebook.com/documentation/instagram-platform/content-publishing)).
+
+## Combien coûtent 12 posts par mois selon qui les fait ?
+Prenons une base commune : 12 posts par mois, soit trois par semaine, sur un ou deux réseaux. C'est le rythme d'un éditeur qui veut exister sans y laisser ses journées. Le tableau compare les quatre options sur ce volume.
+
+| Qui fait les posts | Hypothèse | Coût mensuel | Source |
+| Le fondateur | 45 min par post, temps valorisé 50 à 80 € de l'heure | 450 à 720 € (9 heures) | calcul, hypothèses à remplacer par les vôtres |
+| Un freelance | 1 à 2 jours par mois à 140 € | 140 à 280 € | Codeur, nov. 2026 (https://www.codeur.com/social-media-manager/tarif) |
+| Un outil de programmation | Metricool Free ou Starter | 0 à 20 €, plus votre temps d'écriture | Metricool (https://metricool.com/fr/pricing/) |
+| Une agence | Forfait mensuel | sur devis | aucun barème public fiable lu |
+Calcul du fondateur : 12 posts × 45 minutes = 9 heures ; 9 × 50 € = 450 € et 9 × 80 € = 720 €. À 30 minutes par post, la facture descend à 300 à 480 € ; à une heure, elle monte à 600 à 960 €. Le chiffre du freelance est une moyenne de plateforme : Codeur l'affiche de 84 € pour un débutant à 210 € pour un senior, sans détailler sa méthode. Des articles qui citent Malt donnent des médianes plus hautes, autour de 300 € par jour, mais nous n'avons pas pu lire le baromètre Malt lui-même : nous ne le reprenons pas.
+
+## Le fondateur : la meilleure voix, le temps le plus cher
+Personne ne connaît mieux les clients que celui qui a fait les premières démos. C'est l'avantage décisif du fondateur sur les premiers mois : ses posts racontent des objections réelles, des chiffres d'usage, des erreurs de produit. Un freelance ne peut pas inventer cette matière, il doit l'extraire de vous.
+Le piège est le temps. Neuf heures par mois, c'est plus d'une journée de développement ou de vente. Si vos posts ne génèrent ni inscription ni conversation commerciale après trois mois, ce temps coûte plus qu'il ne rapporte. Mesurez-le avec le calculateur de CAC et de délai de récupération : rapportez les heures passées aux inscriptions venues des réseaux, comme n'importe quel canal d'acquisition.
+
+## Le freelance : moins cher que vous, à une condition
+À 140 € la journée, un freelance qui produit vos 12 posts en un ou deux jours coûte moins que votre temps dès que vous valorisez votre heure au-delà de 16 à 31 €. La condition : lui donner la matière. Prévoyez 30 minutes par semaine d'entretien où vous racontez ce que disent vos clients ; sans cela, vous obtenez des posts génériques sur « la transformation digitale », que personne ne partage.
+Exigez un calendrier validé d'avance et un compte rendu mensuel : posts publiés, clics vers le site, inscriptions. Un freelance qui ne mesure rien vous vend de la présence, pas de l'acquisition.
+
+## L'agence : utile après la preuve, pas avant
+Une agence apporte une équipe : rédaction, visuels, vidéo, publicité. C'est utile quand le message marche déjà et qu'il faut produire plus, sur plus de réseaux. Avant d'avoir trouvé ce message, payer une équipe revient à multiplier des posts que personne n'attend. Nous n'avons trouvé aucun barème public fiable des agences de community management pour un petit SaaS : demandez trois devis sur le même cahier des charges (nombre de posts, réseaux, validation, mesure) et comparez-les au coût du freelance ci-dessus.
+
+## Outils et IA : ce qu'ils font vraiment aujourd'hui
+Les outils de programmation comme Metricool publient à votre place aux heures choisies : ils font gagner du temps sur la mise en ligne, pas sur l'écriture. Metricool compte 5 crédits d'IA par marque et par mois en formule gratuite et 20 en Starter, et sa formule gratuite exclut LinkedIn et X, ce qui compte pour un SaaS B2B.
+Pour Instagram, la publication automatique passe par l'interface officielle de Meta et demande un compte professionnel. La documentation de Meta, mise à jour le 30 juin 2026, mentionne une limite de 100 publications par 24 heures, tandis que la référence de l'API indique une limite actuelle de 50 : aucun petit SaaS n'approche de ces chiffres, mais vérifiez que votre compte est bien professionnel avant d'acheter un outil.
+Les « community managers IA » promettent davantage : lire votre site, en tirer une stratégie et rédiger les posts. Maya Pilot, un outil édité par la même société que ce média, est conçu pour les éditeurs de SaaS sur ce modèle. Au 1er décembre 2026, sa page officielle présente comme disponibles la lecture du site et la stratégie, et indique la rédaction des posts et la publication sur Instagram comme en construction, avec Facebook annoncé bientôt et le paiement en ligne pas encore ouvert. Ce qui est utilisable dès aujourd'hui est donc une analyse gratuite de stratégie réseaux sociaux pour SaaS (https://mayapilot.com/?utm_source=margebrief&utm_medium=article&utm_campaign=community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026&utm_content=analyse-gratuite-strategie-reseaux-sociaux), sans carte ni compte : un point de départ à confronter à ce que vous savez de vos clients, pas un remplaçant du fondateur.
+
+## La grille de décision par stade
+
+| Votre situation | Notre recommandation |
+| Avant les 10 premiers clients | Le fondateur écrit, 1 à 2 posts par semaine, un outil gratuit programme |
+| Des clients payants, moins de 5 heures par mois disponibles | Freelance 1 à 2 jours par mois, nourri par 30 minutes d'entretien hebdomadaire |
+| Un message qui convertit déjà, plusieurs réseaux à couvrir | Agence ou freelance senior, avec mesure des inscriptions dans le devis |
+| Aucune idée de ce qu'il faut dire | Une analyse de stratégie gratuite, puis 10 entretiens clients avant tout budget |
+Côté calendrier, notre comparatif Notion, Airtable ou tableur pour le calendrier éditorial aide à organiser la production, et nos données sur la fréquence de publication sur LinkedIn fixent un rythme réaliste.
+
+## Les limites de ce calcul
+Le tarif de Codeur est une moyenne de plateforme sans méthode publiée, et les prestataires de Malt affichent souvent plus cher. Le temps du fondateur dépend de son aisance à l'écrit : chronométrez trois posts avant de reprendre nos 45 minutes. Enfin, aucune de ces options ne garantit des clients : seule la mesure des inscriptions venues des réseaux, sur trois mois, dit si le canal vaut son coût.
+
+---
+
+# SaaS Social Media: Founder, Freelancer or AI Tool?
+
+URL: https://www.margebrief.com/en/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026
+Language: en
+Published: 2026-12-01
+Updated: 2026-12-01
+Publisher: Marge Brief
+
+In short: For 12 posts a month, a founder spending 45 minutes per post puts in 9 hours, worth $675 to $1,350 at $75 to $150 an hour. Upwork lists median rates of $14 to $35 an hour for social media managers and $400 to $2,000 a month for small-business account management on two channels. Scheduling tools cost $0 to about $25 a month but do not write the strategy.
+
+For a SaaS company under $10,000 in monthly revenue, the founder is still the best author of its posts, as long as it takes no more than about 9 hours a month; past that, a freelancer costs less than the founder's time. An agency makes sense only once the message already converts and the budget runs to several hundred dollars a month.
+Key numbers (pages read December 1, 2026)
+
+- Upwork lists median hourly rates of $14 to $35 for social media managers, and $400 to $2,000 a month for small-business account management on two channels, for intermediate US-based specialists (Upwork (https://www.upwork.com/hire/social-media-managers/cost/)).
+- Buffer's free plan covers 3 channels with 10 scheduled posts per channel; Essentials costs $6 per channel per month, or $5 billed yearly (Buffer pricing (https://buffer.com/pricing)).
+- The median annual wage of US public relations specialists, the closest salaried job the Bureau of Labor Statistics tracks, was $74,750 in May 2025, about $35.94 an hour (BLS (https://www.bls.gov/ooh/media-and-communication/public-relations-specialists.htm)).
+
+## What do 12 posts a month cost, by who writes them?
+Use one baseline: 12 posts a month, three a week, on one or two networks. That is enough for a small SaaS to show up without losing whole days to it.
+
+| Who writes the posts | Assumption | Monthly cost | Source |
+| The founder | 45 minutes per post, time valued at $75 to $150 an hour | $675 to $1,350 (9 hours) | our math, replace with your own numbers |
+| A freelancer, hourly | About 1 hour per post at $14 to $35 | $168 to $420 | Upwork median rates (https://www.upwork.com/hire/social-media-managers/cost/) |
+| A freelancer, monthly package | Account management, 2 channels | $400 to $2,000 | Upwork (https://www.upwork.com/hire/social-media-managers/cost/) |
+| A scheduling tool | Buffer or Metricool, 1 to 2 channels | $0 to $25, plus your writing time | Buffer, Metricool pricing pages |
+| An agency | Monthly retainer | by quote | no reliable public price list found |
+The founder line: 12 posts × 45 minutes = 9 hours; 9 × $75 = $675 and 9 × $150 = $1,350. At 30 minutes per post it falls to $450 to $900; at an hour it rises to $900 to $1,800. Upwork's figures are medians for intermediate US-based specialists, and its page carries no date.
+
+## The founder: the best voice and the most expensive hour
+Nobody knows the customers better than the person who ran the first demos. In the early months, that is the decisive advantage: the founder's posts carry real objections, usage numbers and product mistakes. A freelancer cannot invent that material; they have to pull it out of you.
+The catch is time. Nine hours a month is more than a day of building or selling. If your posts produce neither signups nor sales conversations after three months, that time costs more than it returns. Treat it like any acquisition channel and run it through the CAC payback calculator: hours spent against signups from social.
+
+## The freelancer: cheaper than you, with one condition
+At Upwork's $14 to $35 median, a freelancer producing your 12 posts costs less than your own time as soon as you value your hour above that range. The condition: feed them. Plan a 30-minute call each week where you tell them what customers said; without it, you get generic posts that nobody shares.
+Ask for a calendar approved in advance and a monthly report: posts published, clicks to the site, signups. A freelancer who measures nothing is selling presence, not acquisition. The BLS wage above is not a freelance rate, but it shows what a full-time hire would cost before benefits, which is why most early SaaS companies do not hire one.
+
+## The agency: useful after the proof, not before
+An agency brings a team: writing, design, video, ads. That helps once the message works and you need more output on more networks. Before you have found that message, paying a team multiplies posts nobody is waiting for. Get three quotes on the same brief (number of posts, networks, approval, measurement) and compare them with the freelance figures above.
+
+## Tools and AI: what they actually do today
+Scheduling tools publish at the times you choose: they save time on posting, not on writing. Buffer includes its AI assistant on every plan, including the free one. Metricool's free plan covers one brand with 20 scheduled posts a month but excludes LinkedIn and X, which matters for B2B SaaS; its Starter plan starts at $20 a month billed yearly or $25 monthly (Metricool pricing (https://metricool.com/fr/pricing/)). Blotato, built around AI-generated images and video, starts at $29 a month with a 7-day trial that requires a card (Blotato pricing (https://www.blotato.com/pricing)).
+For Instagram, automatic publishing goes through Meta's official API and requires a professional account. Meta's guide, updated June 30, 2026, mentions 100 API-published posts per 24 hours, while the API reference gives a current limit of 50 (Meta for Developers (https://developers.facebook.com/documentation/instagram-platform/content-publishing)); no small SaaS gets near either number, but check that your account is a professional one before buying a tool.
+AI social media managers promise more: read your site, derive a strategy, write the posts. Maya Pilot, a tool made by the company that publishes this site, is built for SaaS companies on that model. As of December 1, 2026, its official page lists reading your site and the strategy as available, marks post writing and Instagram publishing as in the works, with Facebook coming soon, and says online payment is not open yet. What you can use today is a free social media strategy analysis for SaaS (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=saas-social-media-manager-founder-freelancer-agency-ai-cost-2026&utm_content=free-social-media-strategy-analysis), with no card or account: a starting point to check against what you know about your customers, not a replacement for the founder.
+
+## The decision grid by stage
+
+| Your situation | Our recommendation |
+| Before the first 10 customers | The founder writes 1 to 2 posts a week; a free scheduler posts them |
+| Paying customers, under 5 hours a month to spare | A freelancer at an hourly rate, fed by a weekly 30-minute call |
+| A message that already converts, several networks | A monthly package or an agency, with signup tracking written into the quote |
+| No idea what to say | A free strategy analysis, then 10 customer interviews before any budget |
+For timing and cadence, see our data on LinkedIn posting frequency for SaaS founders, and to organize production, our comparison of Notion, Airtable and Sheets for a content calendar.
+
+## Where this math falls short
+Upwork's rates are medians for one profile level, with no date on the page. The BLS wage covers public relations specialists, not social media managers specifically. A founder's time per post depends on how easily they write: time three posts before trusting our 45 minutes. None of these options guarantees customers; only signups traced to social over three months tell you whether the channel is worth its cost.
+
+---
+
 # Check-in autonome Airbnb : ce que change le 20 novembre
 
 URL: https://www.margebrief.com/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026
