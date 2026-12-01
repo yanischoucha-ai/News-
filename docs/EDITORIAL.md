@@ -208,6 +208,13 @@ git pull --rebase origin main
 git push origin main
 ```
 
+### Envois groupés (consigne du propriétaire, 1er déc. 2026 — prime sur les prompts des tâches)
+Chaque envoi (`git push`) déclenche une mise en ligne Vercel, et le compte a une limite de mises en ligne par jour, partagée avec les autres sites du propriétaire. On regroupe donc les envois **sans réduire le volume de travail** :
+- **Un seul `git push` par passage** de tâche planifiée (7h, manager, veille, revue), à la toute fin, après toutes les vérifications. Les commits intermédiaires restent locaux.
+- **Sessions de travail en direct** : commits locaux au fil de l'eau, puis un envoi par lot terminé et vérifié, au plus un par heure environ. Jamais un envoi pour une seule correction mineure.
+- **Changement de documentation seul** (`docs/`, `scripts/` sans page régénérée) : pas d'envoi isolé ; il part avec le prochain lot. Vercel ignore d'ailleurs ces commits (`ignoreCommand` dans `vercel.json`).
+- Si Vercel répond « rate limited », ne pas renvoyer en boucle : le prochain envoi normal mettra tout en ligne.
+
 ## 7. Compte rendu final
 
 Titres, slugs, 3 sources principales (liens), angle choisi, chiffres clés avec leur source, et tout ce qui reste incertain ou non vérifié.

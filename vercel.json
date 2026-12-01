@@ -196,5 +196,6 @@
       "destination": "/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026",
       "permanent": true
     }
-  ]
+  ],
+  "ignoreCommand": "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- . ':(exclude)docs' ':(exclude)scripts'"
 }
