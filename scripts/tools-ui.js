@@ -1,5 +1,6 @@
 // Présentation des outils gratuits : icônes, publics, points forts, cartes, page « Outils », bandeau d'accueil.
 const ICON = {
+  livret: '<path d="M4 5a2 2 0 0 1 2-2h5v17H6a2 2 0 0 0-2 2z"/><path d="M20 5a2 2 0 0 0-2-2h-5v17h5a2 2 0 0 1 2 2z"/><path d="M7 8h1M16 8h1"/>',
   photo: '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
   hotes: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
   artisans: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/><path d="M16 3l5 5M21 3l-5 5"/>',
@@ -14,6 +15,7 @@ const icon = (id, cls = 'tl-ico') => `<span class="${cls}" aria-hidden="true"><s
 
 const WHO = { artisans: { fr: 'Artisans', en: 'Contractors' }, hotes: { fr: 'Hôtes', en: 'Hosts' }, saas: { fr: 'SaaS', en: 'SaaS' } };
 const META = {
+  livret: { who: ['hotes'], fr: ['Livret PDF en français ou en anglais', 'QR code Wi-Fi et affichette à imprimer', 'Texte prêt pour le manuel Airbnb'], en: ['Welcome book PDF in English or French', 'Wi-Fi QR code and printable sign', 'Text ready for the Airbnb house manual'] },
   photo: { who: ['artisans', 'hotes'], fr: ['Avant / après, état des lieux, constat de dégâts', 'Annotation, horodatage, signature au doigt', 'Hors ligne, photos jamais envoyées'], en: ['Before / after, rental inspection, damage report', 'Markup, timestamp, finger signature', 'Works offline, photos never uploaded'] },
   hotes: { who: ['hotes'], fr: ['Net mensuel et cash-flow après le prêt', 'Micro-BIC ou réel : lequel coûte le moins', 'Seuil d’occupation et scénarios « et si »'], en: ['Monthly net and cash flow after the mortgage', 'Estimated tax with depreciation', 'Break-even occupancy and what-if scenarios'] },
   artisans: { who: ['artisans'], fr: ['Chantiers et marge perdus par an', 'Ce que coûte vraiment un appel sans réponse', 'Rentabilité d’un service de réponse'], en: ['Jobs and margin lost per year', 'What one unanswered call really costs', 'Break-even of an answering service'] },
@@ -24,7 +26,7 @@ const META = {
   fees: { who: ['hotes'], en: ['Airbnb 15.5% and Vrbo 12% built in', 'Price and cleaning fee per channel', 'What a direct booking saves'] },
   saas: { who: ['saas'], fr: ['CAC et délai de récupération', 'LTV et ratio LTV / CAC', 'Avec vos propres chiffres'], en: ['CAC and payback period', 'LTV and LTV / CAC ratio', 'With your own numbers'] },
 };
-const KIND = { photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, lien: { fr: 'Suivi des impayés', en: 'Deadlines + letters' }, _: { fr: 'Calculateur', en: 'Calculator' } };
+const KIND = { livret: { fr: 'Générateur de PDF', en: 'PDF maker' }, photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, lien: { fr: 'Suivi des impayés', en: 'Deadlines + letters' }, _: { fr: 'Calculateur', en: 'Calculator' } };
 const kind = (t, lang) => (KIND[t.id] || KIND._)[lang];
 const go = (t, lang) => t[lang].go || (lang === 'fr' ? 'Ouvrir le calculateur →' : 'Open the calculator →');
 const whoTags = (t, lang) => (META[t.id] ? META[t.id].who : []).map((w) => `<span class="tl-who">${WHO[w][lang]}</span>`).join('');

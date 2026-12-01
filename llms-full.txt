@@ -489,6 +489,7 @@ Pour un seul logement loué uniquement sur Airbnb, vous n'avez pas besoin d'un l
 Avant de payer, faites l'inventaire de ce qui est déjà dans votre compte. Les réponses rapides programmées partent seules avant ou après la réservation, à l'arrivée et au départ, avec des champs remplis automatiquement comme l'adresse, le Wi-Fi ou l'heure d'arrivée ; rien n'est programmé par défaut, il faut les créer (aide Airbnb, messages programmés (https://www.airbnb.fr/help/article/2897)). Le guide d'arrivée regroupe le mode d'entrée, l'itinéraire, le Wi-Fi et le manuel de la maison, que seuls les voyageurs avec une réservation confirmée voient (aide Airbnb, manuel de la maison (https://www.airbnb.fr/help/article/1255)).
 Pour déléguer, Airbnb propose trois niveaux d'accès de co-hôte : accès complet, calendrier et messages, ou calendrier seul (aide Airbnb, co-hôtes (https://www.airbnb.com/help/article/1534)). Une personne de confiance qui gère le ménage peut donc voir le calendrier sans toucher aux prix ni aux versements.
 Ce qu'Airbnb ne fait pas : prévenir la personne de ménage à chaque départ avec une liste de tâches, vous dire quand le logement est prêt, et bloquer instantanément une date réservée ailleurs. Ce sont les trois raisons d'acheter un logiciel. Si aucune ne vous concerne, gardez votre argent.
+Pour le livret lui-même, notre générateur gratuit de livret d’accueil produit un PDF avec un QR code Wi-Fi, et le texte à coller dans le manuel de la maison d’Airbnb.
 
 ## Deux plateformes : pourquoi la synchronisation iCal ne suffit plus
 Relier Airbnb et Booking par un lien de calendrier iCal est gratuit. Le défaut est le délai : Airbnb récupère les calendriers externes toutes les 3 heures, et vous pouvez forcer une mise à jour, en nombre limité (aide Airbnb (https://www.airbnb.fr/help/article/99)). La même page prévient que les temps de préparation et délais de réservation réglés sur l'autre calendrier ne sont pas forcément bloqués.
@@ -547,6 +548,7 @@ Key numbers (pricing pages read December 1, 2026)
 ## What Airbnb already does before you buy anything
 Scheduled messages go out on their own before or after booking, at check-in and at checkout, with fields that fill in the address, Wi-Fi and check-in time; nothing is scheduled by default, so you have to set them up (Airbnb Help, scheduled messages (https://www.airbnb.com/help/article/2897)). Co-host access comes in three levels: full access, calendar and messages, or calendar only (Airbnb Help, co-hosts (https://www.airbnb.com/help/article/1534)). A cleaner you trust can see the calendar without touching prices or payouts.
 What Airbnb does not do is the turnover itself: sending the cleaner a job at each checkout, a checklist with photos, a signal when the unit is ready, and a record of who cleaned when. Those four things are what you pay a turnover app for. If you clean yourself, none of them matter much.
+For the house manual itself, our free welcome book maker builds a PDF with a Wi-Fi QR code and the text to paste into Airbnb’s house manual.
 
 ## Cleaning app or cleaning company: two different purchases
 Many hosts searching for an "Airbnb cleaning app" really want a cleaner. The two overlap on Turno, which runs a marketplace of independent cleaners: if you hire only through it, the subscription is free and you pay per job, plus payment and service fees that the pricing page lists separately, with a minimum of $1.50 per payment for off-marketplace projects (Turno Help (https://help.turno.com/en/articles/2142069-what-are-the-fees-for-using-turno-as-a-host)). If you already have a cleaner you like, the question is different: you are buying scheduling and proof of work, and every app below charges for that once you pass one property.
@@ -754,6 +756,8 @@ Le tribunal judiciaire de Grenoble, le 11 juin 2026 (https://www.courdecassation
 
 Nuki annonce une pose de la serrure en moins de 5 minutes, sans perçage, sur la face intérieure de la porte, et jusqu'à 18 mois d'autonomie pour le clavier. Sans le module à distance, les fonctions de la Go passent par le Bluetooth à proximité de la porte : ne l'économisez pas si vous habitez loin. Un ensemble serrure et clavier était affiché 209 € au lieu de 238 € le 30 novembre, ce qui ramène le total à 258 € tant que l'offre dure.
 
+Pour tout ce qui vient après la porte (Wi-Fi, consignes, départ), notre livret d’accueil gratuit avec QR code Wi-Fi produit un PDF à imprimer ou à envoyer, sans rien demander au voyageur.
+
 ## Le calcul : à partir de combien d'arrivées le matériel se paie
 
 Formule : arrivées à amortir = prix du matériel ÷ (coût d'un accueil en personne − coût résiduel d'une arrivée autonome), résultat arrondi au-dessus.
@@ -843,6 +847,8 @@ Airbnb announced the changes on October 20 and revised its house rules policy on
 | Wi-Fi keypad deadbolt (example: Schlage Encode) | No, if the guest only types a code | $299 MSRP, plus installation if you hire it | Dead batteries, Wi-Fi outages, doors or HOA rules that do not allow the swap |
 
 Schlage's page lists built-in Wi-Fi, app-managed access codes, a Works with Airbnb label and a 3-year limited warranty on the electronics. Its other list prices range from $199 for the Arrive to $399 for the Sense Pro, with the Encode Plus at $329. A label from a lock maker does not make your check-in flow compliant: compliance depends on what you require the guest to do. If the guest receives a code in the Airbnb message thread and types it on the door, no app stands between them and the bed. Do not make a fingerprint the only way in, since the policy lists fingerprints among biometric data.
+
+For everything after the door (Wi-Fi, house rules, checkout), our free Airbnb welcome book maker with a Wi-Fi QR code builds a PDF to print or send, and asks guests for nothing.
 
 ## The break-even math for a $299 lock
 
@@ -1412,6 +1418,8 @@ Exemple refaisable avec des hypothèses : 6 heures à 40 € font 240 € par co
 
 Ne jugez pas un article de référencement à 30 jours. Dans une étude d’Ahrefs (https://ahrefs.com/blog/how-long-does-it-take-to-rank-in-google-and-how-old-are-top-ranking-pages/) (publiée en mai 2025, mise à jour en août 2026, données collectées à partir de 2023 par un éditeur d'outil SEO), 1,74 % d'un million d'URL au hasard atteignaient le top 10 de Google en un an, contre 6,11 % d'un échantillon de 2 millions de pages non vides en anglais. Ces taux ne décrivent ni le marché français ni votre site ; ils justifient seulement une revue vers 6 mois, comme l'auteur le suggère. Pour la partie sociale du calendrier, voir ce que les données disent de la fréquence de publication sur LinkedIn.
 
+Reste à décider qui écrit les posts : notre guide community manager SaaS : fondateur, freelance, agence ou IA chiffre le coût réel de 12 posts par mois.
+
 ## Ce que ce comparatif ne mesure pas
 
 Nous avons comparé des pages tarifs et des centres d'aide, sans tester les outils sur une équipe réelle : aucun temps gagné n'est mesuré ici, et les heures, la taille des briefs et la composition de l'équipe sont des hypothèses. Les tarifs changent, les taxes dépendent de votre situation et les prix en dollars varient avec le change. La décision pratique : pendant un mois, tenez le calendrier dans l'outil déjà payé, comptez les relances manuelles, puis n'achetez que si elles dépassent le seuil d'heures calculé plus haut. D'autres calculs sont réunis dans nos articles pour éditeurs de SaaS.
@@ -1521,6 +1529,8 @@ Copy these into whichever tool you keep:
 Worked example with assumed signups: $227.22 of labor plus $6.25 of Notion is $233.47; at 6 signups by day 90, each costs $38.91. Signups are not customers, so add your signup-to-paid rate in the CAC payback calculator before judging a topic.
 
 Give search pages time. An Ahrefs study (https://ahrefs.com/blog/how-long-does-it-take-to-rank-in-google-and-how-old-are-top-ranking-pages/) (May 2025, updated August 2026, on data starting in 2023, published by an SEO tool vendor) found that 1.74% of 1 million random URLs reached Google's top 10 within a year, against 6.11% in a sample of 2 million non-empty English pages. Neither rate predicts your site; they support a review at roughly six months, which the author suggests. For the social slots on your calendar, see what posting-frequency data says for SaaS founders on LinkedIn.
+
+The calendar does not decide who writes the posts: our guide to SaaS social media, founder, freelancer or AI tool prices 12 posts a month each way.
 
 ## What this comparison does not prove
 
@@ -2205,6 +2215,8 @@ Cette réduction suppose un bénéfice suffisant et la bonne tranche : elle n'ex
 
 Le numéro d'enregistrement du meublé de tourisme, délivré par la mairie après déclaration, doit figurer dans chaque annonce, y compris sur les plateformes. D'après Service-Public (https://www.service-public.gouv.fr/particuliers/vosdroits/F2043) (page vérifiée le 21 mai 2026), ne pas faire cette déclaration expose à une amende civile pouvant aller jusqu'à 5 000 € ; l'enregistrement est obligatoire dans toute la France depuis le 20 mai 2026 au plus tard, selon economie.gouv.fr (https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mon-impot-sur-le-revenu/location-meublee-de-tourisme-quelles-sont-les-regles-respecter-pour-sa-residence). Pour une résidence secondaire en métropole, l'autorisation de changement d'usage exige un DPE classé A à E, et A à D à partir de 2034. Ces démarches vous incombent même avec une conciergerie : vérifiez que le contrat dit qui dépose la déclaration et qui la renouvelle si une information change. Cet article informe, il ne tient pas lieu de conseil juridique ou fiscal.
 
+Si vous gardez la gestion, le prix des outils compte dans le calcul : notre comparatif des logiciels de conciergerie Airbnb donne le coût mensuel à 1, 3 et 10 logements, lu sur les pages des éditeurs.
+
 ## La décision : trois cas, un test de 30 jours
 
 Si votre temps libre vaut moins que le seuil de la grille (par exemple 25 €/h contre un seuil de 40 €/h) et que vous habitez à moins de 30 minutes du logement, restez seul et réduisez les heures par séjour. Si vous êtes à plus d'une heure du logement, ou si vous avez cinq logements et que les départs tombent les mêmes jours, demandez deux devis à taux sans marge cachée et comparez le coût total sur 12 mois, pas le pourcentage. Si le seuil est proche de votre valeur horaire, choisissez la formule à distance à 15 % et gardez votre prestataire de ménage.
@@ -2278,6 +2290,8 @@ The same report warns hosts against discounting when pacing looks soft, since th
 Hostaway's October 7, 2026 summary of Airbnb's fall update reports that hosts with six or more listings are getting a redesigned multi-listing calendar with bulk changes to pricing and availability, rolling out as the default desktop calendar, and that hosts with five or fewer listings get AI earnings insights. Airbnb is also adding a top-rated-guest discount: hosts can offer 15% off to guests rated at least 4.8 with three or more reviews. Airbnb says a June–July 2026 pilot showed participating hosts earned 11% more and had 14% more nights booked; that figure comes from Airbnb through Hostaway and has not been independently verified.
 
 On the support side, Airbnb said in August that nearly 45% of issues started with its AI assistant were resolved without a human agent. For a host this can remove some routine messages but also means the guest may talk to Airbnb before talking to you, so state clearly who to contact for property problems. Airbnb has not clarified how its new dynamic pricing tool relates to Smart Pricing. This week, the practical step is to open the new calendar if you have six or more listings and measure how many minutes a price change takes before and after.
+
+If you keep self-managing, the cleaner is where the hours go: our comparison of Airbnb cleaning apps prices turnover software at 1, 3 and 10 listings.
 
 ## The decision: three cases and what to ask a manager
 
@@ -3469,6 +3483,8 @@ Pour un logement avec tarification dynamique et une serrure connectée : 10,50 +
 
 Un point de frais touche les deux options. Selon la page d'Airbnb sur le frais unique (https://www.airbnb.com/resources/hosting-homes/a/simplifying-service-fees-on-airbnb-771) (mise à jour le 24 août 2026), les hôtes de l'Espace économique européen, dont la France, avaient jusqu'au 13 octobre 2026 pour ajuster leurs prix au passage à un frais unique de 15,5 % à la charge de l'hôte. Une TVA peut s'ajouter sur ce frais selon votre situation (à 20 %, le prélèvement approche 18,6 %) : vérifiez votre relevé et ajustez votre prix, car ce frais réduit le net dans les deux scénarios.
 
+Pour comparer les prix des logiciels à 1, 3 et 10 logements, voyez notre comparatif des logiciels de gestion de location courte durée.
+
 ## Le budget temps : combien d'heures avant que la conciergerie l'emporte
 
 L'écart à comparer à votre temps dépend de ce que la conciergerie ajoute. Si elle encaisse 4 000 € de plus, comme dans l'exemple, la gestion directe outillée ne garde que 70,12 € de plus par an (17 670,12 € contre 17 600 €). Si elle n'ajoutait aucune nuit (hypothèse : 18 000 € dans les deux cas), l'écart monterait à 3 270,12 € (17 670,12 € contre 14 400 €). Divisez cet écart par la valeur de votre heure.
@@ -3547,6 +3563,8 @@ The calculation is ours, built from Airbnb's published percentages; the guest-fa
 Smoobu (https://www.smoobu.com/en/pricing/) lists, per property per month: €10.50 for the prepaid plan, €29 for the flexible plan with 0.9% booking commission, €16.50 for Teams Pro+. Dynamic pricing is an add-on at €12.99 per property for the first three, and a connected lock costs €4 per month. The page's discount logic is not fully explained (struck-through prices and different discount figures in the FAQ), so confirm the amount at checkout.
 
 Hospitable's pricing page (https://www.hospitable.com/pricing), as we could read it, shows its Essentials plan as free with unlimited properties, covering Airbnb, Vrbo and Booking.com sync, a unified inbox and calendar, and scheduled guest messages. Higher plans (Host, Professional, Mogul) add automated messaging, dynamic pricing, direct booking websites, smart-lock automation and accounting; their prices were not displayed in the text we could access, so we do not quote them. A 14-day trial with all features and no card is offered.
+
+For turnover and cleaning apps specifically, see what Turno, Breezeway and Hospitable cost at 1, 3 and 10 listings.
 
 ## The break-even test
 

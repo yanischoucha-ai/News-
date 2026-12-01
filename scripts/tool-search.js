@@ -4,6 +4,10 @@
 // Volumes non mesurés : à confirmer et compléter avec la Search Console.
 
 const QUERIES = {
+  livret: {
+    fr: ['livret d’accueil Airbnb gratuit à télécharger', 'modèle de livret d’accueil location saisonnière en PDF', 'que mettre dans un livret d’accueil', 'exemple de livret d’accueil gîte', 'livret d’accueil en anglais pour voyageurs étrangers', 'créer un QR code Wi-Fi gratuit', 'QR code pour se connecter au Wi-Fi sans mot de passe à taper', 'consignes de départ Airbnb exemple', 'règlement intérieur location saisonnière exemple', 'livret d’accueil à imprimer', 'faut-il mettre le code d’accès dans le livret', 'liste des numéros d’urgence pour voyageurs'],
+    en: ['free Airbnb welcome book template', 'what to put in an Airbnb welcome book', 'Airbnb house manual examples', 'vacation rental house rules template', 'Airbnb checkout instructions template', 'printable Wi-Fi sign for Airbnb', 'Wi-Fi QR code for guests', 'how to make a QR code for Wi-Fi', 'welcome binder ideas for Airbnb', 'Airbnb guidebook template free', 'house manual for short-term rental PDF', 'emergency numbers to list for Airbnb guests'],
+  },
   photo: {
     fr: ['comment faire un rapport de chantier avec photos', 'modèle de rapport photo de chantier gratuit', 'application pour faire un état des lieux avec photos', 'faire un PDF avec plusieurs photos sur iPhone', 'transformer des photos en PDF gratuitement sans inscription', 'mettre la date et l’heure sur une photo', 'photos avant après travaux à envoyer au client', 'preuve photo de dégâts après un séjour Airbnb', 'compte rendu d’intervention avec photos', 'rapport de fin de chantier avec photos', 'dossier photo pour l’assurance après un sinistre', 'état des lieux d’entrée et de sortie location saisonnière', 'signer un document au doigt sur téléphone', 'convertir une photo HEIC en PDF'],
     en: ['how to make a photo report for a job', 'free construction photo report app', 'before and after photos for customers PDF', 'how to combine photos into one PDF on iPhone', 'add date and time stamp to a photo', 'Airbnb damage claim photos', 'move-out inspection photos PDF', 'property inspection report with photos', 'work completion report with photos', 'insurance claim photo documentation', 'HEIC to PDF free', 'sign a PDF with your finger on a phone', 'job site daily report with photos'],
@@ -40,12 +44,30 @@ const QUERIES = {
 
 // Questions fréquentes supplémentaires : chacune répond réellement à une formulation ci-dessus.
 const FAQ = {
+  photo: {
+    fr: [['Comment entourer ou flécher un défaut sur une photo ?', 'Touchez « Annoter » sous la photo et dessinez au doigt ou à la souris : cercle, flèche, trait. L’annotation ne modifie que la copie placée dans le PDF, pas votre photo d’origine.']],
+    en: [['How do I circle or point to a defect on a photo?', 'Tap “Mark up” under the photo and draw with your finger or mouse: a circle, an arrow, a line. The markup only changes the copy placed in the PDF, not your original photo.']] },
+  hotes: {
+    fr: [['La taxe de séjour entre-t-elle dans les recettes ?', 'Non. La taxe de séjour est collectée pour la commune puis reversée : le calculateur l’exclut des recettes, qui comptent seulement les nuits louées et les frais de ménage facturés.']] },
+  artisans: {
+    fr: [['Tous les appels manqués sont-ils des chantiers perdus ?', 'Non. Le calculateur ne compte comme perdus que les appelants manqués qui partent chez un concurrent (60 % dans l’exemple), puis applique votre taux de transformation en chantier (30 %). Remplacez ces deux taux par les vôtres.']],
+    en: [['Is every missed call a lost job?', 'No. The calculator counts as lost only the missed callers who go to a competitor, then applies your rate of calls that turn into jobs. Replace both rates with your own.']] },
+  tarif: {
+    fr: [['Que devient mon tarif si je facture une heure de moins par jour ?', 'Il monte d’environ 25 % dans l’exemple : 45 semaines de 5 jours à 5 heures facturées font 1 125 heures, à 4 heures 900 heures, et 1 125 ÷ 900 = 1,25. Les heures facturables pèsent plus que tout le reste.']],
+    en: [['What happens to my rate if I bill one hour less per day?', 'It rises by about 25% in the example: 47 weeks of 5 days at 5 billed hours is 1,175 hours, at 4 hours it is 940, and 1,175 ÷ 940 = 1.25. Billable hours move the rate more than anything else.']] },
+  saas: {
+    fr: [['Pourquoi calculer le payback sur la marge brute et pas sur le revenu ?', 'Parce que l’hébergement, le support et les frais de paiement sont payés avant de rembourser l’acquisition. Avec 80 % de marge, un client à 60 € par mois ne rembourse que 48 € par mois de CAC.']],
+    en: [['Why use gross margin rather than revenue for CAC payback?', 'Because hosting, support and payment fees are paid before anything repays acquisition. At 80% gross margin, an $80-a-month customer repays only $64 a month of CAC.']] },
   co: { en: [
+    ['How do I track several change orders on one job?', 'The tool numbers change orders per job and keeps a log on this device. Enter the net total of previous change orders: the PDF shows the original contract sum, the previous changes, this change and the new contract sum.'],
     ['How do I write a change order?', 'Describe the change and why it is needed, price it line by line (labor, materials, credits for work removed), show the new contract total and the new completion date, then get the customer’s signature before you start. The tool lays all of this out and produces the PDF.'],
     ['Do I need a signed change order before doing extra work?', 'In California, a home improvement change order is not enforceable against the homeowner unless it states the scope of work, the amount added or subtracted and the effect on payments or the completion date, and the homeowner cannot require extra work without written authorization (Business and Professions Code 7159.6). Elsewhere, a signed change order is still your best proof if the customer disputes the bill.']] },
   lien: { en: [
+    ['How long do I have to sue after recording a mechanics lien?', 'California: within 90 days after recording (Civil Code 8460). Texas: by the first anniversary of the last day you could file the affidavit (Property Code 53.158). New York: the lien lasts one year after filing unless you start a foreclosure action and file a notice of pendency (Lien Law 17). Florida: the statutory form says the lien is valid for one year from recording unless the owner shortens it.'],
+    ['Does a notice of completion shorten my California lien deadline?', 'Yes. A direct contractor must record before the earlier of 90 days after completion of the work of improvement or 60 days after the owner records a notice of completion or cessation (Civil Code 8412). Enter that date in the tool and it uses the earlier deadline.'],
     ['What can I do if a homeowner won’t pay?', 'Call first, then send a written reminder and a past-due notice, offer a written payment plan, and, if nothing comes, record a mechanics lien before your state’s deadline. Small claims court or a lawsuit on the contract usually remain possible; ask a construction attorney when the amount is large.']] },
   fees: { en: [
+    ['Why isn’t a 15.5% price increase enough to cover a 15.5% fee?', 'Because the fee is taken on the higher price. Raise $100 by 15.5% to $115.50 and Airbnb keeps 15.5% of $115.50, leaving $97.60. To keep $100 you must list $100 ÷ 0.845 = $118.34, an 18.3% increase.'],
     ['How much does Airbnb take from hosts?', 'On the single host-only fee, most hosts pay 15.5% of the booking subtotal, excluding taxes; others typically pay 14% to 16%, and listings in Brazil and Mexico 16% (Airbnb).'],
     ['Airbnb or Vrbo: which costs hosts less?', 'On the host fee alone, Vrbo’s 12% is lower than Airbnb’s 15.5%. Vrbo also charges guests a traveler service fee it does not disclose, so compare the payout per stay and your booking volume on each, not the percentages alone.']] },
   strhours: { en: [

@@ -256,6 +256,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/airbnb-welcome-book-template"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/airbnb-welcome-book-template</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/airbnb-welcome-book-template"/>
+  </url>
+  <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
