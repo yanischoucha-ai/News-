@@ -4,6 +4,196 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Rendement net d'un meublé : le calcul avant d'acheter
+
+URL: https://www.margebrief.com/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026
+Language: fr
+Published: 2026-12-02
+Updated: 2026-12-02
+Publisher: Marge Brief
+
+En résumé : Pour un studio meublé de 30 m², le rendement brut (4,8 à 5,6 %) tombe à 3,2 à 4,0 % net et le cash-flow reste négatif de 267 à 299 € par mois avec 20 % d'apport et 20 ans à 3,54 %. Le calcul se refait avec votre annonce, avant impôt.
+
+À retenir (chiffres lus le 2 décembre 2026)
+
+- Pour un studio meublé de 30 m² acheté 144 000 € à Lyon, le loyer observé (612 €) est inférieur à la mensualité du crédit (771 €) : cash-flow de −299 € par mois avant impôt, avec 20 % d'apport et 20 ans à 3,54 %.
+
+- Le taux moyen des crédits atteint 3,49 % en octobre 2026 selon l'Observatoire Crédit Logement, contre 3,16 % en décembre 2025 (+0,33 point).
+
+- Au deuxième trimestre 2026, les prix des logements anciens reculent de 0,8 % sur un an en France métropolitaine selon les Notaires de France.
+
+Un meublé « à 5 % de rendement » rapporte souvent moins de 4 % une fois les frais payés, et moins que le taux de votre crédit dans deux villes sur les trois étudiées ici. Le calcul ci-dessous se refait en dix minutes avec une annonce, un loyer observé et l'offre de votre banque. Les trois cas sont des exemples : les loyers viennent de sources publiques, les prix d'achat sont des hypothèses à remplacer.
+
+## À Lyon, le loyer ne couvre pas la mensualité : trois villes, un même calcul
+
+Hypothèses communes : studio meublé de 30 m² loué à l'année, frais de notaire de 7,5 % du prix, 4 000 € de mobilier, apport de 20 % du coût total, prêt de 20 ans à 3,54 % (taux moyen sur 20 ans en octobre 2026 selon l'Observatoire Crédit Logement, hors assurance) plus 0,30 % d'assurance (hypothèse). Les loyers sont ceux du baromètre Lodgis du troisième trimestre 2026. Les prix au m² (4 800 €, 3 700 € et 5 300 €) sont des hypothèses : remplacez-les par une annonce réelle.
+
+| Ville | Loyer (€/m², Lodgis T3 2026) | Prix d'achat supposé | Loyer mensuel | Rendement brut | Rendement net | Mensualité | Cash-flow mensuel avant impôt |
+
+| Lyon | 20,40 | 144 000 € | 612 € | 5,10 % | 3,57 % | 771 € | −299 € |
+
+| Montpellier | 14,77 | 111 000 € | 443 € | 4,79 % | 3,23 % | 599 € | −267 € |
+
+| Aix-en-Provence | 24,58 | 159 000 € | 737 € | 5,57 % | 3,96 % | 849 € | −272 € |
+
+Le rendement brut est le loyer annuel divisé par le prix d'achat : 7 344 € ÷ 144 000 € = 5,10 % à Lyon. Le rendement net retranche une vacance d'un mois, une taxe foncière d'un mois de loyer, 300 € de charges de copropriété non récupérables et 150 € d'assurance propriétaire non occupant, puis divise par le coût total (prix, frais de notaire, mobilier) : 5 670 € ÷ 158 800 € = 3,57 %. Ces trois frais sont des hypothèses prudentes, pas des moyennes officielles.
+
+Lecture : à Lyon et à Montpellier, le rendement net (3,57 % et 3,23 %) est au niveau du taux du crédit (3,54 %) ou en dessous. À Aix-en-Provence, il le dépasse de 0,42 point, ce qui ne suffit pas à couvrir la mensualité à cause du remboursement du capital. Un cash-flow négatif n'est pas une erreur : vous constituez un capital. C'est un effort d'épargne d'environ 270 à 300 € par mois qu'il faut décider en connaissance de cause.
+
+## Brut, net, net après crédit : trois chiffres pour un seul bien
+
+Le rendement brut sert à comparer des annonces entre elles, rien d'autre. Le rendement net sert à comparer un bien au taux de votre crédit. Le cash-flow, lui, dit combien vous sortez de votre poche chaque mois. Un acheteur qui ne regarde que le premier chiffre croit acheter à 5,1 % alors que le bien rapporte 3,6 % à Lyon.
+
+La règle de décision tient en une ligne : si le rendement net est inférieur au taux du crédit, l'emprunt coûte plus qu'il ne rapporte et seule la valorisation du bien ou la fiscalité peut justifier l'achat. Or la valorisation n'est pas acquise : les Notaires de France constatent une baisse de 0,8 % des prix sur un an au deuxième trimestre 2026 (appartements : −0,1 %, Paris : +0,6 %, mises à jour du 22 octobre 2026).
+
+## Taux à 3,49 %, loyers lyonnais à −7 % : ce qui a bougé depuis octobre
+
+Trois données datées des 60 derniers jours changent le calcul.
+
+- Le crédit coûte plus cher. Le taux moyen passe de 3,40 % en septembre à 3,49 % en octobre 2026 (Observatoire Crédit Logement/CSA, relayé par MySweetImmo le 6 novembre). Les Notaires de France écrivent que le taux « approche aujourd'hui les 4 % » et qualifient ce seuil de « particulièrement préoccupant ». À 4 %, la mensualité de notre studio lyonnais passe de 771 € à 802 €, et le cash-flow de −299 € à −329 € par mois.
+
+- Les loyers meublés divergent. Selon le baromètre Lodgis du troisième trimestre 2026, le loyer meublé recule de 7,0 % à Lyon et de 6,3 % à Montpellier sur un an, mais progresse de 14,3 % à Aix-en-Provence. Un recul de 7 % ramène le rendement net lyonnais de 3,57 % à 3,30 %. Limite : Lodgis observe ses propres logements sous gestion (plus de 10 000, surtout en Île-de-France) et la location meublée traditionnelle, pas la courte durée touristique.
+
+- Le plafond d'amortissement LMNP est en suspens. L'article 7 du projet de loi de finances 2027 limiterait l'amortissement du bâti à 2,5 % par an et 7 000 € par foyer (1,5 % et 5 000 € pour un meublé de tourisme). Les députés l'ont supprimé fin octobre, puis le Sénat l'a rétabli avec une clause de sauvegarde pour les locations commencées avant octobre 2026 (LégiFiscal, 26 novembre 2026). Le texte n'est pas définitif ; le détail est dans notre article sur la loi Le Meur.
+
+## Quatre lignes de frais que l'annonce ne montre pas
+
+La vacance pèse le plus. Chaque mois vide retire environ 0,38 point de rendement net à Lyon, soit 612 € sur 158 800 € de coût total pour ce studio :
+
+| Vacance par an | Net Lyon | Net Montpellier | Net Aix | Cash-flow Lyon par mois |
+
+| 2 semaines | 3,76 % | 3,41 % | 4,17 % | −273 € |
+
+| 1 mois | 3,57 % | 3,23 % | 3,96 % | −299 € |
+
+| 2 mois | 3,19 % | 2,87 % | 3,54 % | −350 € |
+
+| 3 mois | 2,80 % | 2,51 % | 3,12 % | −401 € |
+
+Les trois autres lignes : la taxe foncière, dont le montant dépend de la commune (demandez le dernier avis au vendeur), les charges de copropriété non récupérables sur le locataire (ligne « charges » du dernier procès-verbal d'assemblée générale) et l'assurance propriétaire non occupant. Une agence de gestion ajoute en général un pourcentage du loyer : appliquez le taux de son devis au loyer annuel. Pour mesurer la différence avec une gestion en direct, le calcul est dans notre comparatif conciergerie ou gestion seul.
+
+## Le prix maximum à payer : le calcul à l'envers
+
+Plutôt que de juger un prix affiché, calculez le prix que le loyer justifie. En gardant les mêmes hypothèses, voici le prix au m² à partir duquel le rendement net passe sous le taux du crédit (3,54 %), puis celui où le cash-flow s'annule :
+
+| Ville | Prix supposé | Prix/m² où net = 3,54 % | Prix/m² où cash-flow = 0 |
+
+| Lyon | 4 800 € | 4 842 € | 2 893 € |
+
+| Montpellier | 3 700 € | 3 363 € | 1 994 € |
+
+| Aix-en-Provence | 5 300 € | 5 941 € | 3 560 € |
+
+À Montpellier, il faudrait négocier de 3 700 € à 3 363 € le m², soit environ 9 %, pour que l'achat rapporte autant que le crédit coûte. À Lyon, le prix supposé est déjà à la limite. Le cash-flow nul demande des prix qui n'existent pas dans ces villes avec 80 % de financement sur 20 ans : il faut donc soit un apport plus élevé, soit accepter l'effort d'épargne.
+
+Un repère sur la dispersion des loyers : l'Anil relève, d'après des annonces Leboncoin et SeLoger du premier trimestre 2026, des loyers meublés qui vont de 9,6 €/m² à Flers (Orne) à 40,6 €/m² à Saint-Tropez, avec 29,1 €/m² à Paris. Le même prix d'achat n'a donc aucun sens d'une ville à l'autre.
+
+## Et en courte durée ? Le ménage et le temps entrent dans la formule
+
+Passer du meublé à l'année à la location saisonnière change la ligne des frais, pas la méthode. Avec 60 séjours par an et 45 € de ménage par départ (hypothèse), le ménage coûte 2 700 € par an, soit 1,7 point de rendement net sur 158 800 € de coût total, avant la commission de la plateforme. Ce surcoût doit être couvert par un loyer annuel supérieur à celui du meublé classique, sinon la courte durée ne rapporte pas plus. La calculatrice de rentabilité nette du site reprend ces lignes, et notre guide sur l'investissement en location courte durée détaille les plafonds de jours et la commission.
+
+Si vous organisez les ménages vous-même, une checklist de ménage sur téléphone (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026&utm_content=checklist-menage-telephone) avec une tâche créée à chaque départ évite les oublis : c'est une fonction de Résidence Manager, un outil que nous éditons, dont la formule Solo est gratuite pour un logement (sans carte bancaire).
+
+## Ce que le rendement net ne contient pas : l'impôt
+
+Le chiffre de 3,57 % est avant impôt. Au régime réel, vous déduisez les charges et l'amortissement du bâti et du mobilier, et vous reportez un déficit sur les revenus meublés des 10 années suivantes (Service-Public, page lue le 2 décembre 2026). Au micro-BIC, l'abattement forfaitaire est de 30 % pour un meublé de tourisme non classé (seuil de 15 000 € de recettes) et de 50 % pour un meublé classé (seuil de 77 700 €), avec des seuils indiqués pour les recettes de 2025 sur cette page. À titre d'illustration, sur 7 344 € de recettes, un abattement de 50 % laisse 3 672 € imposables, alors que les frais de notre exemple (hors intérêts) en représentent 1 674 € : le réel est plus favorable dès que les frais déductibles et l'amortissement dépassent l'abattement.
+
+Ceci est de l'information, pas un conseil fiscal : le régime dépend de votre situation, de la nature de la location et du texte finalement voté pour 2027. Vérifiez sur impots.gouv.fr ou avec un expert-comptable avant de choisir.
+
+## À faire cette semaine avant de signer
+
+- Relevez le loyer observé pour la ville et la surface (Anil, baromètres, annonces comparables), pas le loyer espéré par le vendeur.
+
+- Demandez la taxe foncière, les charges non récupérables et le dernier procès-verbal d'assemblée générale.
+
+- Obtenez une simulation de crédit à 3,5 % et à 4 % : si le dossier ne tient pas à 4 %, il est fragile.
+
+- Calculez le rendement net avec 2 mois de vacance, pas 1.
+
+- Calculez le prix maximum comme ci-dessus et proposez-le.
+
+Cette analyse a ses limites : trois villes, un seul type de bien, des prix d'achat supposés et un taux unique. Les loyers Lodgis et Anil ne se comparent pas directement (échantillons et méthodes différents), et aucune de ces sources ne mesure la tension locale d'une rue.
+
+---
+
+# Short-Term Rental Break-Even at 7.21% Mortgage Rates
+
+URL: https://www.margebrief.com/en/short-term-rental-break-even-7-percent-mortgage-350k-600k-900k-2026
+Language: en
+Published: 2026-12-02
+Updated: 2026-12-02
+Publisher: Marge Brief
+
+In short: At 7.21% with 25% down, break-even gross bookings are $40,273 at $350,000, $66,163 at $600,000 and $97,230 at $900,000, against about $48,200 a year if AirDNA's October average held all year. Only the $350,000 case clears it before tax.
+
+Key facts (read Dec. 2, 2026)
+
+- Freddie Mac's 30-year fixed rate averaged 7.21% for the week of Nov. 25, 2026, against 6.23% a year earlier.
+
+- AirDNA's October 2026 U.S. data: occupancy 55.4%, average daily rate $239, revenue per available night $132, listings up only 1.2% (the slowest growth since June 2021).
+
+- Annualizing that October figure gives about $48,200 a year per listing. A $600,000 purchase with 25% down needs about $66,200 to break even on cash flow, 1.4 times that.
+
+At 7.21%, a $350,000 vacation rental can still pay for itself, but a $600,000 one needs roughly 37% more bookings than the national October average to cover its mortgage, and a $900,000 one needs about twice as much. The test is one comparison: a year of net operating income (rent after operating costs, before the loan) against a year of loan payments. The three purchases below are examples with stated assumptions, not forecasts.
+
+## What does a $600,000 rental need to earn at a 7.21% rate?
+
+Assumptions for all three cases: 25% down plus 3% closing costs, a 30-year fixed loan at 7.21% (the Freddie Mac survey average, which covers owner-occupied purchase loans; an investment-property quote will differ, so get a real one), property tax at 1.1% of price, insurance at 0.5%, $3,000 a year for utilities, internet and supplies, Airbnb's 15.5% host fee, and 10% of revenue for cleaning, repairs and supplies. Those costs are placeholders to replace with your own quotes. Income tax and depreciation are left out, so every result is before tax.
+
+| Purchase price | Loan (75%) | Monthly payment | Mortgage constant | Gross bookings for $0 cash flow | Gross bookings for 6% cash-on-cash |
+
+| $350,000 | $262,500 | $1,784 | 8.15% | $40,273 | $48,165 |
+
+| $600,000 | $450,000 | $3,058 | 8.15% | $66,163 | $79,693 |
+
+| $900,000 | $675,000 | $4,586 | 8.15% | $97,230 | $117,526 |
+
+The break-even for a $600,000 purchase is $66,163: ($36,691 in loan payments + $12,600 in fixed costs) ÷ (1 − 25.5% in variable costs). Redo it with your numbers by replacing each figure. The mortgage constant (a year of payments divided by the loan) is 8.15% at 7.21% over 30 years. With a loan of 75% of the price, cash flow turns positive only if the cap rate (net operating income divided by price) is above 6.11%, which is 8.15% × 75%.
+
+## How does that compare with what the average listing earns?
+
+AirDNA reported on Nov. 10, 2026 that U.S. revenue per available night was $132 in October (average daily rate $239 × occupancy 55.4%). Multiplying $132 by 365 gives $48,180. That is an illustration, not an annual average: AirDNA published only October in that report, and summer occupancy runs higher (67.7% in July) while winter runs lower. It also averages every listing type, so a larger home should earn more than the national figure.
+
+| Purchase price | Net operating income at $48,180 | Cap rate | Cash flow after loan payments | Cash-on-cash return |
+
+| $350,000 | $27,294 | 7.80% | +$5,891 | 6.0% |
+
+| $600,000 | $23,294 | 3.88% | −$13,397 | −8.0% |
+
+| $900,000 | $18,494 | 2.05% | −$36,543 | −14.5% |
+
+Read the middle row: a house that earns exactly the national average and costs $600,000 loses $13,397 a year before tax. To break even it must book 1.37 times the national figure; to return 6% on the cash you put in, 1.65 times. Whether your market delivers that is a question for local comparables, not for a national average.
+
+## Slowest supply growth since 2021, a 7.21% rate and a fee switch: what changed this fall
+
+- Supply stalled. AirDNA counts 1.72 million available listings in October 2026, up 1.2%. It attributes the slowdown to a frozen housing market: mortgage rates hit 7.28% in the week ending Oct. 1, October pending home sales fell 17% from 2025 (Zillow, cited by AirDNA), and prices still rose 0.7%.
+
+- Existing hosts benefit. With demand nights up 3.5% on that thin supply, occupancy rose 1.1 points and revenue per available night rose 5.2%. The gain goes to people who already own, not to people who buy now at today's rate.
+
+- Rates eased slightly. Freddie Mac's 7.21% on Nov. 25 compares with 7.28% the week before and a 52-week range of 5.98% to 7.40%. AirDNA's economist expects the Federal Reserve to raise rates in December; that is a forecast, not a decision, so treat 7.21% as a moving number.
+
+- Airbnb's single fee. Hosts on property-management software moved to one 15.5% host-paid service fee on Oct. 13, 2026. A $100 nightly price that you did not raise now pays you $84.50, so check that your channel manager reprices to $115 to hold a $97 payout (Airbnb's Resource Center, updated Oct. 13).
+
+## Where the math works: small cities, and why price matters more than the market
+
+AirDNA's October data shows demand growing fastest where supply is still being added: small-city and rural listings grew 5.7% while their demand rose 8.4%, and mid-size cities grew 2.5% with demand up 4.8%. Urban listings fell 1.6% and urban demand rose only 1.1%. That does not make small towns profitable by default, but it supports a simple screen: cheaper markets need less revenue to clear the 6.11% cap-rate hurdle. At $350,000 the break-even is 84% of the national illustration; at $900,000 it is 202%.
+
+Two limits apply. First, AirDNA sells data and software and its October figures are a market average, not a forecast for one address. Second, the occupancy gains it reports are strongest in October, a shoulder month; a property that books mostly in summer has a different calendar. Before offering, pull 12 months of comparable listings for your exact neighborhood and rerun the table with those revenues. The short-term rental profit calculator on this site does the same arithmetic with your own inputs.
+
+## What the yield leaves out: tax and personal use
+
+The figures above are before tax. The IRS (Topic No. 415, read Dec. 2, 2026) says rental expenses can include mortgage interest, real estate taxes, insurance, maintenance, utilities and depreciation, and that rental losses are generally limited by the at-risk and passive activity rules in Publication 925. If you also use the home yourself for more than the greater of 14 days or 10% of the days you rent it, it counts as a residence and your deductions are capped at your rental income. If you rent it fewer than 15 days, you report no rental income and deduct no rental expenses.
+
+Those rules decide how much of a negative cash flow can offset other income, and the answer differs for a host who qualifies as materially participating. We cover that case in our math on the short-term rental loophole and bonus depreciation. This is information, not tax advice; confirm with a CPA before you rely on a loss.
+
+## The rule: buy only if the break-even sits below your comparables
+
+If the break-even bookings for your price are at or below what 12 months of comparable listings actually earned, the purchase can stand on its own. If they are above it, you are betting on appreciation or on a lower rate, and the price should come down until the break-even drops under the comparables. Rate sensitivity makes this concrete: on a $450,000 loan, the payment is $2,765 a month at last year's 6.23% and $3,058 at 7.21%, a difference of $3,513 a year, which moves the $600,000 break-even from $61,448 to $66,163.
+
+This week: (1) pull 12 months of revenue for five true comparables; (2) get an investment-property rate quote, not the survey average; (3) rerun the break-even with your fixed costs; (4) check the local rules before the offer, using the four checks we list for buyers. What this analysis cannot tell you is whether rates will fall: a one-point cut would lower the $600,000 payment by about $299 a month ($3,583 a year), which helps but does not close a $13,397 annual gap on its own.
+
+---
+
 # Fin du cuivre au 31 janvier 2027 : garder vos appels
 
 URL: https://www.margebrief.com/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe

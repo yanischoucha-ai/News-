@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Short-Term Rental Break-Even at 7.21% Mortgage Rates](https://www.margebrief.com/en/short-term-rental-break-even-7-percent-mortgage-350k-600k-900k-2026): At a 7.21% rate a $600,000 vacation rental needs $66,163 in bookings to break even, 1.4x AirDNA's October average. Break-even math for $350K, $600K and $900K.
 - [FCC Opt-Out Rules Nov. 25: What Contractors Must Fix](https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors): The FCC's new text and robocall opt-out rule took effect Nov. 25, 2026. What contractors must change: STOP words, 10-day deadline, templates and exposure.
 - [STR Loophole 2026: Is 100% Bonus Depreciation Worth It?](https://www.margebrief.com/en/str-loophole-2026-bonus-depreciation-cost-segregation-math): 100% bonus depreciation is permanent for rentals acquired after Jan. 19, 2025: the math on a $500,000 Airbnb, the 3 conditions and the Dec. 31 deadline.
 - [Contractor Deposit Limits by State: What You Can Ask](https://www.margebrief.com/en/contractor-deposit-limits-by-state-2026): California caps a contractor's deposit at $1,000 or 10%; Maryland, Massachusetts and Pennsylvania allow one-third. Statutes, a $48,000 example and a schedule.
@@ -31,6 +32,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Rendement net d'un meublé : le calcul avant d'acheter](https://www.margebrief.com/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026): Studio meublé de 30 m² : rendement brut 5,1 %, net 3,6 % à Lyon, cash-flow de −299 € par mois. Le calcul sur trois villes avec taux, loyers et fiscalité de 2026.
 - [Fin du cuivre au 31 janvier 2027 : garder vos appels](https://www.margebrief.com/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe): Artisans : vérifiez si votre ligne cuivre s'arrête le 31 janvier 2027, gardez votre numéro fixe, évitez la coupure et chiffrez le coût des appels perdus.
 - [Logiciel conciergerie Airbnb : lequel selon vos logements](https://www.margebrief.com/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026): Logiciel de gestion de location courte durée : prix lus le 1er décembre 2026 pour 1, 3 et 10 logements, ce qu'Airbnb fait déjà gratuitement et le seuil de rentabilité.
 - [Community manager SaaS : fondateur, freelance ou IA ?](https://www.margebrief.com/fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026): Réseaux sociaux d'un petit SaaS : coût réel du fondateur, d'un freelance (140 € par jour selon Codeur, nov. 2026), d'une agence ou d'un outil, avec la grille de choix.
