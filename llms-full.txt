@@ -12,9 +12,9 @@ Published: 2026-12-03
 Updated: 2026-12-03
 Publisher: Marge Brief
 
-En résumé : Un artisan noté 4,4 sur 38 avis doit recevoir 19 avis à 5 étoiles pour afficher 4,6, soit environ six mois à trois avis par mois. Depuis fin septembre 2026, Google réserve la lecture de tous les avis aux comptes connectés et interdit prix, promotions et numéros non vérifiés sur la fiche. Un faux avis reste un délit puni jusqu'à 300 000 € d'amende.
+En résumé : Un artisan noté 4,4 sur 38 avis doit recevoir 19 avis à 5 étoiles pour atteindre une moyenne de 4,6, soit environ six mois à trois avis par mois. Depuis fin septembre 2026, Google réserve la lecture de tous les avis aux comptes connectés et interdit prix, promotions et numéros non vérifiés sur la fiche. Un faux avis reste un délit puni jusqu'à 300 000 € d'amende.
 
-Pour un artisan, la question n'est pas d'avoir 400 avis Google mais d'en obtenir quelques-uns chaque mois, sans contrepartie, et d'y répondre : un plombier noté 4,4 sur 38 avis doit recevoir 19 avis à 5 étoiles pour afficher 4,6, soit environ six mois à raison de trois avis par mois. Depuis fin septembre 2026, Google a aussi changé ce que voit un client qui n'est pas connecté et ce que vous avez le droit d'écrire sur votre fiche : quatre règles sont à vérifier cette semaine.
+Pour un artisan, la question n'est pas d'avoir 400 avis Google mais d'en obtenir quelques-uns chaque mois, sans contrepartie, et d'y répondre : un plombier noté 4,4 sur 38 avis doit recevoir 19 avis à 5 étoiles pour atteindre une moyenne de 4,6, soit environ six mois à raison de trois avis par mois. Depuis fin septembre 2026, Google a aussi changé ce que voit un client qui n'est pas connecté et ce que vous avez le droit d'écrire sur votre fiche : quatre règles sont à vérifier cette semaine.
 
 À retenir (vérifié le 3 décembre 2026)
 
@@ -65,6 +65,8 @@ La note Google est une moyenne simple. Le calcul se refait avec vos chiffres : n
 | Effacer un nouvel avis à 1 étoile (retour à 4,4) | 6 | 2 mois |
 
 Hypothèses (exemple, à remplacer par vos chiffres) : 12 chantiers par mois, et un client sur quatre qui laisse effectivement un avis quand on le lui demande, soit 3 avis par mois. Si la moitié de vos clients répondent, les délais sont divisés par deux. Calculs faits par script.
+
+Attention à l'arrondi : Google affiche la note avec une seule décimale et ne publie pas la moyenne exacte. Si l'affichage arrondit au dixième le plus proche, « 4,6 » peut apparaître dès 13 avis à 5 étoiles (moyenne de 4,55), « 4,5 » dès 5 et « 4,7 » dès 28. Comme votre « 4,4 » de départ est lui-même un arrondi, visez les chiffres du tableau : ce sont eux qui mettent la note à l'abri d'un prochain avis moyen.
 
 Deux conclusions en sortent. D'abord, un seul avis à 1 étoile fait tomber la note de 4,4 à 4,31 sur 39 avis et coûte deux mois de collecte : répondre vite au client mécontent, avant qu'il écrive, rapporte plus que n'importe quelle campagne. Ensuite, au-delà de 4,6, chaque dixième coûte très cher. L'étude Geolid relève que la régularité compte davantage que le volume : mieux vaut 10 avis par mois en continu que 100 d'un coup puis plus rien pendant six mois. Pour un artisan, trois avis par mois tous les mois battent une relance massive une fois par an.
 
