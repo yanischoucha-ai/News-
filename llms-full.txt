@@ -4,6 +4,229 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Avis Google artisan : combien en faut-il et ce qui change
+
+URL: https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026
+Language: fr
+Published: 2026-12-03
+Updated: 2026-12-03
+Publisher: Marge Brief
+
+En résumé : Un artisan noté 4,4 sur 38 avis doit recevoir 19 avis à 5 étoiles pour afficher 4,6, soit environ six mois à trois avis par mois. Depuis fin septembre 2026, Google réserve la lecture de tous les avis aux comptes connectés et interdit prix, promotions et numéros non vérifiés sur la fiche. Un faux avis reste un délit puni jusqu'à 300 000 € d'amende.
+
+Pour un artisan, la question n'est pas d'avoir 400 avis Google mais d'en obtenir quelques-uns chaque mois, sans contrepartie, et d'y répondre : un plombier noté 4,4 sur 38 avis doit recevoir 19 avis à 5 étoiles pour afficher 4,6, soit environ six mois à raison de trois avis par mois. Depuis fin septembre 2026, Google a aussi changé ce que voit un client qui n'est pas connecté et ce que vous avez le droit d'écrire sur votre fiche : quatre règles sont à vérifier cette semaine.
+
+À retenir (vérifié le 3 décembre 2026)
+
+- Selon l'étude Geolid publiée en janvier 2026 (144 446 fiches de 227 enseignes en France), le nombre moyen d'avis par fiche Google est passé de 320 à 420 en un an, et 70 % des fiches affichent plus de 4 sur 5.
+
+- Depuis le 30 septembre 2026, lire tous les avis d'une fiche sur Google Maps exige d'être connecté à un compte Google, selon Search Engine Roundtable.
+
+- Depuis début octobre 2026, Google interdit les prix, promotions datées et « appelez-nous » dans la description de la fiche, et peut supprimer un post qui contient un numéro non vérifié.
+
+- Un faux avis est un délit en France : jusqu'à 2 ans de prison et 300 000 € d'amende, montant porté jusqu'à 10 % du chiffre d'affaires annuel moyen (DGCCRF).
+
+## Ce que voit un client qui cherche « plombier » près de chez lui en décembre 2026
+
+Un mardi soir, une fuite sous l'évier. Le client tape « plombier » sur son téléphone, voit trois fiches en haut de Google Maps, compare les étoiles, ouvre la première et appelle. C'est ce trajet que mesure l'étude Geolid relayée par le Journal du Net le 19 janvier 2026 (https://www.journaldunet.com/seo/1547275-etude-le-nombre-d-avis-clients-explose-sur-les-fiches-d-etablissements-de-google/) : le taux d'interaction des fiches Google (appels, itinéraires et clics vers le site rapportés aux vues) est passé de 10,9 % en 2025 à 14,19 % en 2026.
+
+Traduit pour une entreprise de dépannage dont la fiche est vue 1 000 fois par mois : 142 actions au lieu de 109, soit 33 contacts de plus pour le même nombre de vues. La fiche n'est plus une vitrine qu'on regarde, c'est un bouton d'appel.
+
+Une limite à garder en tête : l'étude porte sur des réseaux d'enseignes (commerces, agences, restaurants), pas sur des artisans indépendants. Geolid vend par ailleurs des services de marketing local. Les tendances valent pour le marché, les moyennes en volume ne s'appliquent pas à une entreprise de deux personnes. Le bon repère, c'est la fiche de vos trois concurrents directs dans votre commune, pas les 420 avis d'une chaîne de restauration.
+
+## Les quatre règles Google qui ont changé entre le 25 septembre et le 6 octobre 2026
+
+Google n'a publié aucune annonce. Les changements ont été repérés dans sa documentation par des consultants en référencement local, puis documentés par Search Engine Roundtable et repris en français par Guest Suite le 8 octobre 2026 (https://www.guest-suite.com/blog/google-business-profile-contenus-interdits). Pour un artisan, voici ce qu'ils changent concrètement.
+
+| Changement | Date repérée | Ce que vous faites cette semaine |
+
+| Un numéro non vérifié dans un post Google peut faire supprimer le post | 25 sept. 2026 | Retirer de vos posts tout numéro différent de celui de la fiche (portable perso, numéro de suivi d'appels) ; utiliser le bouton « Appeler » |
+
+| Lire tous les avis et les trier exige un compte Google connecté | 30 sept. 2026 | Répondre aux avis visibles dans l'aperçu, surtout un avis négatif ancien resté sans réponse |
+
+| Description de fiche : plus de prix, de promotion datée ni d'« appelez-nous » ; posts : plus d'e-mail, de téléphone ni de lien vers les réseaux | 6 oct. 2026 | Réécrire la description : métier, zone d'intervention, spécialités, certifications |
+
+| Des réclamations répétées et infondées au support peuvent faire ignorer les suivantes | début oct. 2026 | Ne signaler un avis que s'il viole une règle précise, preuve à l'appui |
+
+Le deuxième point est le plus sous-estimé. Sur ordinateur ou en navigation privée, le client non connecté ne voit plus que la note et quelques avis. Si l'un d'eux est un « intervention bâclée, jamais rappelé » de 2024 sans réponse, il pèse désormais bien plus lourd qu'avant.
+
+## Combien d'avis à 5 étoiles faut-il pour remonter votre note ?
+
+La note Google est une moyenne simple. Le calcul se refait avec vos chiffres : nombre d'avis à 5 étoiles nécessaires = (note visée × nombre d'avis actuels − note actuelle × nombre d'avis actuels) ÷ (5 − note visée), arrondi à l'entier supérieur.
+
+| Point de départ : 38 avis à 4,4 | Avis à 5 étoiles nécessaires | Délai à 3 avis par mois |
+
+| Atteindre 4,5 | 8 | environ 3 mois |
+
+| Atteindre 4,6 | 19 | environ 6 mois |
+
+| Atteindre 4,7 | 38 | environ 13 mois |
+
+| Effacer un nouvel avis à 1 étoile (retour à 4,4) | 6 | 2 mois |
+
+Hypothèses (exemple, à remplacer par vos chiffres) : 12 chantiers par mois, et un client sur quatre qui laisse effectivement un avis quand on le lui demande, soit 3 avis par mois. Si la moitié de vos clients répondent, les délais sont divisés par deux. Calculs faits par script.
+
+Deux conclusions en sortent. D'abord, un seul avis à 1 étoile fait tomber la note de 4,4 à 4,31 sur 39 avis et coûte deux mois de collecte : répondre vite au client mécontent, avant qu'il écrive, rapporte plus que n'importe quelle campagne. Ensuite, au-delà de 4,6, chaque dixième coûte très cher. L'étude Geolid relève que la régularité compte davantage que le volume : mieux vaut 10 avis par mois en continu que 100 d'un coup puis plus rien pendant six mois. Pour un artisan, trois avis par mois tous les mois battent une relance massive une fois par an.
+
+## Ce qui est interdit : Google et le Code de la consommation disent la même chose
+
+La page officielle de Google sur les contenus interdits (https://support.google.com/business/answer/7400114?hl=fr) (lue le 3 décembre 2026) ne laisse pas de marge. Un artisan n'a pas le droit de proposer un avantage (remise, petit service gratuit, chèque cadeau) en échange d'un avis, ni de demander à un client de modifier un avis négatif contre une compensation. Il n'a pas non plus le droit de solliciter des avis seulement auprès des clients contents, de dissuader quelqu'un de publier un avis négatif, ni d'obliger le client à noter sur place. Google vise aussi les avis de proches, de salariés ou d'anciens salariés (conflit d'intérêts) et le fait de demander au personnel de faire citer son prénom dans l'avis.
+
+Ce qui est autorisé : demander un avis à tous vos clients, sans contrepartie et sans orienter la note.
+
+Côté loi, la fiche pratique de la DGCCRF (https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/avis-en-ligne-attention-aux-faux-commentaires) rappelle que publier ou faire publier de faux avis, se présenter faussement comme un consommateur ou modifier des avis pour promouvoir ses services constitue une pratique commerciale trompeuse : jusqu'à 2 ans d'emprisonnement et 300 000 € d'amende, montant qui peut être porté à 10 % du chiffre d'affaires annuel moyen ou à 50 % des dépenses engagées. Le prestataire qui vend les avis et la personne qui les poste engagent aussi leur responsabilité. Ceci est une information, pas un conseil juridique.
+
+Le risque n'est pas théorique côté Google non plus. Selon PPC Land (5 juin 2026) (https://ppc.land/google-maps-is-now-asking-users-if-businesses-paid-for-their-reviews/), Google Maps demande à des utilisateurs si l'établissement offre une récompense contre un avis, et des avis publiés plus d'un an plus tôt ont été supprimés après coup. Le « -10 % sur la prochaine intervention contre un avis » est donc la pire stratégie possible : elle peut effacer des avis légitimes.
+
+## La méthode qui tient dans une journée de chantier
+
+- Le bon moment : demander l'avis le jour de la fin du chantier, quand le client vient de constater que tout fonctionne, pas avec la facture trois semaines plus tard.
+
+- Le lien direct : dans votre espace Google Business Profile, le bouton « Demander des avis » génère un lien court qui ouvre directement la fenêtre de notation. Le mettre dans un SMS enregistré.
+
+- Tout le monde : envoyer le message à chaque client, pas seulement à ceux qui ont l'air satisfaits. C'est la règle de Google, et c'est aussi ce qui rend la note crédible.
+
+- Une réponse à chaque avis, dans la semaine, y compris aux notes sans commentaire. Pour un avis négatif : reconnaître le fait, donner sa version en une phrase, proposer d'en parler par téléphone, sans citer d'information personnelle du client.
+
+- La fiche elle-même : la description n'est remplie que sur 18 % des fiches selon Geolid. Écrivez-la (750 caractères maximum) avec le métier, les communes couvertes, les spécialités et les qualifications, sans prix ni promotion depuis la règle d'octobre.
+
+Message à copier (SMS de fin de chantier)
+« Bonjour [prénom], merci pour votre confiance pour [travaux]. Si vous avez deux minutes, votre avis sur Google aide beaucoup une petite entreprise comme la nôtre, qu'il soit positif ou non : [lien]. Pour toute question sur l'intervention, je reste joignable à ce numéro. [Votre prénom], [entreprise] »
+
+Pourquoi mentionner le téléphone dans le message ? Parce qu'un client mécontent qui peut vous joindre appelle avant d'écrire. Un avis évité vaut six avis à 5 étoiles dans le tableau plus haut. Le numéro, encore faut-il décrocher : notre calculateur du coût d'un appel manqué chiffre ce que coûtent les contacts générés par la fiche quand personne ne répond, et l'article sur la fin du cuivre au 31 janvier 2027 explique comment garder le numéro affiché sur votre fiche.
+
+Si vous préférez confier la fiche, le site et le référencement local à quelqu'un plutôt que d'y passer vos soirées, AlturaCom, l'agence de communication digitale (https://alturacom-production.odoo.com?utm_source=margebrief&utm_medium=article&utm_campaign=avis-google-artisan-combien-en-faut-il-regles-2026&utm_content=agence-communication-digitale) qui édite ce média, s'en occupe sur devis gratuit ; une agence locale ou un freelance peut faire le même travail, l'essentiel étant que les règles ci-dessus soient respectées.
+
+## Ce qui reste incertain et ce qu'il faut surveiller
+
+Google ne publie ni le poids exact des avis dans le classement local, ni la part de clients connectés qui voient la liste complète. Les effets de la connexion obligatoire sur les appels ne sont pas encore mesurés publiquement : sur mobile, beaucoup d'utilisateurs sont déjà connectés sans y penser. Les chiffres de Geolid datent de décembre 2025 et portent sur des enseignes ; aucune étude publique équivalente sur les seuls artisans du bâtiment n'a été trouvée pendant cette recherche.
+
+La décision à prendre, elle, est simple. Si votre note est sous celle de vos trois concurrents directs ou si votre dernier avis a plus de trois mois, mettez en place le SMS de fin de chantier dès lundi et répondez aux avis en attente. Si votre note dépasse 4,6 avec des avis réguliers, le temps passé sur les avis rapporte moins que celui passé à décrocher le téléphone et à rappeler les devis non signés.
+
+---
+
+# Contractor Markup vs Margin: 2026 Pricing After Cost Spikes
+
+URL: https://www.margebrief.com/en/contractor-markup-vs-margin-2026-material-prices
+Language: en
+Published: 2026-12-03
+Updated: 2026-12-03
+Publisher: Marge Brief
+
+In short: A 25% markup equals a 20% gross margin, below the 23.6% average overhead NAHB reports for remodelers, so it loses money at average costs. Matching NAHB's 29.9% average gross margin takes a markup of about 42.7%. With residential repair inputs up 10.1% from October 2025 to October 2026, open estimates also need a material price adjustment clause.
+
+A 25% markup gives you a 20% gross margin, not 25%, and that is less than the 23.6% of revenue the average remodeler spends on overhead, so a job priced that way loses money before anything goes wrong. To land the 29.9% gross margin NAHB's latest cost study reports for remodelers, you need a markup of about 42.7% on job costs, and with residential repair inputs up 10.1% in a year, the markup has to be paired with a price-adjustment clause.
+
+Key numbers (checked December 3, 2026)
+
+- Margin = markup ÷ (1 + markup). A 25% markup equals a 20% margin; a 50% markup equals a 33.3% margin.
+
+- NAHB's 2026 Remodelers' Cost of Doing Business Study (fiscal 2024 data) puts the average remodeler at a 29.9% gross margin, 23.6% operating expenses and 6.3% net profit.
+
+- BLS producer prices for residential maintenance and repair construction inputs rose 10.1% from October 2025 to October 2026, per AGC tables released November 13, 2026.
+
+- Over the same twelve months: steel mill products +32.9%, copper and brass mill shapes +23.9%, steel pipe and tube +21.7%, lumber and plywood +8.6%.
+
+## Markup vs. margin: the one formula that decides whether a job pays
+
+Markup is what you add on top of your job cost. Margin is what is left of the selling price after job costs. They use the same dollars but divide by different numbers, which is why they drift apart as the percentage grows.
+
+Markup = (price − cost) ÷ cost. Margin = (price − cost) ÷ price. To convert: margin = markup ÷ (1 + markup), and markup = margin ÷ (1 − margin). Your overhead is a share of revenue, so the number that has to beat it is the margin, never the markup.
+
+| Markup on job cost | Gross margin on price | Covers NAHB average overhead (23.6%)? |
+
+| 10% | 9.1% | No |
+
+| 15% | 13.0% | No |
+
+| 20% | 16.7% | No |
+
+| 25% | 20.0% | No |
+
+| 30% | 23.1% | No, just short |
+
+| 30.9% | 23.6% | Break-even, zero profit |
+
+| 35% | 25.9% | Yes, thin |
+
+| 42.7% | 29.9% | Yes, matches the NAHB average |
+
+| 50% | 33.3% | Yes |
+
+| 75% | 42.9% | Yes |
+
+| 100% | 50.0% | Yes |
+
+All conversions computed by script. The overhead column uses the industry average; plug in your own figure from last year's profit and loss statement (total operating expenses, including your own pay, divided by revenue).
+
+## What changed in November 2026: input prices outran most bids
+
+On November 13, 2026, the Associated General Contractors of America (https://www.agc.org/news/2026/11/13/construction-input-costs-rise-133-october-2025-october-2026-price-increases-spread-fuel-metals-other) reported that the producer price index for inputs to new nonresidential construction rose 13.3% from October 2025 to October 2026, the most in more than four years. Its chief economist, Ken Simonson, tied the jump to tariffs and Middle East turmoil pushing up metals, fuel and freight, and noted longer lead times for structural steel and mineral wool insulation.
+
+The headline is about commercial work, but the AGC's table of Bureau of Labor Statistics series (https://www.agc.org/sites/default/files/users/user21902/PPI%20Tables%202026_10.pdf) shows residential trades are not spared. Over the same twelve months:
+
+| BLS producer price index | Oct. 2025 to Oct. 2026 | Who feels it |
+
+| Inputs to residential maintenance and repair | +10.1% | Remodelers, handymen, repair trades |
+
+| Inputs to new single-family construction | +9.8% | Builders, framers |
+
+| Steel mill products | +32.9% | Fabricators, structural work |
+
+| Copper and brass mill shapes | +23.9% | Electricians, plumbers, HVAC |
+
+| Steel pipe and tube | +21.7% | Plumbers, fire protection |
+
+| Lumber and plywood | +8.6% | Carpenters, deck and framing crews |
+
+| Truck transportation of freight | +24.6% | Everyone paying delivery fees |
+
+| Construction wages and salaries (ECI, Q3 2025 to Q3 2026) | +3.0% | Every employer |
+
+What that means this week: any estimate you wrote in the spring and have not yet bought materials for is probably underpriced, and any estimate you send now with a 30-day validity is exposed if a supplier reprices before the client signs.
+
+## A worked example: how a 10% material jump wipes out a 25% markup
+
+Assumptions (example, replace with your own numbers): a bathroom remodel with $16,000 in materials, $14,000 in labor and $10,000 in subcontractors, so $40,000 of job cost. Overhead runs at the NAHB average of 23.6% of revenue.
+
+| Scenario | Price | Job cost | Gross profit | Gross margin | Overhead at 23.6% | Net |
+
+| 25% markup, prices as quoted | $50,000 | $40,000 | $10,000 | 20.0% | $11,800 | −$1,800 |
+
+| 25% markup, materials +10.1% before purchase | $50,000 | $41,616 | $8,384 | 16.8% | $11,800 | −$3,416 |
+
+| Priced for a 29.9% margin (42.7% markup) | $57,061 | $40,000 | $17,061 | 29.9% | $13,466 | +$3,595 |
+
+The first line is the trap: a contractor who thinks "25% markup, I'm making 25%" is underwater on paper before a single price moves. The second line is what the 10.1% residential repair index does to the same job if the copper, fixtures and tile get bought two months after the signature. The third line is the fix: price from the margin you need, using price = cost ÷ (1 − target margin), so $40,000 ÷ 0.701 = $57,061.
+
+One caveat on the overhead figure. NAHB's average remodeler reported $2.7 million in revenue for fiscal 2024; a one-truck shop working out of a garage may run overhead well under 23.6%, and a firm with a showroom and a sales team may run above it. The method holds; the number must be yours. Our contractor hourly rate calculator helps you build the overhead side, and the trade pricing guide covers labor rates and fuel surcharges.
+
+## How to protect a bid when suppliers reprice every month
+
+Markup sets the margin on day one. These four habits keep it until the final invoice:
+
+- Shorten validity. Put a 15-day validity on estimates that carry a lot of metal or copper, and say in writing that pricing is based on supplier quotes dated X.
+
+- Add a material price adjustment clause for any job that starts more than 30 days after signature. A copy-ready version is below.
+
+- Buy or reserve the volatile items at signature when cash allows: wire, pipe, fixtures. Deposit rules vary by state; see our guide to contractor deposit limits by state before raising yours.
+
+- Change orders at margin, not cost. Extra work priced at the same markup as the base job, using a written change order form signed before the work starts.
+
+Clause to adapt (material price adjustment)
+"Material prices in this estimate are based on supplier quotes dated [date]. If the contractor's documented cost for [list: copper wire, steel, fixtures, lumber] increases by more than [5]% between the signing date and the purchase date, the contract price will be adjusted by the documented increase, without additional markup. The contractor will provide the supplier invoices on request. The owner may cancel within [5] days of notice of an increase above [10]%, paying only for work performed and materials already ordered."
+Have a local attorney check it against your state's home improvement contract rules before use; this is general information, not legal advice.
+
+## Which markup to use, and when the rule breaks
+
+If you do not know your overhead percentage, start at a 43% markup (about a 30% gross margin) and adjust once you have last year's numbers; below a 31% markup you are likely working for free at average overhead. If your overhead is genuinely low, say 15% of revenue, a 25% markup still clears it with 5 points of net profit, so keep it and spend the effort on the adjustment clause instead.
+
+The rule breaks in two places. On competitive bid work where the client compares three prices line by line, a higher markup can lose the job, and the honest answer is to bid fewer jobs at the right price rather than more at a loss. And on small service calls, a percentage markup on a $40 part is meaningless: a flat trip or diagnostic fee does the work there.
+
+What remains uncertain: AGC's headline index tracks nonresidential inputs, and its residential series move less; tariff decisions could reverse part of the metals increase within weeks, or add to it. NAHB's margins describe fiscal 2024, before most of this year's price increases, so the 2025 study may show margins already eroding. Check the BLS producer price data each month when AGC publishes its update, and reprice any open estimate that leans on steel or copper.
+
+---
+
 # Rendement net d'un meublé : le calcul avant d'acheter
 
 URL: https://www.margebrief.com/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026
