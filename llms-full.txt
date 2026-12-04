@@ -4,6 +4,194 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Trafic non-marque SaaS : mesurer ce que rapporte le contenu
+
+URL: https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026
+Language: fr
+Published: 2026-12-04
+Updated: 2026-12-04
+Publisher: Marge Brief
+
+En résumé : Le trafic Google de marque gonfle le retour du contenu d'un SaaS : dans notre exemple, le délai de récupération passe de 3,4 à 9,7 mois une fois la marque retirée. Google a ajouté le filtre marque/non-marque à l'API Search Console le 16 novembre 2026, avec un historique qui commence le 21 février 2026.
+
+Si vous mesurez le retour de votre blog SaaS avec le total des clics Google, vous le surestimez probablement d'un facteur 2 à 3 : sur un site où 65 % des clics viennent de requêtes contenant votre nom, le délai de récupération du contenu passe de 3,4 mois à 9,7 mois dans notre exemple chiffré. Depuis le 16 novembre 2026, Google permet de séparer automatiquement ce trafic « de marque » du reste dans l'API de la Search Console, ce qui rend ce calcul honnête faisable chaque mois sans liste de mots-clés à entretenir.
+
+À retenir
+
+- Le 16 novembre 2026, Google a ajouté à l'API Search Analytics le champ brandedClassification (valeurs BRANDED et NON_BRANDED), jusque-là réservé à l'interface de la Search Console (Google Search Central, 16 nov. 2026 (https://developers.google.com/search/blog/2026/11/search-analytics-api-update)).
+- Selon la documentation de l'API lue le 4 décembre 2026, les données de marque ne remontent qu'à partir du 21 février 2026 et seulement pour les propriétés de premier niveau ayant assez de requêtes et d'impressions.
+- Pour juger un blog SaaS, la bonne base est le trafic non-marque : ce sont les visiteurs qui ne cherchaient pas votre produit.
+
+## Pourquoi le trafic de marque fausse le ROI de votre contenu
+
+Une requête de marque est, selon la définition de Google, une recherche qui contient le nom de votre marque, ses variantes et fautes de frappe, ou un produit qui lui est propre (l'exemple donné : « Gmail » compte comme requête de marque pour google.com). Ces visiteurs vous connaissent déjà. Ils seraient venus sans votre dernier article sur la gestion des notes de frais ou la facturation électronique.
+
+Le problème est arithmétique. Un SaaS français avec quelques centaines de clients reçoit souvent l'essentiel de ses clics Google sur son nom : page de connexion, tarifs, « nomduproduit avis ». Si vous divisez le coût de votre contenu par l'ensemble des inscriptions venues de Google, vous attribuez au blog des clients que la notoriété (bouche-à-oreille, salons, LinkedIn du fondateur) a amenés. Google le dit lui-même dans l'annonce du filtre, le 20 novembre 2025 : les requêtes de marque obtiennent en général de meilleures positions et de meilleurs taux de clic, alors que les requêtes non-marque montrent comment de nouveaux utilisateurs vous trouvent « sans intention initiale » de venir sur votre site (Google Search Central, 20 nov. 2025 (https://developers.google.com/search/blog/2025/11/search-console-branded-filter)).
+
+Jusqu'ici, la parade consistait à exclure votre nom avec une expression régulière dans le filtre « Requête ». Ça marche mal : les fautes de frappe, les noms de fonctionnalités et les requêtes en anglais passent à travers. La classification de Google repose, selon l'annonce, sur un système interne assisté par IA qui inclut le nom dans toutes les langues, les fautes et les produits associés.
+
+## Ce qui change depuis le 16 novembre 2026, et ce qui ne change pas
+
+Le filtre de marque existait dans l'interface depuis fin 2025. La nouveauté de novembre 2026, c'est son arrivée dans l'API, avec deux autres options : le type webMultimodal (recherches par Google Lens, Entourer pour chercher sur Android et images importées) et le champ filterLists, qui filtre plusieurs pays ou appareils dans une seule requête. Pour un éditeur de SaaS, l'intérêt concret est d'automatiser un tableau mensuel « clics non-marque par page » dans un tableur ou un outil de reporting, sans export manuel.
+
+Les limites, lues dans la documentation de l'API (https://developers.google.com/webmaster-tools/v1/searchanalytics/query) le 4 décembre 2026 :
+
+| Point | Règle | Conséquence pour vous |
+
+| Historique | Données de marque disponibles à partir du 21 février 2026 | Pas de comparaison sur un an avant février 2027 |
+
+| Propriétés éligibles | Propriétés de premier niveau uniquement, avec assez de requêtes et d'impressions | Une propriété de sous-domaine (blog.votresaas.fr) ou de chemin (/blog) renvoie zéro ligne |
+
+| Combinaison | Pas de filtre ou regroupement de marque avec un filtre sur la requête dans la même demande | Faites deux appels : un par page, un par requête |
+
+| Opérateur | Seul « equals » est accepté | Vous filtrez sur BRANDED ou NON_BRANDED, rien d'autre |
+
+| Volume | 1 à 25 000 lignes par appel (1 000 par défaut) | Paginer avec startRow si vous avez beaucoup de pages |
+
+Le point des propriétés compte plus qu'il n'y paraît. Beaucoup de SaaS ont déclaré leur blog comme propriété séparée. Il faut alors interroger la propriété de domaine (votresaas.fr), puis filtrer les pages du blog. Google précise enfin que la classification peut parfois se tromper et qu'elle n'a aucun effet sur le classement.
+
+## Combien rapporte vraiment le contenu : le calcul refait avec et sans la marque
+
+Prenons un exemple, à remplacer par vos chiffres. Un SaaS B2B français publie 4 articles par mois à 400 € l'article (rédaction externe), soit 4 800 € sur un trimestre. Sur ces trois mois, la Search Console affiche 12 000 clics, dont 65 % classés « de marque ». Les autres hypothèses : 2 % des visiteurs du blog démarrent un essai, 15 % des essais deviennent payants, abonnement moyen de 49 € par mois, marge brute de 80 %.
+
+| Base de calcul | Clics | Essais (2 %) | Clients (15 %) | Revenu mensuel ajouté | Délai de récupération |
+
+| Tous les clics Google | 12 000 | 240 | 36 | 1 764 € | 3,4 mois |
+
+| Clics non-marque seulement | 4 200 | 84 | 12,6 | 617 € | 9,7 mois |
+
+Le délai de récupération se calcule ainsi : coût du contenu ÷ (revenu mensuel ajouté × marge brute). Pour la ligne non-marque : 4 800 ÷ (617,4 × 0,8) = 9,7 mois. Les deux lignes ont été calculées par script, pas de tête.
+
+Même contenu, même trimestre : le blog passe de « rentabilisé en un trimestre » à « rentabilisé en près de dix mois ». Les deux chiffres ne disent pas que le contenu est mauvais. Ils disent qu'avec le premier, vous auriez probablement augmenté votre budget de rédaction sur une base fausse. Vous pouvez refaire ce calcul avec vos propres chiffres dans notre calculateur de ROI du contenu SEO pour SaaS, en n'y saisissant que les clics non-marque, puis comparer le résultat à votre délai de récupération du coût d'acquisition sur les autres canaux.
+
+Deux réserves honnêtes. D'abord, le contenu crée aussi de la marque : un lecteur qui découvre votre SaaS par un article et revient trois semaines plus tard en tapant votre nom sera classé « de marque ». Le calcul non-marque est donc un plancher, pas la vérité. Ensuite, les taux de 2 % et 15 % sont des exemples : le vôtre se lit dans votre outil d'analyse, en isolant les inscriptions dont la page d'entrée est un article.
+
+## La requête à copier pour suivre vos pages non-marque chaque mois
+
+Voici le corps de requête à envoyer à l'API Search Analytics (méthode searchanalytics.query, propriété de domaine) pour obtenir les clics non-marque par page du blog sur novembre 2026 :
+
+{ "startDate": "2026-11-01", "endDate": "2026-11-30", "dimensions": ["page"], "type": "web", "dimensionFilterGroups": [ { "filters": [ { "dimension": "brandedClassification", "operator": "equals", "expression": "NON_BRANDED" }, { "dimension": "page", "operator": "contains", "expression": "/blog/" } ] } ], "rowLimit": 25000 }
+
+Lancez le même appel avec "BRANDED" pour obtenir l'autre moitié, puis calculez la part de marque de chaque page. Une page dont 80 % des clics sont « de marque » n'est pas un article qui attire : c'est souvent un comparatif « votresaas vs concurrent » ou une page d'aide. Elle a de la valeur, mais pas comme moteur d'acquisition.
+
+Sans développeur, la voie la plus simple reste l'interface : rapport Performance, filtre « Requêtes de marque » puis « Non-marque », onglet Pages, export. Comptez dix minutes par mois.
+
+## Ce qu'il faut décider cette semaine selon votre part de marque
+
+Ouvrez la carte « marque / non-marque » du rapport Insights de la Search Console, qui affiche la répartition des clics. Puis appliquez la grille suivante (règle de décision éditoriale, à ajuster à votre cycle de vente) :
+
+- Si le filtre n'apparaît pas : votre site n'a pas assez de volume, ou vous regardez une propriété de sous-domaine. Vérifiez la propriété de domaine ; sinon, revenez à l'exclusion manuelle de votre nom par expression régulière, en sachant qu'elle sous-estime la marque.
+
+- Si plus de 70 % des clics sont de marque : votre contenu actuel attire peu de nouveaux visiteurs. Avant d'augmenter le budget, regardez quelles pages ont des clics non-marque et écrivez dans ces sujets-là. Suivez le nombre d'articles qui dépassent 50 clics non-marque par mois.
+
+- Entre 40 et 70 % : refaites le calcul de délai de récupération sur la base non-marque. S'il dépasse la durée de vie moyenne d'un client, réduisez le rythme de publication et mettez à jour les articles qui rapportent déjà.
+
+- Sous 40 % : le contenu fait déjà venir des inconnus. La question devient la conversion des articles en essais (appel à l'action, page d'entrée), pas le volume.
+
+Une limite à garder en tête jusqu'en février 2027 : avec un historique qui commence le 21 février 2026, vous ne pouvez pas encore comparer décembre 2026 à décembre 2025 sur la base non-marque. Comparez mois par mois, et notez la date de chaque publication dans votre calendrier éditorial pour relier une hausse de clics non-marque à un article précis.
+
+Le calcul ne tranche pas tout : un article qui n'apporte aucun clic non-marque peut convaincre un prospect déjà en contact avec vos commerciaux. Mais pour décider combien dépenser en rédaction le trimestre prochain, la base non-marque est la seule qui ne compte pas deux fois les clients que votre nom amène déjà.
+
+---
+
+# Ahrefs vs Semrush for a Small SaaS: 3-Month Cost
+
+URL: https://www.margebrief.com/en/ahrefs-vs-semrush-small-saas-3-month-cost-2026
+Language: en
+Published: 2026-12-04
+Updated: 2026-12-04
+Publisher: Marge Brief
+
+In short: Three months of Ahrefs Lite for two users costs $507 and Semrush's SEO plan $552 at December 2026 list prices. Since Google added branded filtering to the free Search Console API on November 16, 2026, many small SaaS teams can wait before paying for either.
+
+For a two-person SaaS marketing team, three months of Ahrefs Lite costs $507 and three months of Semrush's entry SEO plan costs $552, at list prices read on December 4, 2026. Before paying either, check whether you have outgrown the free stack: since November 16, 2026, Google Search Console's API separates branded from non-branded clicks for free, which removes one of the main reasons small teams bought a paid tool.
+
+Key numbers (read December 4, 2026)
+
+- Ahrefs Lite is $129 a month for one user, with up to 2 extra users at $40 a month each and 1,000 credits per user, according to Ahrefs' pricing page (https://ahrefs.com/pricing).
+- Semrush's SEO plan is $139 a month month-to-month or $117.33 a month billed annually, with extra users starting at $45 a month, according to Semrush's pricing page (https://www.semrush.com/prices/).
+- On November 16, 2026, Google added branded and non-branded filtering to the free Search Analytics API (Google Search Central (https://developers.google.com/search/blog/2026/11/search-analytics-api-update)).
+
+## What each plan actually costs after three months
+
+The sticker price is the one-seat monthly price. Most early-stage SaaS teams have a founder plus one marketer, or a marketer plus a freelance writer, so the number that matters is two seats over a quarter, which is about how long it takes to know whether the tool changed anything. All figures below are US list prices before sales tax, month-to-month, multiplied by script.
+
+| Plan | Monthly, 1 seat | Monthly, 2 seats | 3 months, 2 seats | Key limit |
+
+| Google Search Console + Ahrefs Free | $0 | $0 | $0 | Your own site only; no competitor keyword research |
+
+| Ahrefs Starter | $29 | Not available | $87 (1 seat) | 200 credits a month; no extra users; monthly renewal only |
+
+| Ahrefs Lite | $129 | $169 | $507 | 1,000 credits per user; 6 months of history; 750 tracked keywords |
+
+| Semrush SEO | $139 | $184 | $552 | 5 sites; 500 keywords tracked daily; no AI prompt tracking |
+
+| Semrush Starter | $199 | $244 | $732 | Adds 50 AI prompts tracked daily |
+
+| Ahrefs Standard | $249 | $309 | $927 | Unlimited credits; 2 years of history; Content Explorer |
+
+| Semrush Pro+ | $299 | $344 | $1,032 | 15 sites; 1,500 keywords; historical data |
+
+Sources: Ahrefs pricing page and Semrush pricing page, both read December 4, 2026; Ahrefs Starter terms from Ahrefs' Starter plan post (https://ahrefs.com/blog/starter-plan/), updated November 6, 2026. Semrush lists extra seats as "starting at $45/mo", so the two-seat Semrush rows are a floor.
+
+Annual billing changes the gap. Semrush SEO billed yearly is $1,407.96 up front, or $260.04 less than twelve monthly payments of $139. Ahrefs advertises annual savings "up to 17%" but its FAQ says switching to annual billing goes through its support team, and it states plainly: "We never run discounts." Semrush offers a free trial button on its lower plans; Ahrefs offers none beyond Ahrefs Free.
+
+## The credit cap is where Ahrefs Lite stops being the cheap option
+
+Ahrefs Lite gives each user 1,000 credits a month, consumed when you open reports or request new data in most core tools. Standard and above have unlimited credits. A founder who checks a few competitor pages a week will not hit the cap. A marketer doing a keyword-gap analysis across five competitors, every week, can. Once you enable pay-as-you-go credits, Ahrefs bills overage automatically, per its own FAQ.
+
+Semrush prices differently: no per-user credit pool on the entry plan, but tighter project limits (5 websites, 500 keywords tracked daily) and every AI-search feature above the base plan. If your board is asking whether ChatGPT or Perplexity mention your product, the cheapest Semrush route is Starter at $199, while Ahrefs Lite already includes 150 AI prompt checks a month across 5 prompts.
+
+Ahrefs Starter at $29 looks like a bargain, and for one person it can be. Three restrictions make it a poor team tool: no additional users, no additional credits, and you cannot downgrade to it from Lite or above. It renews monthly only.
+
+## What changed in the last 60 days, and why it favors waiting
+
+The main reason a small SaaS paid for Ahrefs or Semrush was to understand its own search traffic. That case got weaker on November 16, 2026. Google's Search Console team brought three features to the free Search Analytics API: a brandedClassification filter (BRANDED or NON_BRANDED), a webMultimodal search type covering Google Lens and Circle to Search, and filterLists to query several countries or devices in one call.
+
+For a SaaS, branded versus non-branded is the split that tells you whether content brings in strangers or just captures people who already typed your name. Until last month, separating them at scale meant a regex list or a paid tool's keyword data. According to the API documentation (https://developers.google.com/webmaster-tools/v1/searchanalytics/query) read December 4, 2026, branded data starts February 21, 2026, works only on top-level (domain) properties with enough volume, and cannot be combined with a query filter in the same request.
+
+Pricing has also been moving on the Semrush side. Blogging Titan's dated price log recorded Semrush's month-to-month SEO price dropping from $139.95 to $139 between July 20 and August 29, 2026, and the Advanced plan showing "Custom" instead of $549 on November 5, 2026 (Blogging Titan, verified November 5, 2026 (https://bloggingtitan.com/pricing/semrush/)). When we read Semrush's page on December 4, Advanced was listed again at $549 a month. Treat any tier above Pro+ as "ask for a quote" and recheck before you budget.
+
+## The break-even math: how many customer-months a tool must bring
+
+A simple test: divide the three-month cost by the gross profit of one customer-month. The result is how many customer-months of revenue the tool must help you win during the trial quarter to pay for itself.
+
+Example, with numbers to replace by yours: average revenue per account of $99 a month and 80% gross margin, so one customer-month is worth $79.20 of gross profit.
+
+- Ahrefs Lite, one seat, three months: $387 ÷ $79.20 = 4.9 customer-months.
+
+- Semrush SEO, one seat, three months: $417 ÷ $79.20 = 5.3 customer-months.
+
+- Ahrefs Lite, two seats: $507 ÷ $79.20 = 6.4 customer-months.
+
+- Ahrefs Standard, two seats: $927 ÷ $79.20 = 11.7 customer-months.
+
+Five customer-months is one customer who stays five months, or five customers in their first month. If the keyword research from the tool cannot plausibly produce one or two articles that bring in a single paying customer per quarter, the tool is a cost center. Our SaaS content ROI calculator runs the same logic on your traffic and conversion rates, and the CAC payback calculator lets you compare the result with paid channels.
+
+## Which one to pick, by situation
+
+A decision rule, not a law: it assumes a B2B SaaS selling in the US with one or two people on marketing.
+
+- Fewer than 4 articles a month, no competitor research planned: stay on Search Console plus Ahrefs Free. Pull non-branded clicks by page each month (the API request below) and spend the $500 on writing.
+
+- One person, occasional competitor checks: Ahrefs Starter at $29 for a month or two, knowing you cannot add a teammate later on that plan.
+
+- Two people, weekly keyword and competitor work, no AI-visibility requirement: Ahrefs Lite ($507 a quarter) if credit use stays light; Semrush SEO ($552) if you expect heavy report use and prefer no per-user credit cap.
+
+- Leadership wants AI-search visibility tracked: Ahrefs Lite covers a small prompt set; Semrush needs Starter at $732 a quarter for two seats.
+
+- Agency-style volume or more than 1,000 credits per user: Ahrefs Standard, and accept the jump to $927 a quarter.
+
+If the real gap is distribution rather than keyword data, a paid SEO suite will not fix it; your hours are better spent on a SaaS social media strategy (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=ahrefs-vs-semrush-small-saas-3-month-cost-2026&utm_content=saas-social-media-strategy) or on updating the posts that already rank.
+
+Here is the free request to run first, against your domain property, to see non-branded clicks by blog page for November:
+
+{ "startDate": "2026-11-01", "endDate": "2026-11-30", "dimensions": ["page"], "type": "web", "dimensionFilterGroups": [ { "filters": [ { "dimension": "brandedClassification", "operator": "equals", "expression": "NON_BRANDED" }, { "dimension": "page", "operator": "contains", "expression": "/blog/" } ] } ], "rowLimit": 25000 }
+
+If that list shows fewer than a handful of posts earning non-branded clicks, the bottleneck is content, not tooling. If it shows dozens and you cannot tell which keywords to target next, that is the month to start a paid plan, month-to-month, with a cancellation date already in your calendar.
+
+---
+
 # Avis Google artisan : combien en faut-il et ce qui change
 
 URL: https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026

@@ -7,6 +7,13 @@
     <description>Un article par jour pour les hôtes en location courte durée, les artisans et les éditeurs de SaaS. Données sourcées, calculs refaisables.</description>
     <language>fr-FR</language>
     <item>
+      <title>Trafic non-marque SaaS : mesurer ce que rapporte le contenu</title>
+      <link>https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026</link>
+      <guid isPermaLink="true">https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Retirer les clics de marque change le ROI d'un blog SaaS : de 3,4 à 9,7 mois dans notre exemple. Le filtre est dans l'API Search Console depuis le 16 nov. 2026.</description>
+    </item>
+    <item>
       <title>Avis Google artisan : combien en faut-il et ce qui change</title>
       <link>https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026</link>
       <guid isPermaLink="true">https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/ia-pour-artisans-comment-se-lancer</guid>
       <pubDate>Wed, 11 Nov 2026 06:00:00 GMT</pubDate>
       <description>30 % des entreprises du bâtiment utilisent déjà l'IA (France Num 2026). Les usages à tester d'abord, la grille de gain en euros et les règles CNIL sur les appels.</description>
-    </item>
-    <item>
-      <title>Conciergerie Airbnb à 20 % ou gestion directe : le calcul qui tranche en 2026</title>
-      <link>https://www.margebrief.com/fr/automatiser-conciergerie-airbnb</link>
-      <guid isPermaLink="true">https://www.margebrief.com/fr/automatiser-conciergerie-airbnb</guid>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Commission de 20 % : dans cet exemple, la conciergerie doit atteindre 81 % d'occupation (79,8 % avec les outils) pour égaler la gestion directe.</description>
     </item>
   </channel>
 </rss>
