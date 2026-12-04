@@ -70,42 +70,59 @@ const AUD = {
   artisans: { fr: ['Artisans et entreprises de services', 'Devis, avenants, impayés, rapports photo, tarif horaire, appels manqués.'], en: ['Contractors and service businesses', 'Change orders, unpaid invoices, photo reports, hourly rate, missed calls.'] },
   saas: { fr: ['Éditeurs de SaaS', 'Coût d’acquisition, rentabilité des réseaux sociaux et du contenu, avec vos chiffres.'], en: ['SaaS founders', 'Acquisition cost, social media and content ROI, with your own numbers.'] },
 };
-const MARKET = {
-  fr: ['Outils pour la France : droit français, TVA, euros.', 'Vous êtes aux États-Unis ?', 'Tools for the US (English)'],
-  en: ['Tools for the US: IRS rules, state law, dollars.', 'Running a business in France?', 'Outils pour la France (français)'],
+// Nom court et phrase d'accroche des cartes (le titre complet reste sur la page de l'outil et dans les données structurées).
+const SHORT = {
+  photo: { fr: ['Rapport photo PDF', 'Vos photos de chantier ou d’état des lieux en PDF daté, annoté et signé.'], en: ['Photo report PDF', 'Turn job site or inspection photos into a dated, marked-up, signed PDF.'] },
+  co: { fr: ['Avenant de travaux', 'Travaux en plus ou en moins, nouveau total TTC, signature du client sur votre téléphone.'], en: ['Change order form', 'Extra work, new contract total, customer signs on your phone.'] },
+  lien: { fr: ['Facture impayée', 'Pénalités de retard, indemnité de 40 €, relances et mise en demeure en PDF.'], en: ['Get paid: lien deadlines', 'Mechanics lien deadlines for CA, TX, FL and NY, plus payment letters in PDF.'] },
+  fees: { fr: ['Prix Airbnb, Abritel, Booking', 'Le prix par nuit à afficher sur chaque plateforme pour garder le même versement.'], en: ['Airbnb & Vrbo fee calculator', 'The nightly price to list on each platform to keep the same payout.'] },
+  livret: { fr: ['Livret d’accueil Airbnb', 'Livret PDF avec QR code Wi-Fi et affichette, en français ou en anglais.'], en: ['Airbnb welcome book', 'PDF welcome book with a Wi-Fi QR code and a printable sign.'] },
+  hotes: { fr: ['Rentabilité location courte durée', 'Du prix à la nuit au net par mois, au cash-flow et au rendement.'], en: ['Short-term rental profit', 'From nightly rate to monthly income, cash flow and net yield.'] },
+  strhours: { en: ['STR hours log', 'Track hours for the IRS 7-day rule and the 500/100-hour tests, PDF for your CPA.'] },
+  artisans: { fr: ['Coût d’un appel manqué', 'Ce que vos appels sans réponse vous coûtent en chantiers et en marge par an.'], en: ['Missed call cost', 'What unanswered calls cost you in jobs and margin every year.'] },
+  tarif: { fr: ['Tarif horaire artisan', 'Le tarif minimum de l’heure pour garder le revenu que vous visez.'], en: ['Contractor hourly rate', 'The minimum hourly rate to keep the pay you want.'] },
+  social: { fr: ['ROI des réseaux sociaux (SaaS)', 'Ce que coûtent vos posts, les clients qu’ils amènent et le coût par client.'], en: ['SaaS social media ROI', 'What your posts cost, the customers they bring and the cost per customer.'] },
+  contenu: { fr: ['ROI du contenu SEO (SaaS)', 'Le MRR apporté par vos articles et le mois où ils sont rentabilisés.'], en: ['SaaS content ROI', 'The MRR your articles bring and the month they pay back.'] },
+  saas: { fr: ['CAC et délai de récupération', 'Coût d’acquisition, délai de récupération et ratio LTV/CAC d’un SaaS.'], en: ['CAC payback', 'Acquisition cost, payback period and LTV/CAC for a SaaS.'] },
 };
-const pv = (t, lang) => `/assets/img/tools/pv-${t.id}-${lang}.jpg`;
-function appCard(EX, t, lang, esc, eager) {
-  const fr = lang === 'fr'; const href = EX.toolPath(t, lang);
-  return `<li class="tx-card"><a href="${href}"><span class="tx-shot"><img src="${pv(t, lang)}" width="720" height="450" alt="${fr ? 'Aperçu de l’outil avec un exemple : ' : 'Preview of the tool with an example: '}${esc(t[lang].title)}"${eager ? '' : ' loading="lazy"'} decoding="async"><span class="tx-kind">${icon(t.id, 'tx-ico')}${kind(t, lang)}</span>${t.fresh ? `<span class="tx-new">${fr ? 'Nouveau' : 'New'}</span>` : ''}</span><span class="tx-body"><strong class="tx-name">${esc(t[lang].title)}</strong><span class="tx-desc">${esc(t[lang].desc)}</span>${META[t.id] ? `<ul class="tx-pts">${META[t.id][lang].map((p) => `<li>${p}</li>`).join('')}</ul>` : ''}<span class="tx-go">${go(t, lang).replace(' →', '')}</span></span></a></li>`;
+const il = (t, lang) => `/assets/img/tools/il-${t.id}-${lang}.svg`;
+const FLAG = {
+  fr: '<svg viewBox="0 0 30 20" aria-hidden="true"><rect width="10" height="20" fill="#1f4aa8"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#d6312b"/></svg>',
+  en: '<svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><path d="M0 1.5h30M0 7.2h30M0 12.9h30M0 18.6h30" stroke="#c8312b" stroke-width="2.9"/><rect width="13" height="10.5" fill="#26407a"/></svg>',
+};
+function country(EX, lang) {
+  const fr = lang === 'fr';
+  const opt = (l) => { const on = l === lang; const n = EX.toolsFor(l).length;
+    return `<a href="${l === 'fr' ? '/fr/outils' : '/en/tools'}"${on ? ' aria-current="page"' : ` hreflang="${l}"`} lang="${l}">${FLAG[l]}<span><b>${l === 'fr' ? 'France' : 'United States'}</b><small>${l === 'fr' ? `En français · €, TVA, URSSAF · ${n} outils` : `In English · $, IRS, state law · ${n} tools`}</small></span>${on ? `<i>${fr ? 'Vous y êtes' : 'You are here'}</i>` : ''}</a>`; };
+  return `<div class="tx-country" role="navigation" aria-label="${fr ? 'Pays' : 'Country'}"><p>${fr ? 'Votre pays : les outils suivent ses règles et sa monnaie' : 'Your country: each tool follows its rules and currency'}</p><div>${opt('fr')}${opt('en')}</div></div>`;
+}
+function appCard(EX, t, lang, esc, eager, dup) {
+  const fr = lang === 'fr'; const [name, line] = (SHORT[t.id] || {})[lang] || [t[lang].title, t[lang].desc];
+  return `<li class="tx-card${dup ? ' tx-dup' : ''}"><a href="${EX.toolPath(t, lang)}" title="${esc(t[lang].title)}"><span class="tx-shot"><img src="${il(t, lang)}" width="720" height="450" alt="${fr ? 'Illustration avec un exemple de résultat : ' : 'Illustration with an example result: '}${esc(t[lang].title)}"${eager ? '' : ' loading="lazy"'} decoding="async"></span><span class="tx-body"><span class="tx-meta">${icon(t.id, 'tx-ico')}${kind(t, lang)}${t.fresh ? `<span class="tx-new">${fr ? 'Nouveau' : 'New'}</span>` : ''}</span><strong class="tx-name">${esc(name)}</strong><span class="tx-desc">${esc(line)}</span><span class="tx-go">${go(t, lang).replace(' →', '')}</span></span></a></li>`;
 }
 function indexBody(EX, lang, esc) {
   const fr = lang === 'fr'; const all = EX.toolsFor(lang);
   const by = (a) => all.filter((t) => (META[t.id] ? META[t.id].who : []).includes(a));
   const groups = ['hotes', 'artisans', 'saas'].map((a) => [a, by(a)]).filter((g) => g[1].length);
-  const other = fr ? '/en/tools' : '/fr/outils';
-  let first = true;
-  return `<main class="tl-page tx-page">
+  const seen = new Set(); let first = true;
+  return `<main class="tl-page tx-page" data-f="all">
 <header class="tx-hero">
-<p class="tx-market"><span>${MARKET[lang][0]}</span> ${MARKET[lang][1]} <a href="${other}" hreflang="${fr ? 'en' : 'fr'}" lang="${fr ? 'en' : 'fr'}">${MARKET[lang][2]} →</a></p>
+${country(EX, lang)}
 <h1>${fr ? 'Outils gratuits pour faire tourner votre activité' : 'Free tools to run your business'}</h1>
-<p class="tx-lead">${fr ? 'Calculez avec vos chiffres, sortez un document propre, gardez le suivi. En quelques minutes, sur téléphone ou ordinateur.' : 'Run the numbers, produce a clean document, keep track. In minutes, on your phone or computer.'}</p>
+<p class="tx-lead">${fr ? 'Choisissez votre métier, ouvrez un outil : un calcul avec vos chiffres ou un document PDF prêt à envoyer.' : 'Pick your trade, open a tool: a calculation with your numbers or a PDF ready to send.'}</p>
 <ul class="tl-promise">${BADGES[lang].map((b) => `<li>${b}</li>`).join('')}</ul>
 </header>
-<p class="tx-lang" id="tx-lang" hidden></p>
-<nav class="tx-tabs" aria-label="${fr ? 'Choisir votre métier' : 'Choose your trade'}"><span>${fr ? 'Vous êtes' : 'You are'}</span>
-<button type="button" data-f="all" aria-pressed="true">${fr ? 'Tous les outils' : 'All tools'} <b>${all.length}</b></button>
+<nav class="tx-tabs" aria-label="${fr ? 'Choisir votre métier' : 'Choose your trade'}"><span>${fr ? 'Votre métier' : 'Your trade'}</span>
+<button type="button" data-f="all" aria-pressed="true">${fr ? 'Tous' : 'All'} <b>${all.length}</b></button>
 ${groups.map(([a, l]) => `<button type="button" data-f="${a}" aria-pressed="false">${icon(a === 'artisans' ? 'tarif' : a, 'tx-ico')}${WHO[a][lang]} <b>${l.length}</b></button>`).join('')}
 </nav>
-${groups.map(([a, l]) => `<section class="tx-group" data-g="${a}" id="${fr ? 'pour-' : 'for-'}${a}">
+${groups.map(([a, l]) => `<section class="tx-group tx-g-${a}" data-g="${a}" id="${fr ? 'pour-' : 'for-'}${a}">
 <h2>${AUD[a][lang][0]}</h2><p class="tx-sub">${AUD[a][lang][1]}</p>
-<ul class="tx-grid">${l.map((t) => { const c = appCard(EX, t, lang, esc, first); first = false; return c; }).join('')}</ul></section>`).join('\n')}
+<ul class="tx-grid">${l.map((t) => { const dup = seen.has(t.id); seen.add(t.id); const c = appCard(EX, t, lang, esc, first, dup); first = false; return c; }).join('')}</ul></section>`).join('\n')}
 <section class="tl-faq tx-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
-<script>(function(){var K='mb-tools-aud',b=document.querySelectorAll('.tx-tabs button'),g=document.querySelectorAll('.tx-group');function set(f,save){b.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false');});g.forEach(function(e){e.hidden=f!=='all'&&e.getAttribute('data-g')!==f;});if(save)try{localStorage.setItem(K,f);}catch(e){}}
+<script>(function(){var K='mb-tools-aud',m=document.querySelector('.tx-page'),b=document.querySelectorAll('.tx-tabs button'),g=document.querySelectorAll('.tx-group');function set(f,save){m.setAttribute('data-f',f);b.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false');});g.forEach(function(e){e.hidden=f!=='all'&&e.getAttribute('data-g')!==f;});if(save)try{localStorage.setItem(K,f);}catch(e){}}
 b.forEach(function(x){x.addEventListener('click',function(){set(x.getAttribute('data-f'),true);});});
-var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(f&&document.querySelector('.tx-tabs [data-f="'+f+'"]'))set(f,false);
-var L=document.documentElement.lang,n=(navigator.languages&&navigator.languages[0]||navigator.language||'').slice(0,2),p=null;try{p=localStorage.getItem('mb-lang');}catch(e){}
-if(!p&&n&&n!==L&&(n==='fr'||n==='en')){var t=document.getElementById('tx-lang');t.innerHTML=n==='en'?'This page is in French, for businesses in France. <a href="/en/tools" hreflang="en">See the US tools in English →</a>':'Cette page est en anglais, pour les entreprises américaines. <a href="/fr/outils" hreflang="fr">Voir les outils pour la France en français →</a>';t.hidden=false;}})();</script>
+var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(f&&document.querySelector('.tx-tabs [data-f="'+f+'"]'))set(f,false);})();</script>
 </main>`;
 }
 function indexLd(EX, lang, DOMAIN, title) {
@@ -138,11 +155,11 @@ function numField(pre, name, label, val, step = 'any', hint = '') {
 // En-tête commun des pages d'outil : type d'outil, titre, promesse.
 function toolHead(id, lang, h1, intro, badges) {
   const fr = lang === 'fr'; const k = (KIND[id] || KIND._)[lang];
-  const img = require('fs').existsSync(require('path').join(__dirname, '..', 'assets/img/tools', `pv-${id}-${lang}.jpg`));
+  const img = require('fs').existsSync(require('path').join(__dirname, '..', 'assets/img/tools', `il-${id}-${lang}.svg`));
   return `<header class="tk-head${img ? ' has-pv' : ''}"><p class="tk-kick">${icon(id, 'tl-ico')}<span>${fr ? 'Outil gratuit' : 'Free tool'} · ${k}</span></p>
 <h1>${h1}</h1>
 <div class="tk-head-row"><div class="tk-head-txt"><p class="s-intro">${intro}</p>
-<ul class="tl-promise">${(badges || BADGES[lang]).map((b) => `<li>${b}</li>`).join('')}</ul></div>${img ? `<figure class="tk-head-pv"><img src="/assets/img/tools/pv-${id}-${lang}.jpg" width="720" height="450" alt="${fr ? 'Exemple de résultat de l’outil' : 'Example of what the tool produces'}" fetchpriority="high" decoding="async"><figcaption>${fr ? 'Exemple avec des chiffres fictifs' : 'Example with sample numbers'}</figcaption></figure>` : ''}</div></header>`;
+<ul class="tl-promise">${(badges || BADGES[lang]).map((b) => `<li>${b}</li>`).join('')}</ul></div>${img ? `<figure class="tk-head-pv"><img src="/assets/img/tools/il-${id}-${lang}.svg" width="720" height="450" alt="${fr ? 'Exemple de résultat de l’outil' : 'Example of what the tool produces'}" fetchpriority="high" decoding="async"><figcaption>${fr ? 'Exemple avec des chiffres fictifs' : 'Example with sample numbers'}</figcaption></figure>` : ''}</div></header>`;
 }
 
 module.exports = { numField, toolHead, icon, card, feature, indexBody, indexLd, homeSection, META, WHO };
