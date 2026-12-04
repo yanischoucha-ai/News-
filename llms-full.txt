@@ -109,7 +109,7 @@ For a two-person SaaS marketing team, three months of Ahrefs Lite costs $507 and
 Key numbers (read December 4, 2026)
 
 - Ahrefs Lite is $129 a month for one user, with up to 2 extra users at $40 a month each and 1,000 credits per user, according to Ahrefs' pricing page (https://ahrefs.com/pricing).
-- Semrush's SEO plan is $139 a month month-to-month or $117.33 a month billed annually, with extra users starting at $45 a month, according to Semrush's pricing page (https://www.semrush.com/prices/).
+- Semrush's SEO plan is $139 a month month-to-month or $117.33 a month billed annually, with extra users starting at $45 a month, according to Semrush's pricing page (https://www.semrush.com/pricing/seo-ai-search/).
 - On November 16, 2026, Google added branded and non-branded filtering to the free Search Analytics API (Google Search Central (https://developers.google.com/search/blog/2026/11/search-analytics-api-update)).
 
 ## What each plan actually costs after three months
@@ -124,7 +124,7 @@ The sticker price is the one-seat monthly price. Most early-stage SaaS teams hav
 
 | Ahrefs Lite | $129 | $169 | $507 | 1,000 credits per user; 6 months of history; 750 tracked keywords |
 
-| Semrush SEO | $139 | $184 | $552 | 5 sites; 500 keywords tracked daily; no AI prompt tracking |
+| Semrush SEO | $139 | $184 | $552 | 5 sites; 500 keywords tracked daily; basic AI visibility, no daily prompt quota |
 
 | Semrush Starter | $199 | $244 | $732 | Adds 50 AI prompts tracked daily |
 
@@ -140,7 +140,7 @@ Annual billing changes the gap. Semrush SEO billed yearly is $1,407.96 up front,
 
 Ahrefs Lite gives each user 1,000 credits a month, consumed when you open reports or request new data in most core tools. Standard and above have unlimited credits. A founder who checks a few competitor pages a week will not hit the cap. A marketer doing a keyword-gap analysis across five competitors, every week, can. Once you enable pay-as-you-go credits, Ahrefs bills overage automatically, per its own FAQ.
 
-Semrush prices differently: no per-user credit pool on the entry plan, but tighter project limits (5 websites, 500 keywords tracked daily) and every AI-search feature above the base plan. If your board is asking whether ChatGPT or Perplexity mention your product, the cheapest Semrush route is Starter at $199, while Ahrefs Lite already includes 150 AI prompt checks a month across 5 prompts.
+Semrush prices differently: no per-user credit pool on the entry plan, but tighter project limits (5 websites, 500 keywords tracked daily) and only basic AI-search monitoring on the base plan (AI visibility reports and custom prompts, with no daily tracking quota listed). If your board wants a fixed set of ChatGPT or Perplexity prompts tracked every day, the cheapest Semrush route is Starter at $199, with 50 prompts tracked daily, while Ahrefs Lite already includes 150 AI prompt checks a month across 5 prompts.
 
 Ahrefs Starter at $29 looks like a bargain, and for one person it can be. Three restrictions make it a poor team tool: no additional users, no additional credits, and you cannot downgrade to it from Lite or above. It renews monthly only.
 
@@ -178,7 +178,7 @@ A decision rule, not a law: it assumes a B2B SaaS selling in the US with one or 
 
 - Two people, weekly keyword and competitor work, no AI-visibility requirement: Ahrefs Lite ($507 a quarter) if credit use stays light; Semrush SEO ($552) if you expect heavy report use and prefer no per-user credit cap.
 
-- Leadership wants AI-search visibility tracked: Ahrefs Lite covers a small prompt set; Semrush needs Starter at $732 a quarter for two seats.
+- Leadership wants AI-search visibility tracked: Ahrefs Lite covers a small prompt set; Semrush SEO gives basic AI monitoring, but daily prompt tracking needs Starter at $732 a quarter for two seats.
 
 - Agency-style volume or more than 1,000 credits per user: Ahrefs Standard, and accept the jump to $927 a quarter.
 
@@ -422,12 +422,12 @@ What remains uncertain: AGC's headline index tracks nonresidential inputs, and i
 URL: https://www.margebrief.com/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026
 Language: fr
 Published: 2026-12-02
-Updated: 2026-12-02
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 En résumé : Pour un studio meublé de 30 m², le rendement brut (4,8 à 5,6 %) tombe à 3,2 à 4,0 % net et le cash-flow reste négatif de 267 à 299 € par mois avec 20 % d'apport et 20 ans à 3,54 %. Le calcul se refait avec votre annonce, avant impôt.
 
-À retenir (chiffres lus le 2 décembre 2026)
+À retenir (chiffres lus le 4 décembre 2026)
 
 - Pour un studio meublé de 30 m² acheté 144 000 € à Lyon, le loyer observé (612 €) est inférieur à la mensualité du crédit (771 €) : cash-flow de −299 € par mois avant impôt, avec 20 % d'apport et 20 ans à 3,54 %.
 
@@ -435,7 +435,7 @@ En résumé : Pour un studio meublé de 30 m², le rendement brut (4,8 à 5,6 %)
 
 - Au deuxième trimestre 2026, les prix des logements anciens reculent de 0,8 % sur un an en France métropolitaine selon les Notaires de France.
 
-Un meublé « à 5 % de rendement » rapporte souvent moins de 4 % une fois les frais payés, et moins que le taux de votre crédit dans deux villes sur les trois étudiées ici. Le calcul ci-dessous se refait en dix minutes avec une annonce, un loyer observé et l'offre de votre banque. Les trois cas sont des exemples : les loyers viennent de sources publiques, les prix d'achat sont des hypothèses à remplacer.
+Un meublé « à 5 % de rendement » rapporte souvent moins de 4 % une fois les frais payés, et pas plus que le taux de votre crédit, ou moins, dans deux villes sur les trois étudiées ici. Le calcul ci-dessous se refait en dix minutes avec une annonce, un loyer observé et l'offre de votre banque. Les trois cas sont des exemples : les loyers viennent de sources publiques, les prix d'achat sont des hypothèses à remplacer.
 
 ## À Lyon, le loyer ne couvre pas la mensualité : trois villes, un même calcul
 
@@ -467,7 +467,7 @@ Trois données datées des 60 derniers jours changent le calcul.
 
 - Les loyers meublés divergent. Selon le baromètre Lodgis du troisième trimestre 2026, le loyer meublé recule de 7,0 % à Lyon et de 6,3 % à Montpellier sur un an, mais progresse de 14,3 % à Aix-en-Provence. Un recul de 7 % ramène le rendement net lyonnais de 3,57 % à 3,30 %. Limite : Lodgis observe ses propres logements sous gestion (plus de 10 000, surtout en Île-de-France) et la location meublée traditionnelle, pas la courte durée touristique.
 
-- Le plafond d'amortissement LMNP est en suspens. L'article 7 du projet de loi de finances 2027 limiterait l'amortissement du bâti à 2,5 % par an et 7 000 € par foyer (1,5 % et 5 000 € pour un meublé de tourisme). Les députés l'ont supprimé fin octobre, puis le Sénat l'a rétabli avec une clause de sauvegarde pour les locations commencées avant octobre 2026 (LégiFiscal, 26 novembre 2026). Le texte n'est pas définitif ; le détail est dans notre article sur la loi Le Meur.
+- Le plafond d'amortissement LMNP est en suspens. L'article 7 du projet de loi de finances 2027 limiterait l'amortissement du bâti à 2,5 % par an et 7 000 € par foyer (1,5 % et 5 000 € pour un meublé de tourisme). Les députés l'ont supprimé fin octobre, mais le rejet du budget par l'Assemblée l'a ramené dans le texte, que le Sénat a adopté avec une clause de sauvegarde pour les locations commencées avant octobre 2026 (LégiFiscal, 26 novembre 2026). Le texte n'est pas définitif ; le détail est dans notre article sur la loi Le Meur.
 
 ## Quatre lignes de frais que l'annonce ne montre pas
 
@@ -509,7 +509,7 @@ Si vous organisez les ménages vous-même, une checklist de ménage sur téléph
 
 ## Ce que le rendement net ne contient pas : l'impôt
 
-Le chiffre de 3,57 % est avant impôt. Au régime réel, vous déduisez les charges et l'amortissement du bâti et du mobilier, et vous reportez un déficit sur les revenus meublés des 10 années suivantes (Service-Public, page lue le 2 décembre 2026). Au micro-BIC, l'abattement forfaitaire est de 30 % pour un meublé de tourisme non classé (seuil de 15 000 € de recettes) et de 50 % pour un meublé classé (seuil de 77 700 €), avec des seuils indiqués pour les recettes de 2025 sur cette page. À titre d'illustration, sur 7 344 € de recettes, un abattement de 50 % laisse 3 672 € imposables, alors que les frais de notre exemple (hors intérêts) en représentent 1 674 € : le réel est plus favorable dès que les frais déductibles et l'amortissement dépassent l'abattement.
+Le chiffre de 3,57 % est avant impôt. Au régime réel, vous déduisez les charges et l'amortissement du bâti et du mobilier, et vous reportez un déficit sur les revenus meublés des 10 années suivantes (Service-Public, page lue le 4 décembre 2026). Au micro-BIC, l'abattement forfaitaire est de 30 % pour un meublé de tourisme non classé (seuil de 15 000 € de recettes) et de 50 % pour un meublé classé comme pour une location meublée de longue durée (seuil de 77 700 € pour les recettes de 2025, 83 600 € pour celles de 2026, selon cette page). À titre d'illustration, sur 7 344 € de recettes, un abattement de 50 % laisse 3 672 € imposables, alors que les frais de notre exemple (hors intérêts) en représentent 1 674 € : le réel est plus favorable dès que les frais déductibles et l'amortissement dépassent l'abattement.
 
 Ceci est de l'information, pas un conseil fiscal : le régime dépend de votre situation, de la nature de la location et du texte finalement voté pour 2027. Vérifiez sur impots.gouv.fr ou avec un expert-comptable avant de choisir.
 
@@ -612,7 +612,7 @@ This week: (1) pull 12 months of revenue for five true comparables; (2) get an i
 URL: https://www.margebrief.com/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe
 Language: fr
 Published: 2026-12-01
-Updated: 2026-12-01
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 En résumé : Dans les communes visées, les services sur cuivre s'arrêtent à la fermeture technique, prévue le 31 janvier 2027. Vérifiez votre commune et vos équipements, puis commandez la nouvelle offre avec votre RIO sans résilier l'ancienne ligne.
@@ -729,9 +729,9 @@ Pendant la bascule, annoncez un numéro mobile sur votre messagerie, vos devis e
 
 ## Quand cette méthode ne suffit pas
 
-Recommandation tranchée : si votre commune ferme au 31 janvier et que votre local est éligible à la fibre, commandez maintenant plutôt que d'attendre l'appel de votre opérateur, même si les opérateurs doivent prévenir leurs clients des mois à l'avance. Deux exceptions. Si votre local n'est pas éligible, faites constater l'échec, vérifiez le traitement prévu pour votre adresse et comparez 4G/5G et satellite avec un essai sur place. Si vous avez un standard, un ascenseur ou une alarme, ne basculez pas avant que chaque prestataire ait validé sa solution.
+Recommandation tranchée : si votre commune ferme au 31 janvier et que votre local est éligible à la fibre, commandez maintenant plutôt que d'attendre l'appel de votre opérateur, même si les opérateurs contactent généralement leurs clients plusieurs mois à l'avance (Arcep). Deux exceptions. Si votre local n'est pas éligible, faites constater l'échec, vérifiez le traitement prévu pour votre adresse et comparez 4G/5G et satellite avec un essai sur place. Si vous avez un standard, un ascenseur ou une alarme, ne basculez pas avant que chaque prestataire ait validé sa solution.
 
-Limites de cet article : calendrier et conditions vérifiés le 1er décembre 2026, susceptibles de reports ; tarifs des opérateurs non comparés ; coûts de perte calculés sur des hypothèses. Il s'agit d'information générale, pas d'un conseil juridique : votre contrat et la fiche officielle de votre commune priment.
+Limites de cet article : calendrier et conditions vérifiés le 4 décembre 2026, susceptibles de reports ; tarifs des opérateurs non comparés ; coûts de perte calculés sur des hypothèses. Il s'agit d'information générale, pas d'un conseil juridique : votre contrat et la fiche officielle de votre commune priment.
 
 ---
 
@@ -740,7 +740,7 @@ Limites de cet article : calendrier et conditions vérifiés le 1er décembre 20
 URL: https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors
 Language: en
 Published: 2026-12-01
-Updated: 2026-12-01
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 In short: Since November 25, 2026, businesses covered by the TCPA revocation rule may designate specific opt-out methods if they disclose them; otherwise any reasonable request counts. Requests must be honored within 10 business days at most.
@@ -767,7 +767,7 @@ Consent level also depends on content. For autodialed or artificial-voice contac
 
 ## What changed on November 25, in one table
 
-One trap when you look it up: when we checked on December 1, Cornell's online copy of 47 CFR 64.1200 flagged the amendment but still displayed the older "any reasonable method" wording. Read the Federal Register text.
+One trap when you look it up: online copies of 47 CFR 64.1200 can lag behind an amendment. On December 1, Cornell's copy still displayed the older "any reasonable method" wording; by December 4 it showed the new text. The Federal Register text remains the reference.
 
 | Question | Older text | Text effective November 25, 2026 |
 
@@ -873,7 +873,7 @@ The definition has exclusions, including contacts made with prior express writte
 
 For most small contractors the sensible setup is: honor any clear opt-out the same day, designate the seven reply words on platform-sent texts, disclose "Reply STOP" in each one, and keep a single suppression list. The exception is a shop with high call volume and counsel who can document a narrower designated process.
 
-Open questions include whether your platform meets the autodialer definition, how review requests are classified, and how courts will read the new text. The further notice published October 26 asks about further changes; according to ClickPoint, comments were due November 25 and replies are due December 28, 2026. This article was verified on December 1, 2026. It is general information, not legal advice.
+Open questions include whether your platform meets the autodialer definition, how review requests are classified, and how courts will read the new text. The further notice published October 26 asks about further changes; according to ClickPoint, comments were due November 25 and replies are due December 28, 2026. This article was verified on December 4, 2026. It is general information, not legal advice.
 
 ---
 
@@ -1500,7 +1500,7 @@ The reply date helps you plan; a late request still needs an answer. The policy 
 URL: https://www.margebrief.com/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026
 Language: fr
 Published: 2026-11-29
-Updated: 2026-11-30
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 En résumé : Aucun créneau n'est recommandé par plus de deux des quatre barèmes comparés au 29 novembre 2026. Choisissez une heure où vous pouvez répondre, et ne la changez que sur un écart large : avec une dispersion de 0,8, confirmer +50 % demande 62 posts par créneau.
@@ -1543,7 +1543,7 @@ Sprout Social présente un écart plus léger : son résumé « logiciel et tech
 
 Buffer, de son côté, signale un renversement : en 2025, ses pics tenaient dans les heures de bureau ; dans l'analyse 2026, la fin d'après-midi et la soirée passent devant, et le lundi comme le mardi ferment la marche. L'éditeur précise que ses données ne disent pas pourquoi. Un barème qui bouge autant d'une année à l'autre n'est pas une constante sur laquelle bâtir un calendrier.
 
-Buffer remet aussi le sujet à sa place dans son rapport du 5 mars 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) : le contenu compte le plus, la fréquence beaucoup, l'horaire le moins. Sur la cadence, notre comparaison des données est détaillée dans l'article sur la fréquence de publication d'un SaaS.
+Buffer remet aussi le sujet à sa place dans son rapport du 5 mars 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) : le contenu compte le plus ; l'horaire et la fréquence viennent ensuite, comme leviers secondaires. Sur la cadence, notre comparaison des données est détaillée dans l'article sur la fréquence de publication d'un SaaS.
 
 ## Pourquoi la moyenne ne décrit-elle pas votre compte ?
 
@@ -1610,7 +1610,7 @@ La décision à prendre tient en deux cas. Si vous publiez moins de trois fois p
 URL: https://www.margebrief.com/en/best-time-to-post-linkedin-b2b-saas-test-2026
 Language: en
 Published: 2026-11-29
-Updated: 2026-11-30
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 In short: No weekday hour is recommended by more than two of four major benchmarks. National US sellers can test 1 to 4 p.m. ET against 6 to 8 p.m. ET; at an assumed spread of 0.8 (taken from a made-up example), confirming a 50% lift takes 62 posts per slot, or 36 at 80% confidence.
@@ -1651,7 +1651,7 @@ Sprout has a milder version of the problem: its software summary says Tuesday an
 
 Buffer reports a reversal. Its 2025 peaks sat inside working hours; in the 2026 analysis, late afternoon and evening lead and Monday and Tuesday trail. Buffer says its data cannot explain why. A benchmark that moves this much in a year is a starting hypothesis.
 
-The same company's March 5, 2026 engagement report (https://buffer.com/resources/state-of-social-media-engagement-2026/) ranks the levers: what you post matters most, how often matters a lot, when matters least. We compared the cadence data separately in our SaaS founder posting frequency analysis.
+The same company's March 5, 2026 engagement report (https://buffer.com/resources/state-of-social-media-engagement-2026/) ranks the levers: what you post matters most, while timing and frequency are a secondary layer. We compared the cadence data separately in our SaaS founder posting frequency analysis.
 
 ## Which Eastern time covers a national US audience?
 
@@ -1719,7 +1719,7 @@ Date | Publish time (ET) | Slot drawn (A/B) | Format | Topic | Impressions at da
 
 Set the rule before the first post. At 36 posts per slot, filter the day-7 impressions by slot and compare =GEOMEAN() of the two sets. At s = 0.8, switch only if one slot beats the other by 27% or more. That rule catches a true 50% lift about four times in five and still fires about one time in five between identical slots. For 95% confidence, wait for 62 per slot and require a 33% gap. If neither clears the bar, keep the more convenient time and stop testing.
 
-Timing is the lever Buffer ranks last, so give the drafting more attention than the clock. Maya Pilot (https://mayapilot.com/?utm_source=margebrief&utm_medium=article&utm_campaign=best-time-to-post-linkedin-b2b-saas-test-2026&utm_content=maya-pilot-drafts), a tool we publish, offers a free content strategy analysis of a SaaS website, with no card or account; its site (in French when checked on November 30, 2026) targets Instagram and Facebook rather than LinkedIn, and marks post creation and publishing as not yet fully open.
+Buffer ranks timing, with frequency, behind content, so give the drafting more attention than the clock. Maya Pilot (https://mayapilot.com/?utm_source=margebrief&utm_medium=article&utm_campaign=best-time-to-post-linkedin-b2b-saas-test-2026&utm_content=maya-pilot-drafts), a tool we publish, offers a free content strategy analysis of a SaaS website, with no card or account; its site (in French when checked on November 30, 2026) targets Instagram and Facebook rather than LinkedIn, and marks post creation and publishing as not yet fully open.
 
 ## Does LinkedIn's Network feed test change the answer?
 
@@ -2146,7 +2146,7 @@ It is built from vendor pricing and help pages, not from running a team on each 
 URL: https://www.margebrief.com/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation
 Language: fr
 Published: 2026-11-26
-Updated: 2026-11-28
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 En résumé : Le taux horaire se calcule en divisant les coûts annuels par les heures réellement facturables, puis par 1 moins la marge visée. Dans l'exemple, les hausses de l'automne 2026 le font passer de 76,33 € à 79,53 € HT.
@@ -2261,7 +2261,7 @@ Sortez vos douze derniers mois d'heures facturées. Remplacez les quatre lignes 
 URL: https://www.margebrief.com/en/trade-pricing-2026-hourly-rate-that-holds-margin
 Language: en
 Published: 2026-11-26
-Updated: 2026-11-28
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 In short: In a three-tech example, a 15% net margin requires $125.08 per billable hour. At a 40% contribution margin, a 5% price increase holds contribution dollars unless more than 11.1% of jobs disappear.
@@ -2281,7 +2281,7 @@ Key points (checked November 26, 2026)
 
 The October producer price data, analyzed by NAHB on November 13 (https://eyeonhousing.org/2026/11/building-material-price-inflation-remains-high-despite-energy-price-declines/), show two different problems. Materials keep climbing: building material prices rose 0.5% in the month and 5.8% over the year, with softwood veneer and plywood up 24.5% over the year. Fuel is the shock: No. 2 diesel fell 4.6% in October on NAHB's figure (BLS seasonally adjusted (https://www.bls.gov/news.release/ppi.t02.htm): -7.9%) yet remained 115.2% above a year earlier. These are producer prices, so your pump receipt and supplier invoice are the numbers that belong in your estimate.
 
-Selling prices in the wider industry moved by a similar order of magnitude. The BLS index for final demand construction (https://www.bls.gov/news.release/ppi.htm), which covers nonresidential construction, new work as well as maintenance and repair, was up 5.5% over the 12 months to October. That is not a residential service rate, so treat it as context, never as your price increase.
+Selling prices in the wider industry moved by a similar order of magnitude. The BLS index for final demand construction (https://www.bls.gov/news.release/ppi.t02.htm), which covers nonresidential construction, new work as well as maintenance and repair, was up 5.5% over the 12 months to October. That is not a residential service rate, so treat it as context, never as your price increase.
 
 Owners describe the squeeze plainly in the NFIB report. A construction respondent in Maine wrote that fuel prices were becoming so high that "we will have to start adding fuel surcharges when billing," for the first time in almost 28 years. One in Michigan said it is "hard to keep passing the entire cost on to our customers."
 
@@ -2991,7 +2991,7 @@ Cette recommandation ne s'applique pas si votre audience est très restreinte (q
 URL: https://www.margebrief.com/en/saas-founder-linkedin-posting-frequency-timing-data-2026
 Language: en
 Published: 2026-11-22
-Updated: 2026-11-22
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 In short: Two to five LinkedIn posts a week is the range best supported by Buffer's data: engagement rate rises with frequency while reach per post slips. Timing matters less than cadence, and the trade-off can be calculated in impressions per hour of founder time.
@@ -3030,11 +3030,11 @@ Two limits matter for a founder. First, the model only keeps posts with more tha
 
 ## Does posting time matter more than frequency?
 
-No, according to Buffer itself, and the gap between slots is modest. Its March 2026 report ranks the levers in this order: what you post matters most, how often matters a lot, when matters least. The September 9, 2026 timing study, which covers 4.8 million LinkedIn posts, still gives a usable starting point: weekdays from 3 p.m. to 8 p.m., Wednesday at 4 p.m. first, then Friday at 3 p.m. and 4 p.m. Morning posts (6 a.m. to 11 a.m.) did worse than afternoon and evening ones, which shifts the 2025 pattern, when peaks sat inside working hours.
+No, according to Buffer itself, and the gap between slots is modest. Its March 2026 report puts what you post first and treats timing and frequency as a secondary layer. The September 9, 2026 timing study, which covers 4.8 million LinkedIn posts, still gives a usable starting point: weekdays from 3 p.m. to 8 p.m., Wednesday at 4 p.m. first, then Friday at 3 p.m. and 4 p.m. Morning posts (6 a.m. to 11 a.m.) did worse than afternoon and evening ones, which shifts the 2025 pattern, when peaks sat inside working hours.
 
 The same study notes that LinkedIn's own marketing blog cites research where Tuesday is among the most active days, so Monday and Tuesday weakness is a finding about Buffer's dataset, not a law. Buffer also normalizes times to local time, which tells you the clock reading, not where your buyers are.
 
-A decision rule for your own audience, not a statistical test: for 8 weeks, post on a Wednesday afternoon slot in even weeks and a Tuesday morning slot in odd weeks, same format. After 8 weeks you have 4 posts per slot. Compare the median engagements per post; move your default only if the new slot wins in at least 3 of the 4 pairs. With only 4 pairs this is a rough signal, and you should repeat it before restructuring your week.
+To find your own best slot rather than Buffer's average, use the test protocol and the US time-zone math in our guide to the best time to post on LinkedIn for SaaS: it explains how many posts a fair comparison needs. This article stays on the frequency question.
 
 ## What is the return per hour of founder time at each cadence?
 
@@ -3253,14 +3253,14 @@ Limits of the analysis: single filer, federal tax only, no state income or franc
 URL: https://www.margebrief.com/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027
 Language: fr
 Published: 2026-11-20
-Updated: 2026-11-28
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 En résumé : Pour un meublé de tourisme au gaz, une pompe à chaleur air/eau se rembourse en 3 à 10 ans selon les primes CEE obtenues et le prix du gaz. MaPrimeRénov' exige une location en résidence principale et le gouvernement annonce sa fin pour ces équipements au 1er janvier 2027.
 
 Pour un meublé de tourisme chauffé au gaz, une pompe à chaleur air/eau se rembourse en 3 à 10 ans environ, selon les aides obtenues et le prix du gaz : sans aide, 9,6 ans au prix du gaz de l'exemple d'avril 2026, 6,4 ans au prix repère publié par la CRE pour décembre 2026. L'électricité est comptée au tarif réglementé en vigueur depuis le 1er août 2026. Le piège : MaPrimeRénov' ne finance un bailleur que pour une location en résidence principale, et le gouvernement a annoncé le 15 octobre 2026 vouloir arrêter cette aide pour les pompes à chaleur air/eau au 1er janvier 2027. Pour un hôte Airbnb, la vraie question n'est donc pas « quelle prime ? » mais « quelle prime, et pour quel type de location ? ».
 
-À retenir (vérifié le 28 novembre 2026)
+À retenir (vérifié le 4 décembre 2026)
 
 - Selon Service-Public.fr, les logements classés G ne peuvent plus être loués en meublé de tourisme (soumis à changement d'usage) depuis le 1er janvier 2025, les F à partir du 1er janvier 2028, et seuls les A à D à partir du 1er janvier 2034.
 
@@ -3286,7 +3286,7 @@ Deux nuances décident de votre cas. D'abord, le périmètre : le texte parle de
 
 | 1er janvier 2027 | Facteur de conversion de l'électricité du DPE : 1,7 au lieu de 1,9 (arrêté du 19 août 2026) | Service-Public.fr, A18446 |
 
-Le deuxième point reste une intention, pas une règle. Selon Selectra (articles des 18 octobre et 10 novembre 2026), l'aide moyenne annoncée pour une pompe à chaleur air/eau financée par les seules primes CEE irait de 4 200 € à 11 500 € selon les revenus du foyer, mais aucun décret ni arrêté n'était publié au 9 novembre. L'Assemblée nationale a rejeté la première partie du budget 2027 le 4 novembre (458 voix contre sur 460 votants), et le Sénat doit examiner les crédits de l'Anah à la séance du 1er décembre ouverte à 14 h, après deux autres missions. Nos recherches du 20 novembre n'ont pas retrouvé de texte officiel publié : tant qu'aucun décret ne paraît, les règles actuelles s'appliquent.
+Le deuxième point reste une intention, pas une règle. Selon Selectra (articles des 18 octobre et 10 novembre 2026), l'aide moyenne annoncée pour une pompe à chaleur air/eau financée par les seules primes CEE irait de 4 200 € à 11 500 € selon les revenus du foyer, mais aucun décret ni arrêté n'était publié au 9 novembre. L'Assemblée nationale a rejeté la première partie du budget 2027 le 4 novembre (458 voix contre sur 460 votants), et le Sénat a adopté le 1er décembre, avec des modifications, les crédits de la mission « Cohésion des territoires », qui portent la dotation de l'Anah ; le vote du Sénat sur l'ensemble du budget est prévu le 9 décembre. Ce vote fixe une enveloppe, pas la règle. Nos recherches du 20 novembre puis du 4 décembre n'ont pas retrouvé de texte officiel publié : tant qu'aucun décret ne paraît, les règles actuelles s'appliquent.
 
 Le troisième point est une bonne nouvelle discrète. Si votre logement chauffe à l'électricité, appliquez le rapport 1,7 ÷ 1,9 = 0,895 à la part électrique de votre consommation en énergie primaire : une valeur de 340 kWh/m²/an entièrement électrique tombe à environ 304. Service-Public.fr précise que les DPE déjà réalisés restent valables 10 ans et qu'une mise à jour gratuite, sans nouvelle visite, sera possible sur l'Observatoire DPE-Audit de l'ADEME si la classe s'améliore. Avant de signer un devis de chauffage électrique, attendez janvier.
 
@@ -3334,7 +3334,7 @@ Dernier réflexe, gratuit : selon l'ADEME (relayée par fournisseurs-electricite
 
 ## Ce qui reste incertain d'ici fin décembre
 
-Trois points peuvent changer la réponse. Le décret : tant qu'il n'est pas publié, la date du 1er janvier 2027 reste une annonce. Le vote du Sénat : sa séance du 1er décembre dépend du vote préalable de la première partie du budget, dont la fin d'examen était prévue les 28 et 29 novembre. Le périmètre de l'obligation DPE : la page de Service-Public.fr sur les meublés de tourisme date de janvier 2025 et renvoie à l'autorisation de changement d'usage, donc à la règle de votre commune. Cet article est de l'information, pas un conseil juridique, fiscal ou financier ; vérifiez auprès de votre mairie et de France Rénov'.
+Trois points peuvent changer la réponse. Le décret : tant qu'il n'est pas publié, la date du 1er janvier 2027 reste une annonce. Le vote du budget : le Sénat a adopté les crédits de l'Anah le 1er décembre, mais le texte n'est pas définitif ; le vote sur l'ensemble est prévu le 9 décembre, avant la suite de la navette parlementaire. Le périmètre de l'obligation DPE : la page de Service-Public.fr sur les meublés de tourisme date de janvier 2025 et renvoie à l'autorisation de changement d'usage, donc à la règle de votre commune. Cet article est de l'information, pas un conseil juridique, fiscal ou financier ; vérifiez auprès de votre mairie et de France Rénov'.
 
 ---
 
@@ -3611,14 +3611,14 @@ The limit of this analysis: every consumer figure here is stated preference from
 URL: https://www.margebrief.com/fr/investir-location-courte-duree-2026
 Language: fr
 Published: 2026-11-18
-Updated: 2026-11-27
+Updated: 2026-12-04
 Publisher: Marge Brief
 
 En résumé : Le rendement brut d'un meublé de courte durée ne dit rien de ce qui reste après commission, charges et prêt. Cet article refait le calcul sur un cas à 240 000 €, rappelle les plafonds du micro-BIC pour 2025 et 2026 et liste ce qu'il faut vérifier avant d'acheter.
 
 Investir dans un meublé de tourisme en 2026 ne se juge plus sur le chiffre d'affaires affiché par les annonces voisines, mais sur ce qui reste après la commission de la plateforme, les charges, la dette et l'impôt. Trois changements pèsent sur ce calcul : le seuil du micro-BIC pour les logements non classés, l'écart de plafond avec les logements classés, et le passage d'Airbnb à une commission unique de 15,5 % côté hôte. Cet article pose un exemple chiffré que vous pouvez refaire, puis montre où l'hypothèse change tout.
 
-À retenir (vérifié le 21 novembre 2026)
+À retenir (vérifié le 4 décembre 2026)
 
 - Meublé de tourisme non classé : micro-BIC plafonné à 15 000 € de recettes avec 30 % d'abattement, pour les revenus 2025 et 2026 (Service-Public.fr).
 

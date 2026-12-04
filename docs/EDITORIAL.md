@@ -37,6 +37,16 @@ Une tâche planifiée distincte réagit aux seules actualités majeures des dern
 ### Ne pas se répéter
 Avant d'écrire, chercher dans le SCHEDULE un article qui répond déjà à la même requête. Si oui et qu'une actualité le modifie : le mettre à jour (`"replace": true`, `modified`) peut valoir mieux qu'un doublon ; la tâche du jour publie alors cette mise à jour et le dit dans son compte rendu.
 
+Test anti-doublon (ajouté le 4 déc. 2026) : écrire la question principale du nouvel article en une phrase, puis relire les titres et les H2 des articles du même pilier et de la même langue. Si un article existant répond déjà à cette question, même dans une seule section, ne pas la retraiter : choisir un autre angle, ou mettre à jour l'existant et y renvoyer par un lien. Un article ne traite qu'une question ; pour une question voisine, une phrase et un lien vers l'article qui la traite suffisent.
+
+Pilier SaaS (vendredi et dimanche) : le plus exposé aux doublons. Au 4 déc. 2026, ces requêtes sont déjà couvertes en FR et en EN : fréquence de publication sur LinkedIn ; meilleure heure pour publier sur LinkedIn ; calendrier éditorial (Notion, Airtable, tableur) ; qui gère les réseaux (fondateur, freelance, agence, IA) ; ROI du contenu et trafic non-marque (Search Console) ; Ahrefs contre Semrush (EN). Ne pas les réécrire sauf actualité qui les change (alors : mise à jour). Ne pas publier un 3e article sur LinkedIn avant la fin de janvier 2027 sauf changement officiel de la plateforme. Pistes encore non traitées, à valider par la veille du jour : page de tarifs d'un SaaS (prix affichés, essai gratuit ou freemium) ; e-mails d'activation pendant l'essai ; avis G2/Capterra/Trustpilot et leur poids ; pages « alternative à » et comparatifs ; référencement dans les réponses des IA pour un SaaS ; programme de parrainage ou d'affiliation ; churn et relance des clients partis ; marketplaces d'applications (Shopify, HubSpot, Google Workspace).
+
+### Vérification des sources (ajouté le 4 déc. 2026 : plusieurs articles avaient été publiés sans relecture de leurs sources)
+- Lire chaque page citée pendant la rédaction. Si l'outil de lecture habituel est refusé ou ne répond pas, utiliser `mcp__Firecrawl__firecrawl_scrape` (`onlyMainContent: true`) ; pour une page officielle illisible (Légifrance, PDF lourd), chercher le même chiffre sur une autre page primaire (service-public.fr, impots.gouv.fr, senat.fr, fcc.gov, federalregister.gov, bls.gov…).
+- Un chiffre qu'aucune page lue ne confirme ne se publie pas : le retirer, ou l'écrire avec sa limite (« selon X, non confirmé par une source officielle »). Ne jamais publier en notant seulement « non vérifié » dans le compte rendu.
+- Une page qui redirige : citer l'adresse finale. Une page morte : la remplacer par la page actuelle du même éditeur.
+- Le manager reprend le lendemain tout ce que le journal marque « NON VÉRIFIÉ » et le vérifie, jusqu'à ce que la liste soit vide.
+
 ### Qualité ressentie par le lecteur (demande du propriétaire, 30 nov. 2026)
 Le lecteur doit repartir satisfait, revenir et en parler. Chaque article, neuf ou mis à jour, coche ces points :
 - **Réponse d'abord** : la réponse tient dans les deux premières phrases, en chiffres quand c'est possible.
@@ -59,6 +69,13 @@ Source Google : developers.google.com/search/docs/fundamentals/ai-optimization-g
 Ajouter pour chaque article : « actualité : événement, date, source » (ou « sujet durable »), « requête visée », sujets écartés et pourquoi.
 
 Aucun classement Google n'est garanti ; les résultats se mesurent dans la Search Console sur plusieurs semaines.
+
+### Mesure : données Search Console (mis en place le 4 déc. 2026)
+Le propriétaire exporte chaque semaine (le vendredi ou le samedi) le rapport Performance de la Search Console vers Google Sheets, dans le dossier Google Drive « Marge Brief - Search Console » (id `1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E`).
+- Le manager du DIMANCHE lit le dernier export : outil Google Drive `search_files` avec `parentId = '1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E'` trié par `modifiedTime desc` ; s'il est vide, chercher dans tout le Drive un tableur dont le titre contient « Performance » et le domaine du site, modifié depuis 8 jours. Puis lire les onglets (Requêtes, Pages, Pays, Appareils, Dates) avec l'outil Google Sheets `get_values`.
+- Il en tire, par article : impressions, clics, position moyenne, requêtes réelles. Il agit sur ce qui marche : (1) une page en position 5 à 20 avec des impressions → la mettre à jour (titre et premières phrases alignés sur la requête réelle, section ou FAQ pour la requête vue, chiffres revérifiés) ; (2) une requête réelle sans page dédiée et avec un volume visible → la noter dans `docs/IDEES.md` avec ses impressions ; (3) un pilier sans impressions après 3 mois → le signaler au propriétaire dans le bilan (décision réservée).
+- Il note dans `docs/JOURNAL.md` les chiffres relevés (avec la période de l'export) et dans le bilan du dimanche les 5 pages et les 5 requêtes qui progressent. Ne jamais inventer ni extrapoler un chiffre ; si aucun export récent n'existe, l'écrire dans le bilan (« pas d'export Search Console cette semaine »).
+- Les tâches de 7 h peuvent consulter la même source pour choisir entre un nouvel article et la mise à jour d'un article qui commence à se classer.
 
 ## Économie de crédits (consigne du propriétaire, 30 nov. 2026 — PRIME sur les prompts des tâches planifiées)
 
