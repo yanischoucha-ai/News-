@@ -72,12 +72,11 @@ Ajouter pour chaque article : « actualité : événement, date, source » (ou �
 
 Aucun classement Google n'est garanti ; les résultats se mesurent dans la Search Console sur plusieurs semaines.
 
-### Mesure : données Search Console (mis en place le 4 déc. 2026)
-Le propriétaire exporte chaque semaine (le vendredi ou le samedi) le rapport Performance de la Search Console vers Google Sheets, dans le dossier Google Drive « Marge Brief - Search Console » (id `1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E`).
-- Le manager du DIMANCHE lit le dernier export : outil Google Drive `search_files` avec `parentId = '1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E'` trié par `modifiedTime desc` ; s'il est vide, chercher dans tout le Drive un tableur dont le titre contient « Performance » et le domaine du site, modifié depuis 8 jours. Puis lire les onglets (Requêtes, Pages, Pays, Appareils, Dates) avec l'outil Google Sheets `get_values`.
-- Il en tire, par article : impressions, clics, position moyenne, requêtes réelles. Il agit sur ce qui marche : (1) une page en position 5 à 20 avec des impressions → la mettre à jour (titre et premières phrases alignés sur la requête réelle, section ou FAQ pour la requête vue, chiffres revérifiés) ; (2) une requête réelle sans page dédiée et avec un volume visible → la noter dans `docs/IDEES.md` avec ses impressions ; (3) un pilier sans impressions après 3 mois → le signaler au propriétaire dans le bilan (décision réservée).
-- Il note dans `docs/JOURNAL.md` les chiffres relevés (avec la période de l'export) et dans le bilan du dimanche les 5 pages et les 5 requêtes qui progressent. Ne jamais inventer ni extrapoler un chiffre ; si aucun export récent n'existe, l'écrire dans le bilan (« pas d'export Search Console cette semaine »).
-- Les tâches de 7 h peuvent consulter la même source pour choisir entre un nouvel article et la mise à jour d'un article qui commence à se classer.
+### Mesure : données Search Console (mis à jour le 4 déc. 2026, décision du propriétaire)
+Pas d'export régulier : le propriétaire ne fera pas d'export hebdomadaire. Il fournira de temps en temps (environ une fois par mois, quand il y pense) des données Search Console, directement dans une conversation ou dans le dossier Google Drive « Marge Brief - Search Console » (id `1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E`).
+- Les tâches ne dépendent jamais de ces données et ne réclament ni ne signalent leur absence (pas de « pas d'export cette semaine » dans les bilans).
+- Le manager du dimanche regarde seulement si un fichier récent (moins de 35 jours) est arrivé dans ce dossier (`search_files` avec `parentId = '1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E'`, tri `modifiedTime desc`, puis Google Sheets `get_values`). S'il y en a un qu'il n'a pas encore exploité (vérifier le journal) : (1) page en position 5 à 20 avec des impressions → la mettre à jour (titre dans `assets/data/seo.json` et premières phrases alignés sur la requête réelle, section ou FAQ pour la requête vue, chiffres revérifiés) ; (2) requête réelle sans page dédiée → `docs/IDEES.md` avec ses impressions ; (3) pilier sans impressions après 3 mois → signalé dans le bilan (décision du propriétaire). Il note dans le journal la période des données et ce qu'il en a fait. Ne jamais inventer ni extrapoler un chiffre.
+- Quand des données sont données dans une conversation, la session qui les reçoit applique les mêmes points et les journalise.
 
 ## Économie de crédits (consigne du propriétaire, 30 nov. 2026 — PRIME sur les prompts des tâches planifiées)
 
