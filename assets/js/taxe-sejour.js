@@ -4,7 +4,7 @@
   if (!$('out')) return;
   var MAX = { p: 4.90, 5: 3.60, 4: 2.60, 3: 1.70, 2: 1.00, 1: 0.80, ch: 0.80 };
   var LAB = { p: 'Palace', 5: '5 étoiles', 4: '4 étoiles', 3: '3 étoiles', 2: '2 étoiles', 1: '1 étoile', ch: 'Chambre d’hôtes' };
-  var K = 'mb-taxe-sejour', IDS = ['zone', 'cat', 'rate', 'cap', 'tarif', 'nights', 'adults', 'minors', 'price', 'dep', 'idf', 'lgv'];
+  var K = 'mb-taxe-sejour', IDS = ['zone', 'cat', 'rate', 'cap', 'tarif', 'nights', 'adults', 'minors', 'price', 'dep', 'idf', 'lgv', 'reg'];
   var eur = function (n) { return (Math.round(n * 100) / 100).toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' }).replace(/ /g, ' '); };
   var r2 = function (x) { return Math.round(x * 100 + 1e-9) / 100; };
   var n = function (id) { var x = parseFloat(String($(id).value).replace(',', '.')); return isFinite(x) && x > 0 ? x : 0; };
@@ -15,6 +15,7 @@
     if (on('dep')) a.push(['Taxe additionnelle départementale (10 %)', 0.10]);
     if (on('idf')) { a.push(['Taxe additionnelle régionale Île-de-France (15 %)', 0.15]); a.push(['Taxe additionnelle Île-de-France Mobilités (200 %)', 2]); }
     if (on('lgv')) a.push(['Taxe additionnelle ligne nouvelle (34 %)', 0.34]);
+    if (on('reg')) a.push(['Simulation : surtaxe régionale (30 %, pas en vigueur)', 0.30]);
     return a;
   }
   function perNight(base) { var parts = adds().map(function (a) { return [a[0], r2(base * a[1])]; }); return { base: base, parts: parts, total: r2(base + parts.reduce(function (s, p) { return s + p[1]; }, 0)) }; }

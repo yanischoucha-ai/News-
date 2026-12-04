@@ -192,6 +192,80 @@ If that list shows fewer than a handful of posts earning non-branded clicks, the
 
 ---
 
+# Taxe de séjour 2027 : barème inchangé, surtaxe en vue
+
+URL: https://www.margebrief.com/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale
+Language: fr
+Published: 2026-12-04
+Updated: 2026-12-04
+Publisher: Marge Brief
+
+En résumé : Le barème national de la taxe de séjour publié pour 2027 est identique à celui de 2026 : l’inflation retenue (0,9 %) est trop faible pour faire bouger des limites arrondies au dixième d’euro. Les hausses viendront des communes qui remontent leurs tarifs, comme Avignon (de 1,60 € à 1,70 € en 3 étoiles), et peut-être d’une surtaxe régionale de 30 % au plus votée par le Sénat le 28 novembre 2026, qui n’est pas encore une loi.
+
+Bonne nouvelle pour les hôtes : au 1er janvier 2027, aucun plafond national de la taxe de séjour ne bouge. Le barème 2027 publié par la Direction générale des collectivités locales reprend au centime près celui de 2026, de 0,20 € à 4,90 € par personne et par nuit, et toujours 1 à 5 % du prix de la nuitée pour un meublé non classé.
+Deux choses peuvent pourtant augmenter ce que vous facturez à vos voyageurs l’an prochain : le tarif que votre commune a voté pour 2027, et une surtaxe régionale de 30 % au plus que le Sénat a adoptée le 28 novembre 2026 dans le projet de budget. Voici comment vérifier les deux avant vos réservations de janvier.
+À retenir (vérifié le 4 décembre 2026)
+
+- Le barème national 2027 de la taxe de séjour est identique à celui de 2026, selon le document publié par la DGCL : 4,90 € au plus pour un palace, 1,70 € pour 3 étoiles, 0,80 € pour 1 étoile ou une chambre d’hôtes.
+- Pour un meublé non classé, le tarif reste de 1 % à 5 % du coût de la nuitée par personne, plafonné au tarif le plus élevé voté par la commune.
+- Le 28 novembre 2026, le Sénat a voté une taxe additionnelle régionale à la taxe de séjour d’au plus 30 %, au choix de chaque région. Elle n’est pas encore inscrite dans une loi.
+
+## Pourquoi le barème 2027 de la taxe de séjour ne change pas
+La taxe de séjour est fixée par chaque commune, mais dans une fourchette nationale. Cette fourchette suit l’inflation : le barème applicable pour 2027 (https://www.collectivites-locales.gouv.fr/files/files/2.%20G%C3%A9rer%20les%20finances%20publiques%20locales/3.%20La%20fiscalit%C3%A9%20locale/Fiscalit%C3%A9%20indirecte%20locale/Taxe%20de%20s%C3%A9jour/TS_TarifsMax2027.pdf) retient une hausse des prix à la consommation de 0,9 % en 2025, selon l’Insee. L’article L2333-30 du code général des collectivités territoriales arrondit ensuite les limites au dixième d’euro. Un plafond de 1,70 € multiplié par 1,009 donne 1,715 €, arrondi à 1,70 €. Même chose pour toutes les catégories : rien ne bouge.
+
+| Catégorie | Tarif plancher 2027 | Tarif plafond 2027 | Plafond 2026 |
+| Palace | 0,70 € | 4,90 € | 4,90 € |
+| 5 étoiles (hôtel, résidence, meublé) | 0,70 € | 3,60 € | 3,60 € |
+| 4 étoiles | 0,70 € | 2,60 € | 2,60 € |
+| 3 étoiles | 0,50 € | 1,70 € | 1,70 € |
+| 2 étoiles, villages de vacances 4 et 5 étoiles | 0,30 € | 1,00 € | 1,00 € |
+| 1 étoile, chambre d’hôtes, auberge collective | 0,20 € | 0,80 € | 0,80 € |
+| Non classé ou en attente de classement | 1 % | 5 % du coût de la nuitée | 5 % |
+Sources : barèmes 2027 et 2026 de la DGCL, et la fiche officielle des tarifs 2026 (https://www.justice.fr/fiche/taxe-sejour-touristique-tarifs). Montants par personne et par nuit, hors taxes additionnelles.
+
+## Ce qui peut quand même augmenter : le tarif de votre commune
+Une commune peut voter n’importe quel tarif à l’intérieur de la fourchette. Beaucoup étaient sous les plafonds et remontent. Les tarifs de l’année suivante se votent avant le 1er juillet, ceux de 2027 sont donc normalement déjà connus.
+Exemple réel : le conseil municipal d’Avignon a voté le 30 juin 2026 de porter ses tarifs aux plafonds au 1er janvier 2027 (https://www.avignon.fr/fileadmin/actualites/Documents/2026/07_Juillet/CM/39.pdf). Le 5 étoiles passe de 3,30 € à 3,60 €, le 4 étoiles de 2,50 € à 2,60 €, le 3 étoiles de 1,60 € à 1,70 €. Avec la taxe additionnelle départementale de 10 % que la ville signale, cela donne, par adulte et par nuit :
+
+| Avignon, avec la part départementale | 2026 | 2027 | Hausse |
+| 5 étoiles | 3,63 € | 3,96 € | + 9,1 % |
+| 4 étoiles | 2,75 € | 2,86 € | + 4,0 % |
+| 3 étoiles | 1,76 € | 1,87 € | + 6,3 % |
+| 2 étoiles | 1,10 € | 1,10 € | 0 |
+| Non classé | 5 % du coût de la nuitée, plafonné à 3,60 € avant la part départementale | selon le prix |
+Calculs faits avec chaque part arrondie au centime, comme dans les tableaux officiels. Le barème national est figé, mais un meublé 3 étoiles à Avignon facturera quand même 6 % de taxe de séjour en plus en 2027.
+Pour connaître le tarif 2027 de votre commune, utilisez le simulateur officiel de la DGFiP (https://taxesejour.impots.gouv.fr/DTS_WEB/FR/), qui donne aussi les taxes additionnelles applicables. À Paris, les tarifs 2026 sont déjà aux plafonds nationaux (15,93 € au total pour un palace, taxes additionnelles comprises, selon Service-Public (https://www.service-public.gouv.fr/particuliers/actualites/A17929)) ; au 4 décembre, nous n’avons pas trouvé de nouvelle grille parisienne pour 2027.
+
+## La surtaxe régionale de 30 % votée par le Sénat : ce qu’elle ajouterait
+Le 28 novembre 2026, pendant l’examen du projet de loi de finances pour 2027, le Sénat a adopté l’amendement n° I-1799 (https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1799.html) de la sénatrice Anne-Sophie Patru et un amendement identique. Ils permettent aux conseils régionaux « qui le souhaitent » de créer une taxe additionnelle à la taxe de séjour, pour financer les transports régionaux. Le texte prévoyait 50 % au plus ; un sous-amendement de Bernard Delcros, adopté en premier, a ramené ce maximum à 30 %, selon le compte rendu de la séance (https://www.senat.fr/cra/s20261128/s20261128.pdf).
+Au plafond de 30 %, la surtaxe ajouterait 1,47 € par adulte et par nuit dans un palace à 4,90 €, 0,51 € en 3 étoiles à 1,70 €, 0,24 € en 1 étoile ou en chambre d’hôtes, et 0,06 € dans un camping 1 ou 2 étoiles.
+Ce n’est pas encore une loi. Le Sénat a adopté la première partie du budget le 29 novembre par 194 voix contre 119, d’après la Banque des territoires (https://www.banquedesterritoires.fr/budget-2027-le-senat-divise-par-plus-de-deux-leffort-demande-aux-collectivites). Le texte doit encore passer en commission mixte paritaire et au vote final. Même adoptée, la surtaxe ne s’appliquerait que dans les régions qui la votent, et le texte ne fixe pas de date de départ.
+
+## Exemple chiffré : un meublé non classé à Avignon en 2027
+Un séjour de 3 nuits pour 2 adultes et 1 enfant, à 450 € hors taxes pour tout le séjour (sans le ménage facturé à part) :
+
+- Coût de la nuitée par personne : 450 € ÷ 3 nuits ÷ 3 voyageurs = 50 €. L’enfant compte dans ce calcul, même s’il ne paie pas.
+- Taux de la commune : 5 % × 50 € = 2,50 €, sous le plafond de 3,60 €.
+- Part départementale de 10 % : 0,25 €. Total : 2,75 € par adulte et par nuit.
+- À facturer : 2,75 € × 3 nuits × 2 adultes = 16,50 €. Le mineur est exonéré.
+- Si la région votait une surtaxe à 30 % : 0,75 € de plus par adulte et par nuit, soit 21,00 € pour le séjour.
+Le même séjour dans un meublé classé 3 étoiles coûterait 11,22 € de taxe en 2027 (1,87 € × 6). Plus votre nuitée est chère, plus le classement fait baisser la note : à 900 € les 3 nuits, le non classé atteint le plafond et paie 23,76 €, plus du double du 3 étoiles.
+Refaites ce calcul avec votre commune et vos prix dans notre calculateur de taxe de séjour, qui applique le barème, le plafond, les mineurs et les taxes additionnelles, et simule la surtaxe régionale.
+
+## Que faire avant le 1er janvier 2027
+
+- Vérifiez le tarif 2027 de votre commune sur le simulateur de la DGFiP, pour votre catégorie exacte (étoiles ou non classé) et les taxes additionnelles.
+- Mettez à jour vos réservations directes : la taxe de séjour figure sur une ligne séparée de la facture et se perçoit avant le départ du voyageur.
+- Regardez ce que collectent vos plateformes : quand Airbnb, Booking.com ou Abritel encaissent pour vous, ce sont en principe elles qui collectent et reversent la taxe au réel. Ne la facturez pas une seconde fois.
+- Calculez l’intérêt du classement si votre nuitée dépasse environ 72 € par personne : au-delà, 5 % du prix dépasse 3,60 €, et un meublé classé paie souvent moins.
+- Suivez la fin du budget 2027 : si la surtaxe régionale reste dans la loi, regardez si votre région la vote.
+Si vous louez votre résidence principale, comptez aussi vos nuits : la limite est de 120 jours par an, ou 90 dans les communes qui l’ont abaissée, comme l’explique notre article sur la loi Le Meur pour les hôtes Airbnb. Notre compteur de nuits additionne toutes vos plateformes.
+
+## Ce qui reste incertain
+Le montant final de la surtaxe régionale, son existence même et sa date dépendent de la suite du budget 2027. Les régions intéressées n’ont encore rien voté. Les tarifs cités pour Avignon sont ceux de sa délibération ; chaque commune a les siens, et certaines appliquent la taxe au forfait, selon la capacité d’accueil, avec un autre calcul. Information, pas un conseil fiscal.
+
+---
+
 # Avis Google artisan : combien en faut-il et ce qui change
 
 URL: https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026

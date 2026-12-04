@@ -458,5 +458,15 @@
       "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
       "en": "Performance analytics graphs on a laptop screen"
     }
+  },
+  "/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale.html": {
+    "photo": "photo-1729505305192-610539203144",
+    "page": "https://unsplash.com/photos/ZZdsJmzuerA",
+    "author": "Jakub Żerdzicki",
+    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+    "alt": {
+      "fr": "Une clé de maison tenue devant une calculatrice et des documents",
+      "en": "A house key held in front of a calculator and documents"
+    }
   }
 }
