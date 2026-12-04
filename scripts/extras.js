@@ -233,6 +233,28 @@ TOOLS.splice(1, 0,
   { id: 'livret', cat: 'hotes', date: '2026-12-01', updated: '2026-12-01', custom: true, fresh: true, slug: { fr: 'livret-accueil-airbnb-gratuit', en: 'airbnb-welcome-book-template' }, articles: ['/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html', '/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026.html', '/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html', '/en/airbnb-cleaning-app-turnover-software-cost-2026.html'],
     fr: { title: 'Livret d’accueil Airbnb gratuit (PDF et QR code Wi-Fi)', desc: 'Créez votre livret d’accueil de location saisonnière en PDF, en français ou en anglais, avec un QR code qui connecte au Wi-Fi et une affichette à imprimer. Gratuit, sans compte.', go: 'Créer mon livret →' },
     en: { title: 'Airbnb welcome book maker (PDF and Wi-Fi QR code)', desc: 'Make your vacation rental welcome book as a PDF, in English or French, with a QR code that joins the Wi-Fi and a printable Wi-Fi sign. Free, no account.', go: 'Make my welcome book →' } });
+// Outils ajoutés le 4 décembre 2026 (recherches : barème 2026 de la taxe de séjour, TVA des travaux, loi Le Meur, IRC 280A(g)).
+TOOLS.push(
+  { id: 'sejour', cat: 'hotes', langs: ['fr'], date: '2026-12-04', updated: '2026-12-04', custom: true, fresh: true, slug: { fr: 'calcul-taxe-de-sejour' }, articles: [],
+    fr: { title: 'Calculateur de taxe de séjour 2026 (meublé non classé, classé, Airbnb)', desc: 'Calculez la taxe de séjour d’un séjour : barème 2026, 1 à 5 % pour un meublé non classé avec son plafond, taxes additionnelles, mineurs exonérés, Paris préréglé. Gratuit.', go: 'Calculer ma taxe de séjour →' } },
+  { id: 'nuits', cat: 'hotes', date: '2026-12-04', updated: '2026-12-04', custom: true, fresh: true, slug: { fr: 'compteur-nuits-120-jours-residence-principale', en: 'augusta-rule-14-day-rental-tracker' }, articles: [],
+    fr: { title: 'Compteur de nuits : limite des 120 jours (ou 90) pour louer sa résidence principale', desc: 'Notez vos séjours Airbnb, Booking, Abritel et directs : le compteur additionne les nuits de l’année et vous prévient avant la limite de 120 ou 90 jours. Gratuit, gardé sur votre appareil.', go: 'Compter mes nuits →' },
+    en: { title: 'Augusta rule tracker: IRS 14-day rental limit', desc: 'Log every rental of your home across Airbnb, Vrbo, direct and business use: see how many of the 14 tax-free days you have left and check personal use. Free, saved on your device.', go: 'Track my rental days →' } },
+  { id: 'tva', cat: 'artisans', langs: ['fr'], date: '2026-12-04', updated: '2026-12-04', custom: true, fresh: true, slug: { fr: 'taux-tva-travaux-5-5-10-20' }, articles: [],
+    fr: { title: 'Taux de TVA des travaux (5,5 %, 10 % ou 20 %) et calcul TTC', desc: 'Trois questions pour trouver le taux de TVA de vos travaux en 2026, le calcul HT, TVA et TTC, et la mention à faire certifier par le client sur le devis. Gratuit.', go: 'Trouver le bon taux →' } },
+  { id: 'marge', cat: 'artisans', date: '2026-12-04', updated: '2026-12-04', fresh: true, slug: { fr: 'calcul-taux-de-marge-taux-de-marque', en: 'markup-vs-margin-calculator' }, articles: [],
+    fr: { title: 'Calcul du taux de marge, du taux de marque et du coefficient', desc: 'Entrez un coût et un prix de vente HT : marge, taux de marge, taux de marque et coefficient, et le prix à demander pour garder la marge que vous visez.',
+      intro: 'Entrez un coût et un prix de vente hors taxes (valeurs d’exemple à remplacer). Le calcul se fait dans votre navigateur.',
+      fields: [['cost', 'Coût de revient ou d’achat hors taxes (€)', 100], ['price', 'Prix de vente hors taxes (€)', 130], ['target', 'Taux de marque que vous voulez garder (% du prix de vente)', 25]],
+      out: ['Marge brute (HT)', 'Taux de marge (sur le coût)', 'Taux de marque (sur le prix de vente)', 'Coefficient multiplicateur'],
+      how: ['Marge = prix de vente HT − coût HT.', 'Taux de marge = marge ÷ coût. Taux de marque = marge ÷ prix de vente HT.', 'Coefficient = prix de vente ÷ coût. Pour garder un taux de marque t, prix = coût ÷ (1 − t).', 'Exemple vérifié : coût 100 €, prix 130 € : marge 30 €, taux de marge 30 %, taux de marque 23,08 %, coefficient 1,30. Pour garder 25 % du prix : 100 ÷ 0,75 = 133,33 €.'],
+      limits: 'Tout est hors taxes : la TVA s’ajoute ensuite au prix de vente. Le coût saisi doit être complet (fournitures, main-d’œuvre, déplacement, part des frais fixes) pour que la marge veuille dire quelque chose.' },
+    en: { title: 'Markup vs margin calculator', desc: 'Enter a cost and a selling price: profit, markup, margin and multiplier, plus the price to charge to keep the margin you want. Free, no signup.',
+      intro: 'Enter a cost and a selling price (example values to replace). The math runs in your browser.',
+      fields: [['cost', 'Your cost ($)', 100], ['price', 'Selling price ($)', 130], ['target', 'Margin you want to keep (% of the selling price)', 25]],
+      out: ['Gross profit', 'Markup (on cost)', 'Margin (on selling price)', 'Multiplier'],
+      how: ['Profit = price − cost.', 'Markup = profit ÷ cost. Margin = profit ÷ price.', 'Multiplier = price ÷ cost. To keep a margin m, price = cost ÷ (1 − m).', 'Checked example: cost $100, price $130: profit $30, 30% markup, 23.08% margin, 1.30× multiplier. To keep a 25% margin: $100 ÷ 0.75 = $133.33.'],
+      limits: 'Your cost must be complete (materials, labor, travel and a share of overhead) for the margin to mean anything. Sales tax, where it applies, comes on top of the selling price.' } });
 const toolsFor = (lang) => TOOLS.filter((t) => !t.langs || t.langs.includes(lang));
 const langsOf = (t) => t.langs || ['fr', 'en'];
 // Titre pour les moteurs, questions fréquentes (réponses calculées avec les valeurs d'exemple) par outil
@@ -397,6 +419,54 @@ const SEO = {
       ['How do you calculate LTV?', 'Monthly revenue × gross margin ÷ monthly churn. With $80, 80% and 3%, LTV is about $2,133, assuming constant churn.']] },
   },
 };
+Object.assign(SEO, {
+  sejour: {
+    fr: { seo: 'Calcul de la taxe de séjour 2026 : meublé non classé, classé, Airbnb', desc: 'Calculateur gratuit de taxe de séjour 2026 : 1 à 5 % du prix pour un meublé non classé avec plafond, tarifs par étoiles, taxes additionnelles (10 %, Île-de-France, 34 %), Paris préréglé.', faq: [
+      ['Comment calculer la taxe de séjour d’un meublé non classé ?', 'Divisez le prix hors taxes du logement par le nombre de nuits et par le nombre total de voyageurs, mineurs compris. Appliquez le taux de la commune (de 1 % à 5 %), plafonnez au tarif le plus élevé qu’elle a voté, ajoutez les taxes additionnelles, puis multipliez par les nuits et par les seuls voyageurs majeurs.'],
+      ['Combien coûte la taxe de séjour à Paris en 2026 ?', 'Par adulte et par nuit, taxes additionnelles comprises : 15,93 € pour un palace, 11,70 € en 5 étoiles, 8,45 € en 4 étoiles, 5,53 € en 3 étoiles, 3,25 € en 2 étoiles, 2,60 € en 1 étoile et chambre d’hôtes. Un meublé non classé paie 5 % du coût de la nuitée par personne, plafonné à 4,90 € avant taxes additionnelles, soit 15,93 € au plus.'],
+      ['Les enfants paient-ils la taxe de séjour ?', 'Non : les mineurs sont exonérés. Mais pour un meublé non classé, ils comptent dans le nombre de voyageurs qui sert à calculer le coût de la nuitée par personne.'],
+      ['Airbnb collecte-t-il la taxe de séjour ?', 'Quand la plateforme encaisse le paiement pour le loueur, c’est en principe elle qui collecte la taxe de séjour au réel et la reverse à la commune. Vérifiez ce qu’elle prélève dans votre compte, et facturez vous-même la taxe pour les réservations directes.'],
+      ['Faire classer mon meublé fait-il baisser la taxe de séjour ?', 'Souvent, pour un logement cher : le pourcentage du non classé est remplacé par un tarif fixe par étoile. Dans l’exemple parisien de l’outil (450 € pour 3 nuits, 2 adultes et 1 enfant), le séjour passe de 48,78 € en non classé à 33,18 € en 3 étoiles.'],
+      ['Quels sont les tarifs minimum et maximum de la taxe de séjour en 2026 ?', 'Le barème 2026 va de 0,70 € à 4,90 € pour un palace, de 0,70 € à 3,60 € en 5 étoiles, de 0,70 € à 2,60 € en 4 étoiles, de 0,50 € à 1,70 € en 3 étoiles, de 0,30 € à 1,00 € en 2 étoiles et de 0,20 € à 0,80 € en 1 étoile et en chambre d’hôtes, par personne et par nuit, hors taxes additionnelles.']] },
+  },
+  tva: {
+    fr: { seo: 'Taux de TVA travaux 2026 : 5,5 %, 10 % ou 20 % ? Outil gratuit', desc: 'Trouvez le taux de TVA de vos travaux en 3 questions (logement de plus de 2 ans, rénovation énergétique, chaudière, panneaux solaires), calculez le TTC et copiez la mention du devis.', faq: [
+      ['Quand appliquer la TVA à 10 % sur des travaux ?', 'Pour des travaux d’amélioration, de transformation, d’aménagement ou d’entretien dans un logement achevé depuis plus de 2 ans, réalisés et facturés par une entreprise : peinture, salle de bain, cuisine posée, plomberie, électricité.'],
+      ['Quels travaux bénéficient de la TVA à 5,5 % ?', 'Les travaux de rénovation énergétique listés par le code général des impôts dans un logement de plus de 2 ans (isolation, pompe à chaleur, chaudière bois, chauffe-eau solaire ou thermodynamique, VMC double flux…) et, depuis le 1er octobre 2025, les panneaux photovoltaïques de 9 kWc maximum qui respectent les critères de l’arrêté du 8 septembre 2025.'],
+      ['Une chaudière gaz est-elle à 5,5 % ou 10 % ?', 'Ni l’un ni l’autre : depuis la loi de finances pour 2025, la fourniture ou la pose d’une chaudière susceptible d’utiliser des combustibles fossiles est exclue des taux réduits. Elle est facturée à 20 %.'],
+      ['L’attestation de TVA à taux réduit est-elle encore obligatoire ?', 'Non. Depuis 2025, le client certifie directement sur le devis ou la facture que les conditions du taux réduit sont remplies. L’outil rédige une mention à faire dater et signer.'],
+      ['Quelle TVA pour une extension de maison ?', '20 % : une extension ou une surélévation, comme des travaux qui rendent le bâtiment à l’état neuf, est assimilée à une construction neuve.'],
+      ['Combien économise le client avec la TVA à 10 % ?', 'Sur 8 000 € HT, il paie 8 800 € TTC à 10 % contre 9 600 € à 20 %, soit 800 € de moins ; à 5,5 %, 8 440 €, soit 1 160 € de moins.']] },
+  },
+  nuits: {
+    fr: { seo: 'Compteur 120 jours Airbnb résidence principale (ou 90 jours)', desc: 'Compteur gratuit des nuits louées de votre résidence principale sur Airbnb, Booking, Abritel et en direct : limite de 120 jours ou 90 jours (Paris), alerte, export pour la mairie.', faq: [
+      ['Combien de jours peut-on louer sa résidence principale sur Airbnb ?', '120 jours par an au maximum. Depuis le 1er janvier 2025, la loi Le Meur permet à chaque commune d’abaisser cette limite jusqu’à 90 jours ; Paris l’a fait.'],
+      ['Que risque-t-on si on dépasse 120 jours ?', 'Une amende civile pouvant aller jusqu’à 15 000 € par meublé. Au-delà de la limite, le logement ne peut plus être loué comme résidence principale : il faut, dans les communes qui l’exigent, une autorisation de changement d’usage.'],
+      ['Airbnb compte-t-il les nuits pour moi ?', 'Airbnb ne voit que ses propres réservations. Si vous louez aussi sur Booking.com, Abritel ou en direct, le total n’est suivi nulle part ailleurs : c’est ce que fait ce compteur.'],
+      ['Ma commune peut-elle me demander le nombre de jours loués ?', 'Oui : la commune peut demander au loueur de lui transmettre le nombre de jours de location de l’année. L’export en tableur de l’outil vous donne la liste des séjours.'],
+      ['Comment sont comptées les nuits d’un séjour ?', 'Arrivée le 1er et départ le 4 font 3 nuits. Un séjour à cheval sur le 31 décembre est réparti entre les deux années.'],
+      ['Mes séjours sont-ils envoyés quelque part ?', 'Non. Ils restent dans ce navigateur, sur cet appareil. Téléchargez une sauvegarde pour les garder ou changer d’appareil.']] },
+    en: { seo: 'Augusta rule tracker: 14-day rental limit (IRS 280A(g))', desc: 'Free Augusta rule tracker: log rental days across Airbnb, Vrbo, direct and business use, see tax-free days left under the IRS 14-day rule, check personal use, export a CSV.', faq: [
+      ['What is the 14-day rule for renting your home?', 'If you use a home as a residence and rent it for fewer than 15 days in the year, the rent is not included in your income and you deduct no rental expenses (IRC Section 280A(g), IRS Publication 527). It is often called the Augusta rule or Masters exemption.'],
+      ['What happens if I rent my home for 15 days?', 'The exclusion no longer applies: all the rent for the year becomes reportable, not just the 15th day, and expenses are split between rental and personal use.'],
+      ['Does the Augusta rule apply to a vacation home?', 'It applies to a dwelling you use as a residence during the year: your personal use must exceed the greater of 14 days or 10% of the days it is rented at a fair price. A second home you use enough can qualify.'],
+      ['Can my business rent my home under the Augusta rule?', 'Yes, at a fair rental price and for real business use, such as meetings. Keep an agenda, minutes and comparable rental rates for each day; the IRS and the Tax Court have rejected inflated rents.'],
+      ['Do I still get a 1099-K from Airbnb?', 'You may, depending on the platform’s reporting thresholds. Receiving a form does not by itself change whether the income is excluded: keep your log and discuss the form with your tax preparer.'],
+      ['Is my log uploaded?', 'No. It stays in this browser, on this device. Download a backup file to keep a copy or move to another device.']] },
+  },
+  marge: {
+    fr: { seo: 'Calcul taux de marge et taux de marque (coefficient) : outil gratuit', desc: 'Calculez taux de marge, taux de marque et coefficient multiplicateur à partir d’un coût et d’un prix de vente HT, et le prix pour garder la marge visée. Gratuit, sans inscription.', faq: [
+      ['Quelle différence entre taux de marge et taux de marque ?', 'Le taux de marge rapporte la marge au coût d’achat ou de revient ; le taux de marque la rapporte au prix de vente HT. Avec un coût de 100 € et un prix de 130 €, la marge de 30 € fait 30 % de taux de marge mais 23,08 % de taux de marque.'],
+      ['Comment calculer un prix de vente avec un taux de marque ?', 'Prix de vente HT = coût ÷ (1 − taux de marque). Pour garder 25 % du prix sur un coût de 100 €, vendez 100 ÷ 0,75 = 133,33 € HT.'],
+      ['Qu’est-ce que le coefficient multiplicateur ?', 'C’est le nombre par lequel multiplier le coût pour obtenir le prix de vente HT : coefficient = prix ÷ coût. Un coefficient de 1,30 donne 30 % de taux de marge et 23,08 % de taux de marque.'],
+      ['Pourquoi ajouter 30 % au coût ne donne pas 30 % de marge ?', 'Parce que la marge se lit ensuite sur un prix plus grand : 30 € sur 130 € font 23,08 % du prix. Pour garder 30 % du prix, il faut un coefficient de 1,43, soit 42,86 % de majoration.']] },
+    en: { seo: 'Markup vs margin calculator (free, with conversion table)', desc: 'Free markup vs margin calculator: profit, markup on cost, margin on price and multiplier, plus the price and markup needed to keep your target margin. No signup.', faq: [
+      ['What is the difference between markup and margin?', 'Markup is profit divided by cost; margin is profit divided by the selling price. A $100 cost sold at $130 is a 30% markup but only a 23.08% margin.'],
+      ['How do I price for a target margin?', 'Price = cost ÷ (1 − margin). To keep a 25% margin on a $100 cost, charge $100 ÷ 0.75 = $133.33.'],
+      ['What markup gives a 50% margin?', 'A 100% markup: double the cost. A 20% margin needs a 25% markup, 30% needs about 42.86%, and 40% needs about 66.67%.'],
+      ['Why does a 30% markup not give a 30% margin?', 'Because margin is measured on the bigger number, the price: $30 on $130 is 23.08%. That gap is how contractors underprice jobs when they confuse the two.']] },
+  },
+});
 TOOLS.find((t) => t.id === 'artisans').fr.fields.push(['service', 'Prix mensuel d’un service de réponse ou d’un outil que vous envisagez (€, 0 si aucun)', 0]);
 TOOLS.find((t) => t.id === 'artisans').en.fields.push(['service', 'Monthly price of an answering service or tool you are considering ($, 0 if none)', 0]);
 
@@ -491,6 +561,22 @@ const NAMES = {
     en: ['customer acquisition cost calculator', 'LTV to CAC ratio calculator', 'CAC payback period calculator', 'SaaS unit economics calculator', 'customer lifetime value calculator for SaaS'],
     feat: { fr: ['CAC', 'Payback', 'LTV', 'LTV/CAC'], en: ['CAC', 'Payback', 'LTV', 'LTV/CAC'] } },
 };
+Object.assign(NAMES, {
+  sejour: {
+    fr: ['calcul taxe de séjour', 'calculateur taxe de séjour 2026', 'taxe de séjour meublé non classé', 'taxe de séjour Airbnb', 'taxe de séjour Paris 2026', 'montant taxe de séjour par nuit', 'taxe de séjour 5 % non classé', 'plafond taxe de séjour', 'taxe additionnelle départementale 10 %', 'taxe de séjour gîte', 'taxe de séjour chambre d’hôtes', 'taxe de séjour location saisonnière', 'taxe de séjour enfants mineurs', 'taxe de séjour Île-de-France Mobilités 200 %', 'combien facturer de taxe de séjour', 'barème taxe de séjour 2026'],
+    feat: { fr: ['Barème national 2026', 'Pourcentage et plafond des meublés non classés', 'Taxes additionnelles 10 %, Île-de-France et 34 %', 'Mineurs exonérés', 'Paris préréglé', 'Comparaison classé / non classé', 'Lien partageable et impression'] } },
+  tva: {
+    fr: ['taux TVA travaux', 'TVA travaux 10 %', 'TVA 5,5 % rénovation énergétique', 'TVA travaux 2026', 'quel taux de TVA pour des travaux', 'TVA rénovation logement plus de 2 ans', 'TVA chaudière gaz 2026', 'TVA panneaux solaires 5,5 %', 'attestation TVA taux réduit supprimée', 'mention TVA réduite sur devis', 'TVA extension maison', 'TVA salle de bain', 'TVA travaux locataire', 'calcul HT TTC travaux', 'calculateur TVA artisan'],
+    feat: { fr: ['Taux 5,5 %, 10 % ou 20 % en 3 questions', 'Règles 2026 (chaudières fossiles, photovoltaïque)', 'Calcul HT, TVA, TTC', 'Économie pour le client', 'Mention à faire certifier sur le devis', 'Copie et impression'] } },
+  nuits: {
+    fr: ['compteur 120 jours Airbnb', 'limite 120 nuits résidence principale', 'limite 90 jours Airbnb Paris', 'loi Le Meur 90 jours', 'nombre de jours location résidence principale', 'compter ses nuits Airbnb et Booking', 'combien de nuits louer sa résidence principale', 'dépassement 120 jours amende', 'suivi des nuitées location courte durée', 'déclaration nombre de jours loués mairie', 'calendrier location meublé de tourisme', 'compteur de nuitées multi-plateformes'],
+    en: ['Augusta rule tracker', '14-day rule calculator', 'IRS 14 day rental rule', 'Section 280A(g) tracker', 'Masters exemption rental days', 'rent your home tax free 14 days', 'Airbnb 14 day rule tax', 'rental days counter', 'tax-free rental income tracker', 'Augusta rule log for business meetings', 'personal use days vs rental days', 'vacation home 14 day rule'],
+    feat: { fr: ['Limite 120, 90 ou autre', 'Toutes plateformes additionnées', 'Alerte à 80 % et au dépassement', 'Séjours à cheval sur deux années', 'Export tableur et impression', 'Sauvegarde et restauration', 'Rien n’est envoyé'], en: ['14-day limit countdown', 'All channels and business use added up', 'Personal use residence check', 'Rent logged per year', 'Stays split across years', 'CSV export and print', 'Backup and restore', 'Nothing uploaded'] } },
+  marge: {
+    fr: ['calcul taux de marge', 'calcul taux de marque', 'différence taux de marge taux de marque', 'coefficient multiplicateur prix de vente', 'calculer un prix de vente à partir du coût', 'calcul marge brute', 'formule taux de marque', 'calculateur de marge artisan', 'calcul marge commerciale', 'passer du taux de marge au taux de marque'],
+    en: ['markup vs margin calculator', 'margin calculator', 'markup calculator', 'markup to margin conversion', 'margin to markup chart', 'contractor markup calculator', 'gross profit margin calculator', 'selling price calculator from cost', 'price multiplier calculator', 'how much to mark up materials'],
+    feat: { fr: ['Marge, taux de marge, taux de marque, coefficient', 'Prix pour garder la marge visée', 'Tableau des coefficients', 'Lien partageable'], en: ['Profit, markup, margin, multiplier', 'Price for a target margin', 'Markup-to-margin table', 'Shareable link'] } },
+});
 // Formulations des lecteurs (scripts/tool-search.js) : questions fréquentes en plus et liens produits discrets.
 const TS = require('./tool-search');
 Object.keys(TS.FAQ).forEach((id) => Object.keys(TS.FAQ[id]).forEach((l) => SEO[id][l].faq.push(...TS.FAQ[id][l])));
@@ -500,6 +586,27 @@ Object.keys(TS.MORE).forEach((id) => Object.keys(TS.MORE[id]).forEach((l) => {
   if (!NAMES[id] || !NAMES[id][l]) return; const seen = new Set(NAMES[id][l].map(TS.norm));
   TS.MORE[id][l].names.forEach((x) => { if (!seen.has(TS.norm(x))) { seen.add(TS.norm(x)); NAMES[id][l].push(x); } });
 }));
+// SEO par pays : titres courts (affichés en entier par Google, ≤ 60 caractères avec « | Marge Brief »)
+// et descriptions de moins de 160 caractères, avec les mots que chaque pays tape.
+const TITLES = {
+  fr: { photo: 'Rapport photo PDF : chantier et état des lieux', co: 'Avenant de travaux : modèle gratuit signé PDF', lien: 'Pénalités de retard et relance facture impayée', fees: 'Prix Airbnb (frais 15,5 %), Booking, Abritel', livret: 'Livret d’accueil Airbnb gratuit, QR code Wi-Fi', hotes: 'Rentabilité location courte durée : simulateur', artisans: 'Coût d’un appel manqué : calculateur artisan', tarif: 'Calcul du taux horaire artisan (gratuit)', social: 'Rentabilité réseaux sociaux SaaS : calculateur', contenu: 'ROI du contenu SEO d’un SaaS : calculateur', saas: 'Calcul du CAC, payback et LTV d’un SaaS', sejour: 'Calcul taxe de séjour 2026 (non classé, Paris)', nuits: 'Compteur 120 jours Airbnb (ou 90) : gratuit', tva: 'Taux de TVA travaux 2026 : 5,5 %, 10 % ou 20 %', marge: 'Calcul taux de marge et taux de marque' },
+  en: { photo: 'Free photo report PDF for job sites & rentals', co: 'Free change order form (sign on your phone)', strhours: 'STR material participation hours log (free)', lien: 'Mechanics lien deadlines: CA, TX, FL, NY', fees: 'Airbnb & Vrbo fee calculator (15.5%, 12%)', livret: 'Free Airbnb welcome book template + Wi-Fi QR', hotes: 'Short-term rental profit calculator (free)', artisans: 'Missed call cost calculator for contractors', tarif: 'Contractor hourly rate calculator (2026)', social: 'SaaS social media ROI calculator (free)', contenu: 'SaaS content marketing ROI calculator', saas: 'CAC payback & LTV calculator for SaaS', nuits: 'Augusta rule tracker: IRS 14-day rental rule', marge: 'Markup vs margin calculator + chart (free)' },
+};
+const DESCS = {
+  fr: { co: 'Modèle d’avenant de travaux gratuit : lignes HT, TVA 10 % ou 5,5 %, nouveau total et délai, photos, signature du client sur le téléphone, PDF.', lien: 'Calcul gratuit des pénalités de retard (12,40 % au 2e semestre 2026) et de l’indemnité de 40 €, relances et mise en demeure en PDF.', fees: 'Le prix à afficher sur Airbnb (frais hôte 15,5 %), Booking.com et Abritel pour garder le même versement par nuit et pour le ménage. Gratuit.', livret: 'Livret d’accueil gratuit pour location saisonnière : modèle PDF en français ou en anglais, QR code Wi-Fi et affichette. Sans compte.', social: 'Coût de vos posts, clients payants amenés, coût par client et délai de récupération des réseaux sociaux de votre SaaS. Gratuit.', contenu: 'MRR apporté par vos articles, coût du contenu et mois où il se rembourse, selon trafic, inscriptions et churn de votre SaaS. Gratuit.', sejour: 'Taxe de séjour 2026 : 1 à 5 % pour un meublé non classé avec plafond, tarifs par étoiles, taxes additionnelles, mineurs exonérés. Paris préréglé.', nuits: 'Additionnez vos nuits Airbnb, Booking, Abritel et directes pour ne pas dépasser 120 jours (ou 90 à Paris) de location de votre résidence principale.', tva: 'Taux de TVA de vos travaux en 3 questions (10 %, 5,5 % ou 20 %, chaudière, solaire), calcul TTC et mention à faire certifier sur le devis.', marge: 'Taux de marge, taux de marque et coefficient à partir d’un coût et d’un prix HT, et le prix pour garder la marge visée. Gratuit, sans inscription.' },
+  en: { co: 'Free change order form: line items, markup, new contract sum and completion date, photos and customer signature on your phone. PDF, no signup.', lien: 'Free mechanics lien deadline calculator for California, Texas, Florida and New York, with reminder and final notice letters in PDF.', nuits: 'Free Augusta rule tracker: log rental days across Airbnb, Vrbo, direct and business use and see how many of your 14 tax-free days are left.', marge: 'Free markup vs margin calculator: profit, markup, margin and multiplier, plus the price and markup needed for your target margin.' },
+};
+['fr', 'en'].forEach((l) => { Object.keys(TITLES[l]).forEach((id) => { if (SEO[id] && SEO[id][l]) SEO[id][l].seo = TITLES[l][id]; }); Object.keys(DESCS[l]).forEach((id) => { if (SEO[id] && SEO[id][l]) SEO[id][l].desc = DESCS[l][id]; }); });
+NAMES.social.fr.push('calculateur rentabilité LinkedIn', 'ROI community manager SaaS', 'coût d’acquisition organique', 'les réseaux sociaux rapportent-ils des clients', 'calcul coût par lead réseaux sociaux');
+NAMES.social.en.push('organic social ROI calculator', 'cost per lead from social media', 'social media manager ROI for SaaS', 'B2B social media ROI calculator');
+NAMES.contenu.fr.push('rentabilité rédaction web', 'combien d’articles de blog par mois', 'calculateur ROI blog', 'coût d’un article SEO rentabilisé');
+NAMES.contenu.en.push('blog ROI calculator', 'content payback calculator', 'organic traffic to MRR calculator', 'SEO content budget calculator');
+Object.assign(QUERIES, {
+  sejour: { fr: ['combien de taxe de séjour pour un Airbnb', 'comment calculer la taxe de séjour d’un meublé non classé', 'taxe de séjour Paris 2026 montant', 'qui paie la taxe de séjour', 'Airbnb collecte-t-il la taxe de séjour', 'taxe de séjour pour un enfant', 'taxe de séjour chambre d’hôtes 2026'] },
+  nuits: { fr: ['combien de nuits peut-on louer sa résidence principale', 'comment compter la limite des 120 jours', 'Paris 90 jours location résidence principale', 'amende en cas de dépassement des 120 jours', 'Airbnb bloque-t-il après 120 nuits', 'comment prouver le nombre de nuits louées'], en: ['how does the Augusta rule work', 'can I rent my house for 14 days tax free', 'what happens if I rent my home for 15 days', 'Augusta rule for business owners', 'do I report Airbnb income under 14 days', 'Masters week rental tax free'] },
+  tva: { fr: ['quel taux de TVA pour une salle de bain', 'TVA 10 % ou 20 % pour une rénovation', 'TVA pompe à chaleur 2026', 'TVA chaudière gaz 2026', 'l’attestation de TVA réduite est-elle encore obligatoire', 'TVA travaux maison de moins de 2 ans', 'TVA panneaux solaires 2026'] },
+  marge: { fr: ['différence entre taux de marge et taux de marque', 'comment calculer un coefficient multiplicateur', 'calculer un prix de vente avec 30 % de marge', 'formule du taux de marque', 'passer d’un taux de marge à un taux de marque'], en: ['markup vs margin difference', 'how to calculate margin from cost', 'what markup gives a 30% margin', 'margin formula', 'how much should a contractor mark up materials', 'markup to margin chart'] },
+});
 // Bloc commun sous chaque outil : questions fréquentes, articles liés, autres outils
 function toolMore(t, lang, related) {
   const fr = lang === 'fr';
@@ -518,6 +625,17 @@ ${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}
 const toolPath = (t, lang) => (lang === 'fr' ? '/fr/outils/' : '/en/tools/') + (t.slug[lang] || t.slug.en);
 
 function toolBody(t, lang, related = []) {
+  return withBrief(toolBody0(t, lang, related), t, lang);
+}
+// GEO : réponse courte et citable en haut de chaque page d'outil, avec le pays et la date de vérification.
+function withBrief(html, t, lang) {
+  const G = require('./tool-geo'); const b = (G.BRIEF[t.id] || {})[lang]; if (!b) return html;
+  const fr = lang === 'fr'; const d = t.updated || t.date || '2026-11-30';
+  const day = new Date(d + 'T12:00:00Z').toLocaleDateString(fr ? 'fr-FR' : 'en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const box = `<section class="tk-brief" aria-labelledby="brief-${t.id}"><h2 id="brief-${t.id}">${fr ? 'En bref' : 'In short'}</h2><p>${b}</p><p class="tk-brief-meta">${fr ? 'Pour la France' : 'For the United States'} · ${G.COUNTRY[lang].label} · ${fr ? 'vérifié le' : 'checked'} <time datetime="${d}">${day}</time></p></section>`;
+  return html.replace(/(<header class="tk-head[\s\S]*?<\/header>)/, (m) => m + '\n' + box);
+}
+function toolBody0(t, lang, related = []) {
   const more = toolMore(t, lang, related);
   const ui = '<script src="/assets/js/tool-ui.js" defer></script>';
   if (t.id === 'hotes') return require('./calc-lcd').body(lang).replace(/<\/main>\s*$/, () => `${more}\n${ui}\n</main>`);
@@ -527,6 +645,8 @@ function toolBody(t, lang, related = []) {
   if (t.id === 'fees') return require('./fee-price').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   if (t.id === 'livret') return require('./welcome-book').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   if (t.id === 'co') return require('./change-order').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
+  if (t.id === 'sejour' || t.id === 'tva') return require('./new-tools')[t.id]().replace(/<\/main>\s*$/, () => `${more}\n</main>`);
+  if (t.id === 'nuits') return require('./new-tools').nuits(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   const c = t[lang]; const fr = lang === 'fr';
   return require('./prerender-tools').inject(`<main class="s-page s-tool" data-tool="${t.id}" data-lang="${lang}">
 ${require('./tools-ui').toolHead(t.id, lang, c.title, c.intro)}
@@ -548,4 +668,4 @@ ${ui}
 </main>`, t.id, lang, c.fields);
 }
 
-module.exports = { PAGES, CONTENT, TOOLS, SEO, NAMES, QUERIES, toolPath, toolBody, contactForm, toolsFor, langsOf };
+module.exports = { TITLES, PAGES, CONTENT, TOOLS, SEO, NAMES, QUERIES, toolPath, toolBody, contactForm, toolsFor, langsOf };

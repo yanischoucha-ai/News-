@@ -11,7 +11,7 @@ def font(w, sz):
     return ImageFont.load_default()
 data = json.loads(subprocess.check_output(['node', '-e', """
 const EX=require('./scripts/extras.js');const U=require('./scripts/tools-ui.js');
-console.log(JSON.stringify(EX.TOOLS.map(t=>({id:t.id,fr:t.fr?t.fr.title:null,en:t.en.title,pts:{fr:(U.META[t.id]||{}).fr||[],en:(U.META[t.id]||{}).en||[]}}))))"""], cwd=ROOT))
+console.log(JSON.stringify(EX.TOOLS.map(t=>({id:t.id,fr:t.fr?t.fr.title:null,en:t.en?t.en.title:null,pts:{fr:(U.META[t.id]||{}).fr||[],en:(U.META[t.id]||{}).en||[]}}))))"""], cwd=ROOT))
 G = (10, 122, 68)
 def wrap(d, text, f, maxw):
     words, lines, cur = text.split(), [], ''
@@ -34,7 +34,7 @@ def make(title, pts, kicker, foot, out):
     im.save(out, optimize=True)
 for t in data:
     if t['fr']: make(t['fr'], t['pts']['fr'], 'Outil gratuit', 'Sans inscription · rien n’est envoyé', f'{ROOT}/assets/img/og/tool-{t["id"]}-fr.png')
-    make(t['en'], t['pts']['en'], 'Free tool', 'No signup · nothing is uploaded', f'{ROOT}/assets/img/og/tool-{t["id"]}-en.png')
-make('Outils gratuits pour hôtes, artisans et SaaS', ['Rapport photo PDF de chantier ou d’état des lieux', 'Rentabilité Airbnb, tarif horaire, appels manqués', 'Calcul dans votre navigateur'], 'Boîte à outils', 'Gratuit · sans inscription', f'{ROOT}/assets/img/og/tools-fr.png')
-make('Free tools for hosts, contractors and SaaS', ['Change order form, STR hours log, photo report', 'Airbnb profit, hourly rate, missed calls', 'Runs in your browser'], 'Toolbox', 'Free · no signup', f'{ROOT}/assets/img/og/tools-en.png')
+    if t['en']: make(t['en'], t['pts']['en'], 'Free tool', 'No signup · nothing is uploaded', f'{ROOT}/assets/img/og/tool-{t["id"]}-en.png')
+make('Outils gratuits pour hôtes, artisans et SaaS', ['Taxe de séjour, compteur 120 nuits, TVA travaux', 'Rapport photo, avenant, factures impayées', 'Calcul dans votre navigateur'], 'Boîte à outils', 'Gratuit · sans inscription', f'{ROOT}/assets/img/og/tools-fr.png')
+make('Free tools for hosts, contractors and SaaS', ['Augusta rule tracker, markup vs margin, lien deadlines', 'Change order form, photo report, STR hours log', 'Runs in your browser'], 'Toolbox', 'Free · no signup', f'{ROOT}/assets/img/og/tools-en.png')
 print('ok', len(data) * 2 + 2)

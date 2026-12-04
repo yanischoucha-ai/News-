@@ -93,6 +93,16 @@
         ? (fr ? 'Un client reste en moyenne ' + nf.format(life) + ' mois mais il en faut ' + nf.format(pay) + ' pour récupérer son coût : l’acquisition perd de l’argent.' : 'A customer stays ' + nf.format(life) + ' months on average but payback takes ' + nf.format(pay) + ': acquisition loses money.')
         : (fr ? 'Le coût d’un client est récupéré en ' + nf.format(pay) + ' mois, pour une durée de vie moyenne de ' + nf.format(life) + ' mois. Pour le récupérer en 12 mois, votre CAC ne doit pas dépasser ' + cur.format(gp * 12) + '.' : 'You recover the cost of a customer in ' + nf.format(pay) + ' months, against an average lifetime of ' + nf.format(life) + ' months. To recover it within 12 months, CAC must stay under ' + cur.format(gp * 12) + '.'));
       table(fr ? 'Ce que change le churn' : 'What churn changes', ['Churn', 'LTV', 'LTV / CAC'], gp > 0 && cac > 0 ? [1, 3, 5, 8].map(function (c) { return [c + ' %', cur.format(gp / (c / 100)), nf.format(gp / (c / 100) / cac) + '×']; }) : []);
+    } else if (id === 'marge') {
+      var co = v('cost'), pr = v('price'), tg = v('target') / 100, mg = pr - co;
+      var p2 = function (x) { return new Intl.NumberFormat(fr ? 'fr-FR' : 'en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 }).format(x); };
+      var pc = function (x) { return fr ? p2(x * 100) + ' %' : p2(x * 100) + '%'; };
+      set(0, co > 0 && pr > 0 ? money2(mg) : na); set(1, co > 0 && pr > 0 ? pc(mg / co) : na); set(2, pr > 0 ? pc(mg / pr) : na); set(3, co > 0 && pr > 0 ? p2(pr / co) : na);
+      var need = tg > 0 && tg < 1 && co > 0 ? co / (1 - tg) : 0;
+      verdict(!(co > 0 && pr > 0) ? '' : (fr
+        ? 'Une majoration de ' + pc(mg / co) + ' sur le coût ne laisse que ' + pc(mg / pr) + ' du prix de vente. ' + (need ? 'Pour garder ' + pc(tg) + ' du prix (taux de marque), vendez ' + money2(need) + ' HT, soit un coefficient de ' + p2(need / co) + ' (majoration de ' + pc(need / co - 1) + ').' : '')
+        : 'A ' + pc(mg / co) + ' markup on cost leaves only ' + pc(mg / pr) + ' of the selling price as margin. ' + (need ? 'To keep a ' + pc(tg) + ' margin, charge ' + money2(need) + ', a ' + p2(need / co) + '× multiplier (' + pc(need / co - 1) + ' markup).' : '')));
+      table(fr ? 'Taux de marque visé : coefficient et prix pour ce coût' : 'Target margin: markup and price for this cost', fr ? ['Taux de marque visé', 'Coefficient', 'Majoration sur le coût', 'Prix de vente HT'] : ['Target margin', 'Multiplier', 'Markup on cost', 'Selling price'], co > 0 ? [10, 15, 20, 25, 30, 35, 40, 50].map(function (m) { var k = 1 / (1 - m / 100); return [fr ? m + ' %' : m + '%', p2(k), pc(k - 1), money2(co * k)]; }) : []);
     }
   }
   root.addEventListener('submit', function (e) { e.preventDefault(); });

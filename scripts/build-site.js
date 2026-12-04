@@ -214,11 +214,13 @@ ${a.desc ? `<p>${esc(a.desc)}</p>` : ''}
 };
 
 // ── Pages générées ───────────────────────────────────────────────────────────
-function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website', current, ogImage = '/assets/img/og-default.png', single = false }) {
+function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website', current, ogImage = '/assets/img/og-default.png', single = false, region = false }) {
+  // region : pages d'outils, ciblées par pays (France en français, États-Unis en anglais)
+  const HL = region ? { fr: 'fr-FR', en: 'en-US' } : { fr: 'fr', en: 'en' };
   const url = DOMAIN + urlPath;
   return `<!doctype html>
 <!-- Page générée par scripts/build-site.js — ne pas éditer à la main (modifier scripts/site-config.js) -->
-<html lang="${lang}">
+<html lang="${region ? HL[lang] : lang}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -227,8 +229,8 @@ function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website'
   <meta name="robots" content="${ROBOTS}">
   ${feedLink(lang)}
   <link rel="canonical" href="${url}">
-  ${single ? '' : `<link rel="alternate" hreflang="fr" href="${DOMAIN}${alt.fr}">
-  <link rel="alternate" hreflang="en" href="${DOMAIN}${alt.en}">`}${urlPath === '/fr' || urlPath === '/en' ? `\n  <link rel="alternate" hreflang="x-default" href="${DOMAIN}/">` : ''}
+  ${single ? '' : `<link rel="alternate" hreflang="${HL.fr}" href="${DOMAIN}${alt.fr}">
+  <link rel="alternate" hreflang="${HL.en}" href="${DOMAIN}${alt.en}">`}${region ? `\n  <meta property="og:locale" content="${HL[lang].replace('-', '_')}">` : ''}${urlPath === '/fr' || urlPath === '/en' ? `\n  <link rel="alternate" hreflang="x-default" href="${DOMAIN}/">` : ''}
   <meta property="og:site_name" content="${BRAND}">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(desc)}">
@@ -261,7 +263,7 @@ const jItem = (a, lang, withDesc) => `<a class="j-item${imgOf(a.slug) ? ' has-im
 
 
 // Exemple chiffré d'un calculateur (valeurs par défaut), pour llms.txt.
-const toolExample = (t) => { if (t.custom || !t.en.fields || t.id === 'hotes') return ''; try { const v = require('./prerender-tools').prerender(t.id, 'en', t.en.fields).verdict; return v ? ` Worked example with the default inputs: ${v}` : ''; } catch (e) { return ''; } };
+const toolExample = (t, l = 'en') => { if (t.custom || !t[l] || !t[l].fields || t.id === 'hotes') return ''; try { const v = require('./prerender-tools').prerender(t.id, l, t[l].fields).verdict; return v ? (l === 'fr' ? ` Exemple avec les valeurs par défaut : ${v}` : ` Worked example with the default inputs: ${v}`) : ''; } catch (e) { return ''; } };
 const TOOLS_UPDATED = '2026-11-30'; // dernière refonte des outils : à changer quand un outil change vraiment
 const parisToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
 
@@ -299,7 +301,7 @@ function buildToolsIndex(lang) {
   const alt = { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') };
   const title = fr ? 'Outils gratuits pour hôtes, artisans et éditeurs de SaaS' : 'Free tools for hosts, contractors and SaaS founders';
   const desc = fr ? 'Outils gratuits sans inscription : rapport photo PDF de chantier ou d’état des lieux, rentabilité Airbnb, coût d’un appel manqué, tarif horaire artisan, CAC.' : 'Free tools, no signup: change order form, short-term rental hours log, photo report PDF, Airbnb profit, contractor hourly rate and SaaS CAC calculators.';
-  wr(p.slice(1) + '/index.html', shell({ lang, title: `${fr ? 'Outils gratuits pour hôtes, artisans et SaaS' : 'Free tools for hosts, contractors and SaaS'} | ${BRAND}`, desc, urlPath: p, alt, current: 'tools', ogImage: `/assets/img/og/tools-${lang}.png`, body: TUI.indexBody(EX, lang, esc), jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url: DOMAIN + p, inLanguage: T[lang].locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } }, ...TUI.indexLd(EX, lang, DOMAIN, title)] }));
+  wr(p.slice(1) + '/index.html', shell({ lang, title: `${fr ? 'Outils gratuits pour hôtes, artisans et SaaS' : 'Free tools for hosts, contractors and SaaS'} | ${BRAND}`, desc, urlPath: p, alt, current: 'tools', region: true, ogImage: `/assets/img/og/tools-${lang}.png`, body: TUI.indexBody(EX, lang, esc), jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url: DOMAIN + p, inLanguage: T[lang].locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } }, ...TUI.indexLd(EX, lang, DOMAIN, title)] }));
 }
 
 function pillarExtras(lang, cat, list) {
@@ -486,17 +488,18 @@ function buildHome() {
 // ── Sitemap ──────────────────────────────────────────────────────────────────
 function buildSitemap(published) {
   const latest = published.map((a) => a.date).sort().pop() || new Date().toISOString().slice(0, 10);
-  const url = (loc, lastmod, freq, prio, alt) => `  <url>
+  const url = (loc, lastmod, freq, prio, alt, hl = { fr: 'fr', en: 'en' }) => `  <url>
     <loc>${DOMAIN}${loc}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>${freq}</changefreq>
-    <priority>${prio}</priority>${alt ? `\n    <xhtml:link rel="alternate" hreflang="fr" href="${DOMAIN}${alt.fr}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${DOMAIN}${alt.en}"/>` : ''}
+    <priority>${prio}</priority>${alt ? `\n    <xhtml:link rel="alternate" hreflang="${hl.fr}" href="${DOMAIN}${alt.fr}"/>\n    <xhtml:link rel="alternate" hreflang="${hl.en}" href="${DOMAIN}${alt.en}"/>` : ''}
   </url>`;
   const out = [url('/', latest, 'daily', '1.0'), url('/fr', latest, 'daily', '0.9', { fr: '/fr', en: '/en' }), url('/en', latest, 'daily', '0.9', { fr: '/fr', en: '/en' })];
   CATS.forEach((c) => ['fr', 'en'].forEach((l) => out.push(url(catPath(l, c.id), latest, 'daily', '0.7', { fr: catPath('fr', c.id), en: catPath('en', c.id) }))));
   Object.values(PAGES).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], latest, 'yearly', '0.3', pg))));
-  out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }));
-  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => out.push(url(EX.toolPath(t, l), t.updated || latest, 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }))));
+  const HLR = { fr: 'fr-FR', en: 'en-US' };
+  out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR));
+  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => out.push(url(EX.toolPath(t, l), t.updated || latest, 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR))));
   published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), modifiedOf(a), 'monthly', '0.8')));
   wr('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${out.join('\n')}\n</urlset>\n`);
 }
@@ -546,8 +549,11 @@ ${L('en').join('\n') || '- (coming)'}
 ## Articles (Français)
 ${L('fr').join('\n') || '- (à venir)'}
 
-## Free tools (run in the browser, no signup)
-${EX.TOOLS.map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${t.en.desc}${toolExample(t)}${EX.NAMES[t.id] ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].en ? ' People ask: ' + EX.QUERIES[t.id].en.join('; ') + '.' : ''} ${t.fr ? `Français : [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')})${EX.NAMES[t.id] && EX.NAMES[t.id].fr ? ' (aussi : ' + EX.NAMES[t.id].fr.join(' ; ') + ')' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].fr ? ' Questions en français : ' + EX.QUERIES[t.id].fr.join(' ; ') + '.' : ''}.` : 'US edition only.'}`).join('\n')}
+## Free tools, United States edition (English, US federal and state rules, dollars)
+${EX.toolsFor('en').map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${(require('./tool-geo').BRIEF[t.id] || {}).en || t.en.desc}${toolExample(t, 'en')}${EX.NAMES[t.id] && EX.NAMES[t.id].en ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].en ? ' People ask: ' + EX.QUERIES[t.id].en.join('; ') + '.' : ''}`).join('\n')}
+
+## Outils gratuits, édition France (français, règles françaises, euros)
+${EX.toolsFor('fr').map((t) => `- [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')}) : ${(require('./tool-geo').BRIEF[t.id] || {}).fr || t.fr.desc}${toolExample(t, 'fr')}${EX.NAMES[t.id] && EX.NAMES[t.id].fr ? ' Aussi cherché sous : ' + EX.NAMES[t.id].fr.join(' ; ') + '.' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].fr ? ' Questions fréquentes : ' + EX.QUERIES[t.id].fr.join(' ; ') + '.' : ''}`).join('\n')}
 
 ## Publisher and its products (disclosed)
 ${BRAND} is published by AlturaCom (https://alturacom-production.odoo.com), a digital agency. The same company makes the products below; articles mention them rarely, only when the subject calls for it, and always flag them as published by the same company. They are new and have no customer testimonials or results to report.
@@ -636,7 +642,7 @@ function applyNoindex() {
 
 function buildTool(t, lang, listed) {
   const c = t[lang]; const urlPath = EX.toolPath(t, lang);
-  const alt = t.langs ? { fr: TOOL_HOME('fr'), en: urlPath } : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
+  const alt = t.langs ? (t.langs.includes('en') ? { fr: TOOL_HOME('fr'), en: urlPath } : { fr: urlPath, en: TOOL_HOME('en') }) : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
   const mine = listed.filter((a) => a.lang === lang);
   const picked = mine.filter((a) => (t.articles || []).includes(a.slug));
   const related = [...picked, ...mine.filter((a) => a.cat === (t.cat || t.id) && !picked.includes(a))].slice(0, 5).map((a) => ({ url: prettyUrl(a.slug), title: esc(a.title) }));
@@ -646,15 +652,15 @@ function buildTool(t, lang, listed) {
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[BRAND, `/${lang}`], [lang === 'fr' ? 'Outils gratuits' : 'Free tools', TOOL_HOME(lang)], [c.title, urlPath]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) },
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
-    lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, single: !!t.langs, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
-    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: [...EX.NAMES[t.id][lang], ...((EX.QUERIES[t.id] || {})[lang] || [])].join(', ') } : {}), description: c.desc, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: t.updated || TOOLS_UPDATED, isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
+    lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, single: !!t.langs, region: true, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: [...EX.NAMES[t.id][lang], ...((EX.QUERIES[t.id] || {})[lang] || [])].join(', ') } : {}), description: c.desc, abstract: (require('./tool-geo').BRIEF[t.id] || {})[lang] || c.desc, url: DOMAIN + urlPath, inLanguage: lang === 'fr' ? 'fr-FR' : 'en-US', countriesSupported: lang === 'fr' ? 'FR' : 'US', areaServed: { '@type': 'Country', name: lang === 'fr' ? 'France' : 'United States' }, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: t.updated || TOOLS_UPDATED, isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
   }));
 }
 
 function buildSearchIndex(published) {
   const idx = [];
   published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => idx.push({ t: a.title, d: a.desc || '', u: prettyUrl(a.slug), l: a.lang }));
-  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => idx.push({ t: t[l].title, d: t[l].desc, u: EX.toolPath(t, l), l })));
+  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => idx.push({ t: t[l].title, d: t[l].desc, u: EX.toolPath(t, l), l, k: ((EX.NAMES[t.id] || {})[l] || []).concat((EX.QUERIES[t.id] || {})[l] || []).join(' ') })));
   wr('assets/data/search.json', JSON.stringify(idx));
 }
 

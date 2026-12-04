@@ -155,6 +155,36 @@ ${panel(p, 56, 58, 400, 334, fr ? 'Délai de récupération' : 'Payback period',
 ${chip(p, 484, 96, 180, 'CAC', fr ? '300 €' : '$400', false)}
 ${chip(p, 484, 194, 180, 'LTV', fr ? '1 600 €' : '$2,133', false)}
 ${chip(p, 484, 292, 180, 'LTV / CAC', fr ? '5,3×' : '5.3×', true)}`); },
+
+  sejour: () => { const p = PAL.hotes; const rows = [['Non classé (5 %)', '8,13 €', 1], ['3 étoiles', '5,53 €', .68], ['2 étoiles', '3,25 €', .4]];
+    return frame(p, `
+${panel(p, 56, 58, 400, 334, 'Taxe de séjour · Paris', '48,78 €', '3 nuits · 2 adultes · 1 enfant exonéré', `${T(84, 250, 'Par adulte et par nuit', 14, { w: 700, c: '#3b423d' })}
+${rows.map(([n, v, k], i) => `${T(84, 282 + i * 34, n, 14, { c: '#3b423d' })}${R(214, 271 + i * 34, 150 * k, 14, 7, i ? p.ac + '88' : p.ac)}${T(428, 282 + i * 34, v, 15, { w: 800, c: p.dk, a: 'end' })}`).join('')}`, 54)}
+${chip(p, 484, 96, 180, 'Coût par pers./nuit', '50,00 €', false)}
+${chip(p, 484, 194, 180, 'Taxes additionnelles', '+ 225 %', false)}
+${chip(p, 484, 292, 180, 'Si classé 3 étoiles', '33,18 €', true)}`); },
+
+  nuits: (lang) => { const p = PAL.hotes, fr = lang === 'fr'; const L = fr ? 90 : 14, used = fr ? 67 : 9; const cells = fr ? 30 : 14;
+    const grid = Array.from({ length: cells }, (_, i) => { const x = 84 + (i % 10) * 34, y = 214 + Math.floor(i / 10) * 34; const on = fr ? i < 22 : i < used; return R(x, y, 26, 26, 6, on ? p.ac : p.soft); }).join('');
+    return frame(p, `
+${panel(p, 56, 58, 400, 334, fr ? 'Nuits louées en 2026' : 'Rental days in 2026', fr ? `${used} / ${L}` : `${used} / 14`, fr ? 'Paris : limite de 90 jours' : '5 tax-free days left', `${grid}${T(84, 342 + (fr ? 0 : -34), fr ? 'Airbnb 41 · Booking 18 · Direct 8' : 'Airbnb 6 · Business 3', 13, { c: '#5b635d' })}`, 54)}
+${chip(p, 484, 96, 180, fr ? 'Restant' : 'Days left', fr ? '23 nuits' : '5 days', false)}
+${chip(p, 484, 194, 180, fr ? 'Alerte' : 'Rent logged', fr ? 'à 80 %' : '$6,300', false)}
+${chip(p, 484, 292, 180, fr ? 'Amende max.' : 'Day 15', fr ? '15 000 €' : 'All taxable', true)}`); },
+
+  tva: () => { const p = PAL.artisans; const opts = [['5,5 %', 'Rénovation énergétique', 0], ['10 %', 'Amélioration, entretien', 1], ['20 %', 'Neuf, extension, local pro', 0]];
+    return frame(p, `
+${panel(p, 56, 58, 400, 334, 'Taux de TVA des travaux', '10 %', 'logement de plus de 2 ans', `${opts.map(([r, t, on], i) => `${R(84, 228 + i * 50, 344, 40, 10, on ? p.soft : '#f4f6f8', on ? ` stroke="${p.ac}" stroke-width="2"` : '')}${T(104, 254 + i * 50, r, 17, { w: 800, c: on ? p.ac : '#5b635d' })}${T(176, 254 + i * 50, t, 15, { c: '#3b423d' })}`).join('')}`, 58)}
+${chip(p, 484, 96, 180, 'Montant HT', '8 000 €', false)}
+${chip(p, 484, 194, 180, 'TTC à 10 %', '8 800 €', false)}
+${chip(p, 484, 292, 180, 'Économie vs 20 %', '800 €', true)}`); },
+
+  marge: (lang) => { const p = PAL.artisans, fr = lang === 'fr';
+    return frame(p, `
+${panel(p, 56, 58, 400, 334, fr ? 'Coût 100 € · vente 130 €' : 'Cost $100 · price $130', fr ? '23,08 %' : '23.08%', fr ? 'de taux de marque (sur le prix)' : 'margin (on the price)', `${R(84, 258, 344, 34, 8, p.soft)}${R(84, 258, 344 * 100 / 130, 34, 8, '#B9C7D8')}${T(96, 281, fr ? 'Coût 100 €' : 'Cost $100', 14, { w: 700, c: p.dk })}${T(420, 281, fr ? '30 €' : '$30', 14, { w: 800, c: p.ac, a: 'end' })}${T(84, 326, fr ? 'Taux de marge 30 % ≠ taux de marque 30 %' : '30% markup ≠ 30% margin', 15, { w: 700, c: '#B3261E' })}`)}
+${chip(p, 484, 96, 180, fr ? 'Taux de marge' : 'Markup', fr ? '30,00 %' : '30.00%', false)}
+${chip(p, 484, 194, 180, fr ? 'Coefficient' : 'Multiplier', fr ? '1,30' : '1.30×', false)}
+${chip(p, 484, 292, 180, fr ? 'Pour 25 % de marque' : 'For a 25% margin', fr ? '133,33 €' : '$133.33', true)}`); },
 };
 
 if (require.main === module) {

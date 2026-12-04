@@ -12,6 +12,10 @@ const ICON = {
   lien: '<path d="M7 3h10v18l-5-3-5 3z"/><path d="M12 7v6"/><circle cx="12" cy="15.6" r=".6"/>',
   fees: '<path d="M20 12l-8 8-8-8V4h8z"/><circle cx="8" cy="8" r="1.4"/><path d="M11 14l4-4"/>',
   saas: '<path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/>',
+  sejour: '<path d="M4 8a2 2 0 0 0 0 4v4h16v-4a2 2 0 0 0 0-4V4H4z" transform="translate(0 2)"/><path d="M10 9h4M10 13h4"/>',
+  nuits: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/><path d="M14.5 13.2a2.6 2.6 0 1 0 1.8 3.6 2.1 2.1 0 0 1-1.8-3.6z"/>',
+  tva: '<circle cx="12" cy="12" r="8.5"/><path d="M9 15l6-6"/><circle cx="9.3" cy="9.3" r="1.1"/><circle cx="14.7" cy="14.7" r="1.1"/>',
+  marge: '<path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/>',
 };
 const icon = (id, cls = 'tl-ico') => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[id] || ICON.saas}</svg></span>`;
 
@@ -28,9 +32,13 @@ const META = {
   co: { who: ['artisans'], fr: ['Lignes HT, TVA et nouveau montant du marché', 'Le client signe sur votre téléphone', 'Photos et nouveau délai dans le PDF'], en: ['Line items, markup, new contract total', 'Customer signs on your phone', 'Photos and new completion date in the PDF'] },
   lien: { who: ['artisans'], fr: ['Pénalités de retard et indemnité de 40 €', 'Relances et mise en demeure en PDF', 'Toutes vos factures impayées et la prochaine étape'], en: ['Lien deadlines for CA, TX, FL and NY', 'Reminder and final notice letters in PDF', 'Every unpaid job and its next deadline'] },
   fees: { who: ['hotes'], fr: ['Airbnb 15,5 %, Abritel et Booking intégrés', 'Prix et frais de ménage par plateforme', 'Ce que rapporte la réservation directe'], en: ['Airbnb 15.5% and Vrbo 12% built in', 'Price and cleaning fee per channel', 'What a direct booking saves'] },
+  sejour: { who: ['hotes'], fr: ['Barème 2026 et taxes additionnelles', 'Meublé non classé : pourcentage et plafond', 'Paris préréglé, mineurs exonérés'] },
+  nuits: { who: ['hotes'], fr: ['Limite de 120 ou 90 jours', 'Airbnb, Booking, Abritel et direct additionnés', 'Alerte avant la limite, export pour la mairie'], en: ['14 tax-free rental days countdown', 'Airbnb, Vrbo, direct and business use added up', 'Personal-use check and CSV export'] },
+  tva: { who: ['artisans'], fr: ['Taux 5,5 %, 10 % ou 20 % en 3 questions', 'Calcul HT, TVA et TTC', 'Mention à faire certifier sur le devis'] },
+  marge: { who: ['artisans'], fr: ['Taux de marge, taux de marque, coefficient', 'Prix pour garder la marge visée', 'Tableau des coefficients'], en: ['Markup, margin and multiplier', 'Price for a target margin', 'Markup-to-margin table'] },
   saas: { who: ['saas'], fr: ['CAC et délai de récupération', 'LTV et ratio LTV / CAC', 'Avec vos propres chiffres'], en: ['CAC and payback period', 'LTV and LTV / CAC ratio', 'With your own numbers'] },
 };
-const KIND = { livret: { fr: 'Générateur de PDF', en: 'PDF maker' }, photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, lien: { fr: 'Suivi des impayés', en: 'Deadlines + letters' }, _: { fr: 'Calculateur', en: 'Calculator' } };
+const KIND = { nuits: { fr: 'Compteur', en: 'Day counter' }, tva: { fr: 'Assistant TVA', en: 'VAT helper' }, livret: { fr: 'Générateur de PDF', en: 'PDF maker' }, photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, lien: { fr: 'Suivi des impayés', en: 'Deadlines + letters' }, _: { fr: 'Calculateur', en: 'Calculator' } };
 const kind = (t, lang) => (KIND[t.id] || KIND._)[lang];
 const go = (t, lang) => t[lang].go || (lang === 'fr' ? 'Ouvrir le calculateur →' : 'Open the calculator →');
 const whoTags = (t, lang) => (META[t.id] ? META[t.id].who : []).map((w) => `<span class="tl-who">${WHO[w][lang]}</span>`).join('');
@@ -52,12 +60,14 @@ function feature(EX, t, lang, esc, eager) {
 const BADGES = { fr: ['Gratuit', 'Sans inscription', 'Rien n’est envoyé', 'Téléphone et ordinateur'], en: ['Free', 'No signup', 'Nothing is uploaded', 'Phone and computer'] };
 const IDX_FAQ = {
   fr: [
+    ['Pourquoi les outils ne sont-ils pas les mêmes en France et aux États-Unis ?', 'Parce que les règles diffèrent : la taxe de séjour, la limite des 120 nuits ou la TVA des travaux n’existent qu’en France, les délais de privilège (mechanics lien) ou la règle des 14 jours de l’IRS qu’aux États-Unis. Chaque édition suit la loi, la monnaie et les sources officielles de son pays.'],
     ['Ces outils sont-ils vraiment gratuits ?', 'Oui, sans inscription, sans limite et sans version payante cachée. Ils sont édités par la même société que ce média, qui développe aussi des logiciels pour hôtes et artisans : c’est indiqué sur chaque page concernée.'],
     ['Mes chiffres ou mes photos sont-ils envoyés quelque part ?', 'Non. Les calculs et la création des PDF se font dans votre navigateur. Rien de ce que vous saisissez n’est envoyé sur nos serveurs.'],
     ['D’où viennent les taux utilisés ?', 'Des sources officielles citées sur chaque outil (Service-Public, URSSAF, IRS, SSA…), avec leur date de vérification. Les autres valeurs affichées sont des exemples à remplacer par les vôtres.'],
     ['Puis-je partager un résultat ?', 'Oui : chaque calculateur propose un lien qui reprend vos chiffres, et un bouton pour imprimer ou enregistrer en PDF. Le rapport photo se télécharge ou se partage directement depuis le téléphone.'],
   ],
   en: [
+    ['Why are the tools different in the US and France?', 'Because the rules are different: mechanics lien deadlines and the IRS 14-day rule exist only in the US, while the French tourist tax, the 120-night limit and French renovation VAT exist only in France. Each edition follows its own country’s law, currency and official sources.'],
     ['Are these tools really free?', 'Yes, with no signup, no limits and no hidden paid tier. They are published by the company behind this site, which also builds software for hosts and contractors; each relevant page says so.'],
     ['Are my numbers or photos sent anywhere?', 'No. Calculations and PDF creation run in your browser. Nothing you enter is sent to our servers.'],
     ['Where do the rates come from?', 'From official sources cited on each tool (IRS, SSA, Service-Public…), with the date they were checked. Other values shown are examples to replace with yours.'],
@@ -66,8 +76,8 @@ const IDX_FAQ = {
 };
 
 const AUD = {
-  hotes: { fr: ['Hôtes et conciergeries', 'Location courte durée : prix, frais des plateformes, livret, état des lieux, rentabilité.'], en: ['Hosts and co-hosts', 'Short-term rentals: pricing, platform fees, welcome book, inspections, profit, taxes.'] },
-  artisans: { fr: ['Artisans et entreprises de services', 'Devis, avenants, impayés, rapports photo, tarif horaire, appels manqués.'], en: ['Contractors and service businesses', 'Change orders, unpaid invoices, photo reports, hourly rate, missed calls.'] },
+  hotes: { fr: ['Hôtes et conciergeries', 'Taxe de séjour, limite des 120 nuits, prix Airbnb et Booking, livret d’accueil, rentabilité.'], en: ['Hosts and co-hosts', 'Welcome book, Airbnb and Vrbo fees, the 14-day rule, material participation, profit.'] },
+  artisans: { fr: ['Artisans et entreprises de services', 'Factures impayées, avenants, taux de TVA, marge, tarif horaire, rapport photo.'], en: ['Contractors and service businesses', 'Lien deadlines, change orders, markup vs margin, hourly rate, photo reports.'] },
   saas: { fr: ['Éditeurs de SaaS', 'Coût d’acquisition, rentabilité des réseaux sociaux et du contenu, avec vos chiffres.'], en: ['SaaS founders', 'Acquisition cost, social media and content ROI, with your own numbers.'] },
 };
 // Nom court et phrase d'accroche des cartes (le titre complet reste sur la page de l'outil et dans les données structurées).
@@ -83,6 +93,10 @@ const SHORT = {
   tarif: { fr: ['Tarif horaire artisan', 'Le tarif minimum de l’heure pour garder le revenu que vous visez.'], en: ['Contractor hourly rate', 'The minimum hourly rate to keep the pay you want.'] },
   social: { fr: ['ROI des réseaux sociaux (SaaS)', 'Ce que coûtent vos posts, les clients qu’ils amènent et le coût par client.'], en: ['SaaS social media ROI', 'What your posts cost, the customers they bring and the cost per customer.'] },
   contenu: { fr: ['ROI du contenu SEO (SaaS)', 'Le MRR apporté par vos articles et le mois où ils sont rentabilisés.'], en: ['SaaS content ROI', 'The MRR your articles bring and the month they pay back.'] },
+  sejour: { fr: ['Taxe de séjour 2026', 'Combien facturer à vos voyageurs : non classé, étoiles, taxes additionnelles, Paris préréglé.'] },
+  nuits: { fr: ['Compteur 120 / 90 nuits', 'Toutes vos plateformes additionnées pour ne pas dépasser la limite de votre résidence principale.'], en: ['Augusta rule 14-day tracker', 'Count rental days across every channel to keep the rent tax-free.'] },
+  tva: { fr: ['Taux de TVA des travaux', '5,5 %, 10 % ou 20 % en trois questions, le TTC et la mention du devis.'] },
+  marge: { fr: ['Taux de marge et de marque', 'Coefficient, taux de marge, taux de marque et prix pour garder votre marge.'], en: ['Markup vs margin', 'Markup, margin and the price to charge to keep your target margin.'] },
   saas: { fr: ['CAC et délai de récupération', 'Coût d’acquisition, délai de récupération et ratio LTV/CAC d’un SaaS.'], en: ['CAC payback', 'Acquisition cost, payback period and LTV/CAC for a SaaS.'] },
 };
 const il = (t, lang) => `/assets/img/tools/il-${t.id}-${lang}.svg`;
@@ -103,7 +117,13 @@ function appCard(EX, t, lang, esc, eager, dup, grp) {
 }
 function indexBody(EX, lang, esc) {
   const fr = lang === 'fr'; const all = EX.toolsFor(lang);
-  const by = (a) => all.filter((t) => (META[t.id] ? META[t.id].who : []).includes(a));
+  // Ordre par utilité pour chaque pays : d'abord les besoins fréquents et urgents (obligations, argent dû), ensuite les calculs ponctuels.
+  const ORDER = {
+    fr: { hotes: ['sejour', 'nuits', 'fees', 'livret', 'hotes', 'photo'], artisans: ['lien', 'co', 'tva', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
+    en: { hotes: ['livret', 'fees', 'nuits', 'strhours', 'hotes', 'photo'], artisans: ['lien', 'co', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
+  };
+  const rank = (a, id) => { const i = ORDER[lang][a].indexOf(id); return i < 0 ? 99 : i; };
+  const by = (a) => all.filter((t) => (META[t.id] ? META[t.id].who : []).includes(a)).sort((x, y) => rank(a, x.id) - rank(a, y.id));
   const groups = ['hotes', 'artisans', 'saas'].map((a) => [a, by(a)]).filter((g) => g[1].length);
   const seen = new Set(); let first = true;
   return `<main class="tl-page tx-page" data-f="all">

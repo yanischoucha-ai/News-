@@ -6,7 +6,7 @@
   fetch('/assets/data/search.json').then(function (r) { return r.json(); }).then(function (d) { idx = d.filter(function (x) { return x.l === lang; }); render(); });
   function render() {
     var words = norm(q.value).split(/\s+/).filter(Boolean); out.replaceChildren();
-    var res = idx.filter(function (x) { var h = norm(x.t + ' ' + x.d); return words.every(function (w) { return h.indexOf(w) > -1; }); });
+    var res = idx.filter(function (x) { var h = norm(x.t + ' ' + x.d + ' ' + (x.k || '')); return words.every(function (w) { return h.indexOf(w) > -1; }); });
     if (!words.length) res = idx;
     res.slice(0, 30).forEach(function (x) {
       var li = document.createElement('li'), a = document.createElement('a'); a.href = x.u; a.textContent = x.t;

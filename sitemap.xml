@@ -204,48 +204,48 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/rapport-photo-pdf</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/rapport-photo-pdf"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/rapport-photo-pdf"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/photo-report-pdf</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/rapport-photo-pdf"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/rapport-photo-pdf"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/change-order-form"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/change-order-form"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/change-order-form</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/change-order-form"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/change-order-form"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/str-material-participation-tracker</loc>
@@ -258,144 +258,188 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/airbnb-welcome-book-template"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-welcome-book-template"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/airbnb-welcome-book-template</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/airbnb-welcome-book-template"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-welcome-book-template"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/short-term-rental-profit-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/short-term-rental-profit-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/short-term-rental-profit-calculator</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/short-term-rental-profit-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/short-term-rental-profit-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/missed-call-cost-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/missed-call-cost-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/missed-call-cost-calculator</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/missed-call-cost-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/missed-call-cost-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/saas-social-media-roi-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/saas-social-media-roi-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/saas-social-media-roi-calculator</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/saas-social-media-roi-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/saas-social-media-roi-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/saas-content-roi-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/saas-content-roi-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/saas-content-roi-calculator</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/saas-content-roi-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/saas-content-roi-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/cac-payback-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/cac-payback-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/cac-payback-calculator</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/tools/cac-payback-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/cac-payback-calculator"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/calcul-taxe-de-sejour</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/compteur-nuits-120-jours-residence-principale</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compteur-nuits-120-jours-residence-principale"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/augusta-rule-14-day-rental-tracker"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/augusta-rule-14-day-rental-tracker</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compteur-nuits-120-jours-residence-principale"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/augusta-rule-14-day-rental-tracker"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/taux-tva-travaux-5-5-10-20</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/calcul-taux-de-marge-taux-de-marque</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calcul-taux-de-marge-taux-de-marque"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/markup-vs-margin-calculator"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/markup-vs-margin-calculator</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calcul-taux-de-marge-taux-de-marque"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/markup-vs-margin-calculator"/>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026</loc>
