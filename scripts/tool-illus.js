@@ -49,7 +49,7 @@ function qr(x, y, s) {
 }
 
 const L = {
-  photo: (lang) => { const p = PAL.all, fr = lang === 'fr'; return frame(p, `
+  photo: (lang, pal = 'artisans') => { const p = PAL[pal], fr = lang === 'fr'; return frame(p, `
 ${sheet(70, 46, 300, 380, -4, `${T(96, 86, fr ? 'Rapport photo' : 'Photo report', 22, { w: 800 })}${lines(96, 100, [180, 120], 14)}
 ${photo(96, 140, 118, 92, '#BFD6E6', '#7FA3BE')}${photo(226, 140, 118, 92, '#D9CBB8', '#A88E6E')}
 <circle cx="300" cy="190" r="26" fill="none" stroke="#D93A2B" stroke-width="4"/>
@@ -65,8 +65,8 @@ ${sheet(66, 40, 320, 390, -3, `${T(92, 82, fr ? 'AVENANT n° 1' : 'CHANGE ORDER 
 ${rows.map(([a, b], i) => `${T(92, 158 + i * 34, a, 15, { c: '#3b423d' })}${T(358, 158 + i * 34, b, 15, { w: 700, a: 'end' })}${R(92, 168 + i * 34, 266, 1.5, 1, '#e3e6e2')}`).join('')}
 ${R(92, 262, 266, 44, 10, p.soft)}${T(106, 290, fr ? 'Total de l’avenant' : 'This change', 15, { w: 700, c: p.dk })}${T(346, 290, fr ? '+563,20 €' : '+$728.00', 18, { w: 800, c: p.ac, a: 'end' })}
 ${T(92, 336, fr ? 'Bon pour accord' : 'Approved by', 13, { c: '#5b635d' })}${sign(102, 382, p.dk)}${R(92, 394, 140, 2, 1, '#cfd5cf')}`)}
-${chip(p, 420, 96, 240, fr ? 'Nouveau montant du marché' : 'New contract total', fr ? '24 563,20 €' : '$25,228.00', false)}
-${chip(p, 420, 194, 240, fr ? 'Nouveau délai' : 'New finish date', fr ? '+5 jours' : '+5 days', false)}
+${chip(p, 420, 96, 240, fr ? 'Nouveau montant du marché' : 'New contract total', fr ? '19 063,20 €' : '$25,228.00', false)}
+${chip(p, 420, 194, 240, fr ? 'TVA appliquée' : 'Copy for both sides', fr ? '10 %' : 'PDF', false)}
 <g filter="url(#s)">${R(420, 292, 240, 78, 16, p.dk)}</g>${check(452, 331, '#2E9E5B')}${T(478, 326, fr ? 'Signé par le client' : 'Signed by customer', 15, { w: 700, c: '#fff' })}${T(478, 348, fr ? 'sur votre téléphone' : 'on your phone', 13, { c: '#ffffffbb' })}`); },
 
   lien: (lang) => { const p = PAL.artisans, fr = lang === 'fr';
@@ -159,12 +159,19 @@ ${chip(p, 484, 292, 180, 'LTV / CAC', fr ? '5,3×' : '5.3×', true)}`); },
 
 if (require.main === module) {
   const EX = require('./extras');
+  // Version téléphone : même dessin recadré sur l'élément principal (carré, chiffre plus gros à l'écran).
+  const DOC = /^(photo|co|livret|strhours|lien-fr)/;
+  const out = (name, svg) => {
+    svg = svg.replace(/\n\s*/g, '\n').replace(/\n+/g, '\n');
+    fs.writeFileSync(path.join(OUT, `il-${name}.svg`), svg);
+    fs.writeFileSync(path.join(OUT, `il-${name}-m.svg`), svg.replace('viewBox="0 0 720 450"', DOC.test(name) ? 'viewBox="34 22 380 345"' : 'viewBox="38 30 436 396"'));
+  };
   let n = 0;
   ['fr', 'en'].forEach((lang) => EX.toolsFor(lang).forEach((t) => {
     if (!L[t.id]) { console.warn('pas d’illustration pour', t.id); return; }
-    const svg = L[t.id](lang).replace(/\n\s*/g, '\n').replace(/\n+/g, '\n');
-    fs.writeFileSync(path.join(OUT, `il-${t.id}-${lang}.svg`), svg); n++;
+    out(`${t.id}-${lang}`, L[t.id](lang)); n++;
+    if (t.id === 'photo') { out(`photo-${lang}-hotes`, L.photo(lang, 'hotes')); n++; }
   }));
-  console.log(n, 'illustrations écrites');
+  console.log(n, 'illustrations écrites (+ version téléphone)');
 }
 module.exports = { L };

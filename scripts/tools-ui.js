@@ -86,6 +86,7 @@ const SHORT = {
   saas: { fr: ['CAC et délai de récupération', 'Coût d’acquisition, délai de récupération et ratio LTV/CAC d’un SaaS.'], en: ['CAC payback', 'Acquisition cost, payback period and LTV/CAC for a SaaS.'] },
 };
 const il = (t, lang) => `/assets/img/tools/il-${t.id}-${lang}.svg`;
+const ilv = (t, lang, grp, m) => `/assets/img/tools/il-${t.id}-${lang}${t.id === 'photo' && grp === 'hotes' ? '-hotes' : ''}${m}.svg`;
 const FLAG = {
   fr: '<svg viewBox="0 0 30 20" aria-hidden="true"><rect width="10" height="20" fill="#1f4aa8"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#d6312b"/></svg>',
   en: '<svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><path d="M0 1.5h30M0 7.2h30M0 12.9h30M0 18.6h30" stroke="#c8312b" stroke-width="2.9"/><rect width="13" height="10.5" fill="#26407a"/></svg>',
@@ -96,9 +97,9 @@ function country(EX, lang) {
     return `<a href="${l === 'fr' ? '/fr/outils' : '/en/tools'}"${on ? ' aria-current="page"' : ` hreflang="${l}"`} lang="${l}">${FLAG[l]}<span><b>${l === 'fr' ? 'France' : 'United States'}</b><small>${l === 'fr' ? `En français · €, TVA, URSSAF · ${n} outils` : `In English · $, IRS, state law · ${n} tools`}</small></span>${on ? `<i>${fr ? 'Vous y êtes' : 'You are here'}</i>` : ''}</a>`; };
   return `<div class="tx-country" role="navigation" aria-label="${fr ? 'Pays' : 'Country'}"><p>${fr ? 'Votre pays : les outils suivent ses règles et sa monnaie' : 'Your country: each tool follows its rules and currency'}</p><div>${opt('fr')}${opt('en')}</div></div>`;
 }
-function appCard(EX, t, lang, esc, eager, dup) {
+function appCard(EX, t, lang, esc, eager, dup, grp) {
   const fr = lang === 'fr'; const [name, line] = (SHORT[t.id] || {})[lang] || [t[lang].title, t[lang].desc];
-  return `<li class="tx-card${dup ? ' tx-dup' : ''}"><a href="${EX.toolPath(t, lang)}" title="${esc(t[lang].title)}"><span class="tx-shot"><img src="${il(t, lang)}" width="720" height="450" alt="${fr ? 'Illustration avec un exemple de résultat : ' : 'Illustration with an example result: '}${esc(t[lang].title)}"${eager ? '' : ' loading="lazy"'} decoding="async"></span><span class="tx-body"><span class="tx-meta">${icon(t.id, 'tx-ico')}${kind(t, lang)}${t.fresh ? `<span class="tx-new">${fr ? 'Nouveau' : 'New'}</span>` : ''}</span><strong class="tx-name">${esc(name)}</strong><span class="tx-desc">${esc(line)}</span><span class="tx-go">${go(t, lang).replace(' →', '')}</span></span></a></li>`;
+  return `<li class="tx-card${dup ? ' tx-dup' : ''}"><a href="${EX.toolPath(t, lang)}" title="${esc(t[lang].title)}"><span class="tx-shot"><picture><source media="(max-width:43.99rem)" srcset="${ilv(t, lang, grp, '-m')}" width="436" height="396"><img src="${ilv(t, lang, grp, '')}" width="720" height="450" alt="${fr ? 'Illustration avec un exemple de résultat : ' : 'Illustration with an example result: '}${esc(t[lang].title)}"${eager ? '' : ' loading="lazy"'} decoding="async"></picture></span><span class="tx-body"><span class="tx-meta">${icon(t.id, 'tx-ico')}${kind(t, lang)}</span><strong class="tx-name">${esc(name)}</strong><span class="tx-desc">${esc(line)}</span><span class="tx-go">${go(t, lang).replace(' →', '')}</span></span></a></li>`;
 }
 function indexBody(EX, lang, esc) {
   const fr = lang === 'fr'; const all = EX.toolsFor(lang);
@@ -112,17 +113,19 @@ ${country(EX, lang)}
 <p class="tx-lead">${fr ? 'Choisissez votre métier, ouvrez un outil : un calcul avec vos chiffres ou un document PDF prêt à envoyer.' : 'Pick your trade, open a tool: a calculation with your numbers or a PDF ready to send.'}</p>
 <ul class="tl-promise">${BADGES[lang].map((b) => `<li>${b}</li>`).join('')}</ul>
 </header>
+<div class="tx-pick"><p>${fr ? 'Vous êtes :' : 'You are:'}</p>${groups.map(([a, l]) => `<button type="button" data-f="${a}" class="tx-g-${a}">${icon(a === 'artisans' ? 'tarif' : a, 'tx-ico')}<span><b>${AUD[a][lang][0]}</b><small>${l.length} ${fr ? 'outils' : 'tools'}</small></span></button>`).join('')}<button type="button" data-f="all" class="tx-pick-all">${fr ? `Voir les ${all.length} outils` : `See all ${all.length} tools`}</button></div>
 <nav class="tx-tabs" aria-label="${fr ? 'Choisir votre métier' : 'Choose your trade'}"><span>${fr ? 'Votre métier' : 'Your trade'}</span>
 <button type="button" data-f="all" aria-pressed="true">${fr ? 'Tous' : 'All'} <b>${all.length}</b></button>
 ${groups.map(([a, l]) => `<button type="button" data-f="${a}" aria-pressed="false">${icon(a === 'artisans' ? 'tarif' : a, 'tx-ico')}${WHO[a][lang]} <b>${l.length}</b></button>`).join('')}
 </nav>
 ${groups.map(([a, l]) => `<section class="tx-group tx-g-${a}" data-g="${a}" id="${fr ? 'pour-' : 'for-'}${a}">
 <h2>${AUD[a][lang][0]}</h2><p class="tx-sub">${AUD[a][lang][1]}</p>
-<ul class="tx-grid">${l.map((t) => { const dup = seen.has(t.id); seen.add(t.id); const c = appCard(EX, t, lang, esc, first, dup); first = false; return c; }).join('')}</ul></section>`).join('\n')}
+<ul class="tx-grid">${l.map((t) => { const dup = seen.has(t.id); seen.add(t.id); const c = appCard(EX, t, lang, esc, first, dup, a); first = false; return c; }).join('')}</ul></section>`).join('\n')}
+<p class="tx-more"><button type="button" data-f="all">${fr ? `Voir tous les outils (${all.length})` : `See all tools (${all.length})`}</button></p>
 <section class="tl-faq tx-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
-<script>(function(){var K='mb-tools-aud',m=document.querySelector('.tx-page'),b=document.querySelectorAll('.tx-tabs button'),g=document.querySelectorAll('.tx-group');function set(f,save){m.setAttribute('data-f',f);b.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false');});g.forEach(function(e){e.hidden=f!=='all'&&e.getAttribute('data-g')!==f;});if(save)try{localStorage.setItem(K,f);}catch(e){}}
-b.forEach(function(x){x.addEventListener('click',function(){set(x.getAttribute('data-f'),true);});});
-var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(f&&document.querySelector('.tx-tabs [data-f="'+f+'"]'))set(f,false);})();</script>
+<script>(function(){var K='mb-tools-aud',m=document.querySelector('.tx-page'),t=document.querySelectorAll('.tx-tabs button'),g=document.querySelectorAll('.tx-group');function set(f,save){m.setAttribute('data-f',f);t.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false');});g.forEach(function(e){e.hidden=f==='pick'||(f!=='all'&&e.getAttribute('data-g')!==f);});if(save)try{localStorage.setItem(K,f);}catch(e){}}
+m.addEventListener('click',function(e){var x=e.target.closest('button[data-f]');if(!x)return;var f=x.getAttribute('data-f');set(f,true);if(!x.closest('.tx-tabs'))m.querySelector('.tx-tabs').scrollIntoView({block:'start'});});
+var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(f&&document.querySelector('.tx-tabs [data-f="'+f+'"]'))set(f,false);else if(matchMedia('(max-width:43.99rem)').matches)set('pick',false);})();</script>
 </main>`;
 }
 function indexLd(EX, lang, DOMAIN, title) {
