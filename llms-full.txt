@@ -1085,7 +1085,7 @@ Pour un seul logement loué uniquement sur Airbnb, vous n'avez pas besoin d'un l
 À retenir (prix lus le 1er décembre 2026)
 
 - Beds24 facture 14,90 € par mois et par compte, plus 3 € par logement et 0,65 € par lien vers une plateforme, soit 27,80 € par mois pour 3 logements sur Airbnb et Booking (Beds24 (https://beds24.com/en/pricing/pricing)).
-- Smoobu affiche 29 € par mois plus 0,9 % de commission par réservation pour sa formule Professional Flex, avec 14 jours d'essai sans carte (Smoobu (https://www.smoobu.com/fr/tarifs/)).
+- Smoobu affiche 29 € par mois plus 0,9 % de commission par réservation pour sa formule Professional Flex, avec 14 jours d'essai sans carte (Smoobu (https://www.smoobu.com/fr/prix/)).
 - Le calendrier Airbnb importe les calendriers externes automatiquement toutes les 3 heures (aide Airbnb (https://www.airbnb.fr/help/article/99)).
 
 ## Ce qu'Airbnb fait déjà sans logiciel
@@ -1103,7 +1103,7 @@ Les éditeurs ne facturent pas la même chose : par compte, par logement, par li
 
 | Outil | Règle de prix (page officielle) | 1 logement | 3 logements | 10 logements |
 | Beds24 (https://beds24.com/en/pricing/pricing) | 14,90 € par compte + 3 € par logement + 0,65 € par lien de plateforme | 19,20 € | 27,80 € | 57,90 € |
-| Smoobu (https://www.smoobu.com/fr/tarifs/) | Professional Flex : 29 € par mois + 0,9 % par réservation ; 9,60 € par logement supplémentaire selon la FAQ | 29 € + 0,9 % | prix selon le nombre de logements choisi sur la page |
+| Smoobu (https://www.smoobu.com/fr/prix/) | Professional Flex : 29 € par mois + 0,9 % par réservation ; 9,60 € par logement supplémentaire selon la FAQ | 29 € + 0,9 % | prix selon le nombre de logements choisi sur la page |
 | Hospitable (https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs) | Essentials gratuit ; Professional 59 $ avec 2 logements inclus, +15 $ par logement ; Mogul 99 $ avec 3 inclus, +30 $ | 0 $ (Essentials) | 74 $ (Professional) | 179 $ (Professional) |
 | SuperHote (https://www.superhote.com/pricing) | Pas de prix public : devis après un appel | sur devis ; garantie satisfait ou remboursé de 60 jours |
 Calculs : Beds24 à 3 logements = 14,90 + 3 × 3 + 0,65 × 6 liens = 27,80 €. Hospitable Professional à 10 logements = 59 + 15 × 8 = 179 $. La formule Essentials d'Hospitable est gratuite avec des logements illimités, mais elle prend 2,5 % sur chaque ménage payé par son service, contre 1,5 % sur les formules payantes, avec un plafond de 5 $ (page tarifs Hospitable (https://hospitable.com/pricing)). Lodgify n'a pas pu être lu le 1er décembre : nous ne citons pas son prix.
