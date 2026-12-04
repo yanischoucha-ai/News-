@@ -64,6 +64,8 @@ Source Google : developers.google.com/search/docs/fundamentals/ai-optimization-g
 - Liens internes sans `.html`. Image d'illustration d'au moins 1200 px de large.
 - Après le push d'un article ou d'une mise à jour : attendre environ 2 minutes puis `node scripts/indexnow.js` (prévient Bing et les moteurs compatibles).
 - Ne pas créer de pages pour chaque variante d'une même requête, ne pas chercher de mentions artificielles.
+- **Titre Google (balise title, ajouté le 4 déc. 2026)** : 60 caractères maximum, mots de la requête en premier. Si le titre de l'article (H1) dépasse 60 caractères, le build ne garde que la partie avant les deux-points, ce qui peut faire perdre le mot-clé (« Meublé de tourisme classé F » au lieu de « pompe à chaleur… ») : ajouter alors une entrée dans `assets/data/seo.json` (`"title"`, et `"desc"` si la description dépasse 160 caractères) avec la requête en tête. La description fait 110 à 160 caractères et donne la réponse chiffrée.
+- **Audit avant chaque push** : `python3 scripts/seo-audit.py` après `update-editorial-clock.js`. Corriger chaque point signalé (titre trop long, description, image, JSON-LD, lien cassé, article orphelin, doublon possible) avant de commiter. Le manager le lance chaque jour et corrige ce qui reste.
 
 ### Compte rendu
 Ajouter pour chaque article : « actualité : événement, date, source » (ou « sujet durable »), « requête visée », sujets écartés et pourquoi.

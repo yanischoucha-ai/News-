@@ -25,6 +25,8 @@ const catById = (id) => CATS.find((c) => c.id === id) || CATS[0];
 
 // ── Images d'illustration (assets/data/images.json, photos libres de droits créditées) ──
 const IMAGES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/images.json'), 'utf8')); } catch (e) { return {}; } })();
+// Titres et descriptions pour Google (assets/data/seo.json), prioritaires sur le titre raccourci automatiquement
+const SEO = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/seo.json'), 'utf8')); } catch (e) { return {}; } })();
 const imgOf = (slug) => {
   const v = IMAGES[slug];
   if (!v) return null;
@@ -391,6 +393,15 @@ function processArticle(file, lang) {
   else html = html.replace('</head>', `  <meta property="og:site_name" content="${BRAND}">\n</head>`);
   if (!html.includes('assets/js/site.js')) html = html.replace('</body>', '  <script src="/assets/js/site.js" defer></script>\n</body>');
   html = html.replace(/<title>([^<]*?) \u2014 ([^<]*)<\/title>/, (m, a, b) => `<title>${shortTitle(a)} \u2014 ${b}</title>`);
+  {
+    const seo = SEO['/' + lang + '/' + path.basename(file)];
+    if (seo && seo.title) html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(seo.title)} \u2014 ${BRAND}</title>`);
+    if (seo && seo.desc) {
+      html = html.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(seo.desc)}">`);
+      html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(seo.desc)}">`);
+      html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${esc(seo.desc)}">`);
+    }
+  }
   // anciens articles : habillage ALTURA / Résidence Manager → Marge Brief
   const legacy = /<p class="meta">(ALTURA|Résidence Manager) ·/.test(html);
   if (legacy) {
