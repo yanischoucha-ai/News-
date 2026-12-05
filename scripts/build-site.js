@@ -264,7 +264,7 @@ const jItem = (a, lang, withDesc) => `<a class="j-item${imgOf(a.slug) ? ' has-im
 
 // Exemple chiffré d'un calculateur (valeurs par défaut), pour llms.txt.
 const toolExample = (t, l = 'en') => { if (t.custom || !t[l] || !t[l].fields || t.id === 'hotes') return ''; try { const v = require('./prerender-tools').prerender(t.id, l, t[l].fields).verdict; return v ? (l === 'fr' ? ` Exemple avec les valeurs par défaut : ${v}` : ` Worked example with the default inputs: ${v}`) : ''; } catch (e) { return ''; } };
-const TOOLS_UPDATED = '2026-11-30'; // dernière refonte des outils : à changer quand un outil change vraiment
+const TOOLS_UPDATED = '2026-12-05'; // dernière refonte des outils : à changer quand un outil change vraiment
 const parisToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
 
 function buildLangIndex(lang, published, schedule) {
@@ -494,16 +494,16 @@ function buildSitemap(published) {
   const latest = published.map((a) => a.date).sort().pop() || new Date().toISOString().slice(0, 10);
   const url = (loc, lastmod, freq, prio, alt, hl = { fr: 'fr', en: 'en' }) => `  <url>
     <loc>${DOMAIN}${loc}</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>${freq}</changefreq>
+${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${freq}</changefreq>
     <priority>${prio}</priority>${alt ? `\n    <xhtml:link rel="alternate" hreflang="${hl.fr}" href="${DOMAIN}${alt.fr}"/>\n    <xhtml:link rel="alternate" hreflang="${hl.en}" href="${DOMAIN}${alt.en}"/>` : ''}
   </url>`;
   const out = [url('/', latest, 'daily', '1.0'), url('/fr', latest, 'daily', '0.9', { fr: '/fr', en: '/en' }), url('/en', latest, 'daily', '0.9', { fr: '/fr', en: '/en' })];
   CATS.forEach((c) => ['fr', 'en'].forEach((l) => out.push(url(catPath(l, c.id), latest, 'daily', '0.7', { fr: catPath('fr', c.id), en: catPath('en', c.id) }))));
-  Object.values(PAGES).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], latest, 'yearly', '0.3', pg))));
+  // Pages fixes : pas de lastmod (une date qui bouge chaque jour sans changement réel fait ignorer les lastmod du site par Google). Recherche interne : noindex, hors sitemap.
+  Object.values(PAGES).filter((pg) => pg !== PAGES.search).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], null, 'yearly', '0.3', pg))));
   const HLR = { fr: 'fr-FR', en: 'en-US' };
   out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR));
-  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => out.push(url(EX.toolPath(t, l), t.updated || latest, 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR))));
+  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => out.push(url(EX.toolPath(t, l), t.updated || TOOLS_UPDATED, 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR))));
   published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), modifiedOf(a), 'monthly', '0.8')));
   wr('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${out.join('\n')}\n</urlset>\n`);
 }
@@ -634,7 +634,7 @@ function versionAssets() {
 
 // Pages mises en noindex (articles à réécrire) : meta robots + hors sitemap
 function applyNoindex() {
-  NOINDEX.forEach((slug) => {
+  [...NOINDEX, PAGES.search.fr + '.html', PAGES.search.en + '.html'].forEach((slug) => {
     const f = path.join(ROOT, slug.replace(/^\//, ''));
     if (!fs.existsSync(f)) return;
     let html = fs.readFileSync(f, 'utf8');
