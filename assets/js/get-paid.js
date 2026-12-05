@@ -1,12 +1,12 @@
-/* Kit « se faire payer » d'un contractor (États-Unis) : dates limites de privilège (CA, TX, FL, NY, GA, NC, WA, CO), lettres PDF, suivi des impayés.
+/* Kit « se faire payer » d'un contractor (États-Unis) : dates limites de privilège (CA, TX, FL, NY, GA, NC, WA, CO, AZ, IL, PA, OH, VA), lettres PDF, suivi des impayés.
    Données gardées dans ce navigateur (localStorage), rien n'est envoyé. */
 (function () {
   var D = window.MBDOC; if (!D) return;
   var $ = function (id) { return document.getElementById('gp-' + id); };
   var KEY = 'mb-get-paid-v1';
-  var JOBF = ['state', 'owner', 'address', 'job', 'total', 'paid', 'due', 'done', 'noc', 'single', 'home', 'rec', 'kind', 'by'];
+  var JOBF = ['state', 'owner', 'address', 'job', 'total', 'paid', 'due', 'done', 'noc', 'single', 'home', 'res', 'rec', 'kind', 'by'];
   var BIZ = ['company', 'license', 'contact', 'caddr', 'signer'];
-  var NAME = { CA: 'California', TX: 'Texas', FL: 'Florida', NY: 'New York', GA: 'Georgia', NC: 'North Carolina', WA: 'Washington', CO: 'Colorado', XX: 'your state' };
+  var NAME = { CA: 'California', TX: 'Texas', FL: 'Florida', NY: 'New York', GA: 'Georgia', NC: 'North Carolina', WA: 'Washington', CO: 'Colorado', AZ: 'Arizona', IL: 'Illinois', PA: 'Pennsylvania', OH: 'Ohio', VA: 'Virginia', XX: 'your state' };
   var uid = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
   var S = D.get(KEY);
   if (!S || !S.jobs) S = { v: 1, biz: {}, jobs: [], cur: null };
@@ -99,6 +99,40 @@
       base = rec || lien;
       out.steps.push({ d: addM(done, 6), t: 'Start the action to enforce and record a notice of it (six months after the last work or completion)', law: 'C.R.S. 38-22-110' });
       out.notes.push('Six months is counted from the later of your last work and completion of the whole job; the tool uses your last day, the safer reading. Abandonment for three months counts as completion (C.R.S. 38-22-109(7)).');
+    } else if (st === 'AZ') {
+      lien = addD(done, 120); var azl = 'Record the notice and claim of lien (120 days after completion)';
+      var anoc = pd(j.noc); if (anoc && addD(anoc, 60) < lien) { lien = addD(anoc, 60); azl = 'Record the notice and claim of lien (60 days after the recorded notice of completion)'; }
+      out.steps.push({ d: lien, t: azl, law: 'A.R.S. 33-993', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addM(base, 6), t: 'File suit to foreclose and record a notice of pendency (six months after recording)', law: 'A.R.S. 33-998' });
+      out.notes.push('Arizona requires a preliminary twenty-day notice sent to the owner, with proof of mailing attached to the lien; it only covers work done from 20 days before it was given (A.R.S. 33-992.01). If you never sent one, talk to an attorney before relying on these dates.');
+      out.notes.push('“Completion” in Arizona can be later than your last day (30 days after final inspection and acceptance, or 60 days without work); the tool uses your last day, the safer reading.');
+    } else if (st === 'IL') {
+      lien = addM(done, 4);
+      out.steps.push({ d: lien, t: 'Record the claim for lien with the county recorder (four months after completion), to keep it good against buyers and lenders', law: '770 ILCS 60/7', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addM(done, 24), t: 'File suit to enforce (two years after completion); against the owner alone, the claim can still be recorded until then', law: '770 ILCS 60/9, 60/7' });
+    } else if (st === 'PA') {
+      lien = addM(done, 6);
+      out.steps.push({ d: lien, t: 'File the mechanics’ lien claim with the prothonotary (six months after you completed your work)', law: '49 P.S. 1502(a)(1)', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addM(base, 1), t: 'Serve written notice of the filing on the owner (within one month after filing; by the sheriff), then file the affidavit of service within 20 days after service', law: '49 P.S. 1502(a)(2), (c)' });
+      out.steps.push({ d: addM(base, 24), t: 'Start the action to obtain judgment (two years after filing, unless the owner extends it in writing)', law: '49 P.S. 1701' });
+      out.notes.push('A missed service or affidavit deadline is enough to strike the claim. The claim must exceed $500 (49 P.S. 1301).');
+    } else if (st === 'OH') {
+      lien = addD(done, j.res ? 60 : 75);
+      out.steps.push({ d: lien, t: 'Record the affidavit for mechanics’ lien (' + (j.res ? '60 days: one- or two-family dwelling or residential condo unit' : '75 days') + ' after your last labor or materials)', law: 'R.C. 1311.06', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addD(base, 30), t: 'Serve the owner a copy of the affidavit (within 30 days after filing; if that fails, post it on the property within 10 more days)', law: 'R.C. 1311.07' });
+      out.steps.push({ d: addM(base, 72), t: 'The lien lasts six years after filing; if the owner serves a notice to commence suit, you have only 60 days to sue', law: 'R.C. 1311.11, 1311.13' });
+    } else if (st === 'VA') {
+      lien = addD(done, 90);
+      var eom = new Date(done.getFullYear(), done.getMonth() + 1, 0);
+      out.steps.push({ d: lien, t: 'Record the memorandum of lien in the circuit court clerk’s office, with a certification that you mailed the owner a copy (90 days after completion)', law: 'Va. Code 43-4', key: true });
+      base = rec || lien;
+      var s1 = addM(base, 6), s2 = addD(done, 60);
+      out.steps.push({ d: s1 > s2 ? s1 : s2, t: 'File suit to enforce (the later of six months after recording and 60 days after completion)', law: 'Va. Code 43-17' });
+      out.notes.push('If the building is not finished when you stop, the limit is 90 days after the last day of the month you last worked (' + fmt(addD(eom, 90)) + '), but never later than 90 days after the building is completed. A memorandum cannot include work done more than 150 days before your last day (Va. Code 43-4).');
     }
     out.lien = lien; out.base = base;
     if (!rec) out.notes.push('Dates after the lien assume you record it on the last day. Enter the actual recording date to recompute them.');
@@ -178,7 +212,7 @@
     BIZ.forEach(function (k) { $(k).value = S.biz[k] || ''; });
     showState(); setLetter(false); renderOut(); renderDash();
   }
-  function showState() { var st = J().state; document.querySelectorAll('.gp-only').forEach(function (el) { el.hidden = el.getAttribute('data-st') !== st; }); }
+  function showState() { var st = J().state; document.querySelectorAll('.gp-only').forEach(function (el) { el.hidden = el.getAttribute('data-st').split(' ').indexOf(st) < 0; }); }
   JOBF.forEach(function (k) {
     var el = $(k); if (!el) return;
     el.addEventListener(el.tagName === 'SELECT' || el.type === 'checkbox' || el.type === 'date' ? 'change' : 'input', function () {

@@ -7,7 +7,7 @@ const money = (id, label, ph = '') => `<div class="s-field"><label for="gp-${id}
 function body(lang) {
   if (lang === 'fr') return bodyFr();
   return `<main class="s-page s-tool pr-tool gp-tool" data-tool="lien" data-lang="en">
-${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadline calculator and payment letters', 'Customer holding back the final payment? Enter the job and the date you finished: the tool computes your lien deadlines in California, Texas, Florida, New York, Georgia, North Carolina, Washington or Colorado from the statutes, tells you whom to serve and when, writes the reminder, past-due and final notice letters as PDFs, and keeps a list of every unpaid job with its next deadline. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Deadlines from the statutes', 'Letters in PDF', 'Unpaid jobs saved on your device'])}
+${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadline calculator and payment letters', 'Customer holding back the final payment? Enter the job and the date you finished: the tool computes your lien deadlines in California, Texas, Florida, New York, Georgia, North Carolina, Washington, Colorado, Arizona, Illinois, Pennsylvania, Ohio or Virginia from the statutes, tells you whom to serve and when, writes the reminder, past-due and final notice letters as PDFs, and keeps a list of every unpaid job with its next deadline. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Deadlines from the statutes', 'Letters in PDF', 'Unpaid jobs saved on your device'])}
 <noscript><p class="pr-warn">This tool needs JavaScript.</p></noscript>
 <div class="pr-app">
 <section class="pr-step gp-dash" aria-live="polite">
@@ -19,7 +19,7 @@ ${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadlin
 <section class="pr-step">
 <h2>1. The job</h2>
 <div class="pr-grid">
-<div class="s-field"><label for="gp-state">State where the property is</label><select id="gp-state"><option value="CA">California</option><option value="TX">Texas</option><option value="FL">Florida</option><option value="NY">New York</option><option value="GA">Georgia</option><option value="NC">North Carolina</option><option value="WA">Washington</option><option value="CO">Colorado</option><option value="XX">Another state (letters only)</option></select></div>
+<div class="s-field"><label for="gp-state">State where the property is</label><select id="gp-state"><option value="CA">California</option><option value="TX">Texas</option><option value="FL">Florida</option><option value="NY">New York</option><option value="GA">Georgia</option><option value="NC">North Carolina</option><option value="WA">Washington</option><option value="CO">Colorado</option><option value="AZ">Arizona</option><option value="IL">Illinois</option><option value="PA">Pennsylvania</option><option value="OH">Ohio</option><option value="VA">Virginia</option><option value="XX">Another state (letters only)</option></select></div>
 ${inp('owner', 'Property owner (as on the contract)', 'John and Mary Miller')}
 ${inp('address', 'Property address', '1200 Oak Street, Austin, TX 78704')}
 ${inp('job', 'Job or invoice reference', 'Kitchen remodel, invoice #1042')}
@@ -28,7 +28,8 @@ ${money('paid', 'Paid so far', '40000')}
 ${inp('due', 'Date the balance was due', '', 'date')}
 ${inp('done', 'Date you finished (last day of work or materials)', '', 'date')}
 </div>
-<div class="gp-only" data-st="CA">${inp('noc', 'California: date the owner recorded a notice of completion or cessation (if any)', '', 'date')}</div>
+<div class="gp-only" data-st="CA AZ">${inp('noc', 'Date the owner recorded a notice of completion (California, Arizona; if any)', '', 'date')}</div>
+<label class="pr-check gp-only" data-st="OH"><input type="checkbox" id="gp-res"> Ohio: one- or two-family dwelling or residential condo unit</label>
 <label class="pr-check gp-only" data-st="NY"><input type="checkbox" id="gp-single"> New York: the property is a single-family dwelling</label>
 <label class="pr-check gp-only" data-st="TX"><input type="checkbox" id="gp-home"> Texas: the property is the owner’s homestead</label>
 ${inp('rec', 'Date you recorded or filed the lien (leave empty if not yet)', '', 'date')}
@@ -67,7 +68,7 @@ ${HELP}
 }
 
 const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
-<p>All eight rules below are for a contractor hired directly by the owner (a “direct” or “original” contractor). Subcontractors and suppliers have different and usually earlier notice duties, which this tool does not cover.</p>
+<p>All thirteen rules below are for a contractor hired directly by the owner (a “direct” or “original” contractor). Subcontractors and suppliers have different and usually earlier notice duties, which this tool does not cover.</p>
 <h3>California</h3>
 <ul>
 <li><strong>Record the lien</strong> after you complete your contract and before the earlier of 90 days after completion of the work of improvement or 60 days after the owner records a notice of completion or cessation (Civil Code 8412).</li>
@@ -119,10 +120,39 @@ const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
 <li><strong>File the lien statement</strong> with the county clerk and recorder within four months after the day you performed your last labor or furnished your last materials (38-22-109(5)).</li>
 <li><strong>Start the action</strong> and record a notice of it within six months after the last work or the completion of the improvement (38-22-110).</li>
 </ul>
+<h3>Arizona</h3>
+<ul>
+<li><strong>Record the notice and claim of lien</strong> within 120 days after completion, or within 60 days after the owner records a notice of completion (A.R.S. 33-993). Completion can be 30 days after final inspection and acceptance, or 60 days without work.</li>
+<li>The lien requires a <strong>preliminary twenty-day notice</strong> to the owner, with proof of mailing attached to the lien (33-992.01).</li>
+<li><strong>Sue to foreclose</strong> within six months after recording (33-998).</li>
+</ul>
+<h3>Illinois</h3>
+<ul>
+<li><strong>Record the claim for lien</strong> within four months after completion to keep it good against buyers, lenders and other creditors (770 ILCS 60/7). Against the owner alone it can be recorded up to two years after completion.</li>
+<li><strong>Sue to enforce</strong> within two years after completion (770 ILCS 60/9).</li>
+</ul>
+<h3>Pennsylvania</h3>
+<ul>
+<li><strong>File the lien claim</strong> with the prothonotary within six months after completing your work (49 P.S. 1502(a)(1)); the claim must exceed $500.</li>
+<li><strong>Serve the owner</strong> written notice of the filing within one month, by the sheriff, and file the affidavit of service within 20 days after service; missing either can get the claim struck (1502(a)(2)).</li>
+<li><strong>Start the action</strong> to obtain judgment within two years after filing, unless the owner extends it in writing (1701).</li>
+</ul>
+<h3>Ohio</h3>
+<ul>
+<li><strong>Record the affidavit for mechanics’ lien</strong> within 75 days after your last labor or materials, or 60 days for a one- or two-family dwelling or a residential condo unit (R.C. 1311.06).</li>
+<li><strong>Serve the owner</strong> a copy within 30 days after filing; if that fails, post it on the property within 10 more days (1311.07).</li>
+<li>The lien lasts six years, but if the owner serves a <strong>notice to commence suit</strong>, you have 60 days to sue (1311.11, 1311.13).</li>
+</ul>
+<h3>Virginia</h3>
+<ul>
+<li><strong>Record the memorandum of lien</strong> no later than 90 days after the last day of the month you last worked, and never later than 90 days after the building is completed or the work ends; a general contractor files it with a certification of mailing a copy to the owner (Va. Code 43-4).</li>
+<li>A memorandum cannot include work done more than 150 days before your last day.</li>
+<li><strong>Sue to enforce</strong> by the later of six months after recording and 60 days after completion (43-17).</li>
+</ul>
 <h2 id="letters">Why the letters come first</h2>
 <p>Most unpaid balances end with a phone call and a clear letter, not a lien. The tool suggests a friendly reminder when the balance is due, a past-due notice two weeks later and a final notice about three weeks before your lien deadline, which leaves time to prepare the lien if nothing comes. Those dates are our suggestion, not a legal requirement. A final notice may mention a lien only if you actually have lien rights: check your license, your contract and your deadline first.</p>
 <h2 id="limits">Limits</h2>
-<p>This tool computes dates from the statutes we read on December 1, 2026 (Georgia, North Carolina, Washington and Colorado on December 5, 2026); it is not legal advice and does not check your license, contract or notices. Rules differ for subcontractors, suppliers, public projects, condominiums and contracts signed before the current law. Count conservatively: file well before the last day, and ask a construction attorney when the amount is large or the dates are close.</p>
+<p>This tool computes dates from the statutes we read on December 1, 2026 (Georgia, North Carolina, Washington, Colorado, Arizona, Illinois, Pennsylvania, Ohio and Virginia on December 5, 2026); it is not legal advice and does not check your license, contract or notices. Rules differ for subcontractors, suppliers, public projects, condominiums and contracts signed before the current law. Count conservatively: file well before the last day, and ask a construction attorney when the amount is large or the dates are close.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://law.justia.com/codes/california/code-civ/division-4/part-6/title-2/chapter-4/article-2/section-8412/" rel="noopener">California Civil Code 8412 (Justia)</a>; Civil Code 8200, 8416 and 8460 as quoted by <a href="https://www.levelset.com/mechanics-lien/california-lien-law-faqs/" rel="noopener">Levelset</a> and <a href="https://www.kassounilaw.com/2026/10/california-mechanics-liens-how-to-file-challenge-or-remove-a-lien/" rel="noopener">Kassouni Law (Oct. 2026)</a></li>
@@ -131,6 +161,11 @@ const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
 <li><a href="https://law.justia.com/codes/georgia/2021/title-44/chapter-14/article-8/part-3/section-44-14-361-1/" rel="noopener">O.C.G.A. 44-14-361.1 (Justia)</a></li>
 <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-12.html" rel="noopener">N.C. G.S. 44A-12</a> and <a href="https://www.ncleg.gov/enactedlegislation/statutes/html/bysection/chapter_44a/gs_44a-13.html" rel="noopener">44A-13</a>, North Carolina General Assembly</li>
 <li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.091" rel="noopener">RCW 60.04.091</a>, <a href="https://lawfilesext.leg.wa.gov/Law/RCW/RCW%20%2060%20%20TITLE/RCW%20%2060%20.%2004%20%20CHAPTER/RCW%20%2060%20.%2004%20.141.htm" rel="noopener">60.04.141</a> and <a href="https://apps.leg.wa.gov/RCW/default.aspx?cite=18.27.114" rel="noopener">18.27.114</a>, Washington Legislature</li>
+<li><a href="https://www.azleg.gov/ars/33/00993.htm" rel="noopener">A.R.S. 33-993</a> and <a href="https://www.azleg.gov/ars/33/00992-01.htm" rel="noopener">33-992.01</a>, Arizona Legislature</li>
+<li><a href="https://www.ilga.gov/Documents/legislation/ilcs/documents/077000600K7.htm" rel="noopener">770 ILCS 60/7</a> and <a href="https://ilga.gov/legislation/ilcs/documents/077000600K9.htm" rel="noopener">60/9</a>, Illinois General Assembly</li>
+<li><a href="https://codes.findlaw.com/pa/title-49-ps-mechanics-liens/pa-st-sect-49-1502/" rel="noopener">49 P.S. 1502</a> (FindLaw) and the Pennsylvania Supreme Court’s <a href="https://cases.justia.com/pennsylvania/supreme-court/2021-15-map-2020.pdf" rel="noopener">2021 opinion quoting it</a></li>
+<li><a href="https://codes.ohio.gov/ohio-revised-code/section-1311.06" rel="noopener">Ohio R.C. 1311.06</a> and <a href="https://codes.ohio.gov/ohio-revised-code/section-1311.07" rel="noopener">1311.07</a></li>
+<li><a href="https://law.lis.virginia.gov/vacode/43-4" rel="noopener">Va. Code 43-4</a> and <a href="https://law.lis.virginia.gov/vacode/title43/section43-17/" rel="noopener">43-17</a>, Virginia Legislative Information System</li>
 <li><a href="https://colorado.public.law/statutes/crs_38-22-109" rel="noopener">C.R.S. 38-22-109</a> and <a href="https://colorado.public.law/statutes/crs_38-22-110" rel="noopener">38-22-110</a></li>
 <li><a href="https://legislation.nysenate.gov/pdf/laws/LIE10" rel="noopener">New York Lien Law 10, New York State Senate</a>; Lien Law <a href="https://law.onecle.com/new-york/lien/LIE011_11.html" rel="noopener">11</a> and <a href="https://law.onecle.com/new-york/lien/LIE017_17.html" rel="noopener">17</a></li>
 </ul>`;
