@@ -1,0 +1,21 @@
+# Échéances datées par pays (à couvrir avant la date)
+
+Créé le 5 déc. 2026 après l'audit qualité FR/US. Une échéance qui tombe dans les 21 prochains jours et n'a pas encore d'article est un sujet prioritaire de la veille du matin (conséquence concrète + date = critère (a) de EDITORIAL.md). Dates vérifiées le 5 déc. 2026 ; revérifier la source primaire le jour de l'écriture. Mettre à jour la colonne « Article » à chaque publication.
+
+## France
+
+| Date | Qui | Quoi | Source vérifiée | Article |
+|---|---|---|---|---|
+| 15 déc. 2026 | Micro-entrepreneurs (même sans local), loueurs en meublé (LMNP/LMP) | Paiement en ligne de la CFE ; pas d'avis papier, avis dans l'espace professionnel ; majoration en cas de retard ; exonération sous 5 000 € de CA | impots.gouv.fr (calendrier fiscal), economie.gouv.fr, legifiscal.fr | à écrire, au plus tard le 9 déc. |
+| 31 déc. 2026 | Micro-entrepreneurs | Seuil de franchise de TVA, facture électronique | — | couvert (augmenter-prix-micro…, facture-electronique…) |
+| 1er janv. 2027 | Hôtes | Taxe de séjour 2027 | — | couvert |
+| 31 janv. 2027 | Artisans | Fin du cuivre | — | couvert |
+
+## États-Unis
+
+| Date | Qui | Quoi | Source vérifiée | Article |
+|---|---|---|---|---|
+| 15 déc. 2026 | Contractors qui textent | Checklist FCC opt-out | — | couvert |
+| 15 janv. 2027 | Contractors, hosts, freelancers (1099) | 4e acompte d'impôt estimé 2026 (Form 1040-ES) ; dispense si déclaration déposée et payée avant la fin janvier | IRS (1040-ES, FAQ estimated tax), Taxpayer Advocate | à écrire, entre le 5 et le 12 janv. |
+| 1er févr. 2027 | Contractors | 1099-NEC (seuil 2 000 $) | — | couvert |
+| fin janv. 2027 | Hosts (Airbnb, Vrbo), contractors payés par appli | 1099-K 2026 : 20 000 $ et plus de 200 transactions (paiements par carte : pas de seuil) | IRS à relire le jour même | à écrire, fin janvier |

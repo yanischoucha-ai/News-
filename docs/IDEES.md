@@ -1,6 +1,6 @@
 # Réserve d'idées (non datées)
 
-Anciens sujets planifiés, retirés du planning le 30 nov. 2026. Ce n'est pas un calendrier : on n'en reprend un que s'il répond à une recherche réelle et qu'aucune actualité plus utile ne passe devant (voir EDITORIAL.md, « Actualité et recherche d'abord »).
+Anciens sujets planifiés, retirés du planning le 30 nov. 2026. Attention (audit du 5 déc. 2026) : les paires FR/EN ci-dessous ont été pensées comme des miroirs ; ne pas les reprendre telles quelles. Un sujet EN se choisit sur la demande américaine (docs/ETUDE-US.md, docs/ECHEANCES.md), un sujet FR sur la demande française. Ce n'est pas un calendrier : on n'en reprend un que s'il répond à une recherche réelle et qu'aucune actualité plus utile ne passe devant (voir EDITORIAL.md, « Actualité et recherche d'abord »).
 
 - [fr] Prospecter des chantiers par e-mail quand on est artisan : taux de réponse et limites légales
 - [en] Cold Email for Contractors in 2026: Reply Rates and Where CAN-SPAM Draws the Line
