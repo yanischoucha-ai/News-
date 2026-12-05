@@ -200,7 +200,7 @@ ${contribForm('en')}
       html: () => `<h1>How we work</h1>
 <p class="s-intro">${BRAND} publishes sourced articles every day for short-term rental hosts, tradespeople and independents. This page says who publishes it, how, under which rules, and how to correct us.</p>
 <h2>Who publishes</h2>
-<p>${BRAND} is published by <a href="https://alturacom-production.odoo.com" rel="noopener">AlturaCom</a>, a digital communication agency. The publisher also develops other services, such as Résidence Manager (a tool for hosts) and Maya Pilot (a marketing tool for software companies). When an article points to one of them, we say so in the text: it is never presented as an independent review.</p>
+<p>${BRAND} is published by <a href="https://alturacom-production.odoo.com" rel="noopener">AlturaCom</a>, a digital communication agency. The publisher also develops other services, such as Résidence Manager (a tool for hosts) and <a href="https://mayapilot.com/en" rel="noopener">Maya Pilot</a> (an AI social media tool for SaaS companies in the US and France). When an article points to one of them, we say so in the text: it is never presented as an independent review.</p>
 <h2>How articles are made</h2>
 <p>Every article starts from research on identified sources, including at least one primary source (statute, agency, study, public data). Figures are tied to their source and date, calculations can be redone with your own numbers, and anything tax, legal or regulatory carries its verification date. We never invent a fictional author or personal experience.</p>
 <h2>Rules every article must meet</h2>

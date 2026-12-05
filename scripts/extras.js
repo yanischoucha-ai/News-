@@ -3,6 +3,7 @@ const { BRAND, DOMAIN } = require('./site-config');
 const ALTURA = 'https://alturacom-production.odoo.com';
 const RM = 'https://www.residencemanager.online';
 const MAYA = 'https://mayapilot.com';
+const MAYA_EN = 'https://mayapilot.com/en'; // version anglaise (5 déc. 2026)
 
 const PAGES = {
   about: { fr: '/fr/a-propos', en: '/en/about' },
@@ -61,7 +62,7 @@ const CONTENT = {
 <ul>
 <li><a href="${RM}" rel="noopener">Résidence Manager</a>: a platform for hosts and property managers (QR-code guest portal, cleaning, on-demand services).</li>
 <li><a href="${ALTURA}" rel="noopener">AlturaCom</a>: a digital communications agency for tradespeople and small service businesses (websites, content, video, acquisition and SEO). Its website is currently in French.</li>
-<li><a href="${MAYA}" rel="noopener">Maya Pilot</a>: an AI community manager for SaaS companies.</li>
+<li><a href="${MAYA_EN}" rel="noopener">Maya Pilot</a>: an AI community manager for SaaS companies in the US and France. It reads your SaaS website, proposes a social media content strategy and writes in the language of your site; the strategy analysis is free, with no account.</li>
 </ul>
 <p>These products do not have a customer base yet, so we show no clients, no figures from results and no testimonials. When an article mentions one, it says so in the sentence (“a tool we publish”) and never presents it as an independent review. Details: <a href="${PAGES.money.en}">how we make money</a>.</p>
 <h2>How we work</h2>
