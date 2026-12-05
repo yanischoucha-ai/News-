@@ -48,6 +48,7 @@ const GENERIC_H2 = /^(introduction|conclusion|avantages|inconv[ée]nients|overvi
 
 function fail(msgs) {
   console.error('❌ Article refusé :\n - ' + msgs.join('\n - '));
+  console.error('\n→ Ne pas annuler la publication : réécrire seulement ces passages (même fond, mêmes chiffres, mêmes sources), puis relancer ce script jusqu\'à ce qu\'il accepte l\'article.');
   process.exit(1);
 }
 
