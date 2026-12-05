@@ -7,7 +7,7 @@ const money = (id, label, ph = '') => `<div class="s-field"><label for="gp-${id}
 function body(lang) {
   if (lang === 'fr') return bodyFr();
   return `<main class="s-page s-tool pr-tool gp-tool" data-tool="lien" data-lang="en">
-${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadline calculator and payment letters', 'Customer holding back the final payment? Enter the job and the date you finished: the tool computes your lien deadlines in California, Texas, Florida, New York, Georgia, North Carolina, Washington, Colorado, Arizona, Illinois, Pennsylvania, Ohio or Virginia from the statutes, tells you whom to serve and when, writes the reminder, past-due and final notice letters as PDFs, and keeps a list of every unpaid job with its next deadline. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Deadlines from the statutes', 'Letters in PDF', 'Unpaid jobs saved on your device'])}
+${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadline calculator and payment letters', 'Customer holding back the final payment? Enter the job and the date you finished: the tool computes your lien deadlines in California, Texas, Florida, New York, Georgia, North Carolina, Washington, Colorado, Arizona, Illinois, Pennsylvania, Ohio, Virginia, New Jersey, Michigan, Tennessee, Massachusetts or South Carolina from the statutes, tells you whom to serve and when, writes the reminder, past-due and final notice letters as PDFs, and keeps a list of every unpaid job with its next deadline. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Deadlines from the statutes', 'Letters in PDF', 'Unpaid jobs saved on your device'])}
 <noscript><p class="pr-warn">This tool needs JavaScript.</p></noscript>
 <div class="pr-app">
 <section class="pr-step gp-dash" aria-live="polite">
@@ -19,7 +19,7 @@ ${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadlin
 <section class="pr-step">
 <h2>1. The job</h2>
 <div class="pr-grid">
-<div class="s-field"><label for="gp-state">State where the property is</label><select id="gp-state"><option value="CA">California</option><option value="TX">Texas</option><option value="FL">Florida</option><option value="NY">New York</option><option value="GA">Georgia</option><option value="NC">North Carolina</option><option value="WA">Washington</option><option value="CO">Colorado</option><option value="AZ">Arizona</option><option value="IL">Illinois</option><option value="PA">Pennsylvania</option><option value="OH">Ohio</option><option value="VA">Virginia</option><option value="XX">Another state (letters only)</option></select></div>
+<div class="s-field"><label for="gp-state">State where the property is</label><select id="gp-state"><option value="CA">California</option><option value="TX">Texas</option><option value="FL">Florida</option><option value="NY">New York</option><option value="GA">Georgia</option><option value="NC">North Carolina</option><option value="WA">Washington</option><option value="CO">Colorado</option><option value="AZ">Arizona</option><option value="IL">Illinois</option><option value="PA">Pennsylvania</option><option value="OH">Ohio</option><option value="VA">Virginia</option><option value="NJ">New Jersey</option><option value="MI">Michigan</option><option value="TN">Tennessee</option><option value="MA">Massachusetts</option><option value="SC">South Carolina</option><option value="XX">Another state (letters only)</option></select></div>
 ${inp('owner', 'Property owner (as on the contract)', 'John and Mary Miller')}
 ${inp('address', 'Property address', '1200 Oak Street, Austin, TX 78704')}
 ${inp('job', 'Job or invoice reference', 'Kitchen remodel, invoice #1042')}
@@ -28,8 +28,8 @@ ${money('paid', 'Paid so far', '40000')}
 ${inp('due', 'Date the balance was due', '', 'date')}
 ${inp('done', 'Date you finished (last day of work or materials)', '', 'date')}
 </div>
-<div class="gp-only" data-st="CA AZ">${inp('noc', 'Date the owner recorded a notice of completion (California, Arizona; if any)', '', 'date')}</div>
-<label class="pr-check gp-only" data-st="OH"><input type="checkbox" id="gp-res"> Ohio: one- or two-family dwelling or residential condo unit</label>
+<div class="gp-only" data-st="CA AZ TN MA">${inp('noc', 'Date the owner recorded a notice of completion (Massachusetts: of substantial completion), if any', '', 'date')}</div>
+<label class="pr-check gp-only" data-st="OH NJ TN"><input type="checkbox" id="gp-res"> Residential (Ohio: one- or two-family dwelling or condo unit; New Jersey: residential construction contract; Tennessee: residential property)</label>
 <label class="pr-check gp-only" data-st="NY"><input type="checkbox" id="gp-single"> New York: the property is a single-family dwelling</label>
 <label class="pr-check gp-only" data-st="TX"><input type="checkbox" id="gp-home"> Texas: the property is the owner’s homestead</label>
 ${inp('rec', 'Date you recorded or filed the lien (leave empty if not yet)', '', 'date')}
@@ -68,7 +68,7 @@ ${HELP}
 }
 
 const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
-<p>All thirteen rules below are for a contractor hired directly by the owner (a “direct” or “original” contractor). Subcontractors and suppliers have different and usually earlier notice duties, which this tool does not cover.</p>
+<p>All eighteen rules below are for a contractor hired directly by the owner (a “direct” or “original” contractor). Subcontractors and suppliers have different and usually earlier notice duties, which this tool does not cover.</p>
 <h3>California</h3>
 <ul>
 <li><strong>Record the lien</strong> after you complete your contract and before the earlier of 90 days after completion of the work of improvement or 60 days after the owner records a notice of completion or cessation (Civil Code 8412).</li>
@@ -149,10 +149,38 @@ const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
 <li>A memorandum cannot include work done more than 150 days before your last day.</li>
 <li><strong>Sue to enforce</strong> by the later of six months after recording and 60 days after completion (43-17).</li>
 </ul>
+<h3>New Jersey</h3>
+<ul>
+<li><strong>Record the lien claim</strong> with the county clerk within 90 days after your last work (N.J.S.A. 2A:44A-6) and serve the owner within 10 days after filing (2A:44A-7).</li>
+<li><strong>Residential construction:</strong> first record a Notice of Unpaid Balance and Right to File Lien within 60 days after your last work, demand arbitration within 10 days, then record the lien within 10 days after the award and within 120 days after your last work (2A:44A-21, 2A:44A-6).</li>
+<li><strong>Start the action</strong> within one year after your last work, or 30 days after the owner’s written demand (2A:44A-14).</li>
+</ul>
+<h3>Michigan</h3>
+<ul>
+<li><strong>Record the claim of lien</strong> within 90 days after your last furnishing; courts read it as exactly 90 days (MCL 570.1111(1)).</li>
+<li><strong>Serve a copy</strong> on the owner or the designee named in the notice of commencement within 15 days after recording (570.1111(5)).</li>
+<li><strong>Foreclose</strong> within one year after recording (570.1117).</li>
+</ul>
+<h3>Tennessee</h3>
+<ul>
+<li>A prime contractor’s lien runs for <strong>one year after completion</strong>; sue within that year, or within 60 days after the owner’s written demand (Tenn. Code 66-11-106).</li>
+<li><strong>Record a notice of lien</strong> within 90 days after completion to keep priority against buyers and lenders (66-11-112); if the owner records a notice of completion, respond within 30 days, or 10 days on residential property (66-11-143).</li>
+</ul>
+<h3>Massachusetts</h3>
+<ul>
+<li><strong>Record a notice of contract</strong> by the earliest of 90 days after the last work by you or anyone under you, 60 days after a notice of substantial completion, or 90 days after a notice of termination (M.G.L. c. 254 § 2).</li>
+<li><strong>Record the statement of account</strong> by the earliest of 120 days after the last work or 90 days after a notice of substantial completion (§ 8).</li>
+<li><strong>Sue</strong> within 90 days after recording the statement of account (§ 11).</li>
+</ul>
+<h3>South Carolina</h3>
+<ul>
+<li><strong>Serve the owner and file a certificate of lien</strong> with a verified statement of account within 90 days after you stopped furnishing labor or materials (S.C. Code 29-5-90).</li>
+<li><strong>Sue and file a notice of pending action</strong> within six months after you stopped (29-5-120).</li>
+</ul>
 <h2 id="letters">Why the letters come first</h2>
 <p>Most unpaid balances end with a phone call and a clear letter, not a lien. The tool suggests a friendly reminder when the balance is due, a past-due notice two weeks later and a final notice about three weeks before your lien deadline, which leaves time to prepare the lien if nothing comes. Those dates are our suggestion, not a legal requirement. A final notice may mention a lien only if you actually have lien rights: check your license, your contract and your deadline first.</p>
 <h2 id="limits">Limits</h2>
-<p>This tool computes dates from the statutes we read on December 1, 2026 (Georgia, North Carolina, Washington, Colorado, Arizona, Illinois, Pennsylvania, Ohio and Virginia on December 5, 2026); it is not legal advice and does not check your license, contract or notices. Rules differ for subcontractors, suppliers, public projects, condominiums and contracts signed before the current law. Count conservatively: file well before the last day, and ask a construction attorney when the amount is large or the dates are close.</p>
+<p>This tool computes dates from the statutes we read on December 1, 2026 (Georgia, North Carolina, Washington, Colorado, Arizona, Illinois, Pennsylvania, Ohio, Virginia, New Jersey, Michigan, Tennessee, Massachusetts and South Carolina on December 5, 2026); it is not legal advice and does not check your license, contract or notices. Rules differ for subcontractors, suppliers, public projects, condominiums and contracts signed before the current law. Count conservatively: file well before the last day, and ask a construction attorney when the amount is large or the dates are close.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://law.justia.com/codes/california/code-civ/division-4/part-6/title-2/chapter-4/article-2/section-8412/" rel="noopener">California Civil Code 8412 (Justia)</a>; Civil Code 8200, 8416 and 8460 as quoted by <a href="https://www.levelset.com/mechanics-lien/california-lien-law-faqs/" rel="noopener">Levelset</a> and <a href="https://www.kassounilaw.com/2026/10/california-mechanics-liens-how-to-file-challenge-or-remove-a-lien/" rel="noopener">Kassouni Law (Oct. 2026)</a></li>
@@ -166,6 +194,11 @@ const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
 <li><a href="https://codes.findlaw.com/pa/title-49-ps-mechanics-liens/pa-st-sect-49-1502/" rel="noopener">49 P.S. 1502</a> (FindLaw) and the Pennsylvania Supreme Court’s <a href="https://cases.justia.com/pennsylvania/supreme-court/2021-15-map-2020.pdf" rel="noopener">2021 opinion quoting it</a></li>
 <li><a href="https://codes.ohio.gov/ohio-revised-code/section-1311.06" rel="noopener">Ohio R.C. 1311.06</a> and <a href="https://codes.ohio.gov/ohio-revised-code/section-1311.07" rel="noopener">1311.07</a></li>
 <li><a href="https://law.lis.virginia.gov/vacode/43-4" rel="noopener">Va. Code 43-4</a> and <a href="https://law.lis.virginia.gov/vacode/title43/section43-17/" rel="noopener">43-17</a>, Virginia Legislative Information System</li>
+<li><a href="https://law.justia.com/codes/new-jersey/title-2a/section-2a-44a-6/" rel="noopener">N.J.S.A. 2A:44A-6</a> and <a href="https://law.justia.com/codes/new-jersey/title-2a/section-2a-44a-21/" rel="noopener">2A:44A-21</a> (Justia)</li>
+<li><a href="https://ombudsman.legislature.mi.gov/documents/mcl/pdf/MCL-570-1111.pdf" rel="noopener">MCL 570.1111</a>, Michigan Legislature</li>
+<li><a href="https://law.justia.com/codes/tennessee/2021/title-66/chapter-11/part-1/section-66-11-106/" rel="noopener">Tenn. Code 66-11-106</a> and <a href="https://law.justia.com/codes/tennessee/2020/title-66/chapter-11/part-1/section-66-11-112/" rel="noopener">66-11-112</a> (Justia)</li>
+<li><a href="https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIV/Chapter254/Section8" rel="noopener">M.G.L. c. 254 § 8</a>, Massachusetts Legislature, and the <a href="https://www.mass.gov/info-details/36-mechanics-liens" rel="noopener">mass.gov summary</a></li>
+<li><a href="https://www.scstatehouse.gov/Archives/CodeofLaws2024/t29c005.php" rel="noopener">S.C. Code title 29, chapter 5</a>, South Carolina Legislature</li>
 <li><a href="https://colorado.public.law/statutes/crs_38-22-109" rel="noopener">C.R.S. 38-22-109</a> and <a href="https://colorado.public.law/statutes/crs_38-22-110" rel="noopener">38-22-110</a></li>
 <li><a href="https://legislation.nysenate.gov/pdf/laws/LIE10" rel="noopener">New York Lien Law 10, New York State Senate</a>; Lien Law <a href="https://law.onecle.com/new-york/lien/LIE011_11.html" rel="noopener">11</a> and <a href="https://law.onecle.com/new-york/lien/LIE017_17.html" rel="noopener">17</a></li>
 </ul>`;

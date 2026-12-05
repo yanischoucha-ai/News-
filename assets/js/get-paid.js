@@ -1,4 +1,4 @@
-/* Kit « se faire payer » d'un contractor (États-Unis) : dates limites de privilège (CA, TX, FL, NY, GA, NC, WA, CO, AZ, IL, PA, OH, VA), lettres PDF, suivi des impayés.
+/* Kit « se faire payer » d'un contractor (États-Unis) : dates limites de privilège (CA, TX, FL, NY, GA, NC, WA, CO, AZ, IL, PA, OH, VA, NJ, MI, TN, MA, SC), lettres PDF, suivi des impayés.
    Données gardées dans ce navigateur (localStorage), rien n'est envoyé. */
 (function () {
   var D = window.MBDOC; if (!D) return;
@@ -6,7 +6,7 @@
   var KEY = 'mb-get-paid-v1';
   var JOBF = ['state', 'owner', 'address', 'job', 'total', 'paid', 'due', 'done', 'noc', 'single', 'home', 'res', 'rec', 'kind', 'by'];
   var BIZ = ['company', 'license', 'contact', 'caddr', 'signer'];
-  var NAME = { CA: 'California', TX: 'Texas', FL: 'Florida', NY: 'New York', GA: 'Georgia', NC: 'North Carolina', WA: 'Washington', CO: 'Colorado', AZ: 'Arizona', IL: 'Illinois', PA: 'Pennsylvania', OH: 'Ohio', VA: 'Virginia', XX: 'your state' };
+  var NAME = { CA: 'California', TX: 'Texas', FL: 'Florida', NY: 'New York', GA: 'Georgia', NC: 'North Carolina', WA: 'Washington', CO: 'Colorado', AZ: 'Arizona', IL: 'Illinois', PA: 'Pennsylvania', OH: 'Ohio', VA: 'Virginia', NJ: 'New Jersey', MI: 'Michigan', TN: 'Tennessee', MA: 'Massachusetts', SC: 'South Carolina', XX: 'your state' };
   var uid = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
   var S = D.get(KEY);
   if (!S || !S.jobs) S = { v: 1, biz: {}, jobs: [], cur: null };
@@ -133,6 +133,47 @@
       var s1 = addM(base, 6), s2 = addD(done, 60);
       out.steps.push({ d: s1 > s2 ? s1 : s2, t: 'File suit to enforce (the later of six months after recording and 60 days after completion)', law: 'Va. Code 43-17' });
       out.notes.push('If the building is not finished when you stop, the limit is 90 days after the last day of the month you last worked (' + fmt(addD(eom, 90)) + '), but never later than 90 days after the building is completed. A memorandum cannot include work done more than 150 days before your last day (Va. Code 43-4).');
+    } else if (st === 'NJ') {
+      if (j.res) {
+        lien = addD(done, 60);
+        out.steps.push({ d: lien, t: 'Residential: record the Notice of Unpaid Balance and Right to File Lien (60 days after your last work)', law: 'N.J.S.A. 2A:44A-21', key: true });
+        base = rec || lien;
+        out.steps.push({ d: addD(base, 10), t: 'Demand arbitration with the American Arbitration Association (within 10 days after recording the notice)', law: 'N.J.S.A. 2A:44A-21' });
+        out.steps.push({ d: addD(done, 120), t: 'Record the lien claim within 10 days after the arbitrator’s award, and no later than 120 days after your last work', law: 'N.J.S.A. 2A:44A-6' });
+      } else {
+        lien = addD(done, 90);
+        out.steps.push({ d: lien, t: 'Record the lien claim with the county clerk (90 days after your last work)', law: 'N.J.S.A. 2A:44A-6', key: true });
+        base = rec || lien;
+        out.steps.push({ d: addD(base, 10), t: 'Serve the owner a copy of the lien claim (within 10 days after filing)', law: 'N.J.S.A. 2A:44A-7' });
+      }
+      out.steps.push({ d: addM(done, 12), t: 'Start the action to enforce (one year after your last work, or 30 days after the owner’s written demand)', law: 'N.J.S.A. 2A:44A-14' });
+    } else if (st === 'MI') {
+      lien = addD(done, 90);
+      out.steps.push({ d: lien, t: 'Record the claim of lien with the register of deeds (90 days after your last furnishing: exactly 90 days)', law: 'MCL 570.1111(1)', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addD(base, 15), t: 'Serve a copy on the owner or the designee in the notice of commencement (within 15 days after recording; personally or certified mail, return receipt)', law: 'MCL 570.1111(5)' });
+      out.steps.push({ d: addM(base, 12), t: 'Start the foreclosure action (one year after recording)', law: 'MCL 570.1117' });
+    } else if (st === 'TN') {
+      lien = addD(done, 90); var tl = 'Record the sworn notice of lien (90 days after completion), to keep priority against buyers and lenders';
+      var tnoc = pd(j.noc); if (tnoc) { var tn2 = addD(tnoc, j.res ? 10 : 30); if (tn2 < lien) { lien = tn2; tl = 'Record the notice of lien (' + (j.res ? '10' : '30') + ' days after the owner’s notice of completion)'; } }
+      out.steps.push({ d: lien, t: tl, law: 'Tenn. Code 66-11-112, 66-11-143', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addM(done, 12), t: 'File suit to enforce (one year after completion; 60 days after the owner’s written demand)', law: 'Tenn. Code 66-11-106' });
+      out.notes.push('Against the owner, a prime contractor’s lien runs for a year even without recording; the recording protects you against later buyers and lenders.');
+    } else if (st === 'MA') {
+      lien = addD(done, 90); var mnoc = pd(j.noc); var ml = 'Record the notice of contract at the registry of deeds (90 days after the last work by you or anyone under you)';
+      if (mnoc && addD(mnoc, 60) < lien) { lien = addD(mnoc, 60); ml = 'Record the notice of contract (60 days after the notice of substantial completion)'; }
+      out.steps.push({ d: lien, t: ml, law: 'M.G.L. c. 254 § 2', key: true });
+      var sa = addD(done, 120); if (mnoc && addD(mnoc, 90) < sa) sa = addD(mnoc, 90);
+      out.steps.push({ d: sa, t: 'Record the statement of account (120 days after the last work, or 90 days after a notice of substantial completion)', law: 'M.G.L. c. 254 § 8' });
+      base = rec || sa;
+      out.steps.push({ d: addD(base, 90), t: 'File suit and record an attested copy (90 days after recording the statement of account)', law: 'M.G.L. c. 254 § 11' });
+      out.notes.push('Massachusetts works in two filings: the notice of contract creates the lien, the statement of account perfects it. The tool dates the suit from the statement of account; enter its actual recording date to recompute.');
+    } else if (st === 'SC') {
+      lien = addD(done, 90);
+      out.steps.push({ d: lien, t: 'Serve the owner and file the certificate of lien with a verified statement of account (90 days after you stopped furnishing labor or materials)', law: 'S.C. Code 29-5-90', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addM(done, 6), t: 'File suit and a notice of pending action (six months after you stopped furnishing)', law: 'S.C. Code 29-5-120' });
     }
     out.lien = lien; out.base = base;
     if (!rec) out.notes.push('Dates after the lien assume you record it on the last day. Enter the actual recording date to recompute them.');
