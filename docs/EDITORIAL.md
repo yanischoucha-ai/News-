@@ -86,11 +86,14 @@ Ajouter pour chaque article : « actualité : événement, date, source » (ou �
 
 Aucun classement Google n'est garanti ; les résultats se mesurent dans la Search Console sur plusieurs semaines.
 
-### Mesure : données Search Console (mis à jour le 4 déc. 2026, décision du propriétaire)
-Pas d'export régulier : le propriétaire ne fera pas d'export hebdomadaire. Il fournira de temps en temps (environ une fois par mois, quand il y pense) des données Search Console, directement dans une conversation ou dans le dossier Google Drive « Marge Brief - Search Console » (id `1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E`).
-- Les tâches ne dépendent jamais de ces données et ne réclament ni ne signalent leur absence (pas de « pas d'export cette semaine » dans les bilans).
-- Le manager du dimanche regarde seulement si un fichier récent (moins de 35 jours) est arrivé dans ce dossier (`search_files` avec `parentId = '1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E'`, tri `modifiedTime desc`, puis Google Sheets `get_values`). S'il y en a un qu'il n'a pas encore exploité (vérifier le journal) : (1) page en position 5 à 20 avec des impressions → la mettre à jour (titre dans `assets/data/seo.json` et premières phrases alignés sur la requête réelle, section ou FAQ pour la requête vue, chiffres revérifiés) ; (2) requête réelle sans page dédiée → `docs/IDEES.md` avec ses impressions ; (3) pilier sans impressions après 3 mois → signalé dans le bilan (décision du propriétaire). Il note dans le journal la période des données et ce qu'il en a fait. Ne jamais inventer ni extrapoler un chiffre.
-- Quand des données sont données dans une conversation, la session qui les reçoit applique les mêmes points et les journalise.
+### Mesure : données Search Console (mis à jour le 5 déc. 2026, décision du propriétaire)
+Le propriétaire enverra des données Search Console **environ toutes les 2 semaines**, directement dans une conversation ou dans le dossier Google Drive « Marge Brief - Search Console » (id `1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E`). Consigne : **réagir vite**, le jour même.
+- Le manager de 8 h regarde ce dossier **à chaque passage** (pas seulement le dimanche) : `search_files` avec `parentId = '1HQarEwS28Rbhy7wekZgLXBuSy2_0EK0E'`, tri `modifiedTime desc`, puis Google Sheets `get_values`. Un fichier pas encore exploité (vérifier le journal) passe avant les autres initiatives du jour.
+- S'il y en a un qu'il n'a pas encore exploité (vérifier le journal) : (1) page en position 5 à 20 avec des impressions → la mettre à jour (titre dans `assets/data/seo.json` et premières phrases alignés sur la requête réelle, section ou FAQ pour la requête vue, chiffres revérifiés) ; (2) requête réelle sans page dédiée → `docs/IDEES.md` avec ses impressions ; (3) pilier sans impressions après 3 mois → signalé dans le bilan (décision du propriétaire). Il note dans le journal la période des données et ce qu'il en a fait. Ne jamais inventer ni extrapoler un chiffre.
+- Réaction du jour même : traiter d'abord les 3 à 5 pages au plus fort potentiel (beaucoup d'impressions, position 5 à 20, faible taux de clic), notifier le propriétaire en une phrase de ce qui a été fait. Ce qui ne tient pas dans le passage du jour est noté dans le journal et repris le lendemain.
+- Si Google Drive n'est pas accessible pendant un passage (connecteur à reconnecter), le dire dans la notification ; le propriétaire peut aussi coller les données dans une conversation.
+- Les tâches ne dépendent jamais de ces données et ne signalent pas leur absence entre deux envois.
+- Quand des données sont données dans une conversation, la session qui les reçoit applique les mêmes points le jour même et les journalise.
 
 ## Économie de crédits (consigne du propriétaire, 30 nov. 2026 — PRIME sur les prompts des tâches planifiées)
 
