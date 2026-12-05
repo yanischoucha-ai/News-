@@ -28,3 +28,11 @@ Anciens sujets planifiés, retirés du planning le 30 nov. 2026. Ce n'est pas un
 - [en] How to Build a $1,000/Month Recurring Revenue Stream as a Freelancer
 - [fr] Instagram pour un SaaS : ce qui fonctionne et ce qui ne marche pas en 2026
 - [en] Instagram for a SaaS Company in 2026: What Works and What Doesn't
+
+## Requêtes réelles sans page dédiée (Search Console, 18 nov. – 3 déc. 2026, fournie le 5 déc.)
+Impressions sur la période entre parenthèses ; aucune n'a encore de clic. À reprendre seulement si la recherche revient.
+- [fr] Marché et pourcentage d'une conciergerie Airbnb, gestion locative Airbnb (« marché conciergerie airbnb » 4, « gestion locative airbnb » 3, « pourcentage conciergerie airbnb » 1) : l'article « Conciergerie Airbnb à 20 % » couvre le pourcentage mais n'est pas sorti sur ces requêtes ; piste : outil ou section « commission de conciergerie : ce qu'il reste au propriétaire ».
+- [en] Turnover software for cleaning companies / Turno marketplace (« software for airbnb turnover companies » 3, « turnoverbnb marketplace » 1) : l'article EN turnover vise les hôtes, pas les sociétés de ménage.
+- [fr] Charges d'une micro-entreprise 2026 (« charge micro entreprise 2026 » 1).
+- [fr] Rentabilité d'une location de voiture entre particuliers (« calcul rentabilité location voiture » 1) — hors piliers, à ignorer sauf retour.
+- [en] Requêtes d'agents IA sur les projets d'ordonnance STR de petites villes (LaMoure ND, Elmwood NE ; 1 chacune, positions 5 et 9) : servies par l'article « US Short-Term Rental Rules », pas de page par ville (règle : pas de page par variante).
