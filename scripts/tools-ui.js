@@ -185,4 +185,4 @@ function toolHead(id, lang, h1, intro, badges) {
 <ul class="tl-promise">${(badges || BADGES[lang]).map((b) => `<li>${b}</li>`).join('')}</ul></div>${img ? `<figure class="tk-head-pv"><img src="/assets/img/tools/il-${id}-${lang}.svg" width="720" height="450" alt="${fr ? 'Exemple de résultat de l’outil' : 'Example of what the tool produces'}" fetchpriority="high" decoding="async"><figcaption>${fr ? 'Exemple avec des chiffres fictifs' : 'Example with sample numbers'}</figcaption></figure>` : ''}</div></header>`;
 }
 
-module.exports = { numField, toolHead, icon, card, feature, indexBody, indexLd, homeSection, META, WHO };
+module.exports = { numField, toolHead, icon, card, feature, indexBody, indexLd, homeSection, META, WHO, SHORT };

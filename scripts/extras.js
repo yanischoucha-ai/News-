@@ -601,6 +601,8 @@ NAMES.social.fr.push('calculateur rentabilité LinkedIn', 'ROI community manager
 NAMES.social.en.push('organic social ROI calculator', 'cost per lead from social media', 'social media manager ROI for SaaS', 'B2B social media ROI calculator');
 NAMES.contenu.fr.push('rentabilité rédaction web', 'combien d’articles de blog par mois', 'calculateur ROI blog', 'coût d’un article SEO rentabilisé');
 NAMES.contenu.en.push('blog ROI calculator', 'content payback calculator', 'organic traffic to MRR calculator', 'SEO content budget calculator');
+NAMES.photo.fr.push('alternative gratuite à CompanyCam'); NAMES.photo.en.includes('free CompanyCam alternative') || NAMES.photo.en.push('free CompanyCam alternative');
+NAMES.livret.fr.push('alternative gratuite à Touch Stay'); NAMES.livret.en.push('free Touch Stay alternative');
 Object.assign(QUERIES, {
   sejour: { fr: ['combien de taxe de séjour pour un Airbnb', 'comment calculer la taxe de séjour d’un meublé non classé', 'taxe de séjour Paris 2026 montant', 'qui paie la taxe de séjour', 'Airbnb collecte-t-il la taxe de séjour', 'taxe de séjour pour un enfant', 'taxe de séjour chambre d’hôtes 2026'] },
   nuits: { fr: ['combien de nuits peut-on louer sa résidence principale', 'comment compter la limite des 120 jours', 'Paris 90 jours location résidence principale', 'amende en cas de dépassement des 120 jours', 'Airbnb bloque-t-il après 120 nuits', 'comment prouver le nombre de nuits louées'], en: ['how does the Augusta rule work', 'can I rent my house for 14 days tax free', 'what happens if I rent my home for 15 days', 'Augusta rule for business owners', 'do I report Airbnb income under 14 days', 'Masters week rental tax free'] },
@@ -611,10 +613,14 @@ Object.assign(QUERIES, {
 function toolMore(t, lang, related) {
   const fr = lang === 'fr';
   const others = toolsFor(lang).filter((o) => o.id !== t.id);
+  const TI = require('./tool-intents'); const steps = TI.stepsFor(t, lang); const need = (TI.NEED[t.id] || {})[lang];
   return `<section class="s-tool-more">
+${steps ? `<h2 id="mode-emploi">${fr ? `Mode d’emploi en ${steps.length} étapes` : `How to use it in ${steps.length} steps`}</h2><ol class="tk-steps">${steps.map((x) => `<li>${x}</li>`).join('')}</ol>` : ''}
+${(() => { const cp = (TI.COMPARE[t.id] || {})[lang]; if (!cp) return ''; return `<h2 id="${fr ? 'comparatif' : 'comparison'}">${cp.title}</h2><table class="calc-table tk-cmp"><tr><th></th><th>${fr ? 'Cet outil' : 'This tool'}</th><th>${fr ? 'Application payante' : 'Paid app'}</th></tr>${cp.rows.map((r) => `<tr><th scope="row">${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</table><p>${cp.verdict}</p><p class="calc-small">${fr ? 'Prix vérifiés le 5 décembre 2026 : ' : 'Prices checked December 5, 2026: '}${cp.src.map((x) => `<a href="${x[0]}" rel="noopener">${x[1]}</a>`).join(' ; ')}.</p>`; })()}
 <h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>
 ${SEO[t.id][lang].faq.map((f) => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
 ${SEO[t.id][lang].promo ? `<h2>${fr ? 'Pour aller plus loin' : 'Going further'}</h2><p>${SEO[t.id][lang].promo}</p>` : ''}
+${need ? `<h2 id="${fr ? 'vous-cherchez' : 'you-asked'}">${fr ? 'Vous êtes au bon endroit si vous cherchez…' : 'You are in the right place if you searched for…'}</h2><ul class="tk-needs">${need.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}
 ${NAMES[t.id] ? `<p class="s-aka"><strong>${fr ? 'Vous le cherchiez peut-être sous un autre nom :' : 'You may know it by another name:'}</strong> ${NAMES[t.id][lang].join(' · ')}.</p>` : ''}
 ${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}</h2><ul>${related.map((a) => `<li><a href="${a.url}">${a.title}</a></li>`).join('')}</ul>` : ''}
 <h2>${fr ? 'Autres outils gratuits' : 'Other free tools'}</h2>

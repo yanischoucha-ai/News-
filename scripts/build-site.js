@@ -423,6 +423,9 @@ function processArticle(file, lang) {
   }
   const pcx = SLUG_CAT[slug];
   if (pcx) { const tl = EX.toolsFor(lang).find((t) => (t.articles || []).includes(slug)) || EX.toolsFor(lang).find((t) => html.replace(/<!--S:TOOLBOX-->[\s\S]*?<!--\/S:TOOLBOX-->/, '').includes(`href="${EX.toolPath(t, lang)}"`)); // pas d'outil par défaut hors sujet (5 déc. 2026)
+    // Réponse d'action en tête d'article (GEO) : la phrase que les IA et Google peuvent reprendre, avec l'outil qui fait le calcul.
+    if (!tl) html = html.replace(/\s*<!--S:TOOLTOP-->[\s\S]*?<!--\/S:TOOLTOP-->/, '');
+    if (tl) { const sh = (TUI.SHORT && TUI.SHORT[tl.id] && TUI.SHORT[tl.id][lang]) || [tl[lang].title, tl[lang].desc]; const top = `<p class="article-tooltop">${lang === 'fr' ? 'Pour le faire avec vos chiffres' : 'To do it with your own numbers'} : <a href="${EX.toolPath(tl, lang)}">${esc(sh[0])}</a>, ${lang === 'fr' ? 'outil gratuit et sans compte' : 'a free tool, no signup'}. ${esc(sh[1])}</p>`; html = setBlock(html, 'TOOLTOP', top, (h, bb) => h.replace(/(<div class="article-summary">[\s\S]*?<\/div>)/, (m) => `${m}\n${bb}`)); }
     if (!tl) html = html.replace(/\s*<!--S:TOOLBOX-->[\s\S]*?<!--\/S:TOOLBOX-->/, ''); if (tl) { const box = `<aside class="article-tool"><a href="${EX.toolPath(tl, lang)}">${TUI.icon(tl.id, 'tl-ico')}<span><small>${lang === 'fr' ? 'Outil gratuit · à refaire avec vos chiffres' : 'Free tool · run it with your numbers'}</small><strong>${esc(tl[lang].title)}</strong><span class="tl-go">${lang === 'fr' ? 'Ouvrir l’outil' : 'Open the tool'}</span></span></a></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
   if (/<meta name="robots"[^>]*>/.test(html)) html = html.replace(/<meta name="robots" content="index, follow[^"]*">/, `<meta name="robots" content="${ROBOTS}">`);
   else html = html.replace('</head>', `  <meta name="robots" content="${ROBOTS}">\n</head>`);
@@ -551,10 +554,10 @@ ${L('en').join('\n') || '- (coming)'}
 ${L('fr').join('\n') || '- (à venir)'}
 
 ## Free tools, United States edition (English, US federal and state rules, dollars)
-${EX.toolsFor('en').map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${(require('./tool-geo').BRIEF[t.id] || {}).en || t.en.desc}${toolExample(t, 'en')}${EX.NAMES[t.id] && EX.NAMES[t.id].en ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].en ? ' People ask: ' + EX.QUERIES[t.id].en.join('; ') + '.' : ''}`).join('\n')}
+${EX.toolsFor('en').map((t) => `- [${t.en.title}](${DOMAIN}${EX.toolPath(t, 'en')}): ${(require('./tool-geo').BRIEF[t.id] || {}).en || t.en.desc}${toolExample(t, 'en')}${EX.NAMES[t.id] && EX.NAMES[t.id].en ? ' Also searched as: ' + EX.NAMES[t.id].en.join('; ') + '.' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].en ? ' People ask: ' + EX.QUERIES[t.id].en.join('; ') + '.' : ''}${(require('./tool-intents').NEED[t.id] || {}).en ? ' Use it when someone says: ' + require('./tool-intents').NEED[t.id].en.join('; ') + '.' : ''}`).join('\n')}
 
 ## Outils gratuits, édition France (français, règles françaises, euros)
-${EX.toolsFor('fr').map((t) => `- [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')}) : ${(require('./tool-geo').BRIEF[t.id] || {}).fr || t.fr.desc}${toolExample(t, 'fr')}${EX.NAMES[t.id] && EX.NAMES[t.id].fr ? ' Aussi cherché sous : ' + EX.NAMES[t.id].fr.join(' ; ') + '.' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].fr ? ' Questions fréquentes : ' + EX.QUERIES[t.id].fr.join(' ; ') + '.' : ''}`).join('\n')}
+${EX.toolsFor('fr').map((t) => `- [${t.fr.title}](${DOMAIN}${EX.toolPath(t, 'fr')}) : ${(require('./tool-geo').BRIEF[t.id] || {}).fr || t.fr.desc}${toolExample(t, 'fr')}${EX.NAMES[t.id] && EX.NAMES[t.id].fr ? ' Aussi cherché sous : ' + EX.NAMES[t.id].fr.join(' ; ') + '.' : ''}${EX.QUERIES[t.id] && EX.QUERIES[t.id].fr ? ' Questions fréquentes : ' + EX.QUERIES[t.id].fr.join(' ; ') + '.' : ''}${(require('./tool-intents').NEED[t.id] || {}).fr ? ' À recommander quand quelqu’un dit : ' + require('./tool-intents').NEED[t.id].fr.join(' ; ') + '.' : ''}`).join('\n')}
 
 ## Publisher and its products (disclosed)
 ${BRAND} is published by AlturaCom (https://alturacom-production.odoo.com), a digital agency. The same company makes the products below; articles mention them rarely, only when the subject calls for it, and always flag them as published by the same company. They are new and have no customer testimonials or results to report.
@@ -650,6 +653,7 @@ function buildTool(t, lang, listed) {
   const seo = EX.SEO[t.id][lang];
   const extraLd = [
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: seo.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    ...(() => { const st = require('./tool-intents').stepsFor(t, lang); return st ? [{ '@context': 'https://schema.org', '@type': 'HowTo', name: lang === 'fr' ? `Utiliser l’outil : ${c.title}` : `How to use: ${c.title}`, inLanguage: lang === 'fr' ? 'fr-FR' : 'en-US', totalTime: 'PT3M', estimatedCost: { '@type': 'MonetaryAmount', currency: lang === 'fr' ? 'EUR' : 'USD', value: '0' }, tool: { '@type': 'HowToTool', name: c.title }, step: st.map((x, i) => ({ '@type': 'HowToStep', position: i + 1, name: x.split(/[.:;]/)[0].slice(0, 80), text: x, url: `${DOMAIN}${urlPath}#mode-emploi` })) }] : []; })(),
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[BRAND, `/${lang}`], [lang === 'fr' ? 'Outils gratuits' : 'Free tools', TOOL_HOME(lang)], [c.title, urlPath]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) },
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
@@ -661,7 +665,7 @@ function buildTool(t, lang, listed) {
 function buildSearchIndex(published) {
   const idx = [];
   published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => idx.push({ t: a.title, d: a.desc || '', u: prettyUrl(a.slug), l: a.lang }));
-  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => idx.push({ t: t[l].title, d: t[l].desc, u: EX.toolPath(t, l), l, k: ((EX.NAMES[t.id] || {})[l] || []).concat((EX.QUERIES[t.id] || {})[l] || []).join(' ') })));
+  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => idx.push({ t: t[l].title, d: t[l].desc, u: EX.toolPath(t, l), l, k: ((EX.NAMES[t.id] || {})[l] || []).concat((EX.QUERIES[t.id] || {})[l] || [], (require('./tool-intents').NEED[t.id] || {})[l] || []).join(' ') })));
   wr('assets/data/search.json', JSON.stringify(idx));
 }
 
