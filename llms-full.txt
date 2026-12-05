@@ -4,6 +4,212 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Facture électronique artisan : fin de la tolérance au 31/12
+
+URL: https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027
+Language: fr
+Published: 2026-12-05
+Updated: 2026-12-05
+Publisher: Marge Brief
+
+En résumé : La réception des factures électroniques est obligatoire depuis le 1er septembre 2026 et le Gouvernement a seulement promis de ne pas sanctionner avant fin 2026. L'émission arrive le 1er septembre 2027 pour les TPE et micro-entreprises, avec une amende de 50 € par facture plafonnée à 15 000 € par an. Les amendements votés en novembre pour exempter PME et micro sont tombés le 4 novembre.
+
+Depuis le 1er septembre 2026, toute entreprise assujettie à la TVA doit pouvoir recevoir ses factures fournisseurs par une plateforme agréée, et le Gouvernement a seulement promis de ne pas sanctionner avant la fin de 2026. À partir du 1er janvier 2027, un artisan ou un micro-entrepreneur qui n'a toujours pas choisi de plateforme s'expose à une mise en demeure, puis à 500 € d'amende trois mois plus tard ; l'émission de factures électroniques, elle, devient obligatoire pour les TPE et les micro-entreprises le 1er septembre 2027.
+
+À retenir (vérifié le 5 décembre 2026)
+
+- Réception obligatoire depuis le 1er septembre 2026 pour toutes les entreprises assujetties ; émission et e-reporting au 1er septembre 2027 pour les PME, TPE et micro-entreprises (calendrier rappelé par la CAPEB et par LegalVision le 24 novembre 2026).
+
+- La loi de finances pour 2026 (art. 123) a porté l'amende à 50 € par facture non émise au bon format, plafonnée à 15 000 € par an, et à 500 € par transmission de données manquée (Service-Public Entreprendre, 20 février 2026).
+
+- L'amendement qui exemptait les PME et micro-entreprises, voté le 3 novembre 2026 à l'Assemblée (101 voix contre 74), est tombé le 4 novembre avec le rejet de la première partie du budget (458 voix contre 0). Le calendrier n'a pas bougé.
+
+## Pourquoi le 31 décembre 2026 compte plus que le 1er septembre 2027
+
+La facturation électronique, au sens de la réforme, n'est pas un PDF envoyé par e-mail. C'est une facture au format structuré, échangée entre deux plateformes agréées (PA) : des opérateurs privés, immatriculés par l'administration, qui transmettent les factures et en envoient les données au fisc. Selon LégiFiscal (5 novembre 2026), il en existe actuellement plus de 150, le plus souvent payantes, depuis que l'État a renoncé en octobre 2024 à son portail public gratuit.
+
+La première étape est déjà en vigueur : depuis le 1er septembre 2026, chaque entreprise assujettie doit être capable de recevoir ses factures par une PA. Pour un plombier en micro-entreprise, cela vise les factures de son grossiste, de son assureur ou de son loueur d'utilitaire. Le Gouvernement, par la voix du ministre délégué David Amiel, a demandé qu'aucune sanction ne soit prononcée d'ici la fin de 2026. LegalVision et LégiFiscal soulignent tous deux que cet engagement est politique : il ne modifie pas le code général des impôts et n'est pas opposable à l'administration.
+
+Concrètement, l'engagement expire dans moins de quatre semaines. La sanction prévue pour l'absence de plateforme n'est pas immédiate : la loi prévoit d'abord une mise en demeure de trois mois. C'est donc le premier risque daté, bien avant l'échéance d'émission de septembre 2027.
+
+## Combien coûte un retard : le calcul pour trois profils d'artisans
+
+Le barème vient de l'article 123 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, résumé par Service-Public Entreprendre. Trois amendes distinctes coexistent, et une première infraction régularisée spontanément ou dans les 30 jours suivant la demande de l'administration n'est pas sanctionnée.
+
+| Manquement | Amende | Plafond annuel | Avant la loi de finances 2026 |
+
+| Facture non émise au format électronique (à partir de septembre 2027 pour les TPE) | 50 € par facture | 15 000 € | 15 € par facture |
+
+| Données de transaction ou de paiement non transmises (e-reporting) | 500 € par transmission | 15 000 € | 250 € |
+
+| Aucune plateforme agréée choisie | 500 € après 3 mois de mise en demeure, puis 1 000 € tous les 3 mois | aucun plafond indiqué | nouvelle sanction |
+
+Appliquons ces montants à trois entreprises fictives, avec des hypothèses à remplacer par vos chiffres. Le calcul (fait par script) suppose qu'aucune facture interentreprises (B2B) d'une année entière n'est émise au bon format à partir de septembre 2027.
+
+| Profil (exemple) | Factures B2B par an | Amende à 50 € | Après plafond | Même cas à l'ancien tarif de 15 € |
+
+| Plombier en micro, 15 factures B2B par mois | 180 | 9 000 € | 9 000 € | 2 700 € |
+
+| Électricien, 40 factures B2B par mois | 480 | 24 000 € | 15 000 € | 7 200 € |
+
+| Entreprise de rénovation, 60 factures B2B par mois | 720 | 36 000 € | 15 000 € | 10 800 € |
+
+Le plafond de 15 000 € est atteint dès 300 factures dans l'année, soit 25 par mois. Au-delà, le volume ne change plus rien : une petite entreprise de rénovation risque autant qu'un groupe. Pour l'absence de plateforme, si une mise en demeure arrivait en janvier 2027, la suite serait 500 € en avril, 1 000 € en juillet, 1 000 € en octobre et 1 000 € en janvier 2028 : 3 500 € sur douze mois, sans plafond annoncé. Pour l'e-reporting, 12 transmissions manquées coûtent 6 000 € ; à 30, le plafond de 15 000 € est atteint.
+
+Formule à refaire avec vos chiffres : amende annuelle = min(nombre de factures B2B de l'année × 50 € ; 15 000 €). Comparez le résultat au prix annuel de l'abonnement que vous propose votre logiciel de facturation ou votre banque : c'est l'écart entre les deux qui doit décider du calendrier, pas la date limite.
+
+## Les amendements de novembre : ce qui a été voté, puis annulé
+
+Deux mois après l'entrée en vigueur de la réception obligatoire, la réforme a été attaquée dans l'hémicycle lors de l'examen de la première partie du projet de loi de finances pour 2027.
+
+- Amendement I-3426 (Mathilde Hignet, groupe LFI) : il écartait l'ensemble des obligations de facturation électronique et d'e-reporting pour les micro-entreprises, les PME de moins de 250 salariés et les exploitants agricoles, sans date de fin, tant qu'aucun portail public gratuit n'existe. Adopté le 3 novembre 2026 par 101 voix contre 74, selon LegalVision.
+
+- Amendements identiques I-1729 et I-2894 (Droite républicaine) : plus ciblés, ils dispensaient à partir du 1er janvier 2027 les « non-assujettis » de fait de recevoir leurs factures par une plateforme. LégiFiscal cite d'abord les micro-entrepreneurs et artisans en franchise en base de TVA, qui doivent s'équiper pour recevoir des factures dont ils ne déduisent aucune TVA. Le fournisseur aurait alors transmis lui-même les données de la facture à l'administration.
+
+Le 4 novembre 2026, l'Assemblée a rejeté la première partie du budget par 458 voix contre 0. Tous les amendements adoptés depuis le 13 octobre sont tombés avec elle, ces trois-là compris. Le Sénat examine le texte initial du Gouvernement, qui ne contient aucun report ; selon le calendrier publié par LegalVision le 24 novembre, le vote solennel est prévu le 9 décembre 2026 et la commission mixte paritaire à la mi-décembre. Un amendement du même objet peut être redéposé au Sénat, sans garantie qu'il survive à la navette.
+
+Pour un artisan, la conséquence de cette séquence est simple : au 5 décembre 2026, rien n'a changé dans la loi. Préparer son entreprise en pariant sur un report revient à miser sur un texte qui n'existe pas encore.
+
+## Micro-entrepreneur en franchise de TVA : êtes-vous vraiment concerné ?
+
+Oui, en l'état du droit. La réforme vise les entreprises assujetties à la TVA, et un micro-entrepreneur en franchise en base reste assujetti : il ne facture pas de TVA, mais il n'est pas hors du champ. C'est précisément l'incohérence que visaient les amendements I-1729 et I-2894, et leur chute la laisse entière.
+
+Deux situations se distinguent pour le quotidien :
+
+- Vous travaillez pour des entreprises (sous-traitance pour un plaquiste, dépannage pour un syndic, maintenance pour un commerce) : vos factures à ces clients devront être électroniques au 1er septembre 2027. C'est le cas où l'amende par facture s'applique.
+
+- Vous travaillez surtout pour des particuliers : vos factures B2C restent hors de l'échange entre plateformes, mais la réforme prévoit une transmission de données (e-reporting) pour les opérations avec des particuliers, avec l'amende de 500 € par transmission manquée. Le détail des données et de leur fréquence dépend de votre régime de TVA : vérifiez-le auprès de votre plateforme ou sur impots.gouv.fr avant de signer.
+
+Dans les deux cas, la réception s'applique déjà : vos fournisseurs assujettis, devenus émetteurs obligatoires s'ils sont des ETI ou des grandes entreprises, vous envoient leurs factures par leur propre plateforme.
+
+## Ce qu'un artisan peut faire avant le 31 décembre
+
+La recommandation dépend d'un seul chiffre : votre nombre de factures B2B par mois.
+
+- Si vous n'avez encore aucune plateforme : choisissez-en une avant la fin de l'année, même la plus simple. C'est la seule obligation déjà applicable, et la sanction démarre par une mise en demeure qui laisse trois mois, pas davantage.
+
+- Si vous émettez plus de 25 factures B2B par mois : vous atteignez le plafond de 15 000 € en cas d'erreur systématique. Faites un essai d'émission électronique sur quelques factures bien avant septembre 2027, pour repérer ce qui bloque (fiches clients incomplètes, devis convertis à la main).
+
+- Si vous êtes en micro, surtout auprès de particuliers : une offre d'entrée de gamme suffit en général ; regardez d'abord celle de votre logiciel de devis et de factures actuel ou de votre banque, pour ne pas ressaisir vos clients.
+
+- Dans tous les cas : complétez dès maintenant vos fiches clients professionnels (raison sociale exacte, numéro SIREN). La facture électronique s'adresse à l'entreprise cliente par son identifiant : une fiche incomplète, c'est une facture bloquée et un paiement qui attend. Une enquête menée en septembre 2026 par une plateforme agréée, citée par LégiFiscal, rapporte que 19 % des dirigeants de TPE-PME signalent des retards de paiement depuis la réforme ; l'étude vient d'un acteur intéressé et doit être lue avec prudence.
+
+Liste à copier pour comparer deux plateformes : prix annuel tout compris ; nombre de factures inclus ; réception, émission et e-reporting couverts ou non ; reprise de vos clients et de vos devis existants ; export de vos factures si vous changez d'opérateur ; présence dans la liste officielle des plateformes immatriculées. Si un client tarde à payer une facture déjà émise, notre outil de relance et de calcul des pénalités de retard donne les montants légaux à réclamer.
+
+## Ce que cette analyse ne tranche pas
+
+Trois points restent ouverts au 5 décembre 2026. Le premier est le sort du projet de loi de finances pour 2027 : un report ou une dispense pour la franchise en base peut encore réapparaître au Sénat ou en commission mixte paritaire, et cet article sera mis à jour si c'est le cas. Le deuxième est la pratique de l'administration après le 1er janvier 2027 : la loi fixe des montants, pas la fréquence des contrôles. Le troisième est le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
+
+Il s'agit d'une information générale, pas d'un conseil juridique ou fiscal ; votre expert-comptable ou votre chambre de métiers peuvent confirmer votre situation. La décision à prendre ce mois-ci tient en une ligne : si vous n'avez pas de plateforme agréée, choisissez-en une avant le 31 décembre ; le reste peut attendre le premier trimestre 2027, pas septembre.
+
+---
+
+# 1099-NEC $2,000 Threshold: What Contractors File by Feb. 1
+
+URL: https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
+Language: en
+Published: 2026-12-05
+Updated: 2026-12-05
+Publisher: Marge Brief
+
+In short: For payments made in 2026, a business owes Form 1099-NEC only to contractors paid $2,000 or more, due February 1, 2027 because January 31 is a Sunday. Rev. Proc. 2026-35, released November 5, 2026, raises the threshold to $2,100 for 2027 payments. Late or missing forms cost $60 to $340 each, charged separately for the IRS copy and the payee copy.
+
+For payments you made in 2026, you only owe a Form 1099-NEC to a subcontractor you paid $2,000 or more, up from the $600 line that applied for decades. Because January 31, 2027 falls on a Sunday, the forms are due to your subs and to the IRS on Monday, February 1, 2027, and the IRS confirmed on November 5, 2026 that the line moves again, to $2,100, for payments made in 2027.
+
+Key points (checked December 5, 2026)
+
+- Section 70433 of the One Big Beautiful Bill Act raised the Section 6041 reporting threshold from $600 to $2,000 for payments made after December 31, 2025 (CPA Practice Advisor, September 1, 2026).
+
+- The IRS instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026) state the $2,000 minimum and say it may be adjusted for inflation starting in calendar year 2027.
+
+- Rev. Proc. 2026-35, released with IRS news release IR-2026-133 on November 5, 2026, sets the threshold at $2,100 for payments made in calendar year 2027.
+
+- Penalties for 1099s due in 2027 run from $60 to $340 per form, and the IRS charges separately for the copy you owe the IRS and the copy you owe the worker.
+
+## What changed: $600 to $2,000 for 2026 payments, $2,100 for 2027
+
+Form 1099-NEC reports nonemployee compensation: what your business paid an independent contractor, such as a framer, an electrician you sub out to, or a bookkeeper. The rule sits in Section 6041 of the tax code, and for payments made through December 31, 2025, the trigger was $600 a year per payee.
+
+The One Big Beautiful Bill Act, signed in July 2025, changed that. According to CPA Practice Advisor's September 1, 2026 explainer, Section 70433 of the law raised the Section 6041 threshold to $2,000 for payments made after December 31, 2025, and the same threshold generally carries over to the Section 6041A rules for services. The IRS instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026) repeat it: for tax years beginning after 2025, the minimum increased to $2,000 and may be adjusted for inflation beginning in calendar year 2027.
+
+That adjustment arrived on November 5, 2026. Section 3.52 of Rev. Proc. 2026-35 reads: for payments made in calendar year 2027, the reporting threshold for payments described in Section 6041(a) is $2,100. Nothing changes for the forms you file this winter; what changes is the line you track starting January 1.
+
+The threshold is per payee, per calendar year, added up across every check, transfer and cash payment. A sub you paid $900 in March and $1,300 in October crossed $2,000 and gets a form.
+
+## Who gets a 1099-NEC from you, and who no longer does
+
+Here is a worked example with twelve hypothetical subcontractors. The amounts are for illustration; replace them with your own vendor totals. All twelve are assumed to be sole proprietors or single-member LLCs that have not elected corporate tax treatment, and all were paid by check or bank transfer.
+
+| 2026 payments per sub (example) | Old $600 rule | 2026 rule ($2,000) | 2027 rule ($2,100) |
+
+| $22,000, $12,500, $7,800, $4,800, $3,100, $2,400 | Form | Form | Form |
+
+| $2,000 exactly | Form | Form ($2,000 or more) | No form |
+
+| $1,999, $1,950, $1,500, $950, $600 | Form | No form | No form |
+
+| Forms to file | 12 | 7 | 6 |
+
+The count drops from 12 to 7 in this example, which matters for one more rule: if you file 10 or more information returns in a year, counting all types together (W-2s included), you must file electronically. The IRS penalty page states that this 10-return threshold has applied since returns due in 2024. A small contractor with three employees and seven 1099s still hits 10.
+
+Several payments stay off Form 1099-NEC whatever the amount, per the IRS instructions:
+
+- Payments to corporations, including an LLC taxed as a C or S corporation. Exceptions: attorney fees and medical payments.
+
+- Merchandise, freight and storage, such as the lumber yard invoice.
+
+- Card and app payments. Payments through a third-party network are reported by the payment processor on Form 1099-K, not by you on a 1099-NEC. CPA Practice Advisor notes that the 1099-K rule is back to $20,000 and more than 200 transactions under the same law.
+
+- Personal payments, such as a plumber you hired for your own house.
+
+One trap sits on the other side: the IRS instructions say that if you withheld any federal income tax from a payee, including backup withholding, you must file regardless of the amount. And a sub you paid $1,500 still owes tax on it. The threshold only decides whether you file a form, not whether the income is taxable.
+
+## What a late or missing 1099 costs in 2027
+
+The IRS publishes its penalty table on its information return penalties page. For returns and statements due in 2027, which covers 2026 payments:
+
+| How late | Per form | Annual cap, small business | 7 forms, both copies late (example) |
+
+| Up to 30 days | $60 | $244,500 | $840 |
+
+| 31 days through August 1 | $130 | $698,500 | $1,820 |
+
+| After August 1 or not filed | $340 | $1,397,000 | $4,760 |
+
+| Intentional disregard | $690 | No cap | $9,660 |
+
+The last column is the part most contractors miss. The IRS charges separate penalties for failing to file a correct return on time (Section 6721) and for failing to give a correct payee statement on time (Section 6722). Seven forms never filed and never sent costs 7 × $340 × 2 = $4,760, not $2,380. A "small business" for the caps means average annual gross receipts of $5 million or less; at contractor scale, the caps will not save you.
+
+Formula to rerun with your numbers: exposure = forms × penalty per form × 2 (if neither copy went out). If you get a Notice 972CG, the IRS gives 45 days to show reasonable cause before it assesses the penalty.
+
+## What to do before February 1, 2027
+
+The recommendation is direct: do the vendor review in December, not in the last week of January.
+
+- Export 2026 payments by payee from your accounting software or bank, excluding card payments and merchandise vendors.
+
+- Flag everyone at $2,000 or more. Do not filter at $2,001: the rule reads "$2,000 or more," and a sub paid exactly $2,000 gets a form.
+
+- Check each flagged payee's W-9. No taxpayer identification number means backup withholding applies to future payments, now from $2,000 as well, per the IRS instructions. Request missing W-9s this month, while subs still answer.
+
+- Remove corporations using box 3 of the W-9. Keep attorneys in regardless of entity type.
+
+- Count your total information returns. At 10 or more, file electronically. IRIS, the IRS's own portal, lets you e-file most information returns at no cost.
+
+- Send copy B and file with the IRS by Monday, February 1, 2027. Form 1099-MISC, if you have rents or other income to report, follows later dates (paper by March 1, 2027, since February 28 is a Sunday; electronic by March 31).
+
+- Change your vendor tracking for 2027 to the $2,100 line, and keep collecting W-9s at onboarding anyway; a sub you expect to pay $1,500 often ends the year at $2,600.
+
+If the same vendor review shows your subs eating more of each job than you priced, our markup vs margin calculator and the article on pricing after 2026 cost spikes show how much margin each job actually keeps.
+
+## Where this analysis stops
+
+Two points remain open as of December 5, 2026. First, the version of the IRS instructions read here is labeled Rev. December 2026 but carries a June 2026 footer date, so check IRS.gov/Form1099NEC for later changes before filing. Second, state rules differ: several states run their own 1099 filing requirements and thresholds, which this article does not cover, and the $2,000 federal line does not change what your state asks for.
+
+This is general information, not legal or tax advice; a CPA or enrolled agent can confirm how it applies to your business. The decision for this month is narrow: list every 2026 payee at $2,000 or more, collect their W-9s before the holidays, and file both copies by February 1.
+
+---
+
 # Trafic non-marque SaaS : mesurer ce que rapporte le contenu
 
 URL: https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026

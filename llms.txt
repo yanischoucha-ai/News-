@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [1099-NEC $2,000 Threshold: What Contractors File by Feb. 1](https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027): For 2026 payments, contractors owe a 1099-NEC only at $2,000 or more, due Feb. 1, 2027. The IRS set $2,100 for 2027. Penalties: $60 to $340 per form, per copy.
 - [Ahrefs vs Semrush for a Small SaaS: 3-Month Cost](https://www.margebrief.com/en/ahrefs-vs-semrush-small-saas-3-month-cost-2026): Ahrefs Lite costs $507 and Semrush SEO $552 for two seats over three months (Dec. 2026 list prices). Credit caps, AI tracking and when free Search Console is enough.
 - [Contractor Markup vs Margin: 2026 Pricing After Cost Spikes](https://www.margebrief.com/en/contractor-markup-vs-margin-2026-material-prices): A 25% markup is a 20% margin, below the 23.6% overhead NAHB reports for remodelers. Markup table, worked example and a price clause for 2026 material costs.
 - [Short-Term Rental Break-Even at 7.21% Mortgage Rates](https://www.margebrief.com/en/short-term-rental-break-even-7-percent-mortgage-350k-600k-900k-2026): At a 7.21% rate a $600,000 vacation rental needs $66,163 in bookings to break even, 1.4x AirDNA's October average. Break-even math for $350K, $600K and $900K.
@@ -34,6 +35,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Facture électronique artisan : fin de la tolérance au 31/12](https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027): Facture électronique : dès le 1er janvier 2027, pas de plateforme agréée = mise en demeure puis 500 €. Émission en sept. 2027, 50 € par facture, plafond 15 000 €.
 - [Trafic non-marque SaaS : mesurer ce que rapporte le contenu](https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026): Retirer les clics de marque change le ROI d'un blog SaaS : de 3,4 à 9,7 mois dans notre exemple. Le filtre est dans l'API Search Console depuis le 16 nov. 2026.
 - [Taxe de séjour 2027 : barème inchangé, surtaxe en vue](https://www.margebrief.com/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale): Le barème 2027 de la taxe de séjour reste celui de 2026 (de 0,20 € à 4,90 €). Mais votre commune peut monter, et le Sénat a voté une surtaxe régionale de 30 %.
 - [Avis Google artisan : combien en faut-il et ce qui change](https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026): Avis Google artisan : combien d'avis à 5 étoiles pour passer de 4,4 à 4,6, les 4 règles Google changées fin 2026 et ce que risque un faux avis en France.
