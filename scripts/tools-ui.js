@@ -16,6 +16,7 @@ const ICON = {
   nuits: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/><path d="M14.5 13.2a2.6 2.6 0 1 0 1.8 3.6 2.1 2.1 0 0 1-1.8-3.6z"/>',
   tva: '<circle cx="12" cy="12" r="8.5"/><path d="M9 15l6-6"/><circle cx="9.3" cy="9.3" r="1.1"/><circle cx="14.7" cy="14.7" r="1.1"/>',
   marge: '<path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/>',
+  concierge: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><circle cx="12" cy="14" r="2.5"/><path d="M12 16.5V20"/>',
 };
 const icon = (id, cls = 'tl-ico') => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[id] || ICON.saas}</svg></span>`;
 
@@ -35,6 +36,7 @@ const META = {
   sejour: { who: ['hotes'], fr: ['Barème 2026-2027 et taxes additionnelles', 'Meublé non classé : pourcentage et plafond', 'Paris préréglé, mineurs exonérés'] },
   nuits: { who: ['hotes'], fr: ['Limite de 120 ou 90 jours', 'Airbnb, Booking, Abritel et direct additionnés', 'Alerte avant la limite, export pour la mairie'], en: ['14 tax-free rental days countdown', 'Airbnb, Vrbo, direct and business use added up', 'Personal-use check and CSV export'] },
   tva: { who: ['artisans'], fr: ['Taux 5,5 %, 10 % ou 20 % en 3 questions', 'Calcul HT, TVA et TTC', 'Mention à faire certifier sur le devis'] },
+  concierge: { who: ['hotes'], fr: ['Commission et net restant par an', 'Occupation que la conciergerie doit atteindre', 'Prix de l’heure que vous libérez'], en: ['Fee and what you keep per year', 'Occupancy the manager must reach', 'Price of each hour you free up'] },
   marge: { who: ['artisans'], fr: ['Taux de marge, taux de marque, coefficient', 'Prix pour garder la marge visée', 'Tableau des coefficients'], en: ['Markup, margin and multiplier', 'Price for a target margin', 'Markup-to-margin table'] },
   saas: { who: ['saas'], fr: ['CAC et délai de récupération', 'LTV et ratio LTV / CAC', 'Avec vos propres chiffres'], en: ['CAC and payback period', 'LTV and LTV / CAC ratio', 'With your own numbers'] },
 };
@@ -76,7 +78,7 @@ const IDX_FAQ = {
 };
 
 const AUD = {
-  hotes: { fr: ['Hôtes et conciergeries', 'Taxe de séjour, limite des 120 nuits, prix Airbnb et Booking, livret d’accueil, rentabilité.'], en: ['Hosts and co-hosts', 'Welcome book, Airbnb and Vrbo fees, the 14-day rule, material participation, profit.'] },
+  hotes: { fr: ['Hôtes et conciergeries', 'Taxe de séjour, limite des 120 nuits, prix Airbnb et Booking, commission de conciergerie, livret d’accueil, rentabilité.'], en: ['Hosts and co-hosts', 'Welcome book, Airbnb and Vrbo fees, property manager fees, the 14-day rule, material participation, profit.'] },
   artisans: { fr: ['Artisans et entreprises de services', 'Factures impayées, avenants, taux de TVA, marge, tarif horaire, rapport photo.'], en: ['Contractors and service businesses', 'Lien deadlines, change orders, markup vs margin, hourly rate, photo reports.'] },
   saas: { fr: ['Éditeurs de SaaS', 'Coût d’acquisition, rentabilité des réseaux sociaux et du contenu, avec vos chiffres.'], en: ['SaaS founders', 'Acquisition cost, social media and content ROI, with your own numbers.'] },
 };
@@ -96,6 +98,7 @@ const SHORT = {
   sejour: { fr: ['Taxe de séjour 2026-2027', 'Combien facturer à vos voyageurs : non classé, étoiles, taxes additionnelles, Paris préréglé.'] },
   nuits: { fr: ['Compteur 120 / 90 nuits', 'Toutes vos plateformes additionnées pour ne pas dépasser la limite de votre résidence principale.'], en: ['Augusta rule 14-day tracker', 'Count rental days across every channel to keep the rent tax-free.'] },
   tva: { fr: ['Taux de TVA des travaux', '5,5 %, 10 % ou 20 % en trois questions, le TTC et la mention du devis.'] },
+  concierge: { fr: ['Commission de conciergerie', 'Ce qu’une conciergerie Airbnb vous coûte et l’occupation qu’elle doit atteindre.'], en: ['Property manager fee', 'What a manager costs you and the occupancy it must reach.'] },
   marge: { fr: ['Taux de marge et de marque', 'Coefficient, taux de marge, taux de marque et prix pour garder votre marge.'], en: ['Markup vs margin', 'Markup, margin and the price to charge to keep your target margin.'] },
   saas: { fr: ['CAC et délai de récupération', 'Coût d’acquisition, délai de récupération et ratio LTV/CAC d’un SaaS.'], en: ['CAC payback', 'Acquisition cost, payback period and LTV/CAC for a SaaS.'] },
 };
@@ -119,8 +122,8 @@ function indexBody(EX, lang, esc) {
   const fr = lang === 'fr'; const all = EX.toolsFor(lang);
   // Ordre par utilité pour chaque pays : d'abord les besoins fréquents et urgents (obligations, argent dû), ensuite les calculs ponctuels.
   const ORDER = {
-    fr: { hotes: ['sejour', 'nuits', 'fees', 'livret', 'hotes', 'photo'], artisans: ['lien', 'co', 'tva', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
-    en: { hotes: ['livret', 'fees', 'nuits', 'strhours', 'hotes', 'photo'], artisans: ['lien', 'co', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
+    fr: { hotes: ['sejour', 'nuits', 'fees', 'concierge', 'livret', 'hotes', 'photo'], artisans: ['lien', 'co', 'tva', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
+    en: { hotes: ['livret', 'fees', 'concierge', 'nuits', 'strhours', 'hotes', 'photo'], artisans: ['lien', 'co', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
   };
   const rank = (a, id) => { const i = ORDER[lang][a].indexOf(id); return i < 0 ? 99 : i; };
   const by = (a) => all.filter((t) => (META[t.id] ? META[t.id].who : []).includes(a)).sort((x, y) => rank(a, x.id) - rank(a, y.id));

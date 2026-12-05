@@ -799,8 +799,8 @@ html{scroll-padding-top:var(--mh-h,7.5rem)}
 .s-tool-out dl>div,.calc-card{background:#f3f6f2;border:0;border-radius:14px;padding:.85rem .9rem}
 .s-tool-out dt,.calc-card span{font:500 .8rem/1.3 var(--sans);color:var(--ink2)}
 .s-tool-out dd,.calc-card strong{font:800 1.3rem/1.2 var(--sans);letter-spacing:-.01em;margin-top:.25rem;display:block}
-.calc-card:nth-child(2),[data-tool=saas] .s-tool-out dl>div:nth-child(2),[data-tool]:not([data-tool=saas]) .s-tool-out dl>div:nth-child(3){background:var(--ink);color:#fff}
-.calc-card:nth-child(2) span,[data-tool=saas] .s-tool-out dl>div:nth-child(2) dt,[data-tool]:not([data-tool=saas]) .s-tool-out dl>div:nth-child(3) dt{color:rgba(255,255,255,.72)}
+.calc-card:nth-child(2),[data-tool=saas] .s-tool-out dl>div:nth-child(2),[data-tool=concierge] .s-tool-out dl>div:nth-child(2),[data-tool]:not([data-tool=saas]):not([data-tool=concierge]) .s-tool-out dl>div:nth-child(3){background:var(--ink);color:#fff}
+.calc-card:nth-child(2) span,[data-tool=saas] .s-tool-out dl>div:nth-child(2) dt,[data-tool=concierge] .s-tool-out dl>div:nth-child(2) dt,[data-tool]:not([data-tool=saas]):not([data-tool=concierge]) .s-tool-out dl>div:nth-child(3) dt{color:rgba(255,255,255,.72)}
 .s-tool-verdict{font:600 .95rem/1.45 var(--sans)}
 .s-tool-out .calc-table,.calc-out .calc-table{font-family:var(--sans)}
 .pr-tool .pr-step{background:#fff;border:1px solid var(--border);border-radius:18px;padding:1.2rem;margin:0 0 .9rem}

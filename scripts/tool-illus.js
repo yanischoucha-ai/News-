@@ -179,6 +179,15 @@ ${chip(p, 484, 96, 180, 'Montant HT', '8 000 €', false)}
 ${chip(p, 484, 194, 180, 'TTC à 10 %', '8 800 €', false)}
 ${chip(p, 484, 292, 180, 'Économie vs 20 %', '800 €', true)}`); },
 
+  concierge: (lang) => { const p = PAL.hotes, fr = lang === 'fr';
+    const bars = fr ? [['Gérer seul', 17670, '17 670 €'], ['Conciergerie 20 %', 17280, '17 280 €']] : [['Self-manage', 39600, '$39,600'], ['Manager 25%', 35000, '$35,000']];
+    const mx = Math.max(bars[0][1], bars[1][1]);
+    return frame(p, `
+${panel(p, 56, 58, 400, 334, fr ? 'Il vous reste par an' : 'You keep per year', fr ? '−390 €' : '−$4,600', fr ? 'avec la conciergerie' : 'with a manager', bars.map(([t, x, l], i) => `${T(84, 246 + i * 52, t, 14, { w: 700, c: '#3b423d' })}${R(84, 254 + i * 52, 344, 22, 6, p.soft)}${R(84, 254 + i * 52, 344 * x / mx, 22, 6, i ? p.ac : '#B9C7D8')}${T(420, 270 + i * 52, l, 13, { w: 800, c: i ? '#fff' : p.dk, a: 'end' })}`).join(''))}
+${chip(p, 484, 96, 180, fr ? 'Commission' : 'Fee', fr ? '4 320 €' : '$11,667', false)}
+${chip(p, 484, 194, 180, fr ? 'Occupation d’équilibre' : 'Break-even occupancy', fr ? '79,76 %' : '79.2%', false)}
+${chip(p, 484, 292, 180, fr ? 'Par heure libérée' : 'Per hour freed', fr ? '2,50 €' : '$22.12', true)}`); },
+
   marge: (lang) => { const p = PAL.artisans, fr = lang === 'fr';
     return frame(p, `
 ${panel(p, 56, 58, 400, 334, fr ? 'Coût 100 € · vente 130 €' : 'Cost $100 · price $130', fr ? '23,08 %' : '23.08%', fr ? 'de taux de marque (sur le prix)' : 'margin (on the price)', `${R(84, 258, 344, 34, 8, p.soft)}${R(84, 258, 344 * 100 / 130, 34, 8, '#B9C7D8')}${T(96, 281, fr ? 'Coût 100 €' : 'Cost $100', 14, { w: 700, c: p.dk })}${T(420, 281, fr ? '30 €' : '$30', 14, { w: 800, c: p.ac, a: 'end' })}${T(84, 326, fr ? 'Taux de marge 30 % ≠ taux de marque 30 %' : '30% markup ≠ 30% margin', 15, { w: 700, c: '#B3261E' })}`)}

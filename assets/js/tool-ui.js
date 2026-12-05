@@ -5,7 +5,7 @@
   var id = root.getAttribute('data-tool'), fr = root.getAttribute('data-lang') === 'fr';
   function key() {
     if (id === 'calc-lcd') { var c = out.querySelectorAll('.calc-card')[1]; return c ? [c.querySelector('span'), c.querySelector('strong')] : null; }
-    var d = out.querySelectorAll('dl > div')[id === 'saas' ? 1 : 2]; return d ? [d.querySelector('dt'), d.querySelector('dd')] : null;
+    var d = out.querySelectorAll('dl > div')[id === 'saas' || id === 'concierge' ? 1 : 2]; return d ? [d.querySelector('dt'), d.querySelector('dd')] : null;
   }
   var bar = document.createElement('a'); bar.className = 's-tool-bar'; bar.hidden = true; bar.href = '#resultat';
   out.id = 'resultat'; document.body.appendChild(bar);
