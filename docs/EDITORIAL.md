@@ -34,6 +34,18 @@ Une tâche planifiée distincte réagit aux seules actualités majeures des dern
 - La FAQ reprend les autres formulations réellement vues pendant la recherche.
 - Lier vers 2 ou 3 articles ou outils du site sur le même sujet.
 
+### Chaque article a sa propre forme (consigne du propriétaire, 5 déc. 2026 — PRIME sur les listes de contrôle de ce document)
+Le propriétaire a constaté que les articles se ressemblent tous, « comme des copier-coller ». Google et les lecteurs recommandent mal les textes qui suivent tous le même moule. La ligne éditoriale ne change pas : réponse d'abord, chiffres sourcés, ce que ça change pour le lecteur, date de vérification. Ce qui change : la **forme**, qui naît du sujet et non d'un gabarit. Mesure du 5 déc. 2026 sur 48 articles : presque tous empilent le même squelette (encadré « En résumé », puis une intro qui redit la même chose, puis « À retenir » qui la redit une troisième fois, H2 « Ce que… change / What changed », tableau, « exemple fictif », « liste à copier », « ce que l'analyse ne tranche pas », phrase finale « la décision tient en une ligne », FAQ).
+
+1. **Choisir la forme d'après la question**, avant d'écrire, et la noter dans le compte rendu. Exemples (liste ouverte) : *décision* (« dois-je… ? » : les cas où c'est oui, ceux où c'est non, le seuil) ; *échéancier* (une date limite : ce qu'il faut avoir fait, semaine par semaine) ; *décryptage d'un texte* (loi, décret, règle de plateforme : ce qu'il dit, ce qu'il ne dit pas, qui est visé) ; *comparatif chiffré* (2 à 4 options, un tableau central) ; *mode d'emploi* (une démarche étape par étape, avec les écrans ou formulaires) ; *cas réel* (une commune, une entreprise, un chiffre public, déroulé du début à la fin) ; *réponse courte* (question simple : 900 à 1 100 mots suffisent, ne pas gonfler).
+2. **Ne pas reprendre la forme des 3 derniers articles de la même langue.** Avant d'écrire, relire leurs H2 et leur première phrase (`grep -o '<h2[^>]*>[^<]*'` sur les fichiers) : si le nouveau plan leur ressemble (mêmes types de titres dans le même ordre), le changer.
+3. **Dire une seule fois chaque chose.** L'encadré « En résumé » (champ `summary`, ajouté par le script) donne la réponse ; l'introduction ne le recopie pas : elle entre par un autre côté (le fait daté, le cas, la conséquence, la contradiction). L'encadré « À retenir » est facultatif et n'est jamais une redite du résumé : le mettre seulement s'il apporte des chiffres que ni le résumé ni l'introduction ne donnent.
+4. **Modules facultatifs, pas obligatoires** : tableau, exemple chiffré, élément à copier (modèle de message, check-list), section sur les limites. Chacun n'entre que s'il sert ce sujet-là. Un article sans tableau est normal si le sujet n'en appelle pas ; les limites peuvent tenir en une phrase là où elles se posent, sans section dédiée.
+5. **Formules usées, à ne plus employer** (titres et phrases) : « Ce que cette analyse ne tranche pas » / « Where this analysis stops » ; « La décision à prendre ce mois-ci tient en une ligne » / « The decision for this month is » ; « Formule à refaire avec vos chiffres » / « Formula to rerun with your numbers » ; « Liste à copier » ; « Appliquons ces montants à trois entreprises fictives » ; « La recommandation est simple / The recommendation is direct » ; un H2 qui commence par « Ce que… change » ou « What changed » ; « À retenir (vérifié le …) » et « Key points (checked …) » en tête systématique. Les titres de section sont écrits pour ce sujet, avec ses mots (« 500 € en avril, 1 000 € en juillet : le coût d'une mise en demeure ignorée »), jamais un intitulé réutilisable tel quel dans un autre article.
+6. **Varier l'entrée et la sortie** : l'article peut commencer par un chiffre, une date, un cas, une question du lecteur ou une erreur courante ; il finit là où l'information s'arrête (dernier cas, dernière étape, prochaine date à surveiller), sans formule de clôture rituelle. La mention « information, pas conseil » reste obligatoire sur les sujets fiscaux ou juridiques, mais en une courte phrase, placée là où elle sert.
+7. **Ton** : la plume suit le sujet. Un décryptage de loi peut être sec et précis ; un cas réel peut se raconter ; une réponse courte va droit au but. Pas de phrase signature répétée d'un article à l'autre.
+8. **Contrôle du manager (chaque jour)** : il compare les articles du jour aux 6 précédents de la même langue (H2, première phrase, formules de la liste 5). Un article qui reprend le moule est réécrit dans sa forme (le fond et les sources restent) ; les anciens articles le sont progressivement, en commençant par ceux qui ont le plus de formules usées.
+
 ### Ne pas se répéter
 Avant d'écrire, chercher dans le SCHEDULE un article qui répond déjà à la même requête. Si oui et qu'une actualité le modifie : le mettre à jour (`"replace": true`, `modified`) peut valoir mieux qu'un doublon ; la tâche du jour publie alors cette mise à jour et le dit dans son compte rendu.
 
@@ -48,12 +60,12 @@ Pilier SaaS (vendredi et dimanche) : le plus exposé aux doublons. Au 4 déc. 20
 - Le manager reprend le lendemain tout ce que le journal marque « NON VÉRIFIÉ » et le vérifie, jusqu'à ce que la liste soit vide.
 
 ### Qualité ressentie par le lecteur (demande du propriétaire, 30 nov. 2026)
-Le lecteur doit repartir satisfait, revenir et en parler. Chaque article, neuf ou mis à jour, coche ces points :
+Le lecteur doit repartir satisfait, revenir et en parler. Chaque article, neuf ou mis à jour, répond à ces exigences de fond ; leur forme et leur place varient d'un article à l'autre (voir « Chaque article a sa propre forme ») :
 - **Réponse d'abord** : la réponse tient dans les deux premières phrases, en chiffres quand c'est possible.
 - **Donnée de première main** : citer le rapport, le texte officiel ou la page tarifs eux-mêmes, pas un blog qui les résume. Si seule une source secondaire existe, le dire.
-- **Au moins un tableau utile** : comparatif par cas, grille de calcul déjà faite (calculée par script, jamais de tête), ou seuils de décision.
+- **Un tableau quand le sujet s'y prête** (comparaison, seuils, calcul) : comparatif par cas, grille de calcul déjà faite (calculée par script, jamais de tête), ou seuils de décision.
 - **Un exemple chiffré refaisable** avec les hypothèses écrites, et le lien vers l'outil du site qui fait le calcul.
-- **Quelque chose à copier** : modèle de message, consigne, check-list, étapes datées.
+- **Quelque chose à copier, quand c'est utile pour ce sujet** : modèle de message, consigne, check-list, étapes datées.
 - **Les limites dites franchement** : qui finance l'étude, taille d'échantillon, ce qui n'est pas mesuré.
 - **Date de vérification** des prix et règles (« lu le … »). Un chiffre qui change (prix, taux, règle) est revérifié à chaque mise à jour.
 - Mettre à jour un ancien article faible vaut souvent mieux qu'en écrire un nouveau : `"replace": true` et `"modified"`.
@@ -175,13 +187,13 @@ Le média sert à rester au courant et à bien décider. Chaque article :
 - donne des conseils applicables tout de suite (quoi faire cette semaine, dans quel ordre, quel seuil surveiller) et dit ce qui reste incertain ou à surveiller dans les semaines suivantes ;
 - ne contient aucune information périmée présentée comme actuelle : si une donnée a plus de 12 mois, l'écrire explicitement avec sa date.
 
-## 4. Rédaction (1200-1800 mots par article)
+## 4. Rédaction (900 à 1 800 mots selon la question ; ne pas gonfler une réponse courte)
 
-- FR et EN sont deux articles indépendants, pas une traduction : le FR s'appuie sur le marché et les sources françaises, l'EN sur les marchés US/UK.
+- FR et EN sont deux articles indépendants, pas une traduction : le FR s'appuie sur le marché et les sources françaises, l'EN sur le marché américain uniquement (le Royaume-Uni n'est pas une cible).
 - **Hook** : première phrase = fait chiffré, contradiction ou scène concrète reconnaissable.
 - Au moins 4 **H2 narratifs et spécifiques** (« Le piège du cashflow positif à Paris », pas « Avantages »). Voix directe, position tranchée, l'article prend parti.
 - Chaque paragraphe apporte une information nouvelle. Un exemple précis par section.
-- **Interdits** : listes génériques « X conseils », « il est important de noter », « en conclusion », « dans le monde d'aujourd'hui », « game-changer », « incontournable », conclusion qui résume ou qui motive. Finir sur la décision à prendre ou sur la limite de l'analyse.
+- **Interdits** : listes génériques « X conseils », « il est important de noter », « en conclusion », « dans le monde d'aujourd'hui », « game-changer », « incontournable », conclusion qui résume ou qui motive. Finir là où l'information s'arrête, sans formule de clôture rituelle (voir « Chaque article a sa propre forme »).
 - **Relecture** en expert sceptique du domaine : supprimer toute phrase qui pourrait figurer dans n'importe quel article, revérifier chaque chiffre contre sa source, vérifier que les liens répondent.
 
 ## 5. Publication (script, pas de HTML à la main)
@@ -252,7 +264,7 @@ Le vendredi alterne selon la semaine ISO (`date +%V`) : **semaine impaire = Tech
 Beaucoup de lecteurs posent leur question à un assistant IA, qui cite les pages les plus claires et les mieux sourcées. Un article utile pour un humain l'est aussi pour une IA si l'on respecte ces règles (elles s'ajoutent aux autres, sans jamais passer avant l'honnêteté ni la valeur pour le lecteur) :
 
 - **Réponse d'abord** : les 2 premières phrases de l'article répondent directement à la question du titre, avec le chiffre clé et la condition. Ensuite seulement viennent le contexte et la démonstration. Le méta `description` reprend cette réponse en une phrase.
-- **Encadré « À retenir »** : 2 à 4 points chiffrés et datés, qui tiennent seuls s'ils sont cités hors de l'article (« Au 18 nov. 2026, X coûte Y selon [source] »).
+- **Encadré « À retenir » (facultatif, jamais une redite du résumé)** : 2 à 4 points chiffrés et datés, qui tiennent seuls s'ils sont cités hors de l'article (« Au 18 nov. 2026, X coûte Y selon [source] »).
 - **Un fait = une phrase autonome** : sujet, chiffre, unité, année, source nommée dans la même phrase. Pas de « comme vu plus haut », pas de pronoms flous. Une IA qui extrait une phrase doit pouvoir la citer sans le reste.
 - **Définitions et comparaisons visibles** : une définition claire du terme principal dès qu'il apparaît ; un tableau HTML pour toute comparaison de 3 options ou plus (colonnes : critère, valeur, source).
 - **Titres H2/H3 sous forme de vraies questions ou d'énoncés précis** (« Combien coûte un appel manqué à un plombier ? »), pas de titres métaphoriques.

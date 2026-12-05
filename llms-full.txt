@@ -14,17 +14,11 @@ Publisher: Marge Brief
 
 En résumé : La réception des factures électroniques est obligatoire depuis le 1er septembre 2026 et le Gouvernement a seulement promis de ne pas sanctionner avant fin 2026. L'émission arrive le 1er septembre 2027 pour les TPE et micro-entreprises, avec une amende de 50 € par facture plafonnée à 15 000 € par an. Les amendements votés en novembre pour exempter PME et micro sont tombés le 4 novembre.
 
-Depuis le 1er septembre 2026, toute entreprise assujettie à la TVA doit pouvoir recevoir ses factures fournisseurs par une plateforme agréée, et le Gouvernement a seulement promis de ne pas sanctionner avant la fin de 2026. À partir du 1er janvier 2027, un artisan ou un micro-entrepreneur qui n'a toujours pas choisi de plateforme s'expose à une mise en demeure, puis à 500 € d'amende trois mois plus tard ; l'émission de factures électroniques, elle, devient obligatoire pour les TPE et les micro-entreprises le 1er septembre 2027.
+Il reste 26 jours. Le 31 décembre 2026 s'arrête la seule protection dont disposent les artisans qui n'ont pas encore de plateforme agréée : une promesse du Gouvernement de ne pas sanctionner, qui n'a jamais été inscrite dans la loi. Le 1er janvier, la procédure prévue par le code général des impôts redevient applicable telle qu'elle est écrite : mise en demeure, trois mois de délai, puis 500 €.
 
-À retenir (vérifié le 5 décembre 2026)
+Ceux qui attendaient un report n'ont plus de raison d'y croire : l'Assemblée l'a voté puis perdu le 4 novembre, le Sénat l'a refusé le 28. Voici l'échéancier, du plus urgent au plus lointain, avec ce que coûte chaque retard.
 
-- Réception obligatoire depuis le 1er septembre 2026 pour toutes les entreprises assujetties ; émission et e-reporting au 1er septembre 2027 pour les PME, TPE et micro-entreprises (calendrier rappelé par la CAPEB et par LegalVision le 24 novembre 2026).
-
-- La loi de finances pour 2026 (art. 123) a porté l'amende à 50 € par facture non émise au bon format, plafonnée à 15 000 € par an, et à 500 € par transmission de données manquée (Service-Public Entreprendre, 20 février 2026).
-
-- L'amendement qui exemptait les PME et micro-entreprises, voté le 3 novembre 2026 à l'Assemblée (101 voix contre 74), est tombé le 4 novembre avec le rejet de la première partie du budget (458 voix contre 0). Le calendrier n'a pas bougé.
-
-## Pourquoi le 31 décembre 2026 compte plus que le 1er septembre 2027
+## 31 décembre 2026 : fin d'une promesse qui n'était pas dans la loi
 
 La facturation électronique, au sens de la réforme, n'est pas un PDF envoyé par e-mail. C'est une facture au format structuré, échangée entre deux plateformes agréées (PA) : des opérateurs privés, immatriculés par l'administration, qui transmettent les factures et en envoient les données au fisc. Selon LégiFiscal (5 novembre 2026), il en existe actuellement plus de 150, le plus souvent payantes, depuis que l'État a renoncé en octobre 2024 à son portail public gratuit.
 
@@ -32,7 +26,7 @@ La première étape est déjà en vigueur : depuis le 1er septembre 2026, chaque
 
 Concrètement, l'engagement expire dans moins de quatre semaines. La sanction prévue pour l'absence de plateforme n'est pas immédiate : la loi prévoit d'abord une mise en demeure de trois mois. C'est donc le premier risque daté, bien avant l'échéance d'émission de septembre 2027.
 
-## Combien coûte un retard : le calcul pour trois profils d'artisans
+## 50 € par facture, plafond à 15 000 € : le plombier, l'électricien et l'entreprise de rénovation
 
 Le barème vient de l'article 123 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, résumé par Service-Public Entreprendre. Trois amendes distinctes coexistent, et une première infraction régularisée spontanément ou dans les 30 jours suivant la demande de l'administration n'est pas sanctionnée.
 
@@ -44,7 +38,7 @@ Le barème vient de l'article 123 de la loi n° 2026-103 du 19 février 2026 de 
 
 | Aucune plateforme agréée choisie | 500 € après 3 mois de mise en demeure, puis 1 000 € tous les 3 mois | aucun plafond indiqué | nouvelle sanction |
 
-Appliquons ces montants à trois entreprises fictives, avec des hypothèses à remplacer par vos chiffres. Le calcul (fait par script) suppose qu'aucune facture interentreprises (B2B) d'une année entière n'est émise au bon format à partir de septembre 2027.
+Prenons un plombier, un électricien et une entreprise de rénovation imaginaires, avec des volumes à remplacer par les vôtres. Le calcul suppose qu'aucune facture interentreprises (B2B) d'une année entière n'est émise au bon format à partir de septembre 2027.
 
 | Profil (exemple) | Factures B2B par an | Amende à 50 € | Après plafond | Même cas à l'ancien tarif de 15 € |
 
@@ -56,9 +50,9 @@ Appliquons ces montants à trois entreprises fictives, avec des hypothèses à r
 
 Le plafond de 15 000 € est atteint dès 300 factures dans l'année, soit 25 par mois. Au-delà, le volume ne change plus rien : une petite entreprise de rénovation risque autant qu'un groupe. Pour l'absence de plateforme, si une mise en demeure arrivait en janvier 2027, la suite serait 500 € en avril, 1 000 € en juillet, 1 000 € en octobre et 1 000 € en janvier 2028 : 3 500 € sur douze mois, sans plafond annoncé. Pour l'e-reporting, 12 transmissions manquées coûtent 6 000 € ; à 30, le plafond de 15 000 € est atteint.
 
-Formule à refaire avec vos chiffres : amende annuelle = min(nombre de factures B2B de l'année × 50 € ; 15 000 €). Comparez le résultat au prix annuel de l'abonnement que vous propose votre logiciel de facturation ou votre banque : c'est l'écart entre les deux qui doit décider du calendrier, pas la date limite.
+Pour votre cas : amende annuelle = min(nombre de factures B2B de l'année × 50 € ; 15 000 €). Comparez le résultat au prix annuel de l'abonnement que vous propose votre logiciel de facturation ou votre banque : c'est l'écart entre les deux qui doit décider du calendrier, pas la date limite.
 
-## Les amendements de novembre : ce qui a été voté, puis annulé
+## Moratoire voté le 3 novembre, perdu le 4, refusé au Sénat le 28
 
 Deux mois après l'entrée en vigueur de la réception obligatoire, la réforme a été attaquée dans l'hémicycle lors de l'examen de la première partie du projet de loi de finances pour 2027.
 
@@ -82,9 +76,9 @@ Deux situations se distinguent pour le quotidien :
 
 Dans les deux cas, la réception s'applique déjà : vos fournisseurs assujettis, devenus émetteurs obligatoires s'ils sont des ETI ou des grandes entreprises, vous envoient leurs factures par leur propre plateforme.
 
-## Ce qu'un artisan peut faire avant le 31 décembre
+## Votre nombre de factures B2B par mois décide du calendrier
 
-La recommandation dépend d'un seul chiffre : votre nombre de factures B2B par mois.
+Comptez vos factures adressées à des entreprises sur un mois normal. Ce chiffre dit ce qui presse.
 
 - Si vous n'avez encore aucune plateforme : choisissez-en une avant la fin de l'année, même la plus simple. C'est la seule obligation déjà applicable, et la sanction démarre par une mise en demeure qui laisse trois mois, pas davantage.
 
@@ -94,13 +88,13 @@ La recommandation dépend d'un seul chiffre : votre nombre de factures B2B par m
 
 - Dans tous les cas : complétez dès maintenant vos fiches clients professionnels (raison sociale exacte, numéro SIREN). La facture électronique s'adresse à l'entreprise cliente par son identifiant : une fiche incomplète, c'est une facture bloquée et un paiement qui attend. Une enquête menée en septembre 2026 par une plateforme agréée, citée par LégiFiscal, rapporte que 19 % des dirigeants de TPE-PME signalent des retards de paiement depuis la réforme ; l'étude vient d'un acteur intéressé et doit être lue avec prudence.
 
-Liste à copier pour comparer deux plateformes : prix annuel tout compris ; nombre de factures inclus ; réception, émission et e-reporting couverts ou non ; reprise de vos clients et de vos devis existants ; export de vos factures si vous changez d'opérateur ; présence dans la liste officielle des plateformes immatriculées. Si un client tarde à payer une facture déjà émise, notre outil de relance et de calcul des pénalités de retard donne les montants légaux à réclamer.
+Avant de signer, posez ces six questions à chaque plateforme : prix annuel tout compris ; nombre de factures inclus ; réception, émission et e-reporting couverts ou non ; reprise de vos clients et de vos devis existants ; export de vos factures si vous changez d'opérateur ; présence dans la liste officielle des plateformes immatriculées. Si un client tarde à payer une facture déjà émise, notre outil de relance et de calcul des pénalités de retard donne les montants légaux à réclamer.
 
-## Ce que cette analyse ne tranche pas
+## Commission mixte paritaire, contrôles, prix : trois inconnues
 
-Trois points restent ouverts au 5 décembre 2026. Le premier est le sort du projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, mais la commission mixte paritaire de décembre pourrait encore modifier le texte, et cet article sera mis à jour si c'est le cas. Le deuxième est la pratique de l'administration après le 1er janvier 2027 : la loi fixe des montants, pas la fréquence des contrôles. Le troisième est le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
+Trois points restent ouverts au 5 décembre 2026. D'abord le projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, mais la commission mixte paritaire de décembre pourrait encore modifier le texte, et cet article sera mis à jour si c'est le cas. Ensuite la pratique de l'administration après le 1er janvier 2027 : la loi fixe des montants, pas la fréquence des contrôles. Enfin le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
 
-Il s'agit d'une information générale, pas d'un conseil juridique ou fiscal ; votre expert-comptable ou votre chambre de métiers peuvent confirmer votre situation. La décision à prendre ce mois-ci tient en une ligne : si vous n'avez pas de plateforme agréée, choisissez-en une avant le 31 décembre ; le reste peut attendre le premier trimestre 2027, pas septembre.
+Prochaine date à surveiller : le vote solennel du Sénat le 9 décembre, puis la commission mixte paritaire. D'ici là, la seule démarche qui ne peut pas attendre janvier est le choix d'une plateforme de réception ; l'essai d'émission peut se faire au premier trimestre 2027. Information générale, pas un conseil juridique ou fiscal : votre expert-comptable ou votre chambre de métiers peut confirmer votre cas.
 
 ---
 
@@ -114,19 +108,11 @@ Publisher: Marge Brief
 
 In short: For payments made in 2026, a business owes Form 1099-NEC only to contractors paid $2,000 or more, due February 1, 2027 because January 31 is a Sunday. Rev. Proc. 2026-35, released November 5, 2026, raises the threshold to $2,100 for 2027 payments. Late or missing forms cost $60 to $340 each, charged separately for the IRS copy and the payee copy.
 
-For payments you made in 2026, you only owe a Form 1099-NEC to a subcontractor you paid $2,000 or more, up from the $600 line that applied for decades. Because January 31, 2027 falls on a Sunday, the forms are due to your subs and to the IRS on Monday, February 1, 2027, and the IRS confirmed on November 5, 2026 that the line moves again, to $2,100, for payments made in 2027.
+Pay a drywall sub $1,999 in 2026 and you owe the IRS no form for him. Pay him one more dollar and you do, by Monday, February 1, 2027, because January 31 falls on a Sunday. That one-dollar line, set by the One Big Beautiful Bill Act, replaces the $600 trigger most contractors have used for years.
 
-Key points (checked December 5, 2026)
+It will not stay put either: on November 5, 2026, the IRS set it at $2,100 for payments made in 2027. Below, a twelve-sub vendor list run under all three rules, then the penalty bill when the forms go out late, and the order in which to work through December.
 
-- Section 70433 of the One Big Beautiful Bill Act raised the Section 6041 reporting threshold from $600 to $2,000 for payments made after December 31, 2025 (CPA Practice Advisor, September 1, 2026).
-
-- The IRS instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026) state the $2,000 minimum and say it may be adjusted for inflation starting in calendar year 2027.
-
-- Rev. Proc. 2026-35, released with IRS news release IR-2026-133 on November 5, 2026, sets the threshold at $2,100 for payments made in calendar year 2027.
-
-- Penalties for 1099s due in 2027 run from $60 to $340 per form, and the IRS charges separately for the copy you owe the IRS and the copy you owe the worker.
-
-## What changed: $600 to $2,000 for 2026 payments, $2,100 for 2027
+## Section 70433 and Rev. Proc. 2026-35: where $2,000 and $2,100 come from
 
 Form 1099-NEC reports nonemployee compensation: what your business paid an independent contractor, such as a framer, an electrician you sub out to, or a bookkeeper. The rule sits in Section 6041 of the tax code, and for payments made through December 31, 2025, the trigger was $600 a year per payee.
 
@@ -136,9 +122,9 @@ That adjustment arrived on November 5, 2026. Section 3.52 of Rev. Proc. 2026-35 
 
 The threshold is per payee, per calendar year, added up across every check, transfer and cash payment. A sub you paid $900 in March and $1,300 in October crossed $2,000 and gets a form.
 
-## Who gets a 1099-NEC from you, and who no longer does
+## Twelve subs, three rules: 12 forms, then 7, then 6
 
-Here is a worked example with twelve hypothetical subcontractors. The amounts are for illustration; replace them with your own vendor totals. All twelve are assumed to be sole proprietors or single-member LLCs that have not elected corporate tax treatment, and all were paid by check or bank transfer.
+Take a made-up vendor list of twelve subcontractors and swap in your own totals. All twelve are assumed to be sole proprietors or single-member LLCs that have not elected corporate tax treatment, and all were paid by check or bank transfer.
 
 | 2026 payments per sub (example) | Old $600 rule | 2026 rule ($2,000) | 2027 rule ($2,100) |
 
@@ -164,7 +150,7 @@ Several payments stay off Form 1099-NEC whatever the amount, per the IRS instruc
 
 One trap sits on the other side: the IRS instructions say that if you withheld any federal income tax from a payee, including backup withholding, you must file regardless of the amount. And a sub you paid $1,500 still owes tax on it. The threshold only decides whether you file a form, not whether the income is taxable.
 
-## What a late or missing 1099 costs in 2027
+## $340 per form, charged twice: the late-filing bill
 
 The IRS publishes its penalty table on its information return penalties page. For returns and statements due in 2027, which covers 2026 payments:
 
@@ -180,11 +166,11 @@ The IRS publishes its penalty table on its information return penalties page. Fo
 
 The last column is the part most contractors miss. The IRS charges separate penalties for failing to file a correct return on time (Section 6721) and for failing to give a correct payee statement on time (Section 6722). Seven forms never filed and never sent costs 7 × $340 × 2 = $4,760, not $2,380. A "small business" for the caps means average annual gross receipts of $5 million or less; at contractor scale, the caps will not save you.
 
-Formula to rerun with your numbers: exposure = forms × penalty per form × 2 (if neither copy went out). If you get a Notice 972CG, the IRS gives 45 days to show reasonable cause before it assesses the penalty.
+For your own list: exposure = forms × penalty per form × 2 (if neither copy went out). If you get a Notice 972CG, the IRS gives 45 days to show reasonable cause before it assesses the penalty.
 
-## What to do before February 1, 2027
+## December first, not the last week of January
 
-The recommendation is direct: do the vendor review in December, not in the last week of January.
+Subs answer W-9 requests before the holidays far more readily than in late January, when every general contractor is asking at once. Work in this order:
 
 - Export 2026 payments by payee from your accounting software or bank, excluding card payments and merchandise vendors.
 
@@ -202,11 +188,11 @@ The recommendation is direct: do the vendor review in December, not in the last 
 
 If the same vendor review shows your subs eating more of each job than you priced, our markup vs margin calculator and the article on pricing after 2026 cost spikes show how much margin each job actually keeps.
 
-## Where this analysis stops
+## State 1099 rules and an IRS PDF with two dates
 
 Two points remain open as of December 5, 2026. First, the version of the IRS instructions read here is labeled Rev. December 2026 but carries a June 2026 footer date, so check IRS.gov/Form1099NEC for later changes before filing. Second, state rules differ: several states run their own 1099 filing requirements and thresholds, which this article does not cover, and the $2,000 federal line does not change what your state asks for.
 
-This is general information, not legal or tax advice; a CPA or enrolled agent can confirm how it applies to your business. The decision for this month is narrow: list every 2026 payee at $2,000 or more, collect their W-9s before the holidays, and file both copies by February 1.
+This is general information, not legal or tax advice; a CPA or enrolled agent can confirm how it applies to your business. Before the holidays: list every 2026 payee at $2,000 or more, collect their W-9s before the holidays, and file both copies by February 1.
 
 ---
 
@@ -1883,6 +1869,44 @@ Si vous vendez aux États-Unis, surveillez-le : un fil qui donnerait plus de poi
 
 La décision à prendre tient en deux cas. Si vous publiez moins de trois fois par semaine, ne testez pas les horaires : fixez-en un où vous serez présent l'heure suivante, car Buffer observe sur LinkedIn environ 30 % d'engagement en plus quand l'auteur répond aux commentaires, une corrélation et non une preuve de causalité. Entre trois et quatre posts, le test à 80 % de confiance prend de 18 à 24 semaines : lancez-le seulement s'il ne vous coûte rien. À cinq posts par semaine avec une audience stable, il tient en 15 semaines et peut valoir la peine.
 
+## Sources
+
+- The Best Time to Post on LinkedIn in 2026: 4.8 Million Posts Analyzed (https://buffer.com/resources/best-time-to-post-on-linkedin/) — Buffer, 2026-09-09
+
+- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
+
+- Best times to post on LinkedIn in 2026 (https://sproutsocial.com/insights/best-times-to-post-on-linkedin/) — Sprout Social, 2026-03-31
+
+- The best time to post on LinkedIn (2025 data) (https://blog.hootsuite.com/best-time-to-post-on-linkedin/) — Hootsuite, 2026-10-14
+
+- Best Time to Post on LinkedIn (https://metricool.com/best-time-to-post-on-linkedin/) — Metricool, 2026-07-03
+
+- LinkedIn Tests a Network Feed That Prioritizes Posts From People You Know (https://techjournal.org/linkedin-network-feed-test) — TechJournal, 2026-10-17
+
+- LinkedIn Tests Network and For You: What B2B Teams Need to Know (https://pettauer.net/en/linkedin-tests-network-and-for-you-what-b2b-teams-need-to-know/) — Ritchie Pettauer, 2026-10-29
+
+## Questions fréquentes
+
+### Quelle est la meilleure heure pour poster sur LinkedIn en 2026 ?
+
+Il n'y a pas de consensus : Buffer met en tête le mercredi à 16 h (4,8 millions de posts), Sprout Social conseille au logiciel le mardi et le mercredi entre 10 h et 16 h. Aucune heure n'est recommandée par plus de deux des quatre barèmes comparés le 29 novembre 2026 (tableau logiciel et tech pour Sprout, barèmes généraux par jour pour les trois autres).
+
+### Faut-il publier sur LinkedIn le week-end ?
+
+Les barèmes de Sprout Social, Hootsuite et Metricool classent le week-end parmi les moins bons moments, et Buffer y observe aussi moins d'engagement. Si vous n'avez que ce moment, Buffer cite le samedi à 9 h comme son meilleur créneau du week-end.
+
+### Combien de posts faut-il pour savoir quel horaire fonctionne ?
+
+Avec une dispersion de 0,8, il faut 62 posts par créneau pour confirmer un gain de 50 % au seuil de 95 %, et 36 à 80 %. Votre chiffre dépend de la dispersion de vos propres impressions.
+
+### L'heure de publication compte-t-elle plus que le contenu ?
+
+Non selon le rapport de Buffer du 5 mars 2026, qui place le contenu en premier et range l'horaire et la fréquence parmi les leviers secondaires. Ces résultats viennent d'observations et ne démontrent pas de causalité.
+
+LinkedInSaaS B2Bheure de publicationtest A/B
+
+Citer cet article : Source : « Quand publier sur LinkedIn : 4 études, aucun accord », Marge Brief, 29 novembre 2026, https://www.margebrief.com/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026
+
 ---
 
 # Best Time to Post on LinkedIn for SaaS: Test Your Own
@@ -2008,6 +2032,44 @@ It adds a variable to watch. On October 15, 2026, LinkedIn announced a test of a
 So the two reports do not establish whether the tab is, or will stay, chronological. If it gave more weight to recency, publish time would matter more for reaching existing followers. Pettauer's summary of LinkedIn's March 2026 engineering post lists freshness among the ranking signals, with no published weight. This week, check whether your own account shows the tab and add a note to your log on the day it appears, since posts before and after may not be comparable.
 
 The call comes down to your volume. Under three posts a week, skip timing tests: pick an hour when you can answer comments, because Buffer found LinkedIn engagement about 30% higher on posts where the author replied, a correlation that does not prove cause. At three or four, the 80% test takes 18 to 24 weeks. At five or more with a steady audience, it takes 15 weeks and may be worth running.
+
+## Sources
+
+- The Best Time to Post on LinkedIn in 2026: 4.8 Million Posts Analyzed (https://buffer.com/resources/best-time-to-post-on-linkedin/) — Buffer, 2026-09-09
+
+- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
+
+- Best times to post on LinkedIn in 2026 (https://sproutsocial.com/insights/best-times-to-post-on-linkedin/) — Sprout Social, 2026-03-31
+
+- The best time to post on LinkedIn (2025 data) (https://blog.hootsuite.com/best-time-to-post-on-linkedin/) — Hootsuite, 2026-10-14
+
+- Best Time to Post on LinkedIn (https://metricool.com/best-time-to-post-on-linkedin/) — Metricool, 2026-07-03
+
+- LinkedIn Tests a Network Feed That Prioritizes Posts From People You Know (https://techjournal.org/linkedin-network-feed-test) — TechJournal, 2026-10-17
+
+- LinkedIn Tests Network and For You: What B2B Teams Need to Know (https://pettauer.net/en/linkedin-tests-network-and-for-you-what-b2b-teams-need-to-know/) — Ritchie Pettauer, 2026-10-29
+
+## Frequently asked questions
+
+### What is the best time to post on LinkedIn in 2026?
+
+Benchmarks disagree: Buffer ranks Wednesday at 4 p.m. local first from 4.8 million posts, while Sprout Social points software companies to Tuesday and Wednesday, 10 a.m. to 4 p.m. No weekday hour appears in more than two of the four sources compared on November 29, 2026 (Sprout's software and tech table against the general daily picks of the other three).
+
+### What Eastern time should a B2B SaaS post on LinkedIn?
+
+Posting 1:00 to 3:59 p.m. ET puts all four continental time zones inside Sprout's Wednesday software window of 10 a.m. to 4 p.m. local. Posting 6:00 to 7:59 p.m. ET does the same for Buffer's 3 to 8 p.m. window.
+
+### How many posts do I need to A/B test LinkedIn posting times?
+
+With a log-impression spread of 0.8, you need 62 posts per slot to detect a 50% lift at 95% confidence, or 36 per slot at 80% confidence. Measure your own spread first, because a value of 0.5 cuts the first figure to 24.
+
+### Does posting time matter more than content on LinkedIn?
+
+Not according to Buffer's March 5, 2026 report, which puts content first and treats timing and frequency as a secondary layer. The findings are observational and do not prove cause.
+
+LinkedInB2B SaaSposting timeA/B testing
+
+Cite this article : Source: “Best Time to Post on LinkedIn for SaaS: Test Your Own”, Marge Brief, November 29, 2026, https://www.margebrief.com/en/best-time-to-post-linkedin-b2b-saas-test-2026
 
 ---
 
@@ -3264,6 +3326,42 @@ Modèle de semaine à copier : mardi, un texte sur une question reçue d'un clie
 
 Cette recommandation ne s'applique pas si votre audience est très restreinte (quelques centaines d'abonnés ciblés) : l'étude de Buffer ne distingue pas ce cas, et un post par semaine très ciblé peut y suffire. À surveiller dans les semaines à venir : l'effet réel de Profile Relevance sur la portée, qu'aucune étude ouverte ne mesure encore.
 
+## Sources
+
+- How Often Should You Post on LinkedIn in 2026? Data From 2 Million+ Posts (https://buffer.com/resources/how-often-to-post-on-linkedin/) — Buffer, 2025-08-28
+
+- How Often to Post to LinkedIn (analyse et méthodologie de Julian Winternheimer) (https://symphonious-shortbread-cd2770.netlify.app/posts/linkedin-posting-frequency/) — Buffer, Data Blog, 2025-08-01
+
+- The State of Social Media Engagement in 2026: 52M+ Posts Analyzed (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
+
+- 2026 LinkedIn Benchmarks (2,45 millions de posts) (https://www.socialinsider.io/blog/linkedin-content-study/) — Socialinsider, 2026-11-06
+
+- LinkedIn updates its Feed algorithm (https://www.socialmediatoday.com/news/linkedin-updates-its-feed-algorithm/814638/) — Social Media Today, 2026-03-12
+
+- LinkedIn Product Updates: November 2026 Recap (https://influent.co/blog/linkedin-updates-november-2026) — Influent, 2026-11-14
+
+## Questions fréquentes
+
+### Combien de fois par semaine un SaaS doit-il publier sur LinkedIn ?
+
+Entre 2 et 5 fois, d'après l'étude de Buffer sur environ 2 millions de posts (août 2025) : c'est la tranche où le taux d'engagement par post gagne 0,23 point pour une baisse de portée par post de 41,6 impressions. Aucune étude citée ici n'isole les éditeurs de logiciels.
+
+### Publier plus souvent fait-il baisser l'engagement ?
+
+Pas le taux d'engagement : dans l'étude de Buffer il monte avec la fréquence (+1,40 point à 11 posts et plus). Ce qui baisse, c'est la portée de chaque post (-650 impressions à 11 posts et plus), et Buffer précise que ce lien n'est pas démontré comme causal.
+
+### Quel format LinkedIn offre le meilleur taux d'engagement ?
+
+Le document natif (carrousel PDF) : 7,00 % en 2025 et 6,40 % au troisième trimestre 2026 d'après Socialinsider, contre 4,50 % puis 3,50 % pour le texte. Les posts avec lien sont les moins engageants (2,50 % au troisième trimestre 2026).
+
+### Faut-il répondre aux commentaires pour mieux performer ?
+
+Buffer constate que les comptes LinkedIn qui répondent aux commentaires obtiennent en moyenne 30 % d'engagement de plus (environ 2 millions de posts sur six réseaux, 83 % des profils LinkedIn étudiés en profitent). C'est une corrélation, pas une preuve de causalité.
+
+LinkedIncommunity managementSaaSfréquence de publicationalgorithme
+
+Citer cet article : Source : « Fréquence de publication SaaS : ce que disent les données », Marge Brief, 22 novembre 2026, https://www.margebrief.com/fr/frequence-publication-saas-linkedin-donnees-2026
+
 ---
 
 # SaaS Founder LinkedIn Posting Frequency: What the Data Says
@@ -3343,6 +3441,44 @@ Thirty minutes a week buys two short text posts of 15 minutes each; skip documen
 For choosing topics, a spreadsheet is enough: list 10 customer questions you answered by email this month and one product metric you can disclose. If you want a prompt for a topic mix, a free strategy analysis for SaaS sites is available from a social content strategy analysis for SaaS (https://mayapilot.com/?utm_source=margebrief&utm_medium=article&utm_campaign=saas-founder-linkedin-posting-frequency-timing-data-2026&utm_content=social-content-strategy-analysis) (about two minutes, no card or account; a tool from the same company that publishes this site).
 
 The advice fails in two cases. If your buyers are not on LinkedIn (developer tools sold through GitHub, for example), none of this data applies. And if 3 posts a week would make each one generic, drop to 2: Buffer's own author says low-quality content posted often does not perform. What remains uncertain is how Profile Relevance changes reach per post, which no open dataset measures yet.
+
+## Sources
+
+- How Often to Post to LinkedIn (analysis and methodology by Julian Winternheimer) (https://symphonious-shortbread-cd2770.netlify.app/posts/linkedin-posting-frequency/) — Buffer Data Blog, 2025-08-01
+
+- How Often Should You Post on LinkedIn in 2026? Data From 2 Million+ Posts (https://buffer.com/resources/how-often-to-post-on-linkedin/) — Buffer, 2025-08-28
+
+- The State of Social Media Engagement in 2026: 52M+ Posts Analyzed (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
+
+- The Best Time to Post on LinkedIn in 2026: 4.8 Million Posts Analyzed (https://buffer.com/resources/best-time-to-post-on-linkedin/) — Buffer, 2026-09-09
+
+- 2026 LinkedIn Benchmarks (2.45 million posts) (https://www.socialinsider.io/blog/linkedin-content-study/) — Socialinsider, 2026-11-06
+
+- LinkedIn Product Updates: November 2026 Recap (https://influent.co/blog/linkedin-updates-november-2026) — Influent, 2026-11-14
+
+- LinkedIn updates its Feed algorithm (https://www.socialmediatoday.com/news/linkedin-updates-its-feed-algorithm/814638/) — Social Media Today, 2026-03-12
+
+## Frequently asked questions
+
+### How often should a SaaS founder post on LinkedIn?
+
+Two to five times a week, based on Buffer's analysis of about 2 million LinkedIn posts: that range raised engagement rate by 0.23 points per post over 1-post weeks while reach per post fell by only 41.6 impressions. No study cited here isolates software companies.
+
+### Does posting more often reduce reach on LinkedIn?
+
+Per post, yes: in Buffer's regression reach per post fell by 41.6, 184.0 and 650.2 impressions at 2-5, 6-10 and 11 or more posts a week. Total reach still rose, and the engagement rate rose too, so the loss is in efficiency per post.
+
+### What is the best time to post on LinkedIn in 2026?
+
+Buffer's September 9, 2026 study of 4.8 million posts found 3 p.m. to 8 p.m. on weekdays strongest, with Wednesday at 4 p.m. first. Buffer says its own March 2026 data ranks timing as the least important of the three levers, so test your audience before changing your schedule.
+
+### Which LinkedIn format has the highest engagement rate?
+
+Native documents (PDF carousels): 7.00% in 2025 and 6.40% in Q3 2026 according to Socialinsider, against 4.50% and 3.50% for text posts. Posts with links had the lowest rates, 3.25% in 2025 and 2.50% in Q3 2026.
+
+LinkedInSaaSposting frequencysocial mediafounder-led marketing
+
+Cite this article : Source: “SaaS Founder LinkedIn Posting Frequency: What the Data Says”, Marge Brief, November 22, 2026, https://www.margebrief.com/en/saas-founder-linkedin-posting-frequency-timing-data-2026
 
 ---
 
@@ -3526,6 +3662,44 @@ If your net profit is under $40,000, stay a sole proprietor or single-member LLC
 
 Limits of the analysis: single filer, federal tax only, no state income or franchise tax, no state unemployment tax on the salary, no retirement or health-insurance deductions, no spouse income. The S-corp saving also lowers the wages counted toward future Social Security benefits, a trade-off the model does not price.
 
+## Sources
+
+- Self-employment tax (Social Security and Medicare taxes) (https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes) — Internal Revenue Service, 2026-11
+
+- Limited liability company (LLC) (https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc) — Internal Revenue Service, 2026-11
+
+- S corporations (https://www.irs.gov/businesses/small-businesses-self-employed/s-corporations) — Internal Revenue Service, 2026-11
+
+- S corporation compensation and medical insurance issues (reasonable compensation) (https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues) — Internal Revenue Service, 2026-11
+
+- Qualified business income deduction (https://www.irs.gov/newsroom/qualified-business-income-deduction) — Internal Revenue Service, 2026-11
+
+- IRS releases tax inflation adjustments for tax year 2026 (IR-2025-103, Rev. Proc. 2025-32) (https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill) — Internal Revenue Service, 2025-10-09
+
+- Social Security wage base and COLA announced for 2027 (https://www.journalofaccountancy.com/news/2026/oct/social-security-wage-base-and-cola-announced-for-2027/) — Journal of Accountancy (AICPA), 2026-10-14
+
+## Frequently asked questions
+
+### Does an LLC save taxes compared with a sole proprietorship?
+
+No. A single-member LLC is a disregarded entity for federal income tax unless it elects corporate treatment on Form 8832, so profit still goes on Schedule C and bears 15.3% self-employment tax. The LLC adds liability protection, not a tax saving.
+
+### When does an S-corp election start to save money?
+
+In our 2026 model, with a 50% salary and $2,000 of added admin cost, it breaks even near $30,000 of net profit, saves $1,560 at $60,000 and $3,512 at $120,000. If salary is 70% of profit, it loses money at every level tested.
+
+### How much salary must an S-corp owner pay?
+
+The IRS requires reasonable compensation for services before non-wage distributions and gives no percentage. Its factors include training, duties, time devoted and what comparable businesses pay. Receipts generated by your own labor must be paid as wages.
+
+### What is the Social Security wage base for 2026 and 2027?
+
+$184,500 for 2026 (IRS) and $192,300 for 2027, announced by the Social Security Administration on October 14, 2026. The 12.4% Social Security part of self-employment tax applies up to that limit, while the 2.9% Medicare part has no cap.
+
+sole proprietorLLCS corporationself-employment taxcontractorsQBI deduction
+
+Cite this article : Source: “Sole Proprietor vs. LLC vs. S-Corp: The Salary Share That Decides Whether the Election Pays (2026 Math)”, Marge Brief, November 21, 2026, https://www.margebrief.com/en/sole-proprietor-llc-s-corp-salary-share-math-2026
+
 ---
 
 # Meublé de tourisme classé F : la pompe à chaleur se rembourse en 3 à 10 ans, mais sans MaPrimeRénov'
@@ -3615,6 +3789,56 @@ Dernier réflexe, gratuit : selon l'ADEME (relayée par fournisseurs-electricite
 ## Ce qui reste incertain d'ici fin décembre
 
 Trois points peuvent changer la réponse. Le décret : tant qu'il n'est pas publié, la date du 1er janvier 2027 reste une annonce. Le vote du budget : le Sénat a adopté les crédits de l'Anah le 1er décembre, mais le texte n'est pas définitif ; le vote sur l'ensemble est prévu le 9 décembre, avant la suite de la navette parlementaire. Le périmètre de l'obligation DPE : la page de Service-Public.fr sur les meublés de tourisme date de janvier 2025 et renvoie à l'autorisation de changement d'usage, donc à la règle de votre commune. Cet article est de l'information, pas un conseil juridique, fiscal ou financier ; vérifiez auprès de votre mairie et de France Rénov'.
+
+## Sources
+
+- Prix repère de vente de gaz naturel aux clients résidentiels, décembre 2026 (https://www.cre.fr/consommateurs/prix-reperes-et-references/prix-repere-de-vente-de-gaz-naturel-a-destination-des-clients-residentiels.html) — Commission de régulation de l'énergie, 2026-11-09
+
+- Locations touristiques : de nouvelles règles en 2025 ? (actualité A17883) (https://www.service-public.gouv.fr/particuliers/actualites/A17883) — Service-Public.fr (DILA), 2025-01
+
+- MaPrimeRénov' : certains projets de travaux bientôt exclus du dispositif (A18332) (https://www.service-public.gouv.fr/particuliers/actualites/A18332) — Service-Public.fr (DILA), 2026-08
+
+- Nouveau calcul du DPE : votre logement est-il concerné ? (A18446) (https://www.service-public.gouv.fr/particuliers/actualites/A18446) — Service-Public.fr (DILA), 2026-09
+
+- MaPrimeRénov' (MPR), fiche pratique F35083 (https://www.service-public.gouv.fr/particuliers/vosdroits/F35083) — Service-Public.fr (DILA), 2026-09
+
+- Diagnostic de performance énergétique - DPE (https://www.ecologie.gouv.fr/politiques-publiques/diagnostic-performance-energetique-dpe) — Ministère de la Transition écologique, 2025-12
+
+- Électrifions la France ! Présentation de la deuxième phase du plan d'électrification (dossier de presse) (https://presse.economie.gouv.fr/electrifions-la-france-presentation-de-la-deuxieme-phase-du-plan-delectrification/) — Ministère de l'Économie, presse.economie.gouv.fr, 2026-10-15
+
+- Pompe à chaleur : MaPrimeRénov' doit s'arrêter le 1er janvier 2027 (https://selectra.info/energie/actualites/marche/maprimerenov-pompe-a-chaleur-fin-1er-janvier-2027) — Selectra, 2026-10-18
+
+- Le vote sur MaPrimeRénov' n'a pas eu lieu : la date du Sénat (https://selectra.info/energie/actualites/marche/pompe-a-chaleur-aide-2027-senat-1er-decembre) — Selectra, 2026-11-10
+
+- Prix pompe à chaleur air-eau : à quel devis s'attendre en 2026 ? (https://www.quelleenergie.fr/prix-travaux/pompe-a-chaleur/pac-air-eau) — Quelle Énergie (Effy), 2026
+
+- Consommation d'une pompe à chaleur : air-air, air-eau, géothermique (https://www.fournisseurs-electricite.com/compteur/consommation-electrique/pompe-a-chaleur) — fournisseurs-electricite.com (Selectra), 2026-09-25
+
+- Pompe à chaleur en 2026 : qui peut bénéficier de l'offre, combien reste-t-il à payer (https://www.mamaisonetnous.fr/actualites-habitation/leasing-social-pompe-a-chaleur-2026/) — Ma Maison et Nous, 2026-11-18
+
+- Compte rendu analytique de la séance du 1er décembre 2026 (PLF 2027, mission Cohésion des territoires) (https://www.senat.fr/cra/s20261201/s20261201_mono.html) — Sénat, 2026-12-01
+
+## Questions fréquentes
+
+### Un meublé de tourisme classé G peut-il encore être loué en 2026 ?
+
+Selon Service-Public.fr, les logements classés G ne sont plus autorisés à la location en meublé de tourisme depuis le 1er janvier 2025 (pour les logements soumis à autorisation de changement d'usage). Les F seront concernés le 1er janvier 2028. Vérifiez le périmètre exact auprès de votre mairie.
+
+### Un hôte Airbnb peut-il toucher MaPrimeRénov' pour une pompe à chaleur ?
+
+La fiche Service-Public.fr exige, pour un propriétaire bailleur, une location en résidence principale occupée au moins 8 mois par an et maintenue 6 ans. Un meublé de tourisme loue à une clientèle de passage, donc il ne remplit pas ces conditions en l'état. Confirmez avec France Rénov' au 0 808 800 700.
+
+### En combien de temps une pompe à chaleur air/eau se rembourse-t-elle quand on remplace une chaudière gaz ?
+
+Avec un devis de 11 802 € et une économie de 1 227 € par an (SCOP 3, électricité à 0,2001 €/kWh), le retour est de 9,6 ans sans aide, 6,2 ans avec 4 200 € de CEE et 4 ans avec 6 880 €. Au prix repère CRE de décembre 2026, il tombe à 6,4 ans sans aide et 2,7 ans avec 6 880 €.
+
+### La fin de MaPrimeRénov' pour les pompes à chaleur est-elle officielle ?
+
+Le gouvernement l'a annoncée le 15 octobre 2026 pour le 1er janvier 2027, avec la seule prime CEE ensuite. Selon Selectra, aucun décret ni arrêté n'était publié au 9 novembre et le budget 2027 est encore en discussion : c'est une intention, pas encore une règle.
+
+DPEpompe à chaleurmeublé de tourismeMaPrimeRénov'CEErénovation énergétique
+
+Citer cet article : Source : « Meublé de tourisme classé F : la pompe à chaleur se rembourse en 3 à 10 ans, mais sans MaPrimeRénov' », Marge Brief, 20 novembre 2026, https://www.margebrief.com/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027
 
 ---
 
@@ -3884,6 +4108,40 @@ Then run the review math with your own numbers. If you are under 20 reviews, get
 
 The limit of this analysis: every consumer figure here is stated preference from a US panel, and we found no published study that measures the effect of review recency or rating on contractor bookings specifically. Track your own calls by source for 90 days before and after you change the process.
 
+## Sources
+
+- Local Consumer Review Survey 2026 (https://www.brightlocal.com/research/local-consumer-review-survey/) — BrightLocal, 2026-02-11
+
+- Prohibited & restricted content (Maps and Business Profile) (https://support.google.com/business/answer/7400114) — Google Business Profile Help, 2026-11
+
+- The Consumer Reviews and Testimonials Rule: Questions and Answers (https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) — Federal Trade Commission, 2026-11
+
+- Google Business Profile Changes: 4-Day Edits, Review Sign-In, New Rules (https://marketpros.ai/google-business-profile-changes-october-2026/) — MarketPros.AI (agency; cites Search Engine Roundtable), 2026-10-06
+
+- Google Review Guidelines 2026 Update (https://searchlabdigital.com/blog/google-review-guidelines-2026-update/) — SearchLab Digital (agency), 2026-03-31
+
+## Frequently asked questions
+
+### How many Google reviews does a contractor need?
+
+In BrightLocal's 2026 survey of 1,002 US adults, 47% said they won't use a business with fewer than 20 reviews. Twenty is a floor, not a target, and 74% also say they only care about reviews written in the last three months.
+
+### Can I offer a discount for a Google review?
+
+Not on Google. Its content policy bars merchants from offering incentives such as payment, discounts or free goods or services for reviews. The FTC rule is narrower and allows incentives that are not conditioned on a particular sentiment, but Google's stricter rule is the one that gets reviews removed.
+
+### Can I ask customers to mention a technician by name in a review?
+
+No. Google's policy says merchants should not request that specific content be included, and gives asking for reviews that identify a staff member as an example. It also lists asking staff to solicit a certain number of reviews.
+
+### How many 5-star reviews does it take to raise a 4.3 average to 4.5?
+
+With 40 existing reviews, 16 new five-star reviews. The formula is current count × (target − current average) ÷ (5 − target). At 12 jobs a month and a 20% response rate, that takes about 6.7 months.
+
+google reviewscontractorsreputationlocal seogoogle business profile
+
+Cite this article : Source: “Contractor Google Reviews in 2026: The Rating Math and What Google Now Removes”, Marge Brief, November 19, 2026, https://www.margebrief.com/en/contractor-google-reviews-2026-rating-math-policy
+
 ---
 
 # Investir en location courte durée en 2026 : le calcul net, plafonds et commission à 15,5 %
@@ -4039,6 +4297,38 @@ With three listings the risk is in the small stays: a long weekend for your fami
 ## What this analysis leaves out
 
 It does not cover state and local rules, which vary by city: registration, permits, lodging taxes and caps on nights. It does not decide your federal classification, which depends on the services you provide and your hours. It also uses an illustrative time cost; your minutes per turnover will differ, and they are the number that drives the decision.
+
+## Sources
+
+- Publication 925: Passive Activity and At-Risk Rules (2025), Rental Activities (https://www.irs.gov/publications/p925) — Internal Revenue Service, 2025
+
+- Topic no. 415, Renting residential and vacation property (https://www.irs.gov/taxtopics/tc415) — Internal Revenue Service, 2026-11
+
+- Simplifying Airbnb service fees: a single 15.5% host fee (https://www.airbnb.com/resources/hosting-homes/a/simplifying-airbnb-service-fees-746) — Airbnb, 2026-10
+
+- Airbnb host-only fee increase: migration dates (https://www.smoobu.com/en/blog/airbnb-host-only-fee-increase/) — Smoobu, 2026-10
+
+## Frequently asked questions
+
+### How do I estimate the time cost of managing three listings?
+
+Log your minutes per turnover for a month, multiply by turnovers per month, divide by 60 and multiply by the hourly value of your time. The result is your monthly cost of manual management.
+
+### What fee does Airbnb charge hosts now?
+
+Airbnb describes a single service fee of 15.5% paid by hosts. Check a recent payout statement for the percentage actually deducted on your listings.
+
+### Why does average stay length matter for taxes?
+
+Per IRS Publication 925, if the average customer use is 7 days or less the activity is not a rental activity for passive-loss purposes, so classification can depend on material participation instead.
+
+### When does a rental unit I also use count as my residence?
+
+Per IRS Topic 415, when your personal-use days exceed the greater of 14 days or 10% of the days rented at a fair price. Rental expense deductions are then limited.
+
+short-term rentalAirbnb feesIRSscalingtime tracking
+
+Cite this article : Source: “Going From 2 to 3 Short-Term Rentals: The Time Math and the U.S. Tax Rules That Start to Matter”, Marge Brief, November 18, 2026, https://www.margebrief.com/en/airbnb-host-plateau-3-listings
 
 ---
 
@@ -4404,6 +4694,36 @@ Si vous ne deviez automatiser qu'une chose, ce serait le message d'arrivée, env
 Bonjour {prénom}, voici de quoi arriver sans stress : adresse {adresse}, code d'accès {code} actif de {heure} à {heure}, Wi-Fi {réseau} / {mot de passe}. Pour le départ, merci de suivre la consigne suivante avant {heure} : {consigne de départ}. En cas de problème, répondez à ce message : je vous réponds sous {délai}. Bon séjour !
 
 Mesurez ensuite pendant un mois le nombre de messages de voyageurs avant l'arrivée. S'il baisse nettement à fréquentation comparable, c'est un indice, pas une preuve, que ce message vous fait gagner du temps.
+
+## Sources
+
+- Frais de conciergerie Airbnb : tarifs, services et rentabilité (2026) (https://www.monmeublesaisonnier.com/blog/frais-conciergerie-airbnb-tarifs-rentabilite) — Mon Meublé Saisonnier, mis à jour en août 2026
+
+- Tarifs Smoobu (https://www.smoobu.com/en/pricing/) — Smoobu (page tarifs, source primaire), lue le 29 novembre 2026
+
+- Simplifying service fees on Airbnb (https://www.airbnb.com/resources/hosting-homes/a/simplifying-service-fees-on-airbnb-771) — Airbnb, centre de ressources (source primaire), publié le 7 juillet, mis à jour le 24 août, lu le 29 novembre 2026
+
+## Questions fréquentes
+
+### Quel taux de commission pratiquent les conciergeries Airbnb en France ?
+
+La fourchette courante va de 15 % à 30 %, avec 20 % comme taux le plus répandu, d'après Mon Meublé Saisonnier. La cogestion se situe entre 8 % et 15 %. Les frais de ménage et de linge sont généralement facturés aux voyageurs.
+
+### À partir de quelle occupation une conciergerie à 20 % devient-elle rentable ?
+
+Si votre logement rapporte 18 000 € à 65 % d'occupation en gestion directe, la conciergerie doit viser 81,25 % d'occupation, soit 22 500 € bruts, pour que vous gardiez autant après 20 % de commission, sans compter d'outils en direct. Avec 329,88 € d'outils par an, le seuil descend à 79,8 %.
+
+### Combien coûte un logiciel de gestion pour gérer soi-même ?
+
+Sur la page tarifs de Smoobu, la formule prépayée est affichée à 10,50 € par logement et par mois, la tarification dynamique à 12,99 € par logement et une serrure connectée à 4 € par mois. Soit 329,88 € par an pour un logement équipé avec l'engagement de 2 ans (35 € par mois hors remise pour la formule, lu le 29 novembre 2026).
+
+### Comment la commission d'une conciergerie est-elle imposée ?
+
+Selon l'exemple de Mon Meublé Saisonnier, en micro-BIC la commission ne réduit pas la base imposable (abattement de 30 % pour un meublé non classé, 50 % pour un classé), alors qu'au régime réel elle est déductible. Il s'agit d'une information générale, pas d'un conseil fiscal.
+
+conciergerie Airbnbgestion locative courte duréecommissionrentabilité
+
+Citer cet article : Source : « Conciergerie Airbnb à 20 % ou gestion directe : le calcul qui tranche en 2026 », Marge Brief, 10 novembre 2026, https://www.margebrief.com/fr/automatiser-conciergerie-airbnb
 
 ---
 
