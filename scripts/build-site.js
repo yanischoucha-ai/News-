@@ -49,6 +49,8 @@ const creditHtml = (im, lang) => {
 };
 
 const ROBOTS = 'index, follow, max-image-preview:large';
+// Liens « À lire aussi » : une question naturelle par article (assets/data/questions.json).
+const QUESTIONS = (() => { try { return JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'assets/data/questions.json'), 'utf8')); } catch (e) { return {}; } })();
 const feedLink = (lang) => `<link rel="alternate" type="application/rss+xml" title="${BRAND} (${lang.toUpperCase()})" href="/${lang}/feed.xml">`;
 const modifiedOf = (a) => {
   const f = path.join(ROOT, a.slug.replace(/^\//, ''));
@@ -438,7 +440,7 @@ function processArticle(file, lang) {
   const at = same.findIndex((a) => a.slug === slug);
   if (at !== -1 && same.length > 1) {
     const next = [1, 2, 3].filter((i) => i < same.length).map((i) => same[(at + i) % same.length]);
-    const rel = `<aside class="article-related"><strong>${lang === 'fr' ? 'À lire aussi' : 'Read next'}</strong><ul>${next.map((a) => { const ri = imgOf(a.slug); return `<li><a href="${prettyUrl(a.slug)}">${ri ? `<img src="${ri.sm}" alt="" width="160" height="90" loading="lazy" decoding="async">` : ''}<span>${esc(a.title)}</span></a></li>`; }).join('')}</ul></aside>`;
+    const rel = `<aside class="article-related"><strong>${lang === 'fr' ? 'À lire aussi' : 'Read next'}</strong><ul>${next.map((a) => { const ri = imgOf(a.slug); return `<li><a href="${prettyUrl(a.slug)}">${ri ? `<img src="${ri.sm}" alt="" width="160" height="90" loading="lazy" decoding="async">` : ''}${(() => { const q = QUESTIONS[prettyUrl(a.slug)]; return q ? `<span><b class="ar-q">${esc(q)}</b><small class="ar-t">${esc(a.title)}</small></span>` : `<span>${esc(a.title)}</span>`; })()}</a></li>`; }).join('')}</ul></aside>`;
     html = setBlock(html, 'RELATED', rel, (h, b) => h.replace(/(<div class="article-nav-links">|<\/article>)/, (m) => `${b}\n        ${m}`));
   }
   const dm = (html.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/) || [])[1];
