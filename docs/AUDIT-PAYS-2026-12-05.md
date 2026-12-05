@@ -19,3 +19,11 @@ Les 49 articles indexables (25 EN, 24 FR) : sujet, intertitres, domaines des sou
 
 ## Ce qui manquait : le calendrier de chaque pays
 Échéances proches sans article : **CFE au 15 décembre 2026 (France)**, **acompte d'impôt estimé au 15 janvier 2027** et **1099-K fin janvier (États-Unis)**. Créé `docs/ECHEANCES.md`, et ajouté une étape « Échéances » à la veille du matin dans EDITORIAL.md. La réserve d'idées (paires FR/EN miroirs) est signalée comme à ne pas reprendre telle quelle.
+
+## Complément du 5 déc. (après-midi) : miroirs FR/EN et demande française
+Consigne du propriétaire : deux marchés indépendants, jamais de copier-coller d'une langue à l'autre.
+- **Miroirs repérés dans le calendrier** (même thème le même jour) : 22 nov. fréquence LinkedIn, 23 nov. conciergerie ou gestion seul, 24 nov. relance de devis, 26 nov. tarif horaire, 27 nov. calendrier éditorial, 29 nov. heure de publication LinkedIn, 30 nov. check-in autonome, 1er déc. community manager SaaS. Le fond de chaque version est bien propre à son pays (sources, monnaie, règles : 0 source ou monnaie française dans les 25 articles EN), mais le choix du sujet a été fait en miroir. Depuis le 2 déc., les sujets divergent.
+- **Correction de la cause** : section « Deux marchés, deux rédactions » en tête de `EDITORIAL.md` ; paragraphe ajouté aux 7 tâches de publication et à la veille de 13 h 47 ; deux veilles et deux choix séparés ; même thème seulement pour un même événement réel, justifié.
+- **Demande française** : il n'y avait pas d'équivalent de `ETUDE-US.md`. Créé `docs/ETUDE-FR.md` (LMNP et budget 2027, téléservice d'enregistrement, fin du régime simplifié de TVA, RGE de l'entreprise principale, MaPrimeRénov' 2027, démarchage téléphonique, règles CNIL de prospection). 4 échéances françaises ajoutées à `ECHEANCES.md`. Réserve d'idées réécrite en deux listes séparées, sans paires.
+- **Article FR en dollars** : « Outils IA pour un petit business » donne tous ses prix en dollars sans la TVA ; déjà en noindex depuis le 29 nov. (hors piliers), donc pas réécrit.
+- **Miroirs SaaS existants** : à réorienter progressivement par l'audit du mercredi (côté FR : prix TTC en euros, RGPD/CNIL, audience LinkedIn France ; côté EN : écosystème américain), en commençant par ceux qui reçoivent des impressions.

@@ -2,32 +2,22 @@
 
 Anciens sujets planifiés, retirés du planning le 30 nov. 2026. Attention (audit du 5 déc. 2026) : les paires FR/EN ci-dessous ont été pensées comme des miroirs ; ne pas les reprendre telles quelles. Un sujet EN se choisit sur la demande américaine (docs/ETUDE-US.md, docs/ECHEANCES.md), un sujet FR sur la demande française. Ce n'est pas un calendrier : on n'en reprend un que s'il répond à une recherche réelle et qu'aucune actualité plus utile ne passe devant (voir EDITORIAL.md, « Actualité et recherche d'abord »).
 
-- [fr] Prospecter des chantiers par e-mail quand on est artisan : taux de réponse et limites légales
-- [en] Cold Email for Contractors in 2026: Reply Rates and Where CAN-SPAM Draws the Line
-- [fr] Investir dans un Airbnb rural en 2026 : les villes qui surperforment
-- [en] Rural Airbnb Investing in 2026: The Markets That Are Still Growing
-- [fr] CRM pour artisans : lequel choisir en 2026 (comparatif honnête)
-- [en] Best CRM for Small Contractors in 2026: Jobber vs Housecall Pro vs ServiceTitan
-- [fr] Outils IA gratuits pour produire le contenu d'un SaaS : ce qui tient la route en 2026
-- [en] Free AI Tools for SaaS Content Marketing in 2026: What Holds Up
-- [fr] Trouver ses premiers clients en freelance : ce qui marche vraiment en 2026
-- [en] How to Land Your First Freelance Clients in 2026 (No Fluff Guide)
-- [fr] Fondateur de SaaS : une présence LinkedIn en 30 minutes par semaine
-- [en] SaaS Founder LinkedIn Presence in 30 Minutes a Week
-- [fr] Comment augmenter son taux d'occupation Airbnb en hiver 2026
-- [en] How to Boost Your Airbnb Occupancy Rate in Winter 2026
-- [fr] Quel assistant IA pour un artisan : répondre aux clients et rédiger ses devis
-- [en] Which AI Assistant for a Contractor: Replying to Leads and Writing Estimates
-- [fr] Location meublée non professionnelle (LMNP) en 2026 : guide fiscal complet
-- [en] Short-Term Rental Tax Guide for US Hosts in 2026
-- [fr] Avis Google pour plombiers et électriciens : ce que montrent les données sur la visibilité locale
-- [en] Google Reviews for Contractors: What the Data Shows About Local Visibility and Conversions
-- [fr] Mesurer ce que rapporte le contenu d'un SaaS : les indicateurs qui comptent
-- [en] Measuring What SaaS Content Actually Earns: The Metrics That Matter
-- [fr] Construire une offre à 1000€/mois récurrents : le modèle qui marche
-- [en] How to Build a $1,000/Month Recurring Revenue Stream as a Freelancer
-- [fr] Instagram pour un SaaS : ce qui fonctionne et ce qui ne marche pas en 2026
-- [en] Instagram for a SaaS Company in 2026: What Works and What Doesn't
+### France (choisir d'après `docs/ETUDE-FR.md`)
+- Prospecter des chantiers par e-mail ou téléphone quand on est artisan : ce que permettent la CNIL et la loi du 30 juin 2025 (démarchage téléphonique sur consentement depuis le 11 août 2026)
+- Investir dans un meublé de tourisme rural en 2026 : les communes qui surperforment (données Atout France, INSEE)
+- CRM pour artisans : lequel choisir en 2026 (prix en euros, facture électronique intégrée ou non)
+- Trouver ses premiers clients en freelance en France : Malt, réseau, plateformes (commissions en euros)
+- Taux d'occupation d'un meublé de tourisme en hiver : ce que disent les données françaises
+- LMNP : guide fiscal 2027 (après la loi de finances)
+- Instagram pour un SaaS français : ce qui fonctionne en 2026
+
+### États-Unis (choisir d'après `docs/ETUDE-US.md`)
+- Cold email for contractors: reply rates and where CAN-SPAM draws the line
+- Rural Airbnb markets still growing in 2026 (AirDNA, county data)
+- Best CRM for small contractors: Jobber vs Housecall Pro vs ServiceTitan
+- Hotel and occupancy tax on Airbnb by state: who collects what
+- Angi leads: is it worth it? The cost per signed job
+- Short-term rental tax guide for US hosts (1099-K, Schedule E vs C)
 
 ## Requêtes réelles sans page dédiée (Search Console, 18 nov. – 3 déc. 2026, fournie le 5 déc.)
 Impressions sur la période entre parenthèses ; aucune n'a encore de clic. À reprendre seulement si la recherche revient.
