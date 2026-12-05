@@ -4,7 +4,7 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
-# Facture électronique artisan : fin de la tolérance au 31/12
+# Facture électronique artisan, que risquez-vous au 1er janvier ?
 
 URL: https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027
 Language: fr
@@ -16,7 +16,7 @@ En résumé : La réception des factures électroniques est obligatoire depuis l
 
 Il reste 26 jours. Le 31 décembre 2026 s'arrête la seule protection dont disposent les artisans qui n'ont pas encore de plateforme agréée : une promesse du Gouvernement de ne pas sanctionner, qui n'a jamais été inscrite dans la loi. Le 1er janvier, la procédure prévue par le code général des impôts redevient applicable telle qu'elle est écrite : mise en demeure, trois mois de délai, puis 500 €.
 
-Ceux qui attendaient un report n'ont plus de raison d'y croire : l'Assemblée l'a voté puis perdu le 4 novembre, le Sénat l'a refusé le 28. Voici l'échéancier, du plus urgent au plus lointain, avec ce que coûte chaque retard.
+Ceux qui attendaient un report n'ont plus de raison d'y croire : l'Assemblée l'a voté puis perdu le 4 novembre, le Sénat l'a refusé le 28. L'échéancier qui suit va du plus urgent au plus lointain, avec le coût de chaque retard.
 
 ## 31 décembre 2026 : fin d'une promesse qui n'était pas dans la loi
 
@@ -24,7 +24,7 @@ La facturation électronique, au sens de la réforme, n'est pas un PDF envoyé p
 
 La première étape est déjà en vigueur : depuis le 1er septembre 2026, chaque entreprise assujettie doit être capable de recevoir ses factures par une PA. Pour un plombier en micro-entreprise, cela vise les factures de son grossiste, de son assureur ou de son loueur d'utilitaire. Le Gouvernement, par la voix du ministre délégué David Amiel, a demandé qu'aucune sanction ne soit prononcée d'ici la fin de 2026. LegalVision et LégiFiscal soulignent tous deux que cet engagement est politique : il ne modifie pas le code général des impôts et n'est pas opposable à l'administration.
 
-Concrètement, l'engagement expire dans moins de quatre semaines. La sanction prévue pour l'absence de plateforme n'est pas immédiate : la loi prévoit d'abord une mise en demeure de trois mois. C'est donc le premier risque daté, bien avant l'échéance d'émission de septembre 2027.
+L'engagement expire dans moins de quatre semaines. La sanction prévue pour l'absence de plateforme n'est pas immédiate : la loi prévoit d'abord une mise en demeure de trois mois. C'est donc le premier risque daté, bien avant l'échéance d'émission de septembre 2027.
 
 ## 50 € par facture, plafond à 15 000 € : le plombier, l'électricien et l'entreprise de rénovation
 
@@ -98,7 +98,7 @@ Prochaine date à surveiller : le vote solennel du Sénat le 9 décembre, puis l
 
 ---
 
-# 1099-NEC $2,000 Threshold: What Contractors File by Feb. 1
+# 1099-NEC Threshold Is Now $2,000 for Contractors, Due Feb. 1
 
 URL: https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
 Language: en

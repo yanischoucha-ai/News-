@@ -38,6 +38,11 @@ const BANNED = [
   /en conclusion/i, /pour conclure/i, /game[- ]changer/i, /révolutionn/i, /incontournable/i, /plongeons/i, /dans cet article, nous/i,
   /it['’]s important to note/i, /in today['’]s (fast-paced|digital)/i, /in conclusion/i, /to sum up/i, /game[- ]changer/i,
   /revolutioni[sz]/i, /let['’]s dive/i, /delve/i, /in this article, we/i, /unlock the (power|potential)/i,
+  // formules de gabarit et tics d'écriture IA (demande du propriétaire, 5 déc. 2026 : « ça fait trop IA slop »)
+  /ne tranche pas/i, /where this analysis stops/i, /tient en une (ligne|phrase)/i, /formule à refaire/i, /formula to rerun/i,
+  /liste à copier/i, /la recommandation (est|dépend)/i, /the recommendation is/i, /decision for this month/i, /trois (entreprises|profils) fictifs?/i,
+  /n['’]est pas [^.!?;]{1,60}, c['’]est/i, /\bit['’]s not [^.!?;]{1,60}, it['’]s/i, /\ble piège\b/i, /\bthe catch\b/i,
+  /c['’]est simple :/i, /\bR[ée]sultat :/, /\bConcrètement,/, /here['’]s the thing/i, /\bthe bottom line\b/i, /—/,
 ];
 const GENERIC_H2 = /^(introduction|conclusion|avantages|inconv[ée]nients|overview|benefits|final thoughts|summary|pour finir|en résumé)$/i;
 
@@ -64,6 +69,20 @@ function validate(a) {
   const all = [a.title, a.subtitle, a.summary, plain(a.bodyHtml)].join(' ');
   BANNED.forEach((re) => { const m = all.match(re); if (m) errs.push(`tournure générique interdite : « ${m[0]} »`); });
   if (/<h1/i.test(a.bodyHtml)) errs.push('pas de <h1> dans bodyHtml (le titre est généré)');
+  h2s.forEach((h) => { if (/^(ce que .{0,40}change|what changed|what this means|key points|à retenir)/i.test(h)) errs.push(`H2 de gabarit interdit : « ${h} »`); });
+  // l'introduction ne recopie pas l'encadré « En résumé »
+  const words2 = (s) => new Set(s.toLowerCase().match(/[a-zà-ÿ0-9]{4,}/g) || []);
+  const sw = words2(a.summary); const intro = words2(plain((a.bodyHtml.match(/<p[^>]*>[\s\S]*?<\/p>/) || [''])[0]));
+  if (sw.size && intro.size && [...intro].filter((w) => sw.has(w)).length / intro.size > 0.6) errs.push('le premier paragraphe recopie le résumé : entrer par un autre côté (fait daté, cas, conséquence)');
+  // titres variés : pas un 3e titre « Mot-clé : promesse » d'affilée dans la même langue
+  if (a.title.includes(':') && !a.replace) {
+    const dir = path.join(ROOT, a.lang);
+    const last = fs.readdirSync(dir).filter((x) => x.endsWith('.html')).map((x) => fs.readFileSync(path.join(dir, x), 'utf8'))
+      .filter((h) => h.includes('"@type":"Article"') && !h.includes('noindex'))
+      .map((h) => ({ d: (h.match(/"datePublished":"([^"]+)"/) || [])[1] || '', t: (h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '' }))
+      .sort((x, y) => y.d.localeCompare(x.d)).slice(0, 2);
+    if (last.length === 2 && last.every((x) => x.t.includes(':'))) errs.push('titre : les 2 derniers titres de cette langue ont déjà un deux-points ; écrire une question, une phrase simple ou un chiffre en tête (mots de la requête au début)');
+  }
   if (errs.length) fail(errs);
   return words;
 }
