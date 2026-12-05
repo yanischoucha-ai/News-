@@ -1,4 +1,4 @@
-/* Kit « se faire payer » d'un contractor (États-Unis) : dates limites de privilège (CA, TX, FL, NY), lettres PDF, suivi des impayés.
+/* Kit « se faire payer » d'un contractor (États-Unis) : dates limites de privilège (CA, TX, FL, NY, GA, NC, WA, CO), lettres PDF, suivi des impayés.
    Données gardées dans ce navigateur (localStorage), rien n'est envoyé. */
 (function () {
   var D = window.MBDOC; if (!D) return;
@@ -6,7 +6,7 @@
   var KEY = 'mb-get-paid-v1';
   var JOBF = ['state', 'owner', 'address', 'job', 'total', 'paid', 'due', 'done', 'noc', 'single', 'home', 'rec', 'kind', 'by'];
   var BIZ = ['company', 'license', 'contact', 'caddr', 'signer'];
-  var NAME = { CA: 'California', TX: 'Texas', FL: 'Florida', NY: 'New York', XX: 'your state' };
+  var NAME = { CA: 'California', TX: 'Texas', FL: 'Florida', NY: 'New York', GA: 'Georgia', NC: 'North Carolina', WA: 'Washington', CO: 'Colorado', XX: 'your state' };
   var uid = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
   var S = D.get(KEY);
   if (!S || !S.jobs) S = { v: 1, biz: {}, jobs: [], cur: null };
@@ -70,6 +70,35 @@
       out.steps.push({ d: addD(base, 30), t: 'Serve the owner a copy (from 5 days before to 30 days after filing)', law: 'Lien Law 11' });
       out.steps.push({ d: addD(base, 35), t: 'File proof of service with the county clerk (within 35 days after filing, or the lien ends)', law: 'Lien Law 11' });
       out.steps.push({ d: addM(base, 12), t: 'Start the foreclosure action and file a notice of pendency (lien lasts one year)' + (j.single ? '; a single-family lien is extended only by court order' : ''), law: 'Lien Law 17' });
+    } else if (st === 'GA') {
+      lien = addD(done, 90);
+      out.steps.push({ d: lien, t: 'File the claim of lien with the clerk of superior court (90 days after completion of the work)', law: 'O.C.G.A. 44-14-361.1(a)(2)', key: true });
+      base = rec || lien;
+      var b2 = new Date(base); for (var c2 = 0; c2 < 2;) { b2 = addD(b2, 1); if (+nextBiz(b2) === +b2) c2++; }
+      out.steps.push({ d: b2, t: 'Send the owner a copy of the filed claim (no later than two business days after filing; registered or certified mail or statutory overnight delivery)', law: 'O.C.G.A. 44-14-361.1(a)(2)' });
+      out.steps.push({ d: addD(base, 365), t: 'Commence the lien action (within 365 days after filing), then file a notice of the action with the clerk within 30 days after starting it', law: 'O.C.G.A. 44-14-361.1(a)(3)' });
+      out.notes.push('The claim must include the statutory statement about its expiration and the owner’s right to contest (O.C.G.A. 44-14-367); without it the lien is invalid. The tool checks weekends and federal holidays only.');
+    } else if (st === 'NC') {
+      lien = addD(done, 120);
+      out.steps.push({ d: lien, t: 'File the claim of lien on real property with the clerk of superior court (120 days after your last furnishing, not four months)', law: 'G.S. 44A-12(b)', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addD(done, 180), t: 'File suit to enforce the lien (180 days after your last furnishing), with a notice of lis pendens in any other county where the property lies', law: 'G.S. 44A-13' });
+      out.notes.push('Both deadlines run from your last furnishing of labor or materials at the site, done in good faith: extra work added just to extend the date does not count.');
+      out.notes.push('If the building permit names a lien agent, check G.S. 44A-11.2 before relying on these dates.');
+    } else if (st === 'WA') {
+      lien = addD(done, 90);
+      out.steps.push({ d: lien, t: 'Record the notice of claim of lien with the county (90 days after you ceased to furnish labor or materials)', law: 'RCW 60.04.091', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addD(base, 14), t: 'Give the owner a copy (within 14 days after recording; certified or registered mail or personal service), or lose attorney fees and costs', law: 'RCW 60.04.091' });
+      out.steps.push({ d: addM(base, 8), t: 'File the foreclosure action (eight calendar months after recording) and serve the owner within 90 days after filing it', law: 'RCW 60.04.141' });
+      out.notes.push('Residential work on four units or fewer: before starting work, the contractor must have given the customer the “Notice to customer” disclosure statement; without proof of it, no lien claim can be brought (RCW 18.27.114).');
+    } else if (st === 'CO') {
+      lien = addM(done, 4);
+      out.steps.push({ d: addD(lien, -10), t: 'Serve the notice of intent to file a lien statement on the owner (at least 10 days before filing; personal service or registered or certified mail, return receipt requested), with an affidavit of service', law: 'C.R.S. 38-22-109(3)' });
+      out.steps.push({ d: lien, t: 'File the lien statement with the county clerk and recorder (four months after the day you performed your last labor or furnished your last materials)', law: 'C.R.S. 38-22-109(5)', key: true });
+      base = rec || lien;
+      out.steps.push({ d: addM(done, 6), t: 'Start the action to enforce and record a notice of it (six months after the last work or completion)', law: 'C.R.S. 38-22-110' });
+      out.notes.push('Six months is counted from the later of your last work and completion of the whole job; the tool uses your last day, the safer reading. Abandonment for three months counts as completion (C.R.S. 38-22-109(7)).');
     }
     out.lien = lien; out.base = base;
     if (!rec) out.notes.push('Dates after the lien assume you record it on the last day. Enter the actual recording date to recompute them.');

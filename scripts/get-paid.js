@@ -7,7 +7,7 @@ const money = (id, label, ph = '') => `<div class="s-field"><label for="gp-${id}
 function body(lang) {
   if (lang === 'fr') return bodyFr();
   return `<main class="s-page s-tool pr-tool gp-tool" data-tool="lien" data-lang="en">
-${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadline calculator and payment letters', 'Customer holding back the final payment? Enter the job and the date you finished: the tool computes your lien deadlines in California, Texas, Florida or New York from the statutes, tells you whom to serve and when, writes the reminder, past-due and final notice letters as PDFs, and keeps a list of every unpaid job with its next deadline. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Deadlines from the statutes', 'Letters in PDF', 'Unpaid jobs saved on your device'])}
+${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadline calculator and payment letters', 'Customer holding back the final payment? Enter the job and the date you finished: the tool computes your lien deadlines in California, Texas, Florida, New York, Georgia, North Carolina, Washington or Colorado from the statutes, tells you whom to serve and when, writes the reminder, past-due and final notice letters as PDFs, and keeps a list of every unpaid job with its next deadline. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Deadlines from the statutes', 'Letters in PDF', 'Unpaid jobs saved on your device'])}
 <noscript><p class="pr-warn">This tool needs JavaScript.</p></noscript>
 <div class="pr-app">
 <section class="pr-step gp-dash" aria-live="polite">
@@ -19,7 +19,7 @@ ${require('./tools-ui').toolHead('lien', 'en', 'Get paid: mechanics lien deadlin
 <section class="pr-step">
 <h2>1. The job</h2>
 <div class="pr-grid">
-<div class="s-field"><label for="gp-state">State where the property is</label><select id="gp-state"><option value="CA">California</option><option value="TX">Texas</option><option value="FL">Florida</option><option value="NY">New York</option><option value="XX">Another state (letters only)</option></select></div>
+<div class="s-field"><label for="gp-state">State where the property is</label><select id="gp-state"><option value="CA">California</option><option value="TX">Texas</option><option value="FL">Florida</option><option value="NY">New York</option><option value="GA">Georgia</option><option value="NC">North Carolina</option><option value="WA">Washington</option><option value="CO">Colorado</option><option value="XX">Another state (letters only)</option></select></div>
 ${inp('owner', 'Property owner (as on the contract)', 'John and Mary Miller')}
 ${inp('address', 'Property address', '1200 Oak Street, Austin, TX 78704')}
 ${inp('job', 'Job or invoice reference', 'Kitchen remodel, invoice #1042')}
@@ -67,7 +67,7 @@ ${HELP}
 }
 
 const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
-<p>All four rules below are for a contractor hired directly by the owner (a “direct” or “original” contractor). Subcontractors and suppliers have different and usually earlier notice duties, which this tool does not cover.</p>
+<p>All eight rules below are for a contractor hired directly by the owner (a “direct” or “original” contractor). Subcontractors and suppliers have different and usually earlier notice duties, which this tool does not cover.</p>
 <h3>California</h3>
 <ul>
 <li><strong>Record the lien</strong> after you complete your contract and before the earlier of 90 days after completion of the work of improvement or 60 days after the owner records a notice of completion or cessation (Civil Code 8412).</li>
@@ -95,15 +95,43 @@ const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
 <li><strong>Serve the owner</strong> within five days before or thirty days after filing, and file proof of service with the county clerk within 35 days after filing, or the lien ends (Lien Law 11).</li>
 <li>The lien lasts one year after filing unless you start a foreclosure action and file a notice of pendency; a single-family lien can be extended only by court order (Lien Law 17).</li>
 </ul>
+<h3>Georgia</h3>
+<ul>
+<li><strong>File the claim of lien</strong> with the clerk of superior court within 90 days after completion of the work (O.C.G.A. 44-14-361.1(a)(2)).</li>
+<li><strong>Send the owner a copy</strong> no later than two business days after filing, by registered or certified mail or statutory overnight delivery (same section).</li>
+<li><strong>Commence the lien action</strong> within 365 days after filing, and file a notice of the action with the clerk within 30 days after starting it (44-14-361.1(a)(3)). The claim must carry the statutory statement on expiration and the owner’s right to contest (44-14-367).</li>
+</ul>
+<h3>North Carolina</h3>
+<ul>
+<li><strong>File the claim of lien on real property</strong> with the clerk of superior court no later than 120 days after your last furnishing of labor or materials at the site (G.S. 44A-12(b)). 120 days is not four months.</li>
+<li><strong>Sue to enforce</strong> no later than 180 days after that last furnishing (G.S. 44A-13), with a notice of lis pendens in any other county where the property lies.</li>
+</ul>
+<h3>Washington</h3>
+<ul>
+<li><strong>Record the notice of claim of lien</strong> in the county no later than 90 days after you ceased to furnish labor, materials or equipment (RCW 60.04.091).</li>
+<li><strong>Give the owner a copy</strong> within 14 days after recording, by certified or registered mail or personal service; otherwise you forfeit attorney fees and costs against the owner (same section).</li>
+<li><strong>File the foreclosure action</strong> within eight calendar months after recording and serve the owner within 90 days after filing it (RCW 60.04.141).</li>
+<li>On residential work on four units or fewer, the contractor must give the customer the “Notice to customer” disclosure statement before starting; without proof of it, no lien claim can be brought (RCW 18.27.114).</li>
+</ul>
+<h3>Colorado</h3>
+<ul>
+<li><strong>Serve a notice of intent</strong> to file a lien statement on the owner (and the prime contractor, if you are not it) at least 10 days before filing, by personal service or registered or certified mail, return receipt requested (C.R.S. 38-22-109(3)).</li>
+<li><strong>File the lien statement</strong> with the county clerk and recorder within four months after the day you performed your last labor or furnished your last materials (38-22-109(5)).</li>
+<li><strong>Start the action</strong> and record a notice of it within six months after the last work or the completion of the improvement (38-22-110).</li>
+</ul>
 <h2 id="letters">Why the letters come first</h2>
 <p>Most unpaid balances end with a phone call and a clear letter, not a lien. The tool suggests a friendly reminder when the balance is due, a past-due notice two weeks later and a final notice about three weeks before your lien deadline, which leaves time to prepare the lien if nothing comes. Those dates are our suggestion, not a legal requirement. A final notice may mention a lien only if you actually have lien rights: check your license, your contract and your deadline first.</p>
 <h2 id="limits">Limits</h2>
-<p>This tool computes dates from the statutes we read on December 1, 2026; it is not legal advice and does not check your license, contract or notices. Rules differ for subcontractors, suppliers, public projects, condominiums and contracts signed before the current law. Count conservatively: file well before the last day, and ask a construction attorney when the amount is large or the dates are close.</p>
+<p>This tool computes dates from the statutes we read on December 1, 2026 (Georgia, North Carolina, Washington and Colorado on December 5, 2026); it is not legal advice and does not check your license, contract or notices. Rules differ for subcontractors, suppliers, public projects, condominiums and contracts signed before the current law. Count conservatively: file well before the last day, and ask a construction attorney when the amount is large or the dates are close.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://law.justia.com/codes/california/code-civ/division-4/part-6/title-2/chapter-4/article-2/section-8412/" rel="noopener">California Civil Code 8412 (Justia)</a>; Civil Code 8200, 8416 and 8460 as quoted by <a href="https://www.levelset.com/mechanics-lien/california-lien-law-faqs/" rel="noopener">Levelset</a> and <a href="https://www.kassounilaw.com/2026/10/california-mechanics-liens-how-to-file-challenge-or-remove-a-lien/" rel="noopener">Kassouni Law (Oct. 2026)</a></li>
 <li><a href="https://tcss.legis.texas.gov/resources/PR/pdf/PR.53.pdf" rel="noopener">Texas Property Code chapter 53, Texas Legislature</a></li>
 <li><a href="https://www.flsenate.gov/Laws/Statutes/2025/713.08" rel="noopener">Florida Statutes 713.08, Florida Senate</a> and <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0700-0799%2F0713%2FSections%2F0713.06.html" rel="noopener">713.06</a></li>
+<li><a href="https://law.justia.com/codes/georgia/2021/title-44/chapter-14/article-8/part-3/section-44-14-361-1/" rel="noopener">O.C.G.A. 44-14-361.1 (Justia)</a></li>
+<li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-12.html" rel="noopener">N.C. G.S. 44A-12</a> and <a href="https://www.ncleg.gov/enactedlegislation/statutes/html/bysection/chapter_44a/gs_44a-13.html" rel="noopener">44A-13</a>, North Carolina General Assembly</li>
+<li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.091" rel="noopener">RCW 60.04.091</a>, <a href="https://lawfilesext.leg.wa.gov/Law/RCW/RCW%20%2060%20%20TITLE/RCW%20%2060%20.%2004%20%20CHAPTER/RCW%20%2060%20.%2004%20.141.htm" rel="noopener">60.04.141</a> and <a href="https://apps.leg.wa.gov/RCW/default.aspx?cite=18.27.114" rel="noopener">18.27.114</a>, Washington Legislature</li>
+<li><a href="https://colorado.public.law/statutes/crs_38-22-109" rel="noopener">C.R.S. 38-22-109</a> and <a href="https://colorado.public.law/statutes/crs_38-22-110" rel="noopener">38-22-110</a></li>
 <li><a href="https://legislation.nysenate.gov/pdf/laws/LIE10" rel="noopener">New York Lien Law 10, New York State Senate</a>; Lien Law <a href="https://law.onecle.com/new-york/lien/LIE011_11.html" rel="noopener">11</a> and <a href="https://law.onecle.com/new-york/lien/LIE017_17.html" rel="noopener">17</a></li>
 </ul>`;
 
