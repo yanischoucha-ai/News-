@@ -1155,7 +1155,7 @@ In short: Yes, if guests stay 7 days or less on average, you materially particip
 
 For a short-term rental you buy or finish setting up in 2026, the answer is usually yes only if three things line up: guests stay 7 days or less on average, you can document material participation, and you have other income for the loss to offset. With 100% bonus depreciation now permanent for property acquired after January 19, 2025, a cost segregation study on a $500,000 rental can move roughly $77,000 to $135,000 of deductions into the first year in our example, worth about $18,500 to $50,000 in federal tax depending on your bracket, before the study fee and before recapture when you sell.
 
-Key points (checked December 1, 2026)
+The four rules behind that answer (checked December 1, 2026)
 
 - The IRS says the One, Big, Beautiful Bill provides "a permanent 100-percent additional first year depreciation deduction" for property acquired after January 19, 2025 (IRS news release IR-2026-06, January 14, 2026, announcing Notice 2026-11).
 
@@ -1165,7 +1165,7 @@ Key points (checked December 1, 2026)
 
 - For a 2026 deduction, the property has to be placed in service, meaning ready and available to rent, by December 31, 2026.
 
-## What changed for 2026 rental buyers
+## 100% bonus depreciation, permanent for property acquired after Jan. 19, 2025
 
 Before the 2025 law, bonus depreciation was phasing down and would have been 20% for 2026, according to AirROI's July 2026 guide. The law restored 100% and made it permanent. On January 14, 2026, Treasury and the IRS issued Notice 2026-11, interim guidance taxpayers can rely on if they apply all of its rules consistently; RSM notes that proposed regulations are still to come.
 
@@ -1195,7 +1195,7 @@ Assumptions to replace with yours: $500,000 purchase price, 20% allocated to lan
 
 | 35% | $134,909 | $32,378 | $43,171 | $49,916 |
 
-Now subtract the study. At 25% and a 24% bracket, a $2,200 study leaves about $20,900 of first-year tax value; a $15,000 study leaves about $8,100. Formula to rerun: (depreciable basis × share reclassified × (1 − 1 ÷ 27.5)) × your marginal rate − study fee. Our short-term rental profit calculator gives the operating side; this deduction does not change your cash flow from guests, only your tax bill.
+Now subtract the study. At 25% and a 24% bracket, a $2,200 study leaves about $20,900 of first-year tax value; a $15,000 study leaves about $8,100. With your own numbers: (depreciable basis × share reclassified × (1 − 1 ÷ 27.5)) × your marginal rate − study fee. Our short-term rental profit calculator gives the operating side; this deduction does not change your cash flow from guests, only your tax bill.
 
 ## The three conditions that decide whether you can use the loss
 
@@ -1773,7 +1773,7 @@ En résumé : Aucun créneau n'est recommandé par plus de deux des quatre barè
 
 Il n'existe pas d'heure fiable pour un SaaS B2B : le 29 novembre 2026, sur les quatre barèmes comparés ici (Buffer, Sprout Social, Hootsuite, Metricool), aucun créneau d'aucun jour de semaine n'est recommandé par plus de deux d'entre eux. Prenez une heure où vous pouvez répondre aux commentaires, tenez-la, et ne la changez que si vos propres chiffres montrent un écart assez large : avec une dispersion supposée de 0,8 (tirée d'un exemple fictif), il faut 62 posts par créneau pour confirmer un gain de 50 %.
 
-À retenir (sources lues le 29 novembre 2026)
+Buffer, Sprout et LinkedIn, sources lues le 29 novembre 2026
 
 - Buffer (4,8 millions de posts LinkedIn, article du 9 septembre 2026) place en tête le mercredi à 16 h, puis le vendredi à 15 h et 16 h.
 
@@ -1797,7 +1797,7 @@ La réponse dépend de l'éditeur que vous lisez. Les quatre sources ci-dessous 
 
 | Metricool (https://metricool.com/best-time-to-post-on-linkedin/) | Étude 2026 : 673 658 posts, 63 108 comptes ; page modifiée le 3 juillet 2026 | Heures de bureau, souvent 9 h à 12 h | Méthode horaire peu détaillée ; pas de rubrique logiciel |
 
-Nous avons croisé les créneaux heure par heure, du lundi au vendredi, en prenant pour Sprout son tableau « logiciel et tech » et pour les trois autres leur barème général par jour. Résultat : au mieux deux sources sur quatre se retrouvent. Le mercredi, Sprout et Metricool s'accordent sur 11 h, Sprout et Buffer sur 15 h. Hootsuite, ce jour-là, dit 9 h.
+Nous avons croisé les créneaux heure par heure, du lundi au vendredi, en prenant pour Sprout son tableau « logiciel et tech » et pour les trois autres leur barème général par jour. Au mieux, deux sources sur quatre se retrouvent. Le mercredi, Sprout et Metricool s'accordent sur 11 h, Sprout et Buffer sur 15 h. Hootsuite, ce jour-là, dit 9 h.
 
 Les périmètres diffèrent (un tableau sectoriel face à trois barèmes généraux), ce qui explique une partie de l'écart. Pas tout.
 
@@ -1839,7 +1839,7 @@ Ici, s est votre dispersion et r le gain que vous voulez détecter (1,5 pour +50
 
 | ×2 | 21 | 14 | 13 | 9 |
 
-Le piège se situe dans les petits échantillons. En simulant des milliers de fois deux créneaux sans aucune différence réelle, avec s = 0,8, l'un paraît au moins 20 % meilleur que l'autre (écart des moyennes logarithmiques) dans 69 % des cas après 6 posts chacun, 61 % après 10 et 47 % après 20. « Le jeudi marche mieux chez nous » après un mois de test ressemble souvent à un tirage au sort.
+Les petits échantillons trompent. En simulant des milliers de fois deux créneaux sans aucune différence réelle, avec s = 0,8, l'un paraît au moins 20 % meilleur que l'autre (écart des moyennes logarithmiques) dans 69 % des cas après 6 posts chacun, 61 % après 10 et 47 % après 20. « Le jeudi marche mieux chez nous » après un mois de test ressemble souvent à un tirage au sort.
 
 La formule suppose des posts indépendants, comparables, et une audience stable pendant le test. Aucune de ces conditions n'est parfaitement remplie sur un réseau social : lisez le résultat comme un ordre de grandeur, plutôt optimiste.
 
@@ -1847,7 +1847,7 @@ La formule suppose des posts indépendants, comparables, et une audience stable 
 
 Choisissez deux créneaux franchement éloignés, par exemple 11 h et 17 h. Tirez à pile ou face le créneau de chaque post après l'avoir écrit, pour que vos meilleurs sujets ne finissent pas tous au même horaire. Notez l'heure exacte au moment de publier : Buffer relève que LinkedIn n'affiche ensuite qu'un âge relatif, du type « 3 h » ou « 2 j ». Relevez les impressions au même âge pour chaque post, par exemple sept jours.
 
-La feuille de suivi tient en une ligne à copier :
+Une ligne de tableur suffit pour le suivi :
 
 Date | Heure de Paris | Créneau tiré (A/B) | Format | Sujet | Impressions à J+7 | Commentaires de prospects | LN(impressions)
 
