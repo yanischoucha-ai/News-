@@ -641,6 +641,9 @@ NAMES.social.en.push('organic social ROI calculator', 'cost per lead from social
 NAMES.contenu.fr.push('rentabilité rédaction web', 'combien d’articles de blog par mois', 'calculateur ROI blog', 'coût d’un article SEO rentabilisé');
 NAMES.contenu.en.push('blog ROI calculator', 'content payback calculator', 'organic traffic to MRR calculator', 'SEO content budget calculator');
 NAMES.photo.fr.push('alternative gratuite à CompanyCam'); NAMES.photo.en.includes('free CompanyCam alternative') || NAMES.photo.en.push('free CompanyCam alternative');
+NAMES.concierge.en.push('Airbnb co-host commission calculator', 'vacation rental management cost calculator', 'is a property manager worth it calculator', 'STR property manager fee comparison');
+NAMES.marge.en.push('profit margin calculator for contractors', 'markup percentage calculator', 'margin vs markup chart', 'price from cost and margin');
+NAMES.marge.fr.push('calcul du prix de vente HT', 'calculer sa marge en pourcentage', 'taux de marge et coefficient', 'calcul de marge artisan BTP');
 NAMES.livret.fr.push('alternative gratuite à Touch Stay'); NAMES.livret.en.push('free Touch Stay alternative');
 Object.assign(QUERIES, {
   sejour: { fr: ['combien de taxe de séjour pour un Airbnb', 'comment calculer la taxe de séjour d’un meublé non classé', 'taxe de séjour Paris 2026 montant', 'qui paie la taxe de séjour', 'Airbnb collecte-t-il la taxe de séjour', 'taxe de séjour pour un enfant', 'taxe de séjour chambre d’hôtes 2026'] },
@@ -664,7 +667,7 @@ ${need ? `<h2 id="${fr ? 'vous-cherchez' : 'you-asked'}">${fr ? 'Vous êtes au b
 ${NAMES[t.id] ? `<p class="s-aka"><strong>${fr ? 'Vous le cherchiez peut-être sous un autre nom :' : 'You may know it by another name:'}</strong> ${NAMES[t.id][lang].join(' · ')}.</p>` : ''}
 ${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}</h2><ul>${related.map((a) => `<li><a href="${a.url}">${a.title}</a></li>`).join('')}</ul>` : ''}
 <h2>${fr ? 'Autres outils gratuits' : 'Other free tools'}</h2>
-<ul>${others.map((o) => `<li><a href="${toolPath(o, lang)}">${o[lang].title}</a></li>`).join('')}</ul>
+<ul class="tk-others">${others.map((o) => { const n = (NAMES[o.id] || {})[lang] || []; const alt = n.length ? n[(t.id.length * 7 + o.id.length * 3 + o.id.charCodeAt(0)) % n.length] : ''; return `<li><a href="${toolPath(o, lang)}">${o[lang].title}</a>${alt ? ` <small>${fr ? 'ou' : 'or'} <a href="${toolPath(o, lang)}">${alt}</a></small>` : ''}</li>`; }).join('')}</ul>
 </section>`;
 }
 

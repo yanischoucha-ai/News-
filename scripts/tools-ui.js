@@ -145,11 +145,22 @@ ${groups.map(([a, l]) => `<section class="tx-group tx-g-${a}" data-g="${a}" id="
 <h2>${AUD[a][lang][0]}</h2><p class="tx-sub">${AUD[a][lang][1]}</p>
 <ul class="tx-grid">${l.map((t) => { const dup = seen.has(t.id); seen.add(t.id); const c = appCard(EX, t, lang, esc, first, dup, a); first = false; return c; }).join('')}</ul></section>`).join('\n')}
 <p class="tx-more"><button type="button" data-f="all">${fr ? `Voir tous les outils (${all.length})` : `See all tools (${all.length})`}</button></p>
+${words(EX, lang, esc)}
 <section class="tl-faq tx-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
 <script>(function(){var K='mb-tools-aud',m=document.querySelector('.tx-page'),t=document.querySelectorAll('.tx-tabs button'),g=document.querySelectorAll('.tx-group');function set(f,save){m.setAttribute('data-f',f);t.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false');});g.forEach(function(e){e.hidden=f==='pick'||(f!=='all'&&e.getAttribute('data-g')!==f);});if(save)try{localStorage.setItem(K,f);}catch(e){}}
 m.addEventListener('click',function(e){var x=e.target.closest('button[data-f]');if(!x)return;var f=x.getAttribute('data-f');set(f,true);if(!x.closest('.tx-tabs'))m.querySelector('.tx-tabs').scrollIntoView({block:'start'});});
 var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(f&&document.querySelector('.tx-tabs [data-f="'+f+'"]'))set(f,false);else if(matchMedia('(max-width:43.99rem)').matches)set('pick',false);})();</script>
 </main>`;
+}
+// Toutes les façons de chercher un outil : chaque formulation est un lien vers l'outil (ancres variées, FR et EN séparés).
+function words(EX, lang, esc) {
+  const fr = lang === 'fr';
+  const rows = EX.toolsFor(lang).filter((t) => EX.NAMES[t.id] && EX.NAMES[t.id][lang] && EX.NAMES[t.id][lang].length).map((t) => {
+    const sh = (SHORT[t.id] && SHORT[t.id][lang]) ? SHORT[t.id][lang][0] : t[lang].title;
+    const list = EX.NAMES[t.id][lang].slice(0, 10);
+    return `<li><strong>${esc(sh)}</strong> <span>${list.map((n) => `<a href="${EX.toolPath(t, lang)}">${esc(n)}</a>`).join(' · ')}</span></li>`;
+  });
+  return `<section class="tx-words" id="${fr ? 'avec-vos-mots' : 'in-your-words'}"><h2>${fr ? 'Cherchez avec vos mots' : 'Search in your own words'}</h2><p class="tx-sub">${fr ? 'Chaque outil a plusieurs noms. Cliquez sur celui que vous auriez tapé.' : 'Each tool goes by several names. Click the one you would have typed.'}</p><ul>${rows.join('')}</ul></section>`;
 }
 function indexLd(EX, lang, DOMAIN, title) {
   return [

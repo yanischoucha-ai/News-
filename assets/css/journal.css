@@ -1004,3 +1004,5 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
 .article-tooltop a{font-weight:700}
 .s-tool-more .tk-needs,.s-tool-more .tk-steps{padding-left:0;margin-left:0}
 .tk-cmp td,.tk-cmp th{text-align:left}
+
+.tx-words{margin:2.5rem 0}.tx-words ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.9rem}.tx-words li{line-height:1.7}.tx-words li strong{display:block;font-size:.95rem}.tx-words li span a{color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.25);text-underline-offset:3px}.tx-words li span a:hover{text-decoration-color:currentColor}.tk-others small{color:#6b6b6b}.tk-others small a{color:inherit}
