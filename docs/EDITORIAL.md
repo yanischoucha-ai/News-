@@ -196,6 +196,7 @@ Le média sert à rester au courant et à bien décider. Chaque article :
 ## 4. Rédaction (900 à 1 800 mots selon la question ; ne pas gonfler une réponse courte)
 
 - FR et EN sont deux articles indépendants, pas une traduction : le FR s'appuie sur le marché et les sources françaises, l'EN sur le marché américain uniquement (le Royaume-Uni n'est pas une cible).
+- Contrôle US (ajouté le 5 déc. 2026, après un article EN qui citait les prix Smoobu en euros) : un article EN ne donne que des prix en dollars, de fournisseurs vendus aux États-Unis (Hospitable, OwnerRez, Hostaway, Jobber…), des sources américaines (IRS, FCC, lois d'États, données US) et un angle d'actualité américaine. Le même sujet peut exister en FR et en EN, mais avec des chiffres, des règles et des exemples propres à chaque pays. `scripts/seo-audit.py` signale les euros et les sources françaises dans un article EN.
 - **Hook** : première phrase = fait chiffré, contradiction ou scène concrète reconnaissable.
 - Au moins 4 **H2 narratifs et spécifiques** (« Le piège du cashflow positif à Paris », pas « Avantages »). Voix directe, position tranchée, l'article prend parti.
 - Chaque paragraphe apporte une information nouvelle. Un exemple précis par section.

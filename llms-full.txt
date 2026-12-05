@@ -4702,7 +4702,7 @@ Mesurez ensuite pendant un mois le nombre de messages de voyageurs avant l'arriv
 URL: https://www.margebrief.com/en/airbnb-host-concierge-app-2026
 Language: en
 Published: 2026-11-10
-Updated: 2026-12-01
+Updated: 2026-12-05
 Publisher: Marge Brief
 
 In short: Airbnb says the host-only fee, about 15.5% of the price, is mandatory for most hosts, including those using property management software. On a $150 night, keeping the same $145.50 payout means raising the displayed price about 15% to $172.19. Software pays off only if the time it saves exceeds its monthly cost.
@@ -4733,7 +4733,7 @@ The calculation is ours, built from Airbnb's published percentages; the guest-fa
 
 ## What the tools cost, from the vendors' own pages
 
-Smoobu (https://www.smoobu.com/en/pricing/) lists, per property per month: €10.50 for the prepaid plan, €29 for the flexible plan with 0.9% booking commission, €16.50 for Teams Pro+. Dynamic pricing is an add-on at €12.99 per property for the first three, and a connected lock costs €4 per month. The page's discount logic is not fully explained (struck-through prices and different discount figures in the FAQ), so confirm the amount at checkout.
+Hospitable’s help center (https://help.hospitable.com/en/articles/13782397-hospitable-pricing-subscription-costs) lists, per month in US dollars: Essentials free with unlimited properties; Host $29 with one property included ($10 for a second, two properties at most); Professional $59 with two included ($15 per extra property); Mogul $99 with three included ($30 per extra). Dynamic pricing is a $15 per property per month add-on after a free trial. Read on December 5, 2026: confirm the amount at checkout.
 
 Hospitable's pricing page (https://www.hospitable.com/pricing), as we could read it, shows its Essentials plan as free with unlimited properties, covering Airbnb, Vrbo and Booking.com sync, a unified inbox and calendar, and scheduled guest messages. Higher plans (Host, Professional, Mogul) add automated messaging, dynamic pricing, direct booking websites, smart-lock automation and accounting; their prices were not displayed in the text we could access, so we do not quote them. A 14-day trial with all features and no card is offered.
 
@@ -4743,25 +4743,25 @@ For turnover and cleaning apps specifically, see what Turno, Breezeway and Hospi
 
 Software pays when the time it saves is worth more than its monthly cost. Formula: monthly saving = bookings per month × minutes saved per booking ÷ 60 × your hourly value − monthly software cost.
 
-Example with hypotheses you should replace: 6 bookings a month, 17 minutes saved per booking (messages, check-in questions, review reminders), an hourly value of $25. Saving: 6 × 17 ÷ 60 × $25 = $42.50 per month. Against a €10.50 plan, that is a gain. Against a €29 plan plus €12.99 for dynamic pricing, it is a loss on time alone, so the dynamic pricing add-on has to earn its keep through higher nightly rates.
+Example with hypotheses you should replace: 6 bookings a month, 17 minutes saved per booking (messages, check-in questions, review reminders), an hourly value of $25. Saving: 6 × 17 ÷ 60 × $25 = $42.50 per month. Against the free Essentials plan, that is all gain; against the $29 Host plan, still a gain. Against Host plus the $15 dynamic pricing add-on ($44 a month), it is a loss on time alone, so the pricing add-on has to earn its keep through higher nightly rates.
 
-Measure the minutes instead of guessing: for two weeks, note the time spent per booking on messages and coordination. Then compare it with the threshold for your volume: at 6 bookings a month and $25 an hour, software must save at least 4.2 minutes per booking to cover a €10.50 plan, 11.6 minutes for €29, and 16.8 minutes for €29 plus the €12.99 pricing add-on (counting €1 as $1, so the real thresholds are higher once you apply the exchange rate; calculation corrected December 1, 2026).
+Measure the minutes instead of guessing: for two weeks, note the time spent per booking on messages and coordination. Then compare it with the threshold for your volume: at 6 bookings a month and $25 an hour, a free plan costs nothing to try, the $29 Host plan must save at least 11.6 minutes per booking, and Host plus the $15 pricing add-on at least 17.6 minutes (US dollar prices, calculation updated December 5, 2026).
 
 ## What to automate first, and what to leave in your hands
 
-Vendor pages sell breadth: Hospitable's plan table lists scheduled and automated guest messages, AI alerts for guest issues, smart-lock and thermostat automation, owner statements and an AI copilot; Smoobu lists a channel manager, online check-in, a guest guide, invoicing and a price sync. Not all of that earns its place on day one.
+Vendor pages sell breadth: Hospitable's plan table lists scheduled and automated guest messages, AI alerts for guest issues, smart-lock and thermostat automation, owner statements and an AI copilot; even its free Essentials plan lists a unified inbox, automated replies, a channel manager and double-booking protection. Not all of that earns its place on day one.
 
 Start with what is repetitive and low-risk: the pre-arrival message, the check-in instructions, the checkout reminder and the calendar sync across platforms. Each is the same text every time, and an error is cheap to fix. Keep manual anything where tone or judgment matters: a complaint, a refund request, a guest asking to stay an extra night at a price you set. An automated reply sent at the wrong moment costs more than the minutes it saved.
 
 If cleaner coordination is where your time goes, Résidence Manager (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=airbnb-host-concierge-app-2026&utm_content=cleaning-checklist), a platform from the company that publishes this site, turns each checkout into a cleaning task with a checklist on the cleaner’s phone and shows you in real time when it is done; its Solo plan is free for one property. As with any tool, check first whether connecting it changes your Airbnb fee structure, then run the same two-week time test.
 
-Add a second layer only once the first has run for a month: dynamic pricing, smart locks, accounting exports. Each one has its own monthly cost in the vendors' pricing, so run the break-even formula again with the new line added. A €12.99 pricing add-on needs to produce about €13 more per month per property to stand still; on a property with 20 booked nights, that is 65 cents per night.
+Add a second layer only once the first has run for a month: dynamic pricing, smart locks, accounting exports. Each one has its own monthly cost in the vendors' pricing, so run the break-even formula again with the new line added. A $15 pricing add-on needs to produce $15 more per month per property to stand still; on a property with 20 booked nights, that is 75 cents per night.
 
 ## The decision, by portfolio size
 
 - One listing, fewer than 4 bookings a month: stay on Airbnb's own tools. Test a free tier only if you also list on Vrbo or Booking.com and double-bookings are a risk.
 
-- Two to five listings: run the break-even per property, because Smoobu bills per property. With the example above (17 minutes per booking at $25), one booking saves about $7.08. Counting €1 as at least $1, the €10.50 plan needs at least 1.5 bookings per property per month, the €29 plan at least 4.1, and €29 plus the €12.99 pricing add-on at least 5.9, more once you apply the exchange rate. Below that, the plan does not pay for itself on time saved alone.
+- Two to five listings: run the break-even per property, because plan prices depend on how many properties are included. With the example above (17 minutes per booking at $25), one booking saves about $7.08. Hospitable Host at $29 needs at least 4.1 bookings a month on one property; Professional at $59 for two properties is $29.50 each, so about 4.2 bookings per property; adding the $15 pricing add-on raises that to about 6.3. Below that, the plan does not pay for itself on time saved alone.
 
 - Any number of listings: before connecting, reprice. Decide whether you will move to a host-only fee, raise your displayed rate by about 15%, and check your account settings.
 

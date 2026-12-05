@@ -36,6 +36,14 @@ for f, t in pages.items():
     h = re.search(r'<h1[^>]*>([^<]*)', t)
     if h: h1s[f] = {w for w in re.findall(r'\w{4,}', h.group(1).lower()) if w not in STOP}
     if '/assets/img/articles/' not in t: issues.append(f'IMAGE absente : {f}')
+    # Marché US (ajouté le 5 déc. 2026) : un article EN ne cite pas de prix en euros ni de source française.
+    if f.startswith('en/'):
+        art = re.search(r'<article[\s\S]*?</article>', t); art = art.group(0) if art else t
+        if '€' in re.sub(r'<script[\s\S]*?</script>', '', art): issues.append(f'EUROS dans un article US : {f} -> prix en dollars d’un fournisseur présent aux États-Unis')
+        if re.search(r'href="https?://[^"]*(\.gouv\.fr|legifrance|service-public\.fr|urssaf\.fr|impots\.gouv)', art): issues.append(f'SOURCE française dans un article US : {f}')
+    if f.startswith('fr/'):
+        art = re.search(r'<article[\s\S]*?</article>', t); art = art.group(0) if art else t
+        if re.search(r'href="https?://[^"]*(irs\.gov|federalregister\.gov|fcc\.gov)', art): issues.append(f'SOURCE américaine dans un article FR : {f} (vérifier que c’est voulu)')
     for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
         try: json.loads(j)
         except Exception: issues.append(f'JSON-LD invalide : {f}')
