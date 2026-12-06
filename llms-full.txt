@@ -4,6 +4,212 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Quel format de post LinkedIn pour un SaaS en 2026 ? Les études comparées
+
+URL: https://www.margebrief.com/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026
+Language: fr
+Published: 2026-12-06
+Updated: 2026-12-06
+Publisher: Marge Brief
+
+En résumé : Socialinsider et Metricool classent les documents et les posts à plusieurs images devant la vidéo, le texte et les liens, mais divergent sur les sondages. Sur 8 posts par mois, un mix de documents et d'images multiplie les interactions par 2,7 face au texte et aux liens. Le tableau LinkedIn du 3 novembre permet de tester chez vous.
+
+Depuis le 3 novembre 2026, LinkedIn range vos posts dans un tableau unique : impressions, vues, temps de visionnage, et deux métriques jusque-là invisibles, les enregistrements et les envois à un contact. Un fondateur de SaaS peut enfin comparer ses formats sans ouvrir chaque post un par un. Reste à savoir lesquels comparer, et les études publiées cette année ne disent pas tout à fait la même chose.
+
+## Le tableau du 3 novembre met fin aux comparaisons faites à la main
+
+L'annonce vient de Sam Corrao Clanon, directeur produit contenu chez LinkedIn, relayée par Social Media Today le 3 novembre 2026. Le nouveau « Post Performance Table » affiche chaque publication avec ses impressions, ses vues et son temps de visionnage. S'y ajoutent les « saves and sends » (combien de personnes ont mis le post de côté ou l'ont transmis), les vues venant du réseau et hors du réseau, et le détail des abonnés gagnés grâce à un post. SocialBee, qui tient un journal des nouveautés LinkedIn, note aussi en novembre une fonction « Post comparison » sur ordinateur, avec le mobile annoncé pour plus tard.
+
+Ce que cela change cette semaine : vous pouvez lancer un test de formats avec vos propres données, au lieu de croire une moyenne. Nous n'avons pas pu vérifier si le tableau est déjà ouvert à tous les comptes en France. Ouvrez les statistiques de votre profil avant de planifier quoi que ce soit.
+
+## Documents et carrousels en tête, liens en queue : le classement de Socialinsider
+
+Socialinsider a analysé 2,45 millions de posts publiés par 26 000 pages d'entreprise. Son taux d'engagement divise les réactions, commentaires et partages par les impressions. La page de l'étude, publiée le 16 mars 2026, affiche aussi les chiffres du troisième trimestre 2026. Les deux colonnes ne reposent pas sur la même durée (une année contre un trimestre), la comparaison donne donc un ordre de grandeur et rien de plus.
+
+| Format | Engagement 2025 | Engagement T3 2026 | Écart |
+
+| Document natif (PDF) | 7,00 % | 6,40 % | −8,6 % |
+
+| Plusieurs images | 6,45 % | 6,40 % | −0,8 % |
+
+| Vidéo | 6,00 % | 5,25 % | −12,5 % |
+
+| Image seule | 5,30 % | 4,70 % | −11,3 % |
+
+| Texte seul | 4,50 % | 3,50 % | −22,2 % |
+
+| Sondage | 4,20 % | 3,60 % | −14,3 % |
+
+| Lien | 3,25 % | 2,50 % | −23,1 % |
+
+Deux lectures s'imposent. Le classement ne bouge pas d'une période à l'autre : les formats qu'on feuillette passent devant ceux qu'on survole. Et tout baisse, les formats textuels et les liens plus vite que les autres. Un fondateur qui publie du texte avec un lien vers son blog cumule les deux handicaps.
+
+## Metricool arrive au même classement par un autre chemin, puis diverge sur les sondages
+
+Metricool, éditeur espagnol d'outils de planification, a publié le 14 avril 2026 sa troisième étude LinkedIn : 673 658 posts de 63 108 comptes, comparant janvier-février 2025 à janvier-février 2026, pages d'entreprise et profils personnels réunis pour la première fois. Les likes reculent de 13 %, les commentaires de 17 %, les partages de 10 %. L'engagement global progresse pourtant de près de 14 %, tiré par ce que l'éditeur appelle les interactions invisibles : clics, passages d'une diapositive à l'autre, vues de vidéo, ouvertures de liens. Les clics gagnent 5 %.
+
+Deux constats comptent pour un SaaS. D'abord, les profils personnels affichent un engagement supérieur de 63 % à celui des pages d'entreprise, en moyenne ; les pages, elles, sont davantage partagées. Ensuite, la vidéo est devenue le format le plus utilisé sur les profils alors qu'elle rend moins que les carrousels, les images et les posts à plusieurs images. L'adoption a dépassé le rendement. Socialinsider va dans le même sens : les vues de vidéo reculent de 36 % sur un an, toutes pages confondues.
+
+Les études se séparent sur les sondages. Pour Metricool, ils donnent les impressions moyennes les plus élevées sur les pages d'entreprise, avec moins de 1 % des posts publiés. Pour Socialinsider, ils ne passent en tête qu'au-delà de 50 000 abonnés (jusqu'à 9 797 impressions par post sur les pages de 100 000 à 1 million), et leur engagement tombe à 3,60 % au troisième trimestre. Les périodes (deux mois contre une année), les tailles de comptes et les définitions diffèrent : aucune des deux n'a tort, aucune ne parle de votre cas. Les deux éditeurs vendent aussi des outils de mesure, et aucune étude n'isole la France.
+
+## 8 posts par mois, trois façons de les répartir : le calcul
+
+Prenons une page de 1 000 à 5 000 abonnés. Les impressions moyennes par post relevées par Socialinsider sont de 525 pour un document, 490 pour plusieurs images, 355 pour une vidéo, 315 pour une image seule, 300 pour du texte et 235 pour un lien. Multiplions par le taux d'engagement 2025 du tableau.
+
+- Mix A : 5 posts texte, 3 liens. 2 205 impressions par mois, environ 90 interactions.
+
+- Mix B : 3 documents, 2 posts à plusieurs images, 2 textes, 1 vidéo. 3 510 impressions, environ 222 interactions.
+
+- Mix C : 4 documents, 2 posts à plusieurs images, 2 images seules. 3 710 impressions, environ 244 interactions.
+
+Du mix A au mix C, les impressions augmentent de 68 % et les interactions sont multipliées par 2,7 (par 3,2 avec les taux du troisième trimestre 2026). Sur cette taille de page, le gain vient surtout du taux d'engagement et peu de la portée : un post à plusieurs images ne touche que 490 personnes en moyenne contre 300 pour du texte. Entre 5 000 et 10 000 abonnés, l'écart de portée se creuse (1 210 impressions pour plusieurs images, 425 pour du texte). Avec 8 posts par mois, le mix C donne alors environ 356 interactions contre 102 pour le mix A.
+
+Pour savoir si l'effort se justifie, divisez le gain par le temps ajouté. Si les 4 documents du mix C vous demandent 4 heures de plus par mois que du texte, le gain moyen est de (244 − 90) ÷ 4, soit près de 38 interactions par heure supplémentaire. Refaites le calcul avec vos propres heures. Ces moyennes viennent de pages d'entreprise : sur votre profil de fondateur, les niveaux seront différents (Metricool mesure un engagement 63 % plus élevé sur les profils), mais l'ordre des formats a de bonnes chances de tenir.
+
+## Un test de six semaines pour un fondateur, à partir du tableau de LinkedIn
+
+Choisissez deux formats : un document de 6 à 8 diapositives et un post texte sur le même sujet. Publiez-en deux par semaine, un de chaque, en alternant le jour. En six semaines, vous avez six paires. Dans le tableau, relevez pour chaque post les impressions, puis les enregistrements et les envois, qui disent mieux que les likes si le contenu a servi.
+
+La règle de lecture proposée ici est une convention de bon sens, pas un test statistique : gardez le format qui a la plus haute médiane d'impressions et de saves-plus-sends dans au moins quatre paires sur six, et ne concluez rien si l'écart est inférieur à 1,5 fois. Avec si peu de posts, un seul post viral fausse une moyenne ; la médiane y résiste mieux.
+
+Pour décider quoi mettre dans ces documents, une stratégie de contenu vaut mieux qu'une feuille blanche. Maya Pilot, un outil que nous éditons, propose une analyse gratuite de la stratégie de contenu d'un site de SaaS (https://mayapilot.com/?utm_source=margebrief&utm_medium=article&utm_campaign=format-post-linkedin-saas-document-carrousel-video-etudes-2026&utm_content=analyse-gratuite-strategie), sans compte et en environ deux minutes ; elle ne choisit pas le format de vos posts LinkedIn à votre place.
+
+## Ce qui reste ouvert avant de changer votre calendrier
+
+Les moyennes de pages d'entreprise ne disent rien de votre audience française ni de votre niche. Le tableau de LinkedIn ne mesure pas le plus important pour un SaaS, les demandes de démonstration ou les inscriptions à l'essai : suivez-les avec un lien suivi et un champ « Comment nous avez-vous connus ? » dans votre formulaire. Et si vos posts à documents réussissent, vérifiez que le texte d'introduction reste lisible avant le « voir plus », car c'est lui qui décide du premier clic.
+
+## Sources
+
+- 2026 LinkedIn Benchmarks (2,45 millions de posts, 26 000 pages) (https://www.socialinsider.io/social-media-benchmarks/linkedin) — Socialinsider, 2026-03
+
+- Metricool's 2026 LinkedIn Study Reveals the Rise of Invisible Interactions as Video Performance Slips (https://metricool.com/press-release-linkedin-study-2026/) — Metricool, 2026-04-14
+
+- LinkedIn details new creator insights options (https://www.socialmediatoday.com/news/linkedin-details-new-creator-insights-options/873675/) — Social Media Today, 2026-11-03
+
+- LinkedIn updates, news, and features (mise à jour du 2 décembre 2026) (https://socialbee.com/blog/linkedin-updates-news-features/) — SocialBee, 2026-12-02
+
+## Questions fréquentes
+
+### Quel format de post LinkedIn a le meilleur engagement en 2026 ?
+
+Selon Socialinsider, le document natif (PDF) mène avec 7,00 % en 2025, puis plusieurs images avec 6,45 % ; au troisième trimestre 2026, les deux sont à 6,40 %. Metricool classe aussi les carrousels et les posts à plusieurs images devant les images seules et la vidéo.
+
+### Les sondages valent-ils le coup pour un petit SaaS ?
+
+Les études divergent. Metricool leur attribue les impressions moyennes les plus hautes sur les pages d'entreprise, Socialinsider seulement au-delà de 50 000 abonnés, avec un engagement de 3,60 % au troisième trimestre 2026. Testez-en un ou deux avant d'en faire une habitude.
+
+### Faut-il abandonner la vidéo sur LinkedIn ?
+
+Non, mais elle rapporte moins qu'on le croit. Metricool constate que la vidéo est le format le plus utilisé sur les profils personnels tout en faisant moins bien que les carrousels, et Socialinsider relève 36 % de vues de vidéo en moins sur un an. Gardez-la pour ce qu'un document ne montre pas, comme une démonstration.
+
+### Ces chiffres valent-ils pour mon profil de fondateur ?
+
+Socialinsider mesure des pages d'entreprise. Metricool mesure pages et profils et trouve un engagement 63 % plus élevé sur les profils. L'ordre des formats a des chances de se retrouver chez vous, les niveaux non : utilisez les statistiques de votre propre compte pour le vérifier.
+
+LinkedInformat de postSaaSSocialinsiderMetricoolengagement
+
+Citer cet article : Source : « Quel format de post LinkedIn pour un SaaS en 2026 ? Les études comparées », Marge Brief, 6 décembre 2026, https://www.margebrief.com/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026
+
+---
+
+# Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers
+
+URL: https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026
+Language: en
+Published: 2026-12-06
+Updated: 2026-12-06
+Publisher: Marge Brief
+
+In short: A founder posting about her own company usually needs no extra line if ownership is obvious. Employees who repost or praise the product should say they work there, in the post itself. The FTC's penalty ceiling stays at $53,088 per violation in 2026, but the practical risk is state-law class actions and competitor complaints.
+
+In June 2026 a consumer sued Gymshark in federal court in Manhattan, alleging the brand encouraged hundreds of fitness influencers to skip the disclosures the FTC expects, and the lawsuits filed against Celsius, Shein and Beach Bunny in 2025 are still alive. None of these defendants sells software. Still, the guidance they are accused of ignoring covers a SaaS founder who tells LinkedIn that a tool is great, and it covers the employees who repost her.
+
+## When a founder posts about her own product, and when she is somebody else's voice
+
+The FTC's Endorsement Guides, revised in June 2023, apply to social media like any other medium. Their core idea: if a connection between the person speaking and the company would change how readers weigh the message, the connection must be disclosed clearly. The FTC lists relatives and employees of the marketer as examples.
+
+The FTC's own question-and-answer page has a line that settles the easy case. If it is obvious from a post that a brand belongs to the person posting, no disclosure is necessary; if it is not clear, say so. A founder whose headline reads "Founder, Acme" and who writes "we just shipped" about Acme is plainly speaking for her company. Our reading, and the FTC does not apply it to SaaS by name: the easy case ends the moment she steps into a thread started by someone else and writes "I use Acme every day and it saved us hours." A reader scrolling past may not connect the commenter to the company. One added clause, "I run Acme", repairs that.
+
+## The reposting employee is where most companies leave themselves exposed
+
+The FTC answers a case that every growing SaaS has: employees share a company post on their own, unprompted. Whether a disclosure is needed depends on whether the share could be viewed as promoting a product. If so, the employee should say so, and the FTC's own sample wording is short: "Check out my company's great new product." A profile that names the employer does not remove the duty. The FTC says readers of a post in their feed may not know where the author works, so the connection belongs in the post itself.
+
+The hashtag habit does not help. The agency says consumers will probably not understand "#employee"; "I work for XYZ" or "my employer's" in the sentence about the product is far clearer. Tagging the brand is an endorsement, not a disclosure. A platform's built-in branded-content tool is not automatically enough either, a point the National Advertising Division has pressed in decisions over the past year, according to a Morgan Lewis review dated October 12, 2026.
+
+## Litigation is growing while the penalty ceiling stays frozen
+
+Three developments matter for a founder's calendar. First, litigation. Morgan Lewis counts more putative class actions filed in the first half of 2026 against brands over influencer disclosures, all brought under state consumer protection law because the FTC Act gives consumers no private right of action. The theory that buyers paid a premium because they thought posts were organic has not yet been accepted or rejected by a court.
+
+Second, the FTC's penalty ceiling did not move. A Federal Register notice published September 15, 2026 says the agency will keep applying its 2025 civil penalty levels throughout 2026, because the government shutdown prevented the October 2025 inflation data from being produced. The 2025 level was $53,088 per violation for Sections 5(l), 5(m)(1)(A) and 5(m)(1)(B) of the FTC Act, per the FTC's February 2025 release.
+
+Third, a caution on that number. The FTC states that the Guides are not regulations. When advertisers ignore them, the agency "may decide to investigate" and sue. A penalty of that size generally attaches to violations of rules and of practices the agency has already put on notice (our reading of Sections 5(m)(1)(A) and (B); ask counsel), not to a missing hashtag on its own. The realistic exposure for a ten-person SaaS is a complaint from a competitor, a state-law class action or an FTC letter, and the cost of answering any of them.
+
+## Seven posts a SaaS team actually writes, and what each one needs
+
+| Post | Disclosure needed? | What the FTC's page says |
+
+| Founder announces a release from her profile, company name in the headline | No extra line if the ownership is obvious | No disclosure when it is obvious the brand is the poster's own |
+
+| Founder recommends the product in a stranger's thread | Yes, name her role | If the connection is not clear, disclose it |
+
+| Employee reposts the launch with no comment | Depends on whether it reads as promotion | If so, disclose the relationship to the company |
+
+| Employee writes "this tool saved my week" | Yes, in the post | Naming the employer on the profile is not enough |
+
+| Customer gets a free month for a post | Yes | Sample: "Company X gave me [product] to try, and I think it's great" |
+
+| Paid creator or ambassador | Yes, up front | "This is an ad for BRAND" or "BRAND paid me to tell you about it" |
+
+| Agency staff posting for a client | Yes, every post | Agencies must instruct staff on clear, conspicuous disclosure |
+
+Placement matters as much as wording. The FTC says a disclosure must catch attention where users will not miss it, readable and unambiguous. LinkedIn cuts long posts behind a "see more" link, so a disclosure buried in the sixth paragraph can sit where most readers never go. Put it in the first two lines.
+
+## A policy that costs one hour a month, and why the arithmetic favors it
+
+The FTC does not expect a company to watch every employee post. It expects a formal program that reminds people of the policy from time to time, and it expects the company to ask for removal or a proper disclosure when it finds a problem. If the company actively encouraged employees to write reviews or posts, it is responsible for monitoring them. The same page asks the owners of a promotional network for four things: say what members can and cannot claim, tell them how to disclose, search periodically for what they say, and act on what turns up.
+
+For scale, run the theoretical ceiling. If a case involved a rule violation and the agency counted each post separately, 20 undisclosed paid posts at $53,088 would give a ceiling of $1,061,760. The FTC decides how violations are counted, so read that figure as a ceiling and not a forecast. What it shows is why a spreadsheet with one row per paid or encouraged post, kept for the life of the program, is cheap protection.
+
+Team posting policy, adapted from the FTC's examples: If you post about our product, say in the post that you work here ("I work at Acme" or "my company's new feature"). If we give you a perk, a free plan or money for a post, start the post with "Acme gave me X" or "Ad." Never write that you used something you did not. We will ask you to fix or delete a post that skips this, and we review team posts once a month.
+
+An hour a month is enough: search your company name on LinkedIn, open posts by employees, partners and anyone you gave a perk, and log what you find. This article is information, not legal advice, and state laws on endorsements vary. A lawyer who handles advertising law should review any policy that goes beyond a three-line team note.
+
+## Sources
+
+- FTC's Endorsement Guides: What People Are Asking (https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking) — Federal Trade Commission, 2023-06
+
+- Advertisement Endorsements (The FTC's Endorsement Guides: Being Up-Front With Consumers) (https://www.ftc.gov/news-events/topics/truth-advertising/advertisement-endorsements) — Federal Trade Commission, 2026-12
+
+- Scrutiny Over Influencer Marketing and Endorsements Continues to Heat Up in 2026 (https://www.morganlewis.com/pubs/2026/10/scrutiny-over-influencer-marketing-and-endorsements-continues-to-heat-up-in-2026) — Morgan Lewis, 2026-10-12
+
+- Civil Penalty Inflation Adjustments (FR Doc. 2026-18853) (https://public-inspection.federalregister.gov/2026-18853.pdf) — Federal Register, 2026-09-15
+
+- FTC Publishes Inflation-Adjusted Civil Penalty Amounts for 2025 (https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-publishes-inflation-adjusted-civil-penalty-amounts-2025) — Federal Trade Commission, 2025-02-11
+
+## Frequently asked questions
+
+### Does a SaaS founder have to disclose that she owns the product she posts about?
+
+Not when ownership is obvious from the post. The FTC's page says no disclosure is necessary when it is obvious that a brand belongs to the person posting, and that the fact should be disclosed when it is not clear. Naming your role in a comment on someone else's thread removes the doubt.
+
+### Do employees have to disclose they work for the company when they repost a launch post?
+
+If the share could be viewed as promoting a product, yes. The FTC's sample wording is "Check out my company's great new product." A profile that lists the employer is not enough, because readers of a feed post may not know where the author works.
+
+### Is #employee or the platform's paid-partnership label enough?
+
+Probably not by itself. The FTC says consumers will likely not understand "#employee" and that a built-in disclosure tool is no guarantee of a clear and conspicuous disclosure. Say "I work for XYZ" in the text, near the start.
+
+### Can the FTC fine a company for an employee post without a disclosure?
+
+The Guides are not regulations, so the agency can investigate and sue, and a $53,088 per-violation ceiling applies to rule violations and practices already put on notice. A company is expected to run a program to remind employees, and it is responsible for monitoring if it encouraged the posts.
+
+FTCLinkedInendorsement guidesSaaSdisclosureemployee advocacy
+
+Cite this article : Source: “Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers”, Marge Brief, December 6, 2026, https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026
+
+---
+
 # Facture électronique artisan, que risquez-vous au 1er janvier ?
 
 URL: https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027
