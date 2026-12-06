@@ -135,7 +135,8 @@ Ne jamais gaspiller de crédits (Firecrawl et tout outil payant). Chaque appel d
 - **Photos** : avant toute recherche, regarder si une photo déjà dans `assets/data/images.json` convient vraiment au sujet et la réutiliser. Les articles FR et EN du jour traitant en principe de sujets différents (section « Deux marchés, deux rédactions »), chacun a sa photo ; dans l'exception d'un même événement, une seule recherche Unsplash et copie des fichiers (`cp`) sous le slug de l'autre langue.
 - **Ne jamais relire deux fois la même page dans la même tâche** : noter ce qu'on en tire la première fois. Les deux veilles (France, États-Unis) restent séparées, mais une recherche web gratuite (WebSearch) suffit le plus souvent : Firecrawl seulement pour lire 2 ou 3 pages clés que WebFetch ne lit pas.
 - **Lire une page coûte le moins possible** : `firecrawl_scrape` en format `markdown` (avec `onlyMainContent`, et `includeTags` si on ne cherche qu'un passage). Les formats `query`, `summary`, `json`, `screenshot` et `branding` coûtent nettement plus : ne pas les utiliser sauf impossibilité de faire autrement.
-- **Chercher des pages** : utiliser d'abord l'outil de recherche web inclus quand il existe ; `firecrawl_search` seulement s'il manque, avec une requête précise et un `limit` bas.
+- **Chercher des pages : `WebSearch` uniquement (gratuit). `firecrawl_search` est INTERDIT** (6 déc. 2026 : il consomme des crédits par requête et ajoute des enregistrements « Alexandria » payants à ses réponses). Lire une page : `WebFetch` d'abord ; `firecrawl_scrape` (format markdown ou links, une page) seulement si WebFetch échoue sur une page indispensable, et pour la photo Unsplash.
+- **Seul outil Firecrawl autorisé : `firecrawl_scrape` avec une `url`.** Interdits : `firecrawl_search`, `firecrawl_agent`, `firecrawl_scrape` avec `alexandria`, `alexandria_library_read`, `people_company_search`, `people_company_enrich`, `jobs_search`, les recherches spécialisées (gov, developer, research). Une tâche qui n'a pas d'autre moyen publie sans la donnée ou ne publie pas.
 - **Jamais** d'outils payants sans rapport avec la publication (génération d'image, de vidéo ou de voix, agents de recherche facturés, fournisseurs de données payants « Alexandria »), même pour essayer.
 - Viser au plus une quinzaine de lectures de pages par tâche quotidienne. Si une source est inaccessible, passer à une autre plutôt que de réessayer en boucle.
 - Le compte rendu indique le nombre approximatif de pages lues.
@@ -190,7 +191,7 @@ Le manager de 8h relit chaque jour les articles du jour et quelques anciens selo
 
 ## 1. Recherche (avant toute rédaction)
 
-Par article, avec `firecrawl_search` / `WebSearch` (mode `extended` si les premiers résultats sont minces), puis `firecrawl_scrape` sur les 2-3 pages clés :
+Par article, avec `WebSearch` (mode `extended` si les premiers résultats sont minces), puis `WebFetch` sur les 2-3 pages clés (`firecrawl_scrape` seulement si WebFetch échoue) :
 
 - Au moins 4 recherches et 3 sources distinctes, dont **au moins 1 source primaire** : donnée officielle, étude, texte de loi, documentation ou page tarifs de l'éditeur, rapport de marché.
 - Un chiffre n'entre dans l'article que s'il vient d'une page **lue en entier** (pas d'un simple extrait de recherche), avec sa date. Recoupe les chiffres clés dans 2 sources ; si elles divergent, donne la fourchette et explique l'écart.
