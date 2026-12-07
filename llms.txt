@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Short-term rental occupancy: the wrong number to track](https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026): US occupancy was 68.4% in July 2026 but is forecast at 57.4% for the year. Net revenue per available night, after Airbnb's 15.5% fee and cleaning, ranks listings better.
 - [Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers](https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026): FTC answers on LinkedIn posts by SaaS founders, employees and paid creators: when to disclose, the $53,088 penalty ceiling, and a team policy to copy.
 - [1099-NEC Threshold Is Now $2,000 for Contractors, Due Feb. 1](https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027): For 2026 payments, contractors owe a 1099-NEC only at $2,000 or more, due Feb. 1, 2027. The IRS set $2,100 for 2027. Penalties: $60 to $340 per form, per copy.
 - [Ahrefs vs Semrush for a Small SaaS: 3-Month Cost](https://www.margebrief.com/en/ahrefs-vs-semrush-small-saas-3-month-cost-2026): Ahrefs Lite costs $507 and Semrush SEO $552 for two seats over three months (Dec. 2026 list prices). Credit caps, AI tracking and when free Search Console is enough.

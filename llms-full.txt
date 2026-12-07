@@ -4,6 +4,86 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Short-term rental occupancy: the wrong number to track
+
+URL: https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
+Language: en
+Published: 2026-12-07
+Updated: 2026-12-07
+Publisher: Marge Brief
+
+In short: Occupancy tells you how often a listing is booked, not what it earns. In AirDNA's 2026 US data, rates have risen faster than bookings, and a listing booked half as often at a higher nightly rate can out-earn one at 68%. Rank listings by net revenue per available night, after the platform fee and cleaning.
+
+## Why occupancy looks like the right number
+Occupancy is the share of available nights a listing sells. It sits on every dashboard, and it moves the way hosts want when a month goes well. What it leaves out is the price of each night. A listing booked 68% of the time at $200 a night and a listing booked half as often at $300 a night are different businesses, and occupancy alone will always rank the first one higher.
+That ranking is wrong for the money. The question a host needs answered is how much each available night earns after fees and costs, and that is a different number from the one most dashboards put first.
+
+## What the 2026 US data shows about rates and bookings
+AirDNA's review of July 2026 puts average US occupancy at 68.4%, up 0.3% from July 2025. The average daily rate in the same month reached $317.55, up 6.9%, and revenue per available rental (RevPAR) rose 7.2% to $217.17. Almost all of the gain came from price. Bookings barely moved.
+The annual picture is flatter. AirDNA's midyear outlook, published July 8, 2026, forecasts average occupancy of 57.4% for 2026 and 57.5% for 2027. Its pre-COVID average was 57%. The same update cut its 2026 forecast for available listings to 2.7% growth, down from 4.6% at the start of the year. A slower rise in supply makes it easier for rates to climb while occupancy holds still. July is also a peak month, so the 68.4% figure should not be read as the year's average.
+Market figures vary sharply. In July 2026, AirDNA reports average daily rate in the Jersey City and Newark market up 33.4% year on year, while listings in New Orleans fell 11.8%. A national average hides that spread, so compare a listing with its own market, not with the country.
+
+## Airbnb's fee change moves the ranking
+Airbnb's resource page says it combined the guest service fee and the host fee into a single host-paid fee of 15.5%, effective October 13, 2026, for hosts who use property or channel management software. The page says the rate is based on Airbnb's global average and does not name US rates. Its own example shows the effect: a $100 price nets $84.50 for a host who keeps the same price. Brazil and Mexico keep a 16% fee.
+Check your own payout statement to see which fee applies to your listing, because the page does not state how it applies to every US account. Whatever the rate, the fee is taken from the price, so the more a listing earns per night, the more of its gross it keeps. A lower-rate listing loses proportionally less per night, which is one reason occupancy can mislead.
+
+## A worksheet that ranks listings by net revenue per available night
+The measure that ranks listings is net revenue per available night: occupancy times the nightly rate, times one minus the fee, minus the cleaning cost per stay, all divided by the nights the listing is available. The inputs below are illustrative, not market averages. Replace them with your own bookings.
+
+| Listing | Occupancy | Nightly rate | Net per occupied night after 15.5% fee |
+| A | 68% | $200 | $114.92 (on $136 gross) |
+| B | 50% | $300 | $126.75 (on $150 gross) |
+Add a $90 cleaning cost per stay and an average stay of three nights. Listing A books about 83 stays a year and nets roughly $34,500 after cleaning, or $94.52 per available night. Listing B books about 61 stays and nets roughly $40,789, or $111.75 per available night. The lower-occupancy listing earns about $17 more per available night under these inputs.
+The ranking depends on two inputs that hosts control differently: the cleaning cost and the average stay. The same two listings, with the same $90 clean, give the following results under three stay lengths.
+
+| Average stay | Listing A, net per available night | Listing B, net per available night | Which ranks higher |
+| 2 nights | $84.32 | $104.25 | B |
+| 3 nights | $94.52 | $111.75 | B |
+| 5 nights | $102.68 | $117.75 | B |
+Under these inputs the higher-rate listing ranks first at every stay length, but the gap narrows as stays get longer, because the clean fee is spread over more nights. A listing with a much higher clean fee, or a lower rate gap between the two, would change the order. Each figure in the table comes from the same formula: stays per year equal occupancy times 365 divided by stay length, and net per stay equals rate times stay length times 0.845, minus the clean. Run the same steps on your own rates, clean fees and stay lengths before you rank your listings.
+
+## What to track each month
+
+- Occupancy for each listing, not the account average.
+- Nightly rate after the fee: the rate times 0.845 if the 15.5% fee applies to your listing.
+- Cleaning and supplies per stay. A dashboard that keeps bookings and cleaning in one place (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=short-term-rental-occupancy-wrong-metric-revenue-per-night-2026&utm_content=one-dashboard) makes this easier to log per listing.
+- Average nights per booking, because stay length drives the cleaning cost.
+- Net revenue per available night, compared with the same month last year and with the market average for the listing's size and area.
+Occupancy still has a job. It tells you whether demand exists at your price. When occupancy falls after a rate rise, the fall is the signal to read: the rate has moved past what your market accepts, and the net figure will show it before the occupancy does.
+Some limits apply. AirDNA's figures are estimates built from its own listing data, not audited payouts, and the midyear forecast may be revised. The worked example uses round inputs. Use your payout statements and your own booking calendar for the decision.
+
+## Sources
+
+- U.S. Review July 2026 (https://airdna.co/blog/u.s.-review-july-2026) — AirDNA, 2026-08-13
+
+- U.S. 2026 and 2027 Outlook Midyear Update (https://www.airdna.co/blog/u.s.-mid-year-outlook-report-2026) — AirDNA, 2026-07-08
+
+- Simplifying Airbnb service fees (https://www.airbnb.com/resources/hosting-homes/a/simplifying-airbnb-service-fees-746) — Airbnb (Resource Center for hosts), 2026-10-13
+
+## Frequently asked questions
+
+### Is occupancy a good measure of how well an Airbnb performs?
+
+Not on its own. Occupancy ignores the nightly rate. In July 2026 AirDNA reports a US average of 68.4% occupancy at a $317.55 average daily rate, and a listing booked half as often at a higher rate can earn more per available night.
+
+### What is net revenue per available night?
+
+Net revenue per available night is what a listing earns from each night it is open for booking, after the platform fee and the cleaning cost per stay. In the worked example, a listing at 68% occupancy and $200 a night nets $94.52 per available night after a 15.5% fee and a $90 clean, against $111.75 for a listing at 50% and $300 a night.
+
+### Did Airbnb change its host fee in 2026?
+
+Airbnb says it moved hosts who use property or channel management software to a single host-paid fee of 15.5% on October 13, 2026. Its page does not state how the change applies to each US account, so check your own payout statement.
+
+### What US occupancy does AirDNA forecast for 2026?
+
+AirDNA's midyear update, published July 8, 2026, forecasts average US occupancy of 57.4% for 2026 and 57.5% for 2027, compared with a pre-COVID average of 57%.
+
+occupancyrevenue per nightAirbnb feesproperty managementAirDNA
+
+Cite this article : Source: “Short-term rental occupancy: the wrong number to track”, Marge Brief, December 7, 2026, https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
+
+---
+
 # Quel format de post LinkedIn pour un SaaS en 2026 ? Les études comparées
 
 URL: https://www.margebrief.com/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026

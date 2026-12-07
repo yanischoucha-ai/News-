@@ -3,13 +3,13 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.margebrief.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr"/>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr"/>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/hotes</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/hotes"/>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/hotes</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/hotes"/>
@@ -41,7 +41,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/artisans</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -49,7 +49,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/artisans</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/saas</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/saas"/>
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/saas</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/saas"/>
@@ -171,7 +171,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils"/>
@@ -179,7 +179,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils"/>
@@ -426,6 +426,12 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/commission-conciergerie-airbnb-calcul"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-property-management-fee-calculator"/>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026</loc>

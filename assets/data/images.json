@@ -508,5 +508,15 @@
       "fr": "Un stylo posé sur une pile de documents",
       "en": "A pen resting on a pile of papers"
     }
+  },
+  "/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026.html": {
+    "photo": "photo-1729505305192-610539203144",
+    "page": "https://unsplash.com/photos/a-person-holding-a-house-key-in-front-of-a-calculator-ZZdsJmzuerA",
+    "author": "Jakub Żerdzicki",
+    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+    "alt": {
+      "fr": "Une personne tient une clé de maison devant une calculatrice",
+      "en": "A person holding a house key in front of a calculator"
+    }
   }
 }
