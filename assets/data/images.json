@@ -518,5 +518,14 @@
       "fr": "Une personne tient une clé de maison devant une calculatrice",
       "en": "A person holding a house key in front of a calculator"
     }
+  },
+  "/fr/cfe-qui-paie-avant-15-decembre-2026.html": {
+    "photo": "photo-1775363949851-9b05cd14a67d",
+    "page": "https://unsplash.com/photos/calendar-marked-with-tax-day-on-the-15th-JZh7Tzl8xWQ",
+    "author": "Vitalii Abakumov",
+    "authorUrl": "https://unsplash.com/@vitaliiabakumov",
+    "alt": {
+      "fr": "Un calendrier avec une date fiscale entourée, le 15"
+    }
   }
 }
