@@ -10,7 +10,7 @@ Créé le 5 déc. 2026 après l'audit qualité FR/US. Une échéance qui tombe d
 | 31 déc. 2026 | Micro-entrepreneurs | Seuil de franchise de TVA, facture électronique | — | couvert (augmenter-prix-micro…, facture-electronique…) |
 | 1er janv. 2027 | Hôtes | Taxe de séjour 2027 | — | couvert |
 | 31 janv. 2027 | Artisans | Fin du cuivre | — | couvert |
-| 1er janv. 2027 | Entreprises au régime simplifié de TVA (artisans, loueurs assujettis) | Fin du régime simplifié : CA3 mensuelle ou trimestrielle, fin des acomptes ; première CA3 sur janvier ou le 1er trimestre 2027 | impots.gouv.fr, actualité du 22 sept. 2026 | à écrire avant le 20 déc. |
+| 1er janv. 2027 | Entreprises au régime simplifié de TVA (artisans, loueurs assujettis) | Fin du régime simplifié : CA3 mensuelle ou trimestrielle, fin des acomptes ; première CA3 sur janvier ou le 1er trimestre 2027 | impots.gouv.fr, actualité du 22 sept. 2026 | publié le 11 déc. 2026 (/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.html) |
 | 1er janv. 2027 | Artisans qui facturent des travaux de rénovation énergétique aidés et sous-traités | L'entreprise principale doit être RGE (décret 2026-774 du 12 août 2026) | Légifrance, FFB, CAPEB (à relire) | à écrire avant le 20 déc. |
 | 1er janv. 2027 (à confirmer) | Artisans en pompes à chaleur, propriétaires | Fin des pompes à chaleur dans MaPrimeRénov' par geste, relais CEE (documents du budget 2027) | à confirmer par décret ou arrêté | attendre le texte |
 | fin déc. 2026 (promulgation) | Loueurs en meublé (LMNP) | Loi de finances 2027 : plafonnement de l'amortissement (article 7) adopté, modifié ou retiré | Légifrance à la publication | mise à jour dès la promulgation |

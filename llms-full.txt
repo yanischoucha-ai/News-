@@ -4,6 +4,81 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Fin du régime simplifié de TVA au 1er janvier 2027 : CA3 et acomptes
+
+URL: https://www.margebrief.com/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes
+Language: fr
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+En résumé : Si vous déposez aujourd'hui une CA12 annuelle avec deux acomptes, la DGFiP vous fait passer seule au régime réel normal le 1er janvier 2027. Vous déclarerez la TVA chaque trimestre (CA3) tant que votre chiffre d'affaires reste sous 1 000 000 €, et les acomptes de juillet et décembre 2027 ne sont plus dus pour un exercice civil.
+
+## Vous êtes concerné si vous déposez une CA12
+Le régime simplifié d'imposition (RSI) à la TVA est supprimé par l'article 38 de la loi de finances pour 2025, à compter du 1er janvier 2027. Il est remplacé par le régime réel normal (impots.gouv.fr, page publiée le 22 septembre 2026 (https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027)). Les entreprises qui facturent de la TVA et déposent aujourd'hui une déclaration annuelle n° 3517-S (CA12) sont visées : artisans du bâtiment, loueurs en meublé assujettis, petites sociétés de services. Un micro-entrepreneur en franchise en base ne facture pas de TVA et n'a pas de CA3 à déposer : rien ne change pour lui. Le régime simplifié agricole reste en place.
+
+## Aucune démarche : la DGFiP bascule votre dossier
+La direction générale des Finances publiques réalise elle-même la bascule, à partir du chiffre d'affaires de votre dernière déclaration annuelle. Sans déclaration de votre part, le régime réel normal trimestriel est appliqué d'office. Le rythme se règle sur le chiffre d'affaires majoré des acquisitions taxables : trimestriel s'il n'excède pas 1 000 000 € l'année civile précédente et 1 100 000 € l'année en cours, mensuel d'office au-delà. Vous pouvez choisir le mensuel par simple demande au service des impôts via la messagerie sécurisée ; il s'applique au premier jour du trimestre civil suivant.
+
+## Les dates à noter pour un exercice civil
+
+- Première CA3 : janvier 2027 ou 1er trimestre 2027, selon votre périodicité.
+- Dernière CA12 (exercice clos le 31 décembre 2026) : à déposer au plus tard le 4 mai 2027.
+- Acompte de juillet 2027 : aucun pour un exercice civil. Si votre exercice se clôture entre juillet et novembre 2027, il reste dû quand la TVA de l'exercice précédent dépasse 1 000 €.
+- Acompte de décembre 2027 : aucun, quelle que soit la nature de l'exercice.
+- Exercice décalé : la première CA3 porte sur le premier mois ou trimestre suivant la clôture du dernier exercice au régime simplifié.
+L'acompte de décembre 2026 relève encore de l'ancien régime : d'après la fiche de Legifiscal, les acomptes sont de 55 % en juillet et 40 % en décembre de la TVA de l'exercice précédent. Vérifiez le montant et la date dans votre espace professionnel avant de payer.
+
+## Ce que ça fait à votre trésorerie : un exemple à refaire
+Hypothèse fictive : une entreprise dont la TVA nette due a été de 6 000 € en 2025 et de 6 400 € en 2026, avec un exercice civil. En 2026, elle a payé 3 300 € en juillet (55 % de 6 000 €) et 2 400 € en décembre (40 %), soit 5 700 €. Le solde de 2026, 6 400 € moins 5 700 €, soit 700 €, part avec la CA12 avant le 4 mai 2027.
+À partir de 2027, plus d'acompte : elle paie la TVA réellement due chaque trimestre. Avec une activité régulière, cela revient à environ 1 600 € par trimestre (6 400 € divisés par 4). Le total annuel ne change pas, c'est le calendrier qui change : en 2027, le solde de 700 € de la CA12 s'ajoute à une première CA3 sur le 1er trimestre, et il n'y a plus de versement fixe en juillet et en décembre. Une entreprise très saisonnière gagne en souplesse (elle paie moins quand elle facture moins). Une entreprise en croissance paie désormais au rythme de sa TVA réelle, sans le décalage de l'acompte calculé sur l'année précédente.
+
+## Si votre chiffre d'affaires dépasse les seuils en cours d'année
+En cas de dépassement de 1 000 000 € (année précédente) ou de 1 100 000 € (année en cours), vous relevez d'office du réel normal mensuel. D'après la DGFiP, la première CA3 mensuelle couvre le mois du dépassement et reprend les opérations depuis le premier jour du trimestre civil en cours : un artisan qui franchit le seuil en février déclare donc février avec les opérations de janvier. À l'inverse, une entreprise aujourd'hui mensuelle dont le chiffre d'affaires de l'année précédente reste sous 1 000 000 € peut passer au trimestriel sur simple demande à son service des impôts. Un rythme mensuel n'a d'intérêt que si vous êtes souvent en crédit de TVA, car il permet de récupérer plus vite la TVA sur vos achats de matériel ; sinon, le trimestriel allège le calendrier administratif.
+
+## À faire avant le 31 décembre
+
+- Retrouvez votre dernière CA12 et notez le chiffre d'affaires : il fixe la périodicité de départ.
+- Vérifiez que votre espace professionnel sur impots.gouv.fr est ouvert et que l'adresse de contact est à jour : c'est là que s'afficheront les nouvelles obligations.
+- Prévoyez une ligne de trésorerie par trimestre pour la TVA, et plus seulement deux versements par an.
+- Demandez à votre comptable ou à votre logiciel de facturation s'il sait produire la CA3 : la déclaration devient plus fréquente.
+- Notez que, d'après la même page, les entreprises sortant du RSI devront transmettre leurs données de transaction et de paiement à partir du 1er septembre 2027 (e-reporting). Cette obligation fait l'objet d'un autre article quand les textes d'application seront stabilisés.
+
+## Ce qui reste à vérifier chez vous
+Les seuils de chiffre d'affaires d'entrée au régime simplifié figurent dans deux tableaux différents sur la fiche Legifiscal consultée, avec la mention « 2025 et 2026 » : les limites hautes (840 000 € pour la vente, 254 000 € pour les services) sont identiques, les limites basses diffèrent. Cet article ne les utilise pas. La page de la DGFiP ne précise pas non plus l'article du Code général des impôts modifié : consultez le texte de la loi de finances pour 2025 sur Légifrance si votre comptable en a besoin. Informations vérifiées le 11 décembre 2026, à titre d'information et non comme conseil fiscal.
+
+## Sources
+
+- Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 (https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027) — impots.gouv.fr (DGFiP), 2026-09
+
+- Régime simplifié de TVA : acomptes, seuils et fin en 2027 (https://www.legifiscal.fr/reperes-fiscaux/regime-reel-simplifie-tva.html) — Legifiscal, 2024-02
+
+- Loi de finances pour 2025 : réforme du régime simplifié de TVA à compter de 2027 (https://www.legifiscal.fr/actualites-fiscales/4052-loi-finances-2025-reforme-regime-simplifie-tva-compter-2027.html) — Legifiscal, 2025-03
+
+## Questions fréquentes
+
+### Dois-je faire une démarche pour passer au régime réel normal ?
+
+Non. La DGFiP réalise la bascule automatiquement à partir du chiffre d'affaires de votre dernière déclaration annuelle. Sans déclaration, le trimestriel est appliqué d'office.
+
+### Quand est la première CA3 ?
+
+Pour un exercice civil, sur janvier 2027 si vous êtes mensuel, ou sur le 1er trimestre 2027 si vous êtes trimestriel.
+
+### Y a-t-il encore des acomptes de TVA en 2027 ?
+
+Pas pour un exercice civil : ni en juillet ni en décembre 2027. Seules les entreprises qui clôturent entre juillet et novembre 2027 doivent l'acompte de juillet si leur TVA de l'exercice précédent dépasse 1 000 €.
+
+### Un micro-entrepreneur est-il concerné ?
+
+Pas en franchise en base de TVA : il ne facture pas de TVA et ne dépose pas de CA3. La réforme vise les entreprises qui déposent aujourd'hui une CA12.
+
+TVArégime simplifiéCA3artisan2027
+
+Citer cet article : Source : « Fin du régime simplifié de TVA au 1er janvier 2027 : CA3 et acomptes », Marge Brief, 11 décembre 2026, https://www.margebrief.com/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes
+
+---
+
 # Short-term rental occupancy: the wrong number to track
 
 URL: https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
