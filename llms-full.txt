@@ -753,6 +753,200 @@ Cite this article : Source: “What an Angi lead costs per job, and the close ra
 
 ---
 
+# Quels e-mails envoyer pendant l'essai gratuit d'un SaaS ?
+
+URL: https://www.margebrief.com/fr/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026
+Language: fr
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+En résumé : Bienvenue, mot de passe et alertes de compte sont des messages de service. Dès qu'un e-mail d'essai pousse un plan payant, la CNIL le range en prospection : pour une adresse professionnelle et une offre liée au métier, l'information et l'opposition simple suffisent ; dans les autres cas, prévoyez un accord explicite. Les sanctions simplifiées de 2026 vont jusqu'à 20 000 €.
+
+Un utilisateur s'inscrit à votre essai gratuit un lundi. Le mardi, il reçoit un e-mail de bienvenue ; le vendredi, un message qui lui propose de passer au plan Pro avec une remise. Pour la CNIL, ces deux envois n'ont pas le même statut juridique, et la plupart des séquences d'essai mélangent les deux sans le savoir.
+
+## Un compte créé sans achat n'ouvre pas de relation commerciale
+
+La fiche « Communications par voie électronique aux prospects et clients », datée du 10 juin 2026 sur cnil.fr, range les messages en trois familles. La prospection commerciale vise à « promouvoir, directement ou indirectement, des produits, des services ou l'image d'une entreprise ». Les messages transactionnels sont ceux qui sont « nécessaires à la gestion ou l'exécution d'un contrat ou d'un service demandé » : e-mail de bienvenue, alerte de compte, confirmation de commande, réinitialisation de mot de passe. Les messages relationnels accompagnent l'usage d'un produit, sans finalité promotionnelle directe.
+
+Deux phrases de la fiche pèsent lourd pour un éditeur de SaaS. D'abord, un message informatif peut être de la prospection s'il vise à inciter la personne à consommer davantage de services, et un message de service qui contient une offre peut être requalifié. Ensuite, « la simple création d'un compte ne suffit pas à caractériser une relation commerciale » : sans achat, l'exception des produits similaires, qui dispense de consentement les e-mails aux clients, ne joue pas dans l'exemple donné par la CNIL.
+
+La fiche ne parle ni d'essai gratuit, ni de relance d'utilisateur inactif, ni de panier abandonné. Ce qui suit est donc une lecture par analogie, pas une réponse de la CNIL à votre cas.
+
+## La CJUE de novembre 2025 entrouvre la porte pour un compte gratuit
+
+Le 13 novembre 2025, dans l'affaire C-654/23 (Inteligo Media), la Cour de justice de l'Union européenne a jugé qu'une lettre d'information envoyée à l'utilisateur d'un compte gratuit sur un site de presse est de la prospection directe, car elle « vise ainsi à promouvoir la vente de ce contenu ». Mais elle a aussi admis que les coordonnées avaient été obtenues « dans le cadre de la vente d'un produit ou d'un service », parce que la rémunération peut être indirecte, intégrée dans le prix de l'abonnement complet. L'exception des produits analogues peut alors s'appliquer, à trois conditions : l'expéditeur promeut ses propres produits analogues, les destinataires peuvent s'opposer simplement et sans frais au moment de la collecte, et à chaque message.
+
+La Cour laisse au juge national la vérification des faits, et la CNIL, dans sa fiche, cite cet arrêt pour son exemple du compte gratuit sur un site de presse en reconnaissant que l'exception peut jouer sous conditions. Reste à savoir si un essai gratuit d'un logiciel, qui prépare un abonnement payant, relève du même raisonnement. Aucune des deux sources ne le dit : c'est le point à surveiller, et la raison pour laquelle l'opposition en un clic reste de toute façon obligatoire.
+
+## Sept e-mails d'essai, quatre en zone de prospection
+
+Prenons un essai de 14 jours avec sept envois. Le classement ci-dessous est notre lecture de la fiche, pas une liste officielle.
+
+| Jour | E-mail | Lecture probable |
+
+| J0 | Bienvenue et lien d'activation | Transactionnel (exemple cité par la CNIL) |
+
+| J1 | Réinitialisation du mot de passe, invitation d'un collègue demandée par l'utilisateur | Transactionnel |
+
+| J3 | Trois réglages pour bien démarrer, sans offre | Relationnel, sous réserve de ne rien vendre |
+
+| J7 | « Passez au plan Pro, 20 % de remise » | Prospection |
+
+| J12 | « Votre essai se termine demain » avec un bouton d'abonnement | À la limite : prospection dès que l'incitation à acheter domine |
+
+| J14 | « Essai terminé, abonnez-vous » | Prospection |
+
+| J21 | « Vous nous manquez » après abandon | Prospection |
+
+Quatre envois sur sept demandent donc une base légale de prospection. Avec 500 essais par mois, cela fait 2 000 e-mails mensuels (500 × 4) qui doivent respecter les règles de prospection. Refaites le calcul avec votre volume : nombre d'essais par mois, multiplié par le nombre d'e-mails qui poussent un achat.
+
+## Adresse professionnelle ou particulier : ce qui change pour un SaaS B2B
+
+Pour un logiciel vendu à des entreprises, la fiche prévoit un régime plus souple : le consentement n'est « pas systématiquement requis » si la prospection est en lien avec l'activité professionnelle de la personne contactée, si elle est informée de l'origine de ses données et de la finalité, et si elle peut s'opposer simplement. Un outil de gestion de projet proposé à une cheffe de projet inscrite avec son adresse d'entreprise coche les trois cases, à condition d'avoir dit au moment de l'inscription que l'adresse servirait à des offres.
+
+La fiche ne détaille pas le cas d'une adresse personnelle utilisée pour tester un outil professionnel, ni celui d'un essai ouvert à des particuliers. Par prudence, une case à cocher non pré-cochée pour ces profils coûte moins qu'un litige. La recommandation selon les cas : si votre cible est B2B et que l'inscription demande une adresse professionnelle, informez, mettez le lien de désinscription dans chaque e-mail de prospection et tenez une liste d'opposition. Si votre essai est ouvert à tous, ou si vous ne contrôlez pas le type d'adresse, demandez un accord explicite avant les e-mails de J7, J14 et J21.
+
+## Combien coûte une erreur : 20 000 € au plus, 7 968 € en moyenne
+
+Le 17 novembre 2026, la CNIL a annoncé 38 nouvelles sanctions en procédure simplifiée, prononcées entre juin et octobre 2026, pour 302 800 euros d'amendes cumulées, ce qui porte à 61 le nombre de sanctions simplifiées depuis janvier. Une sanction simplifiée ne peut pas dépasser 20 000 euros, et 23 des 38 dossiers ont pour origine des plaintes. Six organismes l'ont été pour des manquements en matière de prospection commerciale, par exemple faute de consentement valable lorsque des données issues de jeux-concours étaient transmises à des partenaires. La moyenne est de 7 968 euros par sanction (302 800 ÷ 38).
+
+Ces chiffres concernent des cas bien plus graves que votre séquence de J7, et la CNIL ne nomme pas les organismes sanctionnés. Ils montrent surtout que la procédure simplifiée est rapide et que les plaintes de particuliers en sont la principale porte d'entrée : un lien de désinscription introuvable donne à l'utilisateur une raison de se plaindre.
+
+## La mention à placer sous le formulaire d'inscription
+
+Un texte à adapter, à afficher sous le champ e-mail et à reprendre dans le pied de chaque e-mail de prospection :
+
+En créant votre compte d'essai, vous recevrez des e-mails de service (activation, sécurité). Avec votre adresse professionnelle, nous pouvons aussi vous envoyer des informations sur nos offres pendant et après l'essai, en lien avec votre activité. Vous pouvez vous y opposer à tout moment, gratuitement, en un clic dans chaque e-mail ou à contact@votre-domaine.fr. Responsable de traitement : [raison sociale]. Détails : [lien vers la politique de confidentialité].
+
+Côté contenu, séparez les circuits : l'e-mail de J3 reste purement pédagogique, sans bouton d'abonnement, pour garder son statut relationnel, et la remise n'apparaît que dans les e-mails d'offre. Ces informations relèvent du droit et ne constituent pas un conseil juridique : en cas de doute sur un cas précis, la CNIL et un avocat en protection des données sont les bons interlocuteurs.
+
+## Sources
+
+- Communications par voie électronique aux prospects et clients : quelles règles respecter ? (https://www.cnil.fr/fr/communication-electronique-quelles-regles) — CNIL, 2026-06-10
+
+- La CNIL a prononcé 38 nouvelles sanctions en procédure simplifiée depuis juin 2026 (https://cnil.fr/fr/38-sanctions-simplifiees) — CNIL, 2026-11-17
+
+- Communiqué de presse, affaire C-654/23 Inteligo Media (https://www.droit-technologie.org/wp-content/uploads/2025/11/Curia-Communique-de-la-cour.pdf) — Cour de justice de l'Union européenne (copie hébergée par droit-technologie.org), 2025-11-13
+
+## Questions fréquentes
+
+### Un e-mail de bienvenue après inscription à un essai gratuit demande-t-il un consentement ?
+
+Non, la CNIL cite l'e-mail de bienvenue parmi les messages transactionnels, nécessaires à l'exécution d'un service demandé. Il doit rester sans offre commerciale, sinon il peut être requalifié en prospection.
+
+### Peut-on relancer un utilisateur dont l'essai a expiré ?
+
+Cette relance pousse un achat, donc elle relève de la prospection. Pour une adresse professionnelle et une offre liée à son activité, la CNIL n'exige pas systématiquement le consentement, mais impose l'information et une opposition simple. Sinon, un accord explicite est plus sûr.
+
+### Créer un compte gratuit suffit-il à envoyer des e-mails de produits similaires ?
+
+Pas selon l'exemple de la CNIL : la simple création d'un compte ne caractérise pas une relation commerciale. La CJUE a toutefois admis le 13 novembre 2025 qu'un compte gratuit peut ouvrir l'exception de l'e-mail pour produits analogues, sous conditions.
+
+### Quelle amende risque un éditeur qui envoie des e-mails de prospection sans base légale ?
+
+Une sanction simplifiée de la CNIL ne peut pas dépasser 20 000 euros. Entre juin et octobre 2026, 38 sanctions de ce type ont totalisé 302 800 euros, soit 7 968 euros en moyenne, dont 6 pour de la prospection.
+
+CNILe-mails d'essaiprospectionSaaSRGPD
+
+Citer cet article : Source : « Quels e-mails envoyer pendant l'essai gratuit d'un SaaS ? », Marge Brief, 11 décembre 2026, https://www.margebrief.com/fr/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026
+
+---
+
+# Is a Paid G2 Plan Worth It for a Small SaaS in 2026?
+
+URL: https://www.margebrief.com/en/g2-paid-plan-worth-it-small-saas-reviews-2026
+Language: en
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+In short: G2 sells the Starter plan at $299 a month ($2,999 the first year), and its own 2026 survey says review sites (38%) just edged out AI chatbots (37%) as the top shortlist source, a gap inside the margin of error. At a $1,800 contract and 80% margin the plan must bring three customers to break even; the free plan is enough until you have about 20 reviews.
+
+G2 sells software vendors a $299-a-month plan at the same moment its own research says review sites have become the top source shaping buyer shortlists. A vendor with ten employees and no marketing budget has to decide whether that is a signal or a sales pitch. The free plan may be enough for most of them.
+
+## 38% against 37%: a tie dressed up as a ranking
+
+G2's 2026 buyer behavior report, "The Evaluation Maze," was published on July 22, 2026. It rests on a survey of more than 1,000 B2B software buyers and decision-makers, plus interviews with more than 50 sales and marketing leaders. G2 does not state the respondents' country in the pages we read, and G2 sells review and AI-visibility services, so every figure carries a commercial interest.
+
+The headline: review sites (38%) became the top source shaping which vendors make a buyer's shortlist, ahead of AI chatbots (37%) for the first time. With about 1,000 respondents, the margin of error on a single percentage is roughly 3 points if the sample was random (1.96 × the square root of 0.25 ÷ 1,000), a condition G2 does not document. A one-point gap is therefore a tie. The finding that matters more is the other one: 82% of buyers said they had sourced software recommendations from an AI chatbot in the previous 24 months, and half of them said AI helped most when narrowing and comparing options.
+
+For a small vendor the practical reading is that buyers meet your reviews and your product page before they meet your sales page, whether they find you through a review site or through a chatbot. G2 adds in a separate analysis that a 10% increase in reviews correlates with a 2% increase in AI citations, from a study by Kevin Indig of 30,000 citations. That is a correlation, published by the company that sells the reviews.
+
+## Four marketplaces, one budget: the November 10 announcement
+
+On November 10, 2026, G2 announced that G2, Capterra, Software Advice and GetApp, the last three acquired earlier this year, can now be managed together. Customers can handle profile listings, review collection, ad campaigns, lead generation, intent signals, badges and custom content across all four properties. Pay-per-click campaigns (G2 Ads Clicks) now run as "one campaign, one budget, and one conversion tracker across all four sites." G2 cites "more than 6 million reviews" and 200 million annual buyers, both its own figures.
+
+The announcement says nothing about prices, about whether existing Capterra or GetApp accounts migrate, or about syndicating reviews between sites. A vendor already listed on Capterra should ask before assuming that a G2 plan covers it.
+
+## What each G2 tier costs, read from the February 2026 price guide
+
+| Plan | Price | What the guide says |
+
+| Free | $0 | Claimed profile, basic review collection without gift cards, three admins, a "Users Love Us" badge after 20 reviews averaging 4.0. No profile analytics, no incentive campaigns. |
+
+| Starter | $299 a month, or $2,999 for the first year | Only for new G2 customers with 1 to 100 employees and fewer than 7 profiles. A $100 gift card credit on annual plans. |
+
+| Professional, Enterprise | Contact sales | $500 and $1,000 gift card credits. Buyer Intent is an add-on sold only on top of these two. |
+
+Paying monthly for a year costs $3,588 (12 × $299), so the annual price saves $589. The guide gives no price for Buyer Intent, for pay-per-click, or for paid promotions. Software Advice's vendor FAQ says a free listing can be requested if the product is a good fit, and that it "never" displays your prices publicly.
+
+## The break-even: three customers, or the plan was a donation
+
+Take a product with a $1,800 annual contract value and an 80% gross margin, both example numbers to replace with yours. Each new customer brings $1,440 of gross profit in year one. The Starter annual plan costs $2,999, so it has to produce 2.08 customers, which means three, before counting the hours spent collecting reviews. Divide the plan price by your annual gross profit per customer and round up.
+
+The free plan has no profile analytics, so you cannot see what the profile brings. Two measures fill the gap: add a "how did you hear about us" field at signup with G2 as an option, and tag every link you control with UTM parameters. Without one of them, a paid plan renewing in year two is an act of faith.
+
+## Gift cards: the rules are not the same on every page
+
+Software Advice's community guidelines, last updated May 4, 2026, allow "nominal" incentives, offered equally to every eligible participant regardless of the rating, and not contingent on a positive review. G2's community guidelines say G2 limits the value of an incentive to $100, while its price guide shows credits of $500 and $1,000 on higher plans. The pages do not say whether the credit is a campaign budget or a per-review value, so ask G2 in writing before building a campaign around the larger numbers. As an illustration of the Starter credit, $100 funds four $25 cards.
+
+## What to do this month, by situation
+
+- Fewer than 20 reviews and no category rivals above 100 reviews: stay on the free plan, claim the profile, and ask your 20 most active customers directly, with no incentive. The 20-review badge is the one concrete milestone G2 publishes.
+
+- Competitors with hundreds of reviews and a buyer who evaluates for months: the Starter plan is a test worth three customers. Run it on the monthly price for a quarter ($897) before the $2,999 annual commitment, and stop if the signup field shows no G2 mentions.
+
+- A security review is your sales bottleneck: G2's report finds IT security review is the biggest source of delay (39% of buyers, 50% in enterprise), so a public security page may return more than a review plan.
+
+Prices and policies above were read on December 11, 2026 and change often; G2 states that the Starter price applies to the first year only.
+
+## Sources
+
+- New G2 Research: AI Is Reshaping How B2B Software Deals Are Won and Lost (https://company.g2.com/news/buyer-behavior-2026) — G2, 2026-07-22
+
+- G2 External Pricing Guide FY26 (https://sell.g2.com/hubfs/G2-External-Pricing-Guide-PDF-FY26.pdf?hsLang=en) — G2, 2026-02
+
+- G2 Brings Four Leading Software Marketplaces Together To Help Brands Win the Answer in the Agentic Era (press release, Nov. 10, 2026) (https://www.webull.com/news/15900073194287104) — G2 via Webull, 2026-11-10
+
+- Software Advice vendor listing FAQ and community guidelines (https://www.softwareadvice.com/vendor-listing-faq/) — Software Advice, 2026-05
+
+- Why Your Deals Are Being Shaped Before Your Reps Enter the Room (https://learn.g2.com/how-ai-is-shaping-deals-in-2026) — G2, 2026-07-16
+
+## Frequently asked questions
+
+### How much does a G2 plan cost for a small software company?
+
+G2's February 2026 price guide lists Free at $0 and Starter at $299 a month or $2,999 for the first year, for new customers with 1 to 100 employees and fewer than 7 profiles. Professional and Enterprise are quoted by sales.
+
+### Can I collect reviews on G2 for free?
+
+Yes. The Free plan includes a claimed profile and basic review collection without gift cards, and the Users Love Us badge comes after 20 reviews with a 4.0 average rating. It does not include profile analytics.
+
+### Do reviews influence AI chatbot recommendations of software?
+
+G2 reports that a 10% increase in reviews correlates with a 2% increase in AI citations, based on a Kevin Indig analysis of 30,000 citations. It is a correlation published by a company that sells review services.
+
+### Is it allowed to offer gift cards for software reviews?
+
+Software Advice allows nominal incentives offered equally to all participants regardless of rating and not contingent on a positive review. G2's guidelines cap incentives at $100, while its price guide lists larger credits, so confirm with G2 before a campaign.
+
+G2software reviewsSaaS marketingreview sitespricing
+
+Cite this article : Source: “Is a Paid G2 Plan Worth It for a Small SaaS in 2026?”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/g2-paid-plan-worth-it-small-saas-reviews-2026
+
+---
+
 # Short-term rental occupancy: the wrong number to track
 
 URL: https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026

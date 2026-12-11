@@ -617,5 +617,25 @@
       "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
       "en": "A person sitting at a desk with a laptop and papers"
     }
+  },
+  "/fr/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026.html": {
+    "photo": "photo-1768483538267-fce52de424d5",
+    "page": "https://unsplash.com/photos/pPpUCaudT5Q",
+    "author": "Gabriel Weyand",
+    "authorUrl": "https://unsplash.com/@werealproduction",
+    "alt": {
+      "fr": "Une personne travaille sur un ordinateur portable à un bureau",
+      "en": "A person working on a laptop at a desk"
+    }
+  },
+  "/en/g2-paid-plan-worth-it-small-saas-reviews-2026.html": {
+    "photo": "photo-1551288049-bebda4e38f71",
+    "page": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
+    "author": "Luke Chesser",
+    "authorUrl": "https://unsplash.com/@lukechesser",
+    "alt": {
+      "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
+      "en": "Performance analytics graphs on a laptop screen"
+    }
   }
 }
