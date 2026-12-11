@@ -577,5 +577,25 @@
       "fr": "Une personne tient une clé de maison devant une calculatrice",
       "en": "A person holding a house key in front of a calculator"
     }
+  },
+  "/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027.html": {
+    "photo": "photo-1685886069739-c1b96bba7953",
+    "page": "https://unsplash.com/photos/5Dp7XJxILTk",
+    "author": "Ries Bosch",
+    "authorUrl": "https://unsplash.com/@ries_bosch",
+    "alt": {
+      "fr": "Un trousseau de clés accroché à un crochet",
+      "en": "A bunch of keys hanging on a hook"
+    }
+  },
+  "/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026.html": {
+    "photo": "photo-1792628953547-784aefd6dcdf",
+    "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
+    "author": "Josh Lemmon",
+    "authorUrl": "https://unsplash.com/@wolfie_website",
+    "alt": {
+      "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
+      "en": "A white two-story house with a covered front porch and lawn under a blue sky"
+    }
   }
 }

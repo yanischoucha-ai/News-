@@ -419,6 +419,132 @@ What is not settled here: state rules change often, we read two state government
 
 ---
 
+# Numéro d'enregistrement meublé de tourisme : pas avant 2027
+
+URL: https://www.margebrief.com/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027
+Language: fr
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+En résumé : Le téléservice national pour obtenir ou renouveler le numéro d'enregistrement d'un meublé de tourisme est annoncé pour le premier trimestre 2027, et non plus pour fin 2026 (DGE, 26 novembre 2026). D'ici là, les procédures communales existantes s'appliquent, les anciens numéros restent utilisables et ne seront invalidés qu'après une période transitoire.
+
+## Le changement du 26 novembre : l'ouverture glisse de fin 2026 au premier trimestre 2027
+
+La page de la Direction générale des entreprises sur l'API meublés, mise à jour le 26 novembre 2026, place la « version suivante » de l'API et le téléservice national pour les loueurs au « premier trimestre de l'année 2027 ». Les fiches destinées aux particuliers disaient autre chose : service-public.gouv.fr (27 juillet 2026) parlait du quatrième trimestre 2026, et plusieurs sites d'information ont répété cette date jusqu'en novembre. Tant que le téléservice n'est pas ouvert, il n'existe aucun guichet national où un loueur peut demander ou renouveler son numéro.
+
+Pour un hôte, la conséquence immédiate est simple : rien ne se fait en ligne au niveau national avant 2027, et les sites qui promettent un « numéro national » en décembre sont en avance sur l'administration. Lu le 11 décembre 2026.
+
+## En attendant : le numéro dépend encore de la commune
+
+Selon la DGE, les procédures d'enregistrement déjà mises en place par les communes continuent de s'appliquer, et dans les autres communes « les obligations déclaratives existantes demeurent inchangées ». Service-public.gouv.fr précise que l'enregistrement est aujourd'hui obligatoire seulement dans certaines communes, et qu'il le deviendra partout à la mise en service du téléservice.
+
+Deux sites juridiques (CPIM, cabinet Kohen Avocats) écrivent qu'« aucune commune n'échappe » à l'enregistrement depuis le 20 mai 2026. Ni service-public.gouv.fr ni la DGE ne mentionnent cette date, et les deux pages officielles décrivent le contraire. Nous retenons la version officielle ; en cas de doute, un appel à la mairie ou la page de sa commune tranche pour le logement concerné.
+
+| Question | Réponse au 11 décembre 2026 | Source |
+
+| Le téléservice national est-il ouvert aux loueurs ? | Non, prévu au premier trimestre 2027 | DGE, mise à jour du 26 novembre 2026 |
+
+| Un loueur peut-il s'inscrire à l'API meublés ? | Non : « Vous ne pouvez pas vous inscrire à l'API meublés » | DGE |
+
+| Faut-il un numéro dans une commune sans procédure ? | Les plateformes ne peuvent pas l'exiger avant le téléservice | DGE |
+
+| Que deviennent les anciens numéros ? | Valides pendant une période transitoire (durée non précisée), puis invalidés | DGE ; service-public.gouv.fr |
+
+## Qui doit s'enregistrer, et qui n'est pas concerné
+
+La DGE vise les loueurs de meublés de tourisme : villas, appartements ou studios meublés loués à la journée, à la semaine ou au mois, gîtes ruraux compris. Chambres d'hôtes, péniches, bateaux, cabanes, yourtes, bulles et roulottes sont exclus de cette procédure. Les intermédiaires (Airbnb, Abritel, Booking, Gîtes de France, conciergeries, agences) doivent, eux, s'inscrire à l'API meublés en version bêta lorsqu'ils interviennent dans une commune qui a une procédure.
+
+C'est ce qui explique que le numéro de l'annonce vous soit parfois demandé par une plateforme alors que votre voisin d'une autre commune n'en a pas besoin : la règle suit la commune du logement, pas le profil du loueur.
+
+## 10 000 € ou 20 000 € : ce qui est confirmé, ce qui ne l'est pas
+
+La DGE indique deux sanctions prononcées par la commune : jusqu'à 10 000 € en l'absence de déclaration, jusqu'à 20 000 € pour une fausse déclaration ou un faux numéro. D'autres pages citent 15 000 € pour un dépassement du nombre de nuitées et 100 000 € pour un changement d'usage irrégulier (article L. 651-2 du code de la construction). Ces deux montants ne figurent que sur des sites de cabinets et de conseil, et nous n'avons pas pu lire les articles de loi : ils sont à vérifier sur Légifrance avant de s'en servir.
+
+Exemple de calcul d'exposition, sur hypothèses : un loueur non déclaré dans une commune qui exige le numéro risque jusqu'à 10 000 €. Si son studio rapporte 7 800 € bruts par an (650 € × 12), l'amende maximale représente 128 % d'une année de loyer (10 000 ÷ 7 800). Même en retenant un taux de contrôle faible, la déclaration coûte moins cher que le risque.
+
+## Ce qu'un loueur peut faire maintenant, dans l'ordre
+
+- Chercher sur le site de la mairie si la commune a une procédure d'enregistrement ; sinon, téléphoner.
+
+- Si le logement a déjà un numéro, le conserver et le laisser sur l'annonce : il reste utilisable pendant la période transitoire.
+
+- Garder la pièce d'identité et, pour une résidence principale, l'avis d'imposition : la DGE indique que la liste des pièces est « en cours de stabilisation », mais ces deux documents reviennent partout.
+
+- Noter la date d'autorisation de changement d'usage si elle existe : la DGE annonce qu'elle sera demandée dans la version suivante.
+
+- Suivre le plafond de nuits d'une résidence principale (120 jours, 90 si la commune le décide) avec le compteur de nuits du site.
+
+## Un effet à anticiper sur la taxe de séjour
+
+La DGE indique que l'article 103 de la loi n° 2026-534 du 25 juin 2026 permet d'utiliser les données de l'API meublés pour contrôler les déclarations de taxe de séjour. Un loueur qui sous-déclare ses nuits sera donc plus facile à repérer une fois le téléservice et l'API en service. Pour le calcul, voir notre article sur la taxe de séjour 2027.
+
+Limites : la DGE ne donne ni date précise d'ouverture ni durée de la période transitoire, le format du numéro est « en cours de stabilisation », et nos lectures s'arrêtent à des copies de pages. Ce texte informe, il ne remplace pas un conseil juridique.
+
+---
+
+# Will Airbnb hosts get a 1099-K for 2026? The $20,000 test
+
+URL: https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026
+Language: en
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+In short: For payments through a third-party network, a 1099-K is required only if gross payments exceed $20,000 and transactions exceed 200, per the IRS instructions (12/2026). Hosts under the test still report all rental income, and rental income may go on Schedule E or Schedule C.
+
+## The test the IRS states: more than $20,000 and more than 200 transactions
+
+For payments through a third-party network, the IRS instructions for Form 1099-K (12/2026) say a settlement organization reports a payee's transactions only if the gross amount exceeds $20,000 and the number of transactions exceeds 200. Both conditions have to be met. The IRS news release IR-2025-107 (October 23, 2025) explains that the One, Big, Beautiful Bill "retroactively reinstated" the threshold in place before the American Rescue Plan Act of 2021. That page is now marked historical, so the instructions are the better citation.
+
+The IRS pages we read do not give a year-by-year table of thresholds, so this article states only the current test. Houfy, a vacation-rental platform, says in a November 29, 2026 blog post that earlier IRS announcements used lower transition figures; the IRS pages do not list those numbers, and we could not confirm them.
+
+## Three hosts, one test
+
+Worked examples, with invented numbers to run the test on your own records. The rule: form required only if gross is over $20,000 and transactions are over 200.
+
+| Host | Gross payments 2026 | Transactions | Form under the test |
+
+| A: one cabin | $18,500 | 120 | No (gross under $20,000) |
+
+| B: two condos, long stays | $24,000 | 150 | No (200 not exceeded) |
+
+| C: three units, short stays | $24,000 | 210 | Yes (both exceeded) |
+
+Host C gets a form because 210 is above 200 and $24,000 is above $20,000. Host B has the same gross but 150 payments, so the test is not met. The number of transactions is what trips up hosts with many short stays and modest revenue.
+
+## No form does not mean no income
+
+The IRS page "What to do with Form 1099-K" (last reviewed November 23, 2026) says: "Even if you don't get a Form 1099-K, if you received payments for goods, services or property, you must report your income." The same page says that a payment being reported on the form does not by itself make it taxable: fees, refunds and discounts are not adjusted in Box 1a, and "are not taxable income. You can deduct them from the gross amount." For a host, the usual gap is platform fees, guest refunds and taxes collected for the city, all of which can make the form's Box 1a higher than your actual rental income.
+
+## Schedule E or Schedule C
+
+The IRS says rental income "may be reported on Schedule E or Schedule C." It gives an example of a retail sole proprietor who reports retail receipts on Schedule C and rental activity on Schedule E. The page does not say when each applies to a short-term rental. That question depends on the services you provide and how you materially participate, which is why our analysis of the short-term rental loophole and the material participation tracker exist. Your tax preparer decides; this is information, not tax advice.
+
+## Does Airbnb or Vrbo send the form?
+
+We could not read Airbnb's own help article on tax forms, so we cannot say what Airbnb issues or under which rule. Houfy tells hosts to look in the tax documents section of their Airbnb account and to check who received and processed each Vrbo payment. The difference matters: Houfy says payments processed directly by card carry no federal minimum, while payment apps and marketplaces use the $20,000 and 200 test. The IRS instructions page we read states only the third-party network test. If a form arrives with the wrong amount, the IRS tells you not to contact it: "Don't contact the IRS. We can't correct your Form 1099-K." Ask the payer for a corrected form and keep your records.
+
+## Personal items and forms that should not exist
+
+The IRS page lists three cases where a 1099-K should not have been issued to you: it reports personal payments from family or friends, it belongs to someone else, or it duplicates a form you already received. In those cases the IRS says to contact the issuer immediately, ask for a corrected form showing a zero amount, keep records, and not wait to file. For a host, the usual version is a guest's deposit that was refunded, or a payment between co-owners that went through the same account as rental income.
+
+If the gross amount on a correct form still overstates your income, the IRS says to report the gross amount at the top of Schedule 1 (Form 1040) and subtract the difference, with the reason noted. Keep the platform's payout report, the refund records and the booking calendar together: they are the documents that explain the difference if the IRS asks.
+
+## Host with several channels: how the count works against you
+
+The 200-transaction count is per payee and per payer, not per property and not across companies. A host with $15,000 through Airbnb, $9,000 through Vrbo and $6,000 by direct bank transfer may receive no 1099-K at all, because no single payer crossed $20,000, even though total rental income is $30,000. The reverse also happens: one payer reports a number that includes taxes and cleaning fees you passed through to others. The form is a payer's record, and your tax return has to be built from your own records of everything received.
+
+Example, with invented figures: a host collects $26,000 through a payment app across 230 payments. Refunds of $1,400 and platform fees of $3,120 are not netted in Box 1a. Net rental receipts are $26,000 - $1,400 - $3,120 = $21,480 before cleaning, supplies and local taxes. The form shows $26,000; the return should show the real picture, with the difference explained and documented.
+
+## What to do before the forms arrive
+
+Houfy says payment companies send recipient copies by January 31 of the following year, so 2026 forms should arrive in early February 2027; the IRS pages we read do not state this deadline. Until then, export your 2026 payouts from each platform and from any direct payments, total the gross by channel, and compare with your own booking calendar. If a form shows more than you actually received, you will have the numbers to ask for a correction. Use the short-term rental profit calculator to see how fees and refunds change net income.
+
+Open points: some states set lower thresholds than the federal test (Houfy cites Massachusetts at $600, which we did not verify), the IRS dates for filing and furnishing statements sit in a separate publication we did not read, and Airbnb's own treatment is unconfirmed. Information read December 10 to 11, 2026.
+
+---
+
 # Short-term rental occupancy: the wrong number to track
 
 URL: https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
