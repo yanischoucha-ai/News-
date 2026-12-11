@@ -295,6 +295,130 @@ Cite this article : Source: “Jobber's AI Receptionist bills by conversation, s
 
 ---
 
+# Peut-on interdire Airbnb en copropriété ? Oui, à deux tiers
+
+URL: https://www.margebrief.com/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026
+Language: fr
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+En résumé : Oui : une copropriété peut interdire les meublés de tourisme à la majorité des deux tiers des voix, si son règlement interdit déjà toute activité commerciale dans les lots d'habitation. La résidence principale reste hors du champ. Le Conseil constitutionnel a jugé le dispositif conforme le 19 mars 2026 (décision 2025-1186 QPC).
+
+## Pourquoi la clause d'habitation bourgeoise décide de tout
+
+Le vote à deux tiers n'est pas ouvert à toutes les copropriétés. Selon le Conseil constitutionnel, la modification du règlement « ne peut être décidée que dans les copropriétés dont le règlement interdit toute activité commerciale dans les lots qui ne sont pas spécifiquement à destination commerciale » (décision n° 2025-1186 QPC, paragraphe 1). Dans le langage courant, c'est la clause dite d'habitation bourgeoise. Sans elle, l'interdiction reste soumise à l'unanimité, donc impraticable dans la plupart des immeubles.
+
+Première vérification, avant même de convoquer une assemblée : ouvrir le règlement de copropriété et chercher la phrase qui interdit les activités commerciales dans les lots d'habitation. Le syndic ou le notaire qui a rédigé l'acte de vente en a une copie. Si la clause n'y figure pas, le projet d'interdiction s'arrête là.
+
+## Ce que le Conseil constitutionnel a jugé le 19 mars 2026
+
+Saisi par la Cour de cassation le 19 décembre 2025, à la demande d'une SCI propriétaire, le Conseil a déclaré conformes à la Constitution les cinquième et sixième alinéas de l'article 26 de la loi du 10 juillet 1965, dans leur rédaction issue de la loi Le Meur du 19 novembre 2024. Décision publiée au Journal officiel du 20 mars 2026.
+
+Le raisonnement tient en quatre points, tous lisibles dans la décision :
+
+- Deux objectifs d'intérêt général : faciliter « la lutte contre les nuisances » dans les copropriétés et lutter « contre la pénurie de logements destinés à la location de longue durée » (§ 8).
+
+- Un périmètre borné : l'interdiction ne vise que les lots d'habitation « ne constituant pas une résidence principale » et s'applique à tous les copropriétaires de la même façon (§ 11).
+
+- Une portée limitée : seuls les meublés de tourisme au sens de l'article L. 324-1-1 du code du tourisme sont visés, ce qui n'empêche pas de louer le lot autrement, en bail classique par exemple (§ 12).
+
+- Une règle réversible : la même majorité peut mettre fin à l'interdiction (§ 13).
+
+Le Conseil précise aussi que l'interdiction « doit être justifiée, sous le contrôle du juge, par la destination de l'immeuble » (§ 10). Conformité sans réserve d'interprétation dans le dispositif, mais ce paragraphe laisse la porte ouverte aux recours devant le tribunal judiciaire.
+
+## Combien de voix pour interdire, et que se passe-t-il si on les rate ?
+
+La loi Le Meur a ajouté un alinéa d) à l'article 26 : la modification du règlement qui interdit de louer en meublé de tourisme les lots autres que la résidence principale se décide à la majorité des deux tiers des voix. Pour une copropriété de 10 000 tantièmes, cela fait 6 667 voix (10 000 × 2/3 = 6 666,67, arrondi au-dessus). Certains commentateurs ajoutent la majorité des copropriétaires : relire l'alinéa 1 de l'article 26 sur Légifrance avant de rédiger la résolution.
+
+Si le premier vote échoue, l'article 26-1 prévoit un second vote à une majorité allégée, à condition que la moitié des copropriétaires, représentant au moins un tiers des voix, aient voté pour. L'avocat Xavier Demeuzoy, dans Village de la justice (27 octobre 2025), juge cette condition « aisément remplie » et parle de majorité simple ; un lecteur, en commentaire, parle de majorité absolue. Les sources que nous avons lues ne tranchent pas : le texte de l'article 26-1 fait foi.
+
+| Situation du règlement | Majorité nécessaire | Source |
+
+| Clause interdisant toute activité commerciale dans les lots d'habitation | Deux tiers des voix, second vote possible (art. 26-1) | Décision 2025-1186 QPC ; Village de la justice |
+
+| Pas de clause | Unanimité | Que Choisir, 24 mars 2026 |
+
+| Résidence principale du copropriétaire | Hors du champ de l'interdiction | Décision 2025-1186 QPC, § 11 |
+
+## Un studio à 140 nuits : ce que coûte l'interdiction à son propriétaire
+
+Exemple refaisable, aux hypothèses écrites : un studio loué 140 nuits par an à 95 € la nuit rapporte 13 300 € de recettes brutes (140 × 95). Remis en location meublée classique à 650 € par mois, il rapporte 7 800 € par an (650 × 12). L'écart brut est de 5 500 € par an, avant frais, ménage, taxe de séjour et fiscalité. Ces chiffres sont un exemple à remplacer par vos nuits et vos prix, avec le calculateur de rentabilité du site.
+
+L'écart se creuse ou fond selon le ménage et la vacance. Un bien qui ne se loue que 90 nuits à 95 € ne rapporte que 8 550 € bruts, à peine au-dessus du bail à 7 800 €. Pour ce propriétaire-là, une interdiction pèse moins qu'il ne le craint.
+
+## Contester la décision : deux mois, et un juge
+
+Selon Village de la justice, l'article 42 de la loi de 1965 ouvre deux mois à compter de la notification du procès-verbal pour contester une résolution. Une lettre au syndic ne suffit pas : il faut saisir le tribunal judiciaire. Le copropriétaire qui a voté pour ne peut pas contester. Les motifs sérieux sont de forme (convocation, projet de résolution, calcul des voix) et, depuis la décision du Conseil, la justification par la destination de l'immeuble.
+
+## Ce qui reste inchangé pour les loueurs, et ce qui ne l'est pas
+
+La résidence principale n'est pas concernée : sa location reste plafonnée à 120 jours par an, et une commune peut descendre à 90 jours depuis le 1er janvier 2025 (Que Choisir, BailFacile). Autre point à garder en tête pour 2027 : le plafonnement de l'amortissement des loueurs en meublé examiné au Parlement est traité dans notre analyse de la loi Le Meur.
+
+Ce qu'on ne sait pas encore : la décision ne dit rien du sort des copropriétés qui auraient voté une interdiction avant mars 2026 sans clause d'habitation bourgeoise, et nous n'avons pas pu lire la décision du Conseil dans son commentaire officiel, annoncé pour mai. À suivre devant les tribunaux judiciaires. Informations lues le 11 décembre 2026, à titre d'information et sans valeur de conseil juridique.
+
+## Avant d'acheter un studio pour le louer aux touristes
+
+Demander au vendeur ou au notaire les trois derniers procès-verbaux d'assemblée générale, les chercher pour les mots « meublé de tourisme », « Airbnb » ou « location de courte durée », et vérifier la présence de la clause d'habitation bourgeoise dans le règlement. Un point à l'ordre du jour sur le sujet, même rejeté, signale un immeuble où le vote reviendra. Le compteur de nuits du site aide à suivre les plafonds si vous louez votre résidence principale.
+
+---
+
+# Does Airbnb collect lodging tax for you? Not all of it
+
+URL: https://www.margebrief.com/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026
+Language: en
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+In short: Airbnb collects state lodging tax only on bookings made through its site, and only where it has agreed to. Direct bookings stay with the host. In Texas that is 6% state tax, and in Illinois a mixed host becomes a standard hotel operator who files Form RHM-1.
+
+## The gap between "Airbnb collects it" and "you owe nothing"
+
+Airbnb's collection of lodging tax is partial by design. Airbnb's own help page for Oregon says hosts "are responsible for assessing all other tax obligations" beyond what the platform collects, and that Airbnb collects only "in jurisdictions where Airbnb decides to facilitate such collection." A host who treats the platform's checkout line as the whole tax bill can end up with unfiled returns, and the clearest case is any booking that does not come through the platform.
+
+## Texas: Airbnb handles state tax on Airbnb stays, nothing else
+
+The Texas Comptroller's Airbnb FAQ is the clearest government statement of the split. Airbnb collects and remits the 6% state hotel occupancy tax on stays booked on its site, hosts cannot opt out, and hosts should not report those receipts on Form 12-100. Bookings made any other way stay with the host: the host must still collect and remit state tax, and local hotel occupancy tax may apply to both kinds of stay. Airbnb treats rentals of 29 days or fewer as taxable.
+
+Two small details cost real money. A host who moves everything to Airbnb can close the state account, but one who leaves it open and files nothing faces a $50 non-filer penalty per the Comptroller. And the 1% timely-filing discount is available on non-Airbnb rentals but not on Airbnb rentals.
+
+Worked example, with assumptions written out: a host rents 40 nights directly at $200 a night. Receipts are 40 × $200 = $8,000. State tax at 6% is $480. The timely-filing discount on direct bookings is 1% of the tax, $4.80, so the host remits $475.20. City or county tax comes on top at a rate you must look up locally; it is not in this example because the rate depends on the jurisdiction.
+
+The Comptroller page is a stored copy with no visible date; its content reflects the program that started May 1, 2017. Check it before filing.
+
+## Illinois: platforms and "re-renters" pulled in since July 1, 2026
+
+The Illinois Department of Revenue's bulletin FY 2026-33 (June 2026) describes changes to the Hotel Operators' Occupation Tax effective July 1, 2026, under Public Act 104-0468. The 200-transaction threshold for re-renters is removed, re-renters can no longer claim a credit for tax paid to hotel operators, and hosting platforms for short-term rentals are now covered by the definition of "hotel marketplace facilitator" if they otherwise meet it. A facilitator that reaches $100,000 or more of Illinois gross receipts over the preceding 12 months, tested at the end of each calendar quarter, is treated as the hotel operator and must register.
+
+For the host, the bulletin's most useful sentence is about mixed booking. Operators using a qualifying facilitator are not required to register for this tax. But operators that rent "through a hotel marketplace facilitator but also directly without the use of a hotel marketplace facilitator are considered standard hotel operators and are required to register with IDOR and file Form RHM-1." So a single direct booking changes the host's status. The Department's Publication 106 lists short-term rental hosts among those who "are, or may be" subject to registration, reporting and payment.
+
+Both Illinois pages are stored copies read on December 10 to 11, 2026. Neither gives a tax rate in the text we read: the bulletin says rates apply "based on where the hotel is located," and Publication 106 sends readers to the state's rate database. Publication 106 also says the Department collects no local hotel taxes other than the Chicago-area taxes it lists, so other local taxes are paid to the local authority.
+
+## Which other states already require platforms to collect?
+
+Avalara's MyLodgeTax blog (November 4, 2025) counts more than 30 states whose tax authorities already require marketplaces to collect lodging taxes, naming Louisiana's state occupancy tax from January 6, 2025 and Maryland's move of county lodging taxes to state collection from July 1, 2027. Avalara sells lodging-tax software, and its own footer says the content is not tax advice. Its September 2026 post adds the practical rule: a direct booking "often hands calculation, collection, remittance, and filing back to the owner in full." The two Avalara posts disagree on when Illinois marketplaces started paying (January 6, 2026 in one, July 1, 2025 in the other), which is why we rely on the Illinois Department of Revenue for Illinois.
+
+| Booking channel | Who collects state lodging tax | What the host still files |
+
+| Airbnb, Texas | Airbnb (6% state) | Local tax check; nothing on state Form 12-100 for those receipts |
+
+| Direct booking, Texas | Host | State return, local return, 1% timely discount allowed |
+
+| Airbnb only, Illinois | Facilitator, if over $100,000 test | No IDOR registration for that tax |
+
+| Airbnb plus direct, Illinois | Facilitator for platform stays; host for direct | Register and file Form RHM-1 |
+
+## What to do before the year ends
+
+List every channel that took a booking in 2026: platform, your own site, repeat guests who paid by Venmo or check. For each state and city you operate in, open the state revenue department's lodging tax page and the city or county page, and write down who collects. Then reconcile the platform's tax report against your own booking records. If one booking bypassed the platform, you are probably the collector for it.
+
+The same exercise feeds your income-tax records: the short-term rental income on Schedule C or E is reported gross, and lodging tax collected is a pass-through, not income. Use the site's short-term rental profit calculator to see how pass-through taxes sit outside your margin. This is information, not tax or legal advice; sources read December 10 to 11, 2026.
+
+What is not settled here: state rules change often, we read two state government pages, and neither of them lists tax rates. The 60-day change that matters most for hosts is Illinois' July 1 start; we found no newer change from a government source.
+
+---
+
 # Short-term rental occupancy: the wrong number to track
 
 URL: https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
