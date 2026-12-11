@@ -537,5 +537,25 @@
       "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
       "en": "A construction professional in a hard hat reviewing a document on site"
     }
+  },
+  "/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026.html": {
+    "photo": "photo-1581309558346-f325181f9df6",
+    "page": "https://unsplash.com/photos/white-and-black-ip-desk-phone-_geAgtjqLzY",
+    "author": "Giorgio Trovato",
+    "authorUrl": "https://unsplash.com/@giorgiotrovato",
+    "alt": {
+      "fr": "Un téléphone fixe de bureau clair, au cordon torsadé, posé sur une table près d'une fenêtre",
+      "en": "A cream desk phone with a coiled cord on a table near a window"
+    }
+  },
+  "/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026.html": {
+    "photo": "photo-1621255457330-7ef4e88ec27f",
+    "page": "https://unsplash.com/photos/_joofjYCG1Q",
+    "author": "David Hahn",
+    "authorUrl": "https://unsplash.com/@hahn_david_com",
+    "alt": {
+      "fr": "Un professionnel au téléphone avec un client",
+      "en": "A business owner on a phone call with a client"
+    }
   }
 }

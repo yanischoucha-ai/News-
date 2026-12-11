@@ -79,6 +79,222 @@ Citer cet article : Source : « Fin du régime simplifié de TVA au 1er janvier 
 
 ---
 
+# Combien d'appels manqués faut-il récupérer pour qu'un assistant vocal d'artisan soit rentable
+
+URL: https://www.margebrief.com/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026
+Language: fr
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+En résumé : Un assistant vocal facturé 99 € par mois couvre son coût avec 1 à 2 appels récupérés pour des chantiers de plusieurs centaines d'euros, mais 6 pour un dépannage à 120 €. Aucune mesure française publique du taux d'appels manqués n'existe : comptez les vôtres deux semaines.
+
+Sur 123 entreprises qui affichent « ouvert 24h/24 » sur Google Maps et qui ont un site, 121 n'offrent aucun moyen écrit d'obtenir une réponse immédiate. Le chiffre vient d'un relevé publié par le Journal du Net le 27 novembre 2026, et il décrit bien la situation d'un artisan sur un chantier : le téléphone sonne pendant que les mains sont occupées, et le client suivant dans la liste Google appelle dans la minute.
+
+## Ce que les chiffres publics mesurent, et ce qu'ils laissent de côté
+
+Le relevé du JDN porte sur 438 sites d'entreprises indépendantes (plombiers, électriciens, chauffagistes, couvreurs, menuisiers, serruriers, garages, agences) repérées sur 96 recherches Google Maps le 4 novembre 2026. On lit que 97,3 % des sites (intervalle de confiance à 95 % : 95,3 à 98,4 %) n'ont ni chat ni prise de rendez-vous en ligne. Seuls 2,7 % proposent un rendez-vous en ligne. Pour 24 % des sites, le formulaire est le seul moyen d'écrire.
+
+Ce relevé ne dit rien du téléphone. L'auteur le précise lui-même : le décroché et les délais de réponse n'ont pas été mesurés, et les premiers résultats de Google Maps sont probablement mieux équipés que la moyenne. Il n'existe, à notre connaissance, aucune mesure publique française du taux d'appels manqués des artisans. Tout chiffre de « 30 % d'appels perdus » lu ailleurs sans méthode est à écarter, et l'article qui suit n'en utilise aucun : le calcul plus bas part de vos propres appels.
+
+Côté adoption, la Direction générale des entreprises (DGE) écrit, dans un décryptage du 7 octobre 2026, que 27 % des chefs d'entreprise artisanale déclarent utiliser un outil d'IA (chiffre attribué à France Num, sans date ni échantillon dans la page) et que moins de 10 % des entreprises du BTP utilisent des solutions d'IA. L'objectif public est de 50 % des TPE utilisatrices d'ici 2030. Ces trois chiffres viennent de définitions différentes et ne se comparent pas entre eux.
+
+## Ce que coûte un assistant vocal, d'après les pages qu'on peut lire
+
+La plupart des pages commerciales ne donnent aucun prix. La page « artisans » de Fonio et le guide d'achat d'Aircall renvoient vers une démo ou une page de tarifs. Un seul prix est lisible dans les pages consultées le 11 décembre 2026 : le guide TPE/PME de Fonio (daté du 26 mars 2026, copie du 9 décembre) annonce des forfaits à partir de 99 € par mois pour 1 000 minutes, puis des packs de 100 minutes à 15 €, sans engagement et avec 30 jours satisfait ou remboursé. La page ne précise ni hors taxe ni toutes taxes comprises, et c'est l'éditeur qui parle de son produit.
+
+Avec ces chiffres, 1 000 minutes couvrent environ 333 appels de 3 minutes par mois, soit plus que ce que reçoivent la plupart des petites équipes. Le prix de la minute au-delà du forfait (0,15 €) n'est pas le sujet : le sujet est de savoir si le forfait de base de 99 € est rentabilisé par quelques chantiers récupérés. Aircall, de son côté, indique un modèle « abonnement ou à l'usage » et une offre de trois mois offerts sur ses forfaits d'agents vocaux jusqu'au 31 décembre, sans montant affiché.
+
+## Le calcul du seuil, à refaire avec vos chiffres
+
+Un assistant à 99 € par mois se rentabilise quand il récupère assez d'appels pour payer sa propre facture. La formule :
+
+Appels à récupérer par mois = coût mensuel ÷ (panier moyen × marge × taux de transformation)
+
+Le panier moyen est le montant moyen d'un chantier ou d'une intervention, la marge est la part qui reste après matériaux et sous-traitance, et le taux de transformation est la part des appels rattrapés qui finissent en chantier signé. Trois cas d'école, calculés avec 99 € par mois :
+
+| Profil (hypothèses) | Gain par appel récupéré | Appels à récupérer par mois |
+
+| Chantiers de 450 €, marge 40 %, transformation 30 % | 54 € | 1,83, soit 2 appels |
+
+| Chantiers de 1 800 €, marge 30 %, transformation 20 % | 108 € | 0,92, soit 1 appel |
+
+| Dépannages de 120 €, marge 50 %, transformation 30 % | 18 € | 5,5, soit 6 appels |
+
+Ces profils sont des exemples de calcul, pas des moyennes du secteur. La lecture utile est la dernière colonne : pour un artisan de chantiers à plusieurs centaines d'euros, 1 ou 2 appels récupérés par mois suffisent, alors que pour un dépannage à 120 € il en faut 6. Si votre téléphone vous fait perdre moins que ce nombre sur un mois, le plus simple est de ne pas payer.
+
+Pour connaître votre nombre réel, comptez pendant deux semaines les appels en absence dans l'historique de votre téléphone, rappelez chaque numéro et notez combien deviennent un devis. Multipliez ensuite par deux pour passer au mois. Dix minutes de comptage valent mieux que n'importe quelle statistique de fournisseur.
+
+## Quand l'assistant ne vaut pas son prix
+
+Trois cas reviennent dans les sources. Le premier : l'urgence. Une fuite ou une panne de chauffage ne se règle pas par une prise de rendez-vous automatique, et la page artisans de Fonio parle de prévenir un service d'astreinte ou un artisan disponible, ce qui suppose que quelqu'un décroche vraiment de l'autre côté. Le deuxième : le devis à distance. Le JDN recommande que l'IA s'en tienne à ce que l'artisan a écrit et ne chiffre jamais une intervention qu'elle n'a pas vue. Le troisième : la transparence. Le même article recommande que l'assistant se présente comme une IA, ce que nous n'avons pas pu vérifier dans le droit européen à la date de rédaction.
+
+La DGE le formule ainsi : l'objectif n'est pas de remplacer la relation humaine, qui reste au cœur de l'activité artisanale, et les projets les plus efficaces démarrent à petite échelle. Un test d'un mois sur un seul numéro, avec transfert vers le portable pour les urgences, respecte cette règle et limite la dépense au prix d'un mois sans engagement.
+
+## Le message d'attente, avant tout abonnement
+
+Le JDN note qu'un client prévenu préfère une réponse honnête au silence. Cela se met en place gratuitement : un répondeur qui annonce les horaires réels et propose un SMS, et un SMS automatique envoyé depuis le portable après un appel manqué. Modèle à copier :
+
+Bonjour, c'est [prénom] de [entreprise]. Je suis sur un chantier et je ne peux pas décrocher. Pour un devis, envoyez-moi la commune, une photo et le problème par SMS, je vous rappelle ce soir avant 19 h. Pour une urgence (fuite, panne totale), répondez URGENT.
+
+Si votre site n'a qu'un formulaire, le relevé du JDN suggère de lui faire demander la commune, la nature du problème, l'urgence, une photo et le téléphone, et d'afficher ses tarifs de déplacement. Les outils de devis courants le permettent, et une agence comme AlturaCom, qui édite aussi ce média, peut refaire un formulaire de demande de devis (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026&utm_content=formulaire-demande-de-devis) si le vôtre est trop pauvre. Ce n'est pas nécessaire pour appliquer le reste de l'article.
+
+## Ce qui bouge avant la fin décembre
+
+Deux éléments datés. Le relevé du JDN, daté du 4 novembre et publié le 27, donne une base de comparaison pour votre propre site : si vous n'avez ni chat ni rendez-vous en ligne, vous êtes dans les 97 %. Et plusieurs éditeurs affichent des offres de lancement : Aircall annonce jusqu'à trois mois offerts jusqu'au 31 décembre, et la copie du guide Fonio du 9 décembre affichait une configuration offerte avec compte à rebours. Une offre à durée limitée ne change pas le calcul du seuil, elle repousse seulement le premier mois payant : faites votre comptage d'appels manqués avant de la saisir.
+
+## Notre avis et ses conditions
+
+Si vous manquez au moins deux appels par mois sur des chantiers de plusieurs centaines d'euros, testez un assistant sur un seul numéro pendant un mois, sans engagement, avec transfert des urgences. Si vous manquez moins d'un appel par mois, ou si vos interventions sont des dépannages à faible panier, restez sur le SMS d'attente gratuit. Si vous ne savez pas combien vous en manquez, comptez d'abord : c'est le seul chiffre qui décide.
+
+Ce qui reste incertain : le prix de 99 € vient d'une page éditeur datée de mars 2026 et sans mention hors taxe ou toutes taxes comprises, les pages tarifs de Fonio et d'Aircall n'ont pas été lues, et aucune étude française ne mesure le gain réel d'un assistant vocal sur le chiffre d'affaires d'un artisan. Information générale, pas un conseil d'achat.
+
+## Sources
+
+- Intelligence artificielle et artisanat : usages, conditions de réussite et cadre de confiance (https://www.entreprises.gouv.fr/decryptages-de-nos-experts/intelligence-artificielle-et-artisanat-usages-conditions-de-reussite-et) — Direction générale des Entreprises (entreprises.gouv.fr), 7 octobre 2026
+
+- Artisans : 97% des sites ne répondent jamais tout de suite à un client (https://journaldunet.com/martech/1558239-artisans-97-des-sites-ne-repondent-jamais-tout-de-suite-a-un-client) — Journal du Net, 27 novembre 2026
+
+- Assistant téléphonique IA : guide TPE/PME 2026 (prix, éditeur) (https://www.fonio.ai/fr/news-cool-stuff/assistant-telephonique-ia-guide-tpe-pme-2026) — Fonio, 26 mars 2026, copie du 9 décembre 2026
+
+- Agent vocal IA pour petites entreprises : guide d'achat (éditeur) (https://aircall.io/fr/blog/agent-vocal-ia-petites-entreprises/) — Aircall, modifié le 4 novembre 2026
+
+## Questions fréquentes
+
+### Combien d'appels manqués faut-il récupérer pour rentabiliser un assistant vocal à 99 € par mois ?
+
+Cela dépend de votre panier, de votre marge et de votre taux de transformation. Avec des chantiers de 450 €, 40 % de marge et 30 % de transformation, il faut récupérer environ 2 appels par mois ; avec des dépannages à 120 €, environ 6.
+
+### Existe-t-il un chiffre officiel sur les appels manqués des artisans ?
+
+Pas à notre connaissance. Le relevé du JDN du 27 novembre 2026 mesure les moyens de réponse immédiate écrite des sites (97,3 % n'en ont aucun), pas le décroché au téléphone.
+
+### Quelle part des artisans utilise déjà l'IA ?
+
+La DGE cite 27 % des chefs d'entreprise artisanale (chiffre attribué à France Num, sans date ni échantillon) et moins de 10 % des entreprises du BTP, dans un décryptage du 7 octobre 2026.
+
+### Que faire sans payer d'abonnement ?
+
+Un répondeur avec les horaires réels et un SMS automatique après appel manqué qui demande la commune, une photo et le problème, avec une promesse de rappel à heure fixe.
+
+appels manquésassistant vocal IAartisandevis
+
+Citer cet article : Source : « Combien d'appels manqués faut-il récupérer pour qu'un assistant vocal d'artisan soit rentable », Marge Brief, 11 décembre 2026, https://www.margebrief.com/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026
+
+---
+
+# Jobber's AI Receptionist bills by conversation, so count yours before the 100th
+
+URL: https://www.margebrief.com/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026
+Language: en
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+In short: Jobber's AI Receptionist add-on costs $99 a month for 100 conversations and $0.79 for each extra, and is included in Plus. At $160 gross profit per job it pays for itself with 1.5 to 2.5 recovered calls a month, and Jobber's own conditions on forwarding, escalation and recording shape the real cost.
+
+Jobber's help article on its AI Receptionist, updated December 10, 2026, says the $99-a-month add-on includes 100 conversations per billing cycle, then charges $0.79 for each one after that. Plus subscribers get the Receptionist included with unlimited conversations. Those two sentences hide the real pricing question, because Jobber counts conversations, not calls and not minutes.
+
+## What Jobber counts as a conversation
+
+As the help article describes it, a phone call counts when the Receptionist actively engages with the caller, and spam or calls with no real interaction are tagged and not counted. A text conversation starts when the Receptionist first replies and stays open for up to 24 hours. At the limit, an administrator chooses between continuing with overage charges or pausing the Receptionist, and while it is paused it cannot book appointments or take other actions. The overage shows up as "Receptionist Additional Usage" on the next monthly renewal invoice.
+
+One caution on sourcing: when we read the help article, only part of it came through as verbatim text and the billing sections came through as an extracted summary. The $99, 100-conversation and $0.79 figures are consistent with Jobber's other published material we found, but check them on your own billing page before you commit. We could not read Jobber's pricing page, so we do not quote plan prices for Core, Connect, Grow or Plus here.
+
+## The cost per conversation falls as you get busier
+
+Because the add-on is a flat $99 up to 100 conversations, what you pay per conversation drops until you cross the line. Computed from Jobber's published rates:
+
+| Conversations in a month | Monthly cost | Cost per conversation |
+
+| 40 | $99.00 | $2.48 |
+
+| 80 | $99.00 | $1.24 |
+
+| 100 | $99.00 | $0.99 |
+
+| 120 | $114.80 | $0.96 |
+
+| 150 | $138.50 | $0.92 |
+
+| 200 | $178.00 | $0.89 |
+
+Overage is cheap. A shop that doubles to 200 conversations pays $178, less than a single month of a human-staffed answering plan. The number to worry about is the opposite one: a small crew that gets 30 or 40 conversations a month pays about $2.50 each, and the add-on is only worth it if the jobs it books cover $99.
+
+## Break-even in jobs, not calls
+
+The formula is the monthly cost divided by what one recovered call is worth: jobs to recover = $99 ÷ (gross profit per job × share of recovered calls that become booked jobs). The gross profit and booking rates below are illustrations, not industry averages, so replace them with yours.
+
+| Assumption | Gross profit per recovered call | Recovered calls needed per month |
+
+| $160 gross profit per job, 25% of recovered calls book | $40.00 | 2.5 |
+
+| $160 gross profit per job, 40% book | $64.00 | 1.5 |
+
+| $220 gross profit per job, 40% book | $88.00 | 1.1 |
+
+| $350 gross profit per job, 30% book | $105.00 | 0.9 |
+
+Two or three calls a month that you would otherwise have lost pay for it in the first three rows. If you lose fewer than that, the add-on loses money, and the honest way to find out is to count: export 30 days of your phone log, mark the calls that went to voicemail or rang out, and call each number back the next morning to see how many were still open.
+
+## What the price sheet leaves out
+
+Several conditions sit outside the $99. The Receptionist needs a paid Jobber plan and a dedicated phone number; you route your existing line to it with call forwarding, either after hours or after a set number of rings, and Jobber suggests Google Voice users change extra settings. Transfers to a human only work if you set up an escalation policy, and the escalation contact's number must differ from the business number. The default answering delay is 10 seconds. Neither page we read states which languages it handles.
+
+Recording is the other one. Jobber says it encourages you to tell callers that AI is answering or that calls may be recorded, but that this is not required, and it tells you to check local and state rules on recording calls. That is a decision for you, not the software, and our earlier article on AI answering for contractors covers the consent rules for AI voices. Texts add their own duty: if the Receptionist replies by text, the FCC's November 25 opt-out rules apply to you, as we explain in the piece on text opt-outs for contractors.
+
+## Against a human answering service, per call
+
+Smith.ai's pricing page shows a different model for live-staffed answering. Its Starter plan is $300 a month for 30 calls (a flat $10 a call, then $11.50 for each extra), Basic is $810 for 90 calls, and Pro is $2,100 for 300 calls. Booking an appointment adds $1.50 a call and call recording and transcription $0.25. Ruby's page lists 50 minutes at $250 to $255 a month and 100 minutes at $395 to $405; it shows two sets of prices for the same tiers without saying which applies, so confirm before quoting either.
+
+These are not the same service. A human can handle a distraught caller with a flooded basement, and Jobber's Receptionist answers from your settings, FAQs and booking rules and cannot improvise past them. The per-call gap is large, about $10 against about $1, which is the reason to try the cheap tool first and keep a human for the calls the Receptionist hands off.
+
+## The vendor data everyone quotes
+
+Aloware, a phone software vendor, reports that 35.8% of 40,166 inbound calls across 29 home-services accounts went unanswered in the 90 days ending August 2026, and that its AI answered 13.6% of calls. That is a vendor's own platform data on a small number of accounts that chose its product. It tells you the problem exists, not that your shop loses 35.8%.
+
+## What we would do, and what could change it
+
+If you already pay for Jobber and your log shows at least three lost calls a month on jobs worth $150 or more in gross profit, turn on the add-on for one billing cycle, set the escalation policy for emergencies, and review the conversation log weekly. If your volume sits under 40 conversations a month or your average job is small, a missed-call text from your own phone costs nothing and the add-on will not pay. If you are on Plus, the Receptionist is already included, so the break-even question disappears and the only cost is setup time.
+
+What could change this: Jobber's pricing page, which we could not read, might show different plan prices or a different add-on structure than the help article, and we found no independent study measuring how many extra jobs an AI receptionist books. This is general information, not purchasing advice.
+
+## Sources
+
+- Receptionist powered by Jobber AI (help article) (https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/) — Jobber, updated December 10, 2026
+
+- AI Receptionist (feature page) (https://getjobber.com/features/ai-receptionist/) — Jobber, modified September 2026
+
+- Smith.ai receptionist plans and pricing (https://smith.ai/pricing) — Smith.ai, read December 11, 2026
+
+- Ruby plans and pricing (https://www.ruby.com/pricing) — Ruby, read December 11, 2026
+
+- Best answering services for contractors (vendor data, August 2026) (https://aloware.com/blog/best-answering-services-for-contractors) — Aloware, August 7, 2026
+
+## Frequently asked questions
+
+### How much does Jobber's AI Receptionist cost?
+
+According to Jobber's help article updated December 10, 2026, the add-on costs $99 a month for Core, Connect and Grow plans and includes 100 conversations, then $0.79 per extra conversation. It is included in Plus with unlimited conversations.
+
+### What counts as a conversation?
+
+A call counts when the Receptionist actively engages the caller; spam and no-interaction calls are not counted. A text conversation starts at the first reply and stays open up to 24 hours.
+
+### What happens when I reach 100 conversations?
+
+The administrator chooses to continue with overage charges at $0.79 per conversation or to pause the Receptionist, which cannot book or act while paused.
+
+### How many recovered calls pay for the add-on?
+
+At $160 gross profit per job and 25% of recovered calls booking, about 2.5 calls a month; at 40%, about 1.5. Replace both inputs with your own numbers.
+
+JobberAI receptionistmissed callscontractors
+
+Cite this article : Source: “Jobber's AI Receptionist bills by conversation, so count yours before the 100th”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026
+
+---
+
 # Short-term rental occupancy: the wrong number to track
 
 URL: https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
