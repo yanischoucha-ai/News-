@@ -645,6 +645,114 @@ Citer cet article : Source : « Sous-traiter des travaux aidés en 2027, faut-il
 
 ---
 
+# What an Angi lead costs per job, and the close rate that breaks even
+
+URL: https://www.margebrief.com/en/angi-leads-cost-per-job-close-rate-break-even-2026
+Language: en
+Published: 2026-12-11
+Updated: 2026-12-11
+Publisher: Marge Brief
+
+In short: Angi does not publish a lead price, so the number that matters is your own: the most you can pay for a lead equals your close rate times the gross profit on a typical job. On a $1,500 gross-profit job, an $85 lead needs a 5.7% close rate to break even. Count your last 30 leads before you renew.
+
+## Angi does not publish a lead price, so you have to reverse it
+
+Angi has no public price list for leads. Every source that tries to quote one says the same thing: the fee depends on the task, the homeowner's location and demand. Housecall Pro's guide, updated Aug. 18, 2026, collects contractor-reported figures of $15 to $85 per lead, about $300 a year for a membership and $300 or more a month for ads, and labels all of them estimates. A marketing agency that competes with shared leads reports contractors paying "tens of dollars to around $300" for a single lead. Both sell something that touches Angi, so treat the ranges as soft.
+
+The better move is to stop asking what a lead costs and ask what a lead is worth. That number is yours, and it takes one line of arithmetic.
+
+## What one lead is worth to your shop
+
+The most you can pay for a lead without losing money is your close rate times the gross profit on a typical job. Gross profit means what is left after materials and labor, before overhead.
+
+Take a $6,000 job at 25% gross margin: $1,500 of gross profit. The table shows the close rate each lead price needs just to break even, before you pay yourself for the time spent calling and quoting.
+
+| Price per lead | Break-even close rate | Roughly 1 job in |
+
+| $30 | 2.0% | 50 leads |
+
+| $50 | 3.3% | 30 leads |
+
+| $85 | 5.7% | 18 leads |
+
+| $150 | 10.0% | 10 leads |
+
+| $300 | 20.0% | 5 leads |
+
+Nobody has published a trustworthy Angi close rate. The involve.me guide, itself written by a lead-capture vendor, uses 1-in-8, 1-in-10 and 1-in-3 as hypothetical examples and says so. So the number to use is yours: pull your last 30 Angi leads and count how many reached a signed job. If you cannot tell, that is the first problem to fix.
+
+## The fixed fees that sit on top
+
+When the FTC announced its HomeAdvisor order in January 2023, it described a $287.99 annual fee plus a price per lead. Trustpilot reviewers in 2026 still cite the same $287.99 figure. Spread it over the leads you actually buy: at 40 leads a year it adds $7.20 to each one.
+
+Now run a full year. Forty leads at $85 is $3,400. Add the $287.99 membership and you have spent $3,687.99. At $1,500 of gross profit per job, you need 2.5 signed jobs just to get that money back, so 3 jobs leave you $812 ahead and 2 leave you $688 behind. A close rate of about 1 in 16 sits at the line. If your honest rate is 1 in 20, the year loses money no matter how busy the phone feels.
+
+## Why the close rate on a shared lead is lower than you think
+
+Angi's help pages, as reported by involve.me, say a request goes to no more than five pros and that the fee is charged when the lead is created, not when you win the job. Three of the most recent reviews on Trustpilot make the same complaint in different words. One reviewer wrote that all of the leads "had been reached out to by at least 7 different contractors." Another counted 39 leads and only 3 real people. A third wrote that about 90% of the leads were non-responsive.
+
+These are single-reviewer claims on a site that does not verify them, and Angi replies to most of them. The overall Trustpilot score for Angi Leads was 1.9 out of 5 across 37,261 reviews when the page was captured on Nov. 1, 2026. Read that as a pattern worth testing, not a verdict. The test is your own spreadsheet.
+
+One more data point from the industry side: involve.me reports Angi's third-quarter 2026 figures as 4.0 million service requests producing 4.5 million leads. That is about 1.1 leads per request, not five. It does not contradict the "up to five pros" rule, because most requests may be sold fewer times, but it means your average competition is probably lower than the worst reviews suggest. Your own count settles it.
+
+## Credits, cancellation, and what the FTC already said
+
+If you do keep buying, use the credit window. As reported by involve.me from Angi's help center, you can claim a credit for a bad lead within 45 days, you are expected to call the homeowner within 24 hours, credits expire after six months, and annual subscriptions get none. A habit of calling every lead inside 24 hours and logging the result is what makes a credit claim winnable.
+
+On cancellation, reviewers report early-termination fees of $1,000 in one case and a charge of $417 after cancelling in another. Those are two reviews, not Angi policy. Read your own agreement before the renewal date and put that date on your calendar.
+
+The FTC's HomeAdvisor order (Jan. 23, 2023, a 4-0 Commission vote) alleged since at least mid-2014 false or unsupported claims about the quality and source of leads and about how often they turn into jobs. It proposed up to $7.2 million in redress, up to $30 for each contractor hurt by the lead-quality claims. The release is a proposed consent order; we did not verify the final order. It is useful here for a narrower reason: it tells you which claims a sales rep cannot back up, namely a promised conversion rate.
+
+## Decide this month, then build the channel you own
+
+A rule that fits most small shops: keep a paid lead source only while its cost per signed job stays under what you would pay to win that job another way. Cost per signed job is total spend divided by signed jobs. With the example above, $3,687.99 over 3 jobs is $1,229 per job, under the $1,500 of gross profit but not by much once your time counts. With 2 jobs it is $1,844 per job, over the line. With 5 jobs it falls to $738.
+
+- Under about 5% close rate at $85 a lead, pause the account at renewal and keep the money for one test of another channel.
+
+- Between 5% and 12%, keep it, but call within 24 hours and file every credit claim.
+
+- Above 12%, it works for you. Cap the monthly budget in writing, because Angi describes the monthly budget as a target that can be exceeded.
+
+The money you pull out can go into a channel where the lead is yours alone: a Google Business Profile with real reviews, a service-area page that loads on a phone, short videos of finished jobs. If you want a team to build that, we edit AlturaCom, a digital communication agency (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=angi-leads-cost-per-job-close-rate-break-even-2026&utm_content=digital-agency) that builds websites and handles SEO and video, with a free quote; the site is currently in French. Whether you use it or not, the arithmetic above decides the question.
+
+This is business information, not financial or legal advice. Prices and terms were taken from third-party pages dated between Aug. and Dec. 2026 and from the FTC release; Angi's own pricing page could not be read, so check your agreement.
+
+## Sources
+
+- FTC Order Requires HomeAdvisor to Pay Up To $7.2 Million and Stop Deceptively Marketing Its Leads (https://www.ftc.gov/news-events/news/press-releases/2023/01/ftc-order-requires-homeadvisor-pay-72-million-stop-deceptively-marketing-its-leads-home-improvement) — Federal Trade Commission, 2023-01-23
+
+- Angi Leads reviews (homeadvisorpros.com) (https://ca.trustpilot.com/review/homeadvisorpros.com) — Trustpilot, 2026-11-01
+
+- What is Angi? How it works, costs, and ROI explained (https://www.housecallpro.com/resources/what-is-angis-list-how-angi-works/) — Housecall Pro, 2026-08-18
+
+- Are Angi Leads Worth It? What They Cost Compared With Your Own Quote Form (https://www.involve.me/blog/are-angi-leads-worth-it) — involve.me, 2026-12-02
+
+- Angi Leads Reviews: What Contractors Really Pay (2026) (https://hookagency.com/blog/angi-leads-reviews/) — Hook Agency, 2026-11-03
+
+## Frequently asked questions
+
+### How much does an Angi lead cost a contractor?
+
+Angi does not publish a price list. Contractor-reported figures collected by Housecall Pro run from $15 to $85 per lead, and one agency reports up to about $300 for a single lead. Treat these as estimates and compute your own break-even.
+
+### What close rate do I need for Angi leads to pay off?
+
+Close rate must be at least the lead price divided by gross profit per job. At $85 a lead and $1,500 gross profit, that is 5.7%, or about 1 job in 18 leads.
+
+### Can I get a refund for a bad Angi lead?
+
+As reported by involve.me from Angi's help center, you can claim a credit within 45 days, you should call the homeowner within 24 hours, credits expire after six months, and annual subscriptions get none. Check your own agreement.
+
+### What did the FTC say about HomeAdvisor's leads?
+
+In a proposed 2023 order the FTC alleged false or unsupported claims since at least mid-2014 about lead quality and about how often leads turn into jobs, with up to $7.2 million in redress. We did not verify the final order.
+
+Angilead costscontractorsbreak-even
+
+Cite this article : Source: “What an Angi lead costs per job, and the close rate that breaks even”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/angi-leads-cost-per-job-close-rate-break-even-2026
+
+---
+
 # Short-term rental occupancy: the wrong number to track
 
 URL: https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
