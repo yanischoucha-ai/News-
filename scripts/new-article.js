@@ -16,7 +16,10 @@
  *   "summary": "Résumé 2-3 phrases (encadré « En résumé »)",
  *   "bodyHtml": "<h2 id=...>...</h2><p>...</p>…",   // contenu uniquement : h2/h3/p/ul/ol/blockquote/table/div.article-callout
  *   "sources": [ { "title": "...", "publisher": "...", "url": "https://...", "date": "2026-10" }, ... ],   // 3 minimum
- *   "faq": [ { "q": "...", "a": "..." }, ... ],      // 4, réponses tirées de l'article
+ *   "faq": [ { "q": "...", "a": "..." }, ... ],      // FACULTATIF, 0 à 6 questions réellement posées par les lecteurs (pas de FAQ si elle n'apporte rien)
+ *   "faqTitle": "Titre de la section FAQ",             // facultatif (défaut : « Questions fréquentes »)
+ *   "summaryLabel": "Étiquette de l'encadré",          // facultatif (défaut : « En résumé : » / « In short: »)
+ *   "toc": true,                                       // facultatif : sommaire cliquable (défaut : aucun, à réserver aux articles longs)
  *   "tags": ["...", "..."],
  *   "cat": "hotes|artisans|saas",  // pilier du sujet (défaut : pilier du jour)
  *   "tagLabel": "Fiscalité",         // étiquette courte du sujet
@@ -60,12 +63,13 @@ function validate(a) {
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(a.slug)) errs.push('slug invalide (minuscules, chiffres, tirets)');
   if (a.desc.length < 110 || a.desc.length > 175) errs.push(`desc : ${a.desc.length} caractères (visé : 120-165)`);
   const words = plain(a.bodyHtml).split(' ').length;
-  if (words < 900 || words > 2300) errs.push(`corps : ${words} mots (visé : 1200-1800, toléré 900-2300)`);
+  if (words < 500 || words > 2300) errs.push(`corps : ${words} mots (selon le genre : brève 500-800, article 900-2000 ; toléré 500-2300)`);
   if (!Array.isArray(a.sources) || a.sources.length < 3) errs.push('au moins 3 sources requises');
   else a.sources.forEach((s, i) => { if (!/^https?:\/\//.test(s.url || '') || !s.title || !s.publisher) errs.push(`source #${i + 1} incomplète (title, publisher, url https)`); });
-  if (!Array.isArray(a.faq) || a.faq.length !== 4) errs.push('la FAQ doit contenir exactement 4 questions');
+  if (a.faq !== undefined && (!Array.isArray(a.faq) || a.faq.length > 6)) errs.push('la FAQ est facultative : 0 à 6 questions');
+  if (Array.isArray(a.faq)) a.faq.forEach((f, i) => { if (!f || !f.q || !f.a) errs.push(`FAQ #${i + 1} incomplète (q, a)`); });
   const h2s = [...a.bodyHtml.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => plain(m[1]));
-  if (h2s.length < 4) errs.push('au moins 4 intertitres H2 narratifs');
+  if (h2s.length < 3) errs.push("au moins 3 intertitres H2 narratifs");
   h2s.forEach((h) => { if (GENERIC_H2.test(h)) errs.push(`H2 générique interdit : « ${h} »`); });
   const all = [a.title, a.subtitle, a.summary, plain(a.bodyHtml)].join(' ');
   BANNED.forEach((re) => { const m = all.match(re); if (m) errs.push(`tournure générique interdite : « ${m[0]} »`); });
@@ -100,7 +104,8 @@ function render(a, words, catId) {
   const L = fr
     ? { read: 'min de lecture', share: '🔗 Copier le lien', sum: 'En résumé :', toc: 'Sommaire', sources: 'Sources', faq: 'Questions fréquentes', back: '← Tous les articles', cite: 'Citer cet article', citeTpl: `Source : « ${a.title} », ${BRAND}, ${human}, ${url}`, nav: 'Articles', other: 'English', otherHref: '/en', home: '/fr' }
     : { read: 'min read', share: '🔗 Copy link', sum: 'In short:', toc: 'Contents', sources: 'Sources', faq: 'Frequently asked questions', back: '← All articles', cite: 'Cite this article', citeTpl: `Source: “${a.title}”, ${BRAND}, ${human}, ${url}`, nav: 'Articles', other: 'Français', otherHref: '/fr', home: '/en' };
-  const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+  const faqList = Array.isArray(a.faq) ? a.faq : [];
+  const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqList.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const artLd = {
     '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.desc, datePublished: a.date, dateModified: a.modified || a.date,
     author: { '@type': 'Organization', name: BRAND }, publisher: { '@type': 'Organization', name: BRAND }, inLanguage: a.lang,
@@ -126,7 +131,7 @@ function render(a, words, catId) {
   <link rel="stylesheet" href="/assets/css/blog.css">
   <link rel="stylesheet" href="/assets/css/site.css">
   <script type="application/ld+json">${json(artLd)}</script>
-  <script type="application/ld+json">${json(faqLd)}</script>
+${faqList.length ? `  <script type="application/ld+json">${json(faqLd)}</script>\n` : ''}
 </head>
 <body>
 
@@ -151,11 +156,9 @@ function render(a, words, catId) {
         <div class="article-actions"><button id="share-btn">${L.share}</button></div>
       </header>
 
-      <div class="article-summary"><strong>${L.sum}</strong> ${esc(a.summary)}</div>
+      <div class="article-summary"><strong>${esc(a.summaryLabel || L.sum)}</strong> ${esc(a.summary)}</div>
 
-      <div id="toc" class="toc-block"><strong>${L.toc}</strong></div>
-
-      <div class="article-body">
+${a.toc ? `      <div id="toc" class="toc-block"><strong>${L.toc}</strong></div>\n\n` : ''}      <div class="article-body">
 ${a.bodyHtml}
 
         <h2 id="sources">${L.sources}</h2>
@@ -163,9 +166,7 @@ ${a.bodyHtml}
 ${a.sources.map((s) => `          <li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> — ${esc(s.publisher)}${s.date ? `, ${esc(s.date)}` : ''}</li>`).join('\n')}
         </ol>
 
-        <h2 id="faq">${L.faq}</h2>
-${a.faq.map((f) => `        <h3>${esc(f.q)}</h3>\n        <p>${esc(f.a)}</p>`).join('\n')}
-      </div>
+${faqList.length ? `        <h2 id="faq">${esc(a.faqTitle || L.faq)}</h2>\n${faqList.map((f) => `        <h3>${esc(f.q)}</h3>\n        <p>${esc(f.a)}</p>`).join('\n')}\n` : ''}      </div>
 
       <footer class="article-footer">
         <div class="article-tags">${(a.tags || []).map((t) => `<span>${esc(t)}</span>`).join('')}</div>
