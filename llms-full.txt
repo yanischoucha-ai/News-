@@ -4,6 +4,160 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Facture payée à 60 jours : la trésorerie que ça immobilise
+
+URL: https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026
+Language: fr
+Published: 2026-12-12
+Updated: 2026-12-12
+Publisher: Marge Brief
+
+En résumé : Un délai client de 60 jours immobilise en moyenne deux mois de chiffre d'affaires. Avec 72 000 € HT par an, c'est 11 836 € de trésorerie bloquée, contre 5 918 € à 30 jours. Les règles entre professionnels et le calcul des pénalités sont lus sur service-public.fr et economie.gouv.fr (vérifiés le 7 août 2026 et écrits le 23 décembre 2025).
+
+Un chantier de 6 000 € HT peut être bien vendu, bien exécuté et quand même vous mettre à découvert. Le matériel se paie à la commande, les charges tombent chaque mois, et la facture ne rapporte qu'à l'encaissement. Entre les deux, quelqu'un avance l'argent. Ce quelqu'un est souvent l'artisan.
+
+## Combien d'argent reste bloqué chez vos clients ?
+Le calcul de base tient dans une formule : créances moyennes = chiffre d'affaires annuel HT × délai de paiement ÷ 365. Il suppose une activité régulière et des factures qui partent à peu près au même rythme. Le tableau ci-dessous fait le calcul pour deux niveaux de chiffre d'affaires, 72 000 € et 120 000 € HT par an.
+
+| Chiffre d'affaires HT / an | Délai 30 jours | Délai 45 jours | Délai 60 jours | Délai 75 jours |
+| 72 000 € | 5 918 € | 8 877 € | 11 836 € | 14 795 € |
+| 120 000 € | 9 863 € | 14 795 € | 19 726 € | 24 658 € |
+Lecture : à 72 000 € HT et 60 jours, votre argent moyen chez les clients représente environ deux mois de facturation (6 000 € par mois en moyenne). Le passage de 30 à 60 jours coûte 5 918 € de trésorerie, sans aucune hausse de prix. Le calcul est une moyenne ; il ne dit pas si le mois de janvier sera serré. Il dit combien il faut avoir en réserve pour tenir sans emprunter.
+Le 45 jours « fin de mois » est traité ici comme 45 jours. En réalité il tombe souvent plus tard, puisqu'il faut attendre la fin du mois : utilisez 60 jours comme hypothèse prudente pour ce cas.
+
+## Le chantier de mars : 74 jours entre l'achat et l'argent
+Prenons un exemple concret. Le 1er mars, vous achetez 2 000 € de matériaux pour une salle de bain. Le chantier dure deux semaines, la facture de 6 000 € HT part le 15 mars, et le client paie à 60 jours, soit le 14 mai. Entre l'achat et l'encaissement, il s'écoulent 74 jours.
+
+- Sortie d'argent le 1er mars : 2 000 € de matériaux, plus les salaires et charges du mois.
+- Entrée d'argent le 14 mai : 6 000 € HT, c'est-à-dire la marge plus le matériel qui vous a été remboursé.
+- Trou de trésorerie à couvrir : 2 000 € au minimum, plus les charges fixes qui tombent pendant ces 74 jours.
+Si vos charges fixes sont de 2 500 € par mois, cela fait environ 6 000 € sur 74 jours, à financer sur les autres chantiers du moment. Sans autre rentrée, c'est un découvert de plusieurs milliers d'euros pour un seul chantier payé à 60 jours. Le bénéfice du chantier n'est pas en cause : c'est le calendrier.
+
+## Ce que disent les règles : 30, 45 ou 60 jours, et à partir de quand
+Selon service-public.fr (page vérifiée le 7 août 2026), entre professionnels le délai de paiement est, à défaut d'accord, de 30 jours à compter de la réception des marchandises ou de l'exécution de la prestation. Le délai peut aller jusqu'à 60 jours à compter de la date d'émission de la facture, à condition de le prévoir dans les conditions générales de vente ou de le convenir entre les deux professionnels. Le 45 jours fin de mois doit figurer dans le contrat et ne pas constituer un abus envers le fournisseur. La DGCCRF rappelle la même limite de 60 jours nets dans sa fiche « Délais de paiement » (écrite le 23 décembre 2025).
+Le point de départ compte autant que la durée. Service-public donne l'exemple d'une facture émise le 1er août 2026 avec un délai de 45 jours fin de mois : selon la méthode de calcul retenue, l'échéance tombe le 15 octobre ou le 30 septembre. Si votre CGV ne dit pas laquelle s'applique, l'ambiguïté profite au client. Écrivez la méthode dans la CGV ou sur la facture.
+Les pénalités de retard courent sans rappel, à partir du lendemain de la date de paiement indiquée sur la facture. Le taux recommandé est le taux de refinancement de la BCE majoré de 10 points, fixé au 1er janvier pour le premier semestre et au 1er juillet pour le second. Service-public indique 12,40 % pour le second semestre 2026 (refinancement à 2,40 %). Sur une facture de 6 000 € payée avec 30 jours de retard, cela fait 61,15 € de pénalités, plus l'indemnité forfaitaire de recouvrement de 40 €, soit 101,15 €.
+Ces règles sont celles entre professionnels. Pour les travaux d'un particulier, elles ne s'appliquent pas de la même façon, et les pages lues ici ne tranchent pas ce cas. Les règles sectorielles listées par service-public (alimentation, transport, etc.) ne visent pas le bâtiment ; vérifiez le contrat ou les CGV de chaque client, notamment les marchés privés de travaux, dont la page de la FFB n'a pas pu être lue pour cet article.
+
+## Où un acompte change le calcul, et où il ne suffit pas
+Reprenons le chantier de mars avec un acompte de 30 % signé à la commande : 6 000 × 30 % = 1 800 €. Le matériel de 2 000 € n'est alors couvert qu'à 1 800 € le 1er mars, il manque 200 €. Pour le reste, la facture finale de 4 200 € part le 15 mars et se paie à 60 jours. Le trou se réduit de 2 000 € à 200 € et ne disparaît pas tant que les charges fixes continuent de courir.
+Un acompte à la commande ne se négocie pas toujours. Le conseil pratique : sur tout chantier où le matériel dépasse 1 000 € ou où le délai client dépasse 45 jours, demandez un acompte qui couvre au moins le matériel. Si le client refuse, c'est une information sur le risque de paiement, pas seulement sur le prix.
+
+## La décision de la semaine : négocier le délai, pas seulement le prix
+Si vos factures sont payées à plus de 45 jours et que votre trésorerie ne couvre pas deux mois de charges fixes, commencez par les CGV : précisez la date de départ du délai, la méthode du « fin de mois » et le taux de pénalités. Service-public indique que l'indemnité de 40 € doit figurer dans les CGV et sur la facture. Pour une hausse de prix, le raisonnement est différent : elle protège la marge, pas la trésorerie. L'article sur la hausse de 20 % en micro-entreprise en donne le calcul, à rapprocher de celui-ci.
+La limite de ce calcul : il n'utilise pas vos délais réels. Relevez-les sur vos trois dernières factures payées, par client, et refaites le tableau avec votre chiffre d'affaires. Un écart de 15 jours sur 120 000 € HT représente près de 4 932 € de trésorerie.
+
+## Sources
+
+- Délais de paiement entre professionnels et pénalités de retard (https://entreprendre.service-public.gouv.fr/vosdroits/F23211) — Service-Public Entreprendre (DILA, Ministère de l'économie), 2026-08-07
+
+- Délais de paiement : les règles à connaître (https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/delais-de-paiement-les-regles-connaitre) — DGCCRF, economie.gouv.fr, 2025-12-23
+
+- Délais de paiement entre professionnels et pénalités de retard (règles par secteur) (https://entreprendre.service-public.gouv.fr/vosdroits/F33343) — Service-Public Entreprendre, 2026-08-07
+
+## Questions fréquentes
+
+### Quel délai de paiement maximum entre professionnels en France ?
+
+Le maximum est de 60 jours nets à compter de la date d'émission de la facture, à condition de le prévoir dans les CGV ou de le convenir. Le 45 jours fin de mois doit être écrit dans le contrat. Sans accord, le délai est de 30 jours à compter de la réception des marchandises ou de l'exécution de la prestation.
+
+### Quel taux de pénalités de retard appliquer en 2026 ?
+
+Le taux recommandé est le taux de refinancement de la BCE majoré de 10 points. Service-public l'indique à 12,40 % pour le second semestre 2026 (refinancement à 2,40 % au 1er juillet). Les pénalités courent sans rappel, et une indemnité forfaitaire de 40 € s'ajoute pour chaque facture impayée.
+
+### Combien coûte réellement 30 jours de retard sur une facture de 6 000 € ?
+
+Au taux de 12,40 %, 6 000 € × 12,40 % × 30 ÷ 365 font 61,15 €, auxquels s'ajoutent 40 € d'indemnité, soit 101,15 €. Le calcul reste une estimation : il dépend de la date de paiement indiquée sur la facture.
+
+### Les règles de délai valent-elles pour les travaux chez un particulier ?
+
+Les pages lues ici parlent uniquement de professionnels. Pour un particulier, les règles ne sont pas les mêmes et cet article ne les couvre pas : vérifiez le contrat de travaux et les textes applicables avant de fixer un délai.
+
+trésoreriedélai de paiementartisanpénalités de retardmicro-entreprise
+
+Citer cet article : Source : « Facture payée à 60 jours : la trésorerie que ça immobilise », Marge Brief, 12 décembre 2026, https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026
+
+---
+
+# Estimated Tax Due Jan 15, 2027: Sole Proprietor Cash Math
+
+URL: https://www.margebrief.com/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math
+Language: en
+Published: 2026-12-12
+Updated: 2026-12-12
+Publisher: Marge Brief
+
+In short: For tax year 2026, the last federal estimated payment is due January 15, 2027. The safe harbor is the smaller of 90% of this year's tax or 100% of last year's tax (110% if adjusted gross income was over $150,000), so a bad year lowers the bill. IRS pages read on December 11 and 12, 2026 confirm the dates and rules; federal only, state tax not included.
+
+A sole proprietor who had a good fall can open the January bank statement and find less cash than the profit suggests. The reason is the calendar: the IRS expects tax to be paid as income comes in, and the fourth installment for 2026 lands in the middle of January, right after the slow weeks of the holidays.
+
+## What is due on January 15, 2027, and what if you paid nothing?
+The IRS FAQ on estimated tax sets the periods for 2026 income. The last one covers September 1 through December 31, and its payment is due January 15 of the following year. If that date falls on a Saturday, Sunday or legal holiday, the payment is on time if made on the next business day. Nobody is asked to pay the whole year's tax in January. The IRS allows payments weekly, every two weeks or monthly, as long as enough has been paid by the end of each quarter.
+The amount you owe at that point is the required annual payment minus what you have already paid. Three cases, using the same example: last year's total federal tax was $18,000, and this year's expected federal tax is $30,000.
+
+| Already paid for 2026 | Required by Jan 15, 2027 | Reasoning |
+| $0 | $18,000 | Safe harbor is $18,000 (100% of prior-year tax, lower than 90% of $30,000) |
+| $9,000 | $9,000 | Balance needed to reach the $18,000 safe harbor; any earlier shortfall adds a penalty on the return |
+| $13,500 | $4,500 | Three installments of $4,500 already sent |
+The table is the planning arithmetic, not the IRS form. Your real figures come from Form 1040-ES and your 2025 return.
+
+## The safe harbor: the lower of two numbers
+The IRS FAQ gives the rule in its own words. You avoid the underpayment penalty if you paid at least 90% of the tax shown for the current year, or 100% of the tax shown on your prior year's return, whichever is smaller. If your adjusted gross income for the prior year was above $150,000, the prior-year figure rises to 110%. There is also a floor: if you expect to owe less than $1,000 after withholding and credits, you do not have to make estimated payments at all.
+This rule has a consequence many contractors miss. When your year gets worse, the bill drops, because the 90% test uses the current year. The same example with three different expected 2026 taxes:
+
+| Expected 2026 federal tax | 90% of expected | Prior-year 100% | Safe harbor (lower) | Per quarter |
+| $12,000 | $10,800 | $18,000 | $10,800 | $2,700 |
+| $30,000 | $27,000 | $18,000 | $18,000 | $4,500 |
+| $45,000 | $40,500 | $18,000 | $18,000 | $4,500 |
+Read the last two rows. Expected tax rising from $30,000 to $45,000 does not raise the safe-harbor payment, because the prior-year figure caps it. The extra tax still arrives in April 2027 with the return, which is where the surprise usually happens. Set aside the rest of the tax in the spring of 2027, not in January.
+
+## Why the self-employment tax makes the cash gap bigger
+Sole proprietors pay self-employment tax on top of income tax. The IRS states the rate as 15.3%: 12.4% for Social Security and 2.9% for Medicare. For 2026 the first $184,500 of combined wages and net earnings is subject to the Social Security part. Above $200,000 of self-employment and wage income, a 0.9% additional Medicare tax applies for single filers. Self-employment tax is calculated on Schedule SE, and part of it can be deducted when computing adjusted gross income.
+That is why a contractor with a modest-looking income can have an estimated payment that feels too large. The 15.3% applies to net earnings from self-employment, not to gross revenue, so business expenses such as materials and vehicle costs reduce the base. The cash, though, still has to leave the account on the installment date.
+
+## A practical set-aside: one quarter at a time
+Divide the required annual payment by four and move that amount into a separate account on the first business day of each quarter. For a $18,000 requirement, that is $4,500 per quarter, or $1,500 per month. The IRS lets you pay monthly, so monthly transfers fit the rule as long as the quarterly total is reached. Do the same with your expected 2027 payments once you know the 2026 total.
+The decision is simple in principle and hard in practice: if you have been paying nothing, make the January payment from a separate account opened now, not from the business account that funds materials and payroll. If your expected year is far below last year, the 90% test may let you pay less. Confirm the figures with your tax preparer before you rely on them.
+
+## Five steps in the 34 days before January 15, 2027
+From December 12, the payment is 34 days away. The order of work is fixed: first, pull your year-to-date profit from the bookkeeping software and estimate the full-year figure, adding any large expense you know is coming in December. Second, find the total tax line on your 2025 Form 1040, which is the prior-year number the safe harbor uses. Third, add up the estimated payments and any withholding already made for 2026. Fourth, compare 90% of your estimate with the prior-year figure and take the lower one. Fifth, subtract what you have already paid, move that difference into a separate account, and pay it through IRS Direct Pay or your online account before the date.
+Two checks reduce the risk of a wrong number. Compare your estimate with the same month last year, because a large drop or rise is the most common source of error. And ask the preparer whether the prior-year figure in your records matches the return as filed, since an amended return changes it.
+
+## Where this math does not apply
+This is federal only. States with income tax have their own estimated payment rules and due dates, and the calculation above does not include them. The example uses a single filer with no credits, no withholding and an adjusted gross income under $150,000. If your income is over $150,000, replace 100% with 110% for the prior-year test. If you have wages from another job with withholding, the withholding counts toward the required payment, because the IRS FAQ subtracts withholding and refundable credits before applying the test. This article is information, not tax advice.
+
+## Sources
+
+- Estimated taxes (https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) — Internal Revenue Service, 2026-12-11
+
+- Estimated Tax FAQ: How do I know if I have to make quarterly individual estimated tax payments? (https://www.irs.gov/node/19296) — Internal Revenue Service, 2026-10-16
+
+- Self-employment tax (Social Security and Medicare taxes) (https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes) — Internal Revenue Service, 2026-12-12
+
+## Frequently asked questions
+
+### When is the last 2026 estimated tax payment due?
+
+The fourth payment for tax year 2026, covering September 1 through December 31, is due January 15, 2027. If that day is a weekend or legal holiday, the next business day counts as on time, according to the IRS.
+
+### What is the estimated tax safe harbor?
+
+You avoid the underpayment penalty if you pay at least the smaller of 90% of this year's tax or 100% of last year's tax. The prior-year figure is 110% if last year's adjusted gross income was over $150,000. If you will owe less than $1,000 after withholding and credits, no estimated payments are required.
+
+### Can a sole proprietor pay estimated tax monthly?
+
+Yes. The IRS allows weekly, biweekly or monthly payments, as long as you have paid enough by the end of each quarter. Set aside one quarter of the required annual amount at a time to keep the cash in place.
+
+### What is the 2026 self-employment tax rate?
+
+The rate is 15.3%: 12.4% for Social Security on earnings up to $184,500 in 2026, plus 2.9% for Medicare on all net earnings. The IRS also lists an additional 0.9% Medicare tax above $200,000 for single filers.
+
+estimated taxself-employedcash flowsole proprietorIRS
+
+Cite this article : Source: “Estimated Tax Due Jan 15, 2027: Sole Proprietor Cash Math”, Marge Brief, December 12, 2026, https://www.margebrief.com/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math
+
+---
+
 # Fin du régime simplifié de TVA au 1er janvier 2027 : CA3 et acomptes
 
 URL: https://www.margebrief.com/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes

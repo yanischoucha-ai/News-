@@ -637,5 +637,25 @@
       "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
       "en": "Performance analytics graphs on a laptop screen"
     }
+  },
+  "/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026.html": {
+    "photo": "photo-1626266061368-46a8f578ddd6",
+    "page": "https://unsplash.com/photos/JhevWHCbVyw",
+    "author": "Towfiqu barbhuiya",
+    "authorUrl": "https://unsplash.com/@towfiqu999999",
+    "alt": {
+      "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
+      "en": "Hands using a calculator on a desk next to a mug"
+    }
+  },
+  "/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math.html": {
+    "photo": "photo-1746221331496-a87689fc8eb9",
+    "page": "https://unsplash.com/photos/calculator-and-office-supplies-on-a-desk-54bvLAWhWAM",
+    "author": "maks_d",
+    "authorUrl": "https://unsplash.com/@maks_d",
+    "alt": {
+      "fr": "Calculatrice et fournitures de bureau posées sur un bureau",
+      "en": "Calculator and office supplies on a desk"
+    }
   }
 }

@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Estimated Tax Due Jan 15, 2027: Sole Proprietor Cash Math](https://www.margebrief.com/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math): The 2026 fourth estimated payment is due January 15, 2027. Safe harbor math: the lower of 90% of this year's tax or 100% of last year's, with three worked cases.
 - [Jobber's AI Receptionist bills by conversation, so count yours before the 100th](https://www.margebrief.com/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026): Jobber's $99 AI Receptionist includes 100 conversations, then $0.79 each. See the cost curve, the break-even in recovered jobs and the setup conditions it leaves out.
 - [Does Airbnb collect lodging tax for you? Not all of it](https://www.margebrief.com/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026): Airbnb collects lodging tax on its own bookings in many states, but direct bookings stay with you. Texas and Illinois rules, with a worked example and checklist.
 - [Will Airbnb hosts get a 1099-K for 2026? The $20,000 test](https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026): The IRS 1099-K test for 2026 is more than $20,000 and more than 200 transactions. Three host examples, what to report without a form, and Schedule E or C.
@@ -42,6 +43,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Facture payée à 60 jours : la trésorerie que ça immobilise](https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026): 72 000 € de chiffre d'affaires à 60 jours de délai bloquent 11 836 € de trésorerie, contre 5 918 € à 30 jours. Calcul, pénalités 2026 (12,40 %) et limites.
 - [Fin du régime simplifié de TVA au 1er janvier 2027 : CA3 et acomptes](https://www.margebrief.com/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes): Le régime simplifié de TVA disparaît le 1er janvier 2027 : bascule automatique au réel normal, CA3 trimestrielle sous 1 M€, plus d'acomptes en 2027. Exemple chiffré.
 - [Combien d'appels manqués faut-il récupérer pour qu'un assistant vocal d'artisan soit rentable](https://www.margebrief.com/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026): Un assistant vocal à 99 € par mois se rentabilise à 1 ou 2 appels récupérés si le chantier vaut des centaines d'euros. Calcul du seuil, limites et alternative gratuite.
 - [Peut-on interdire Airbnb en copropriété ? Oui, à deux tiers](https://www.margebrief.com/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026): Le Conseil constitutionnel a validé le 19 mars 2026 le vote à deux tiers contre les meublés de tourisme, mais seulement avec une clause d'habitation bourgeoise.
