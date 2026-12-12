@@ -25,6 +25,19 @@ Le propriétaire veut que le site se lise comme un vrai magazine ou un vrai jour
 8. **Modèle** : toutes les tâches du site tournent en Sonnet 5.5 (décision du propriétaire, 12 déc. 2026). Ne pas les repasser en Haiku.
 9. **Vérification des sources** : les pages se lisent avec les outils de lecture habituels (agent web-fetch). Si une lecture est refusée (PROVENANCE_REQUIRED), ne rien contourner : le noter dans le journal avec les pages concernées, publier seulement ce qui est confirmé.
 
+## Chercher et informer comme une vraie rédaction (consigne du propriétaire, 12 déc. 2026 — PRIME sur tout le reste, y compris les prompts des tâches planifiées)
+
+Le site doit tenir les gens au courant de ce qui se passe, pas recopier des généralités. Chaque tâche s'instruit elle-même sur internet avant d'écrire, sans budget payant.
+
+1. **Outils de lecture, dans cet ordre (tous gratuits)** : `WebSearch` (mode `extended` pour l'actualité et les sujets minces), puis `WebFetch` (agent `web-fetch`), puis le navigateur intégré de Claude si une page résiste. `firecrawl_scrape` d'une seule URL reste le dernier recours pour une page indispensable ; les règles de plafond de la section « Économie de crédits » s'appliquent. Jamais `firecrawl_search`, `firecrawl_agent`, Alexandria ni outil de données payant. Le but est que les crédits Firecrawl durent jusqu'à la fin du cycle mensuel.
+2. **Actualité d'abord** : partir de ce qui vient de changer (24 h, puis 72 h, puis 7 jours), dans le pays du lecteur. Un article qui n'apprend rien de neuf à quelqu'un qui connaît déjà le sujet est un article raté ; trouver l'élément daté, le chiffre ou la décision qui le rend utile aujourd'hui.
+3. **Savoir ce qui existe déjà** : avant d'écrire, chercher les 3 premiers résultats de la requête. Ne pas refaire ce qu'ils disent : apporter ce qui manque (calcul, cas concret, date, comparaison, démarche, ce que la presse n'a pas relevé).
+4. **Une information, trois contrôles** : source primaire lue en entier, date de la source, recoupement avec une seconde source indépendante pour tout chiffre qui engage le lecteur. Un fait non confirmé est écrit comme tel (« selon… », « non confirmé à ce jour ») ou omis.
+5. **Suivre les histoires** : si un article du site porte sur un sujet qui bouge (taux, loi, barème, échéance), le mettre à jour (`"modified"`, mention visible « Mis à jour le… ») plutôt qu'en publier un deuxième ; lier l'ancien et le nouveau.
+6. **Choisir la forme selon l'information** : brève (un fait, 500 mots), décryptage (pourquoi ça change), échéancier (qui doit faire quoi avant quand), comparatif chiffré, mode d'emploi, enquête sur des chiffres publics, billet tranché. Titre : une information précise, jamais un slogan.
+7. **Contrôle avant publication** : relire comme un rédacteur en chef (« qu'est-ce que le lecteur sait de plus après ? »). Si la réponse est « rien », ne pas publier ; écrire une brève honnête ou rien.
+8. **Les tâches s'améliorent** : à chaque passage, noter dans le journal une ligne « appris : … » (une source fiable trouvée, un angle qui marche, un piège). Le manager de 8 h reporte ces leçons dans cette charte chaque dimanche, en les retirant quand elles sont périmées.
+
 ## Deux marchés, deux rédactions (consigne du propriétaire, 5 déc. 2026 — PRIME sur tout le reste, y compris les prompts des tâches planifiées)
 
 Le site vise deux marchés qui ne se regardent pas : un Américain ne s'intéresse pas à ce qui se passe en France, un Français pas à ce qui se passe aux États-Unis. L'article EN n'est jamais la traduction ni l'adaptation de l'article FR du jour, et inversement.
