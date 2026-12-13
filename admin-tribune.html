@@ -1,19 +1,35 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Admin Tribune</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;color:#111}input,button{font:inherit;padding:.5rem .7rem}button{cursor:pointer}table{width:100%;border-collapse:collapse;margin-top:1rem}td,th{border-bottom:1px solid #ddd;padding:.5rem;text-align:left;vertical-align:top;font-size:14px}.del{color:#b00020}.m{color:#666}</style></head>
-<body><h1>Tribune : textes publiés</h1>
-<form id="k"><input id="key" type="password" placeholder="Clé admin" autocomplete="current-password" required> <button>Voir</button> <span id="e" class="del"></span></form>
-<table id="t" hidden><thead><tr><th>Date</th><th>Titre</th><th>Auteur / email</th><th>Mots</th><th></th></tr></thead><tbody></tbody></table>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#111}input,button{font:inherit;padding:.5rem .8rem}button{cursor:pointer;border:1px solid #ccc;background:#fff;border-radius:8px}.ok{background:#0a7a44;color:#fff;border-color:#0a7a44}.no{color:#b00020;border-color:#b00020}.m{color:#666;font-size:14px}.c{border:1px solid #ddd;border-radius:12px;padding:1rem;margin:1rem 0}.c.p{border-color:#e0a800;background:#fffbeb}.b{white-space:pre-wrap;max-height:240px;overflow:auto;background:#fafafa;border:1px solid #eee;padding:.7rem;border-radius:8px;font-size:14px;margin:.6rem 0}.tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:.1rem .5rem;border-radius:999px;border:1px solid #ccc}.row{display:flex;gap:.5rem;flex-wrap:wrap}h2{margin:2rem 0 0;font-size:1.1rem}</style></head>
+<body><h1>Tribune : relecture des textes</h1>
+<form id="k"><input id="key" type="password" placeholder="Clé admin" autocomplete="current-password" required> <button>Voir</button> <span id="e" class="no" style="border:0"></span></form>
+<div id="out"></div>
 <script>
 var U='https://tucpoqyxtbxqqwtjmyqk.supabase.co/rest/v1/rpc/',K='sb_publishable_AUE4MfiPR88DXuiY1FP9fg_pbHRWUUb',key='';
 function rpc(n,b){return fetch(U+n,{method:'POST',headers:{'Content-Type':'application/json',apikey:K,Authorization:'Bearer '+K},body:JSON.stringify(b)}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var LBL={pending:'En attente',approved:'Publié',rejected:'Refusé',draft:'Brouillon'};
+function card(r){
+ var d=document.createElement('div');d.className='c'+(r.status==='pending'?' p':'');
+ var link=r.status==='approved'?'<a target=_blank rel=noopener href="'+(r.lang==='en'?'/en/community/':'/fr/tribune/')+esc(r.slug)+'">voir en ligne</a> · ':'';
+ d.innerHTML='<span class=tag>'+(LBL[r.status]||esc(r.status))+'</span> <span class=m>'+esc((r.created_at||'').slice(0,10))+' · '+esc(r.lang.toUpperCase())+' · '+r.words+' mots</span>'
+  +'<h3 style="margin:.4rem 0">'+esc(r.title)+'</h3>'
+  +'<div class=m>'+esc(r.author_name)+' · '+esc(r.author_email)+(r.author_url?' · <span title="lien de l\'auteur">'+esc(r.author_url)+'</span>':'')+'</div>'
+  +(r.summary?'<p class=m>'+esc(r.summary)+'</p>':'')
+  +'<div class=b>'+esc(r.body)+'</div><div class=row>'+link+'</div>';
+ var row=d.querySelector('.row');
+ function btn(t,cls,fn){var b=document.createElement('button');b.textContent=t;b.className=cls||'';b.onclick=fn;row.appendChild(b)}
+ function set(s){return function(){rpc('marge_admin_set',{p_key:key,p_id:r.id,p_status:s}).then(load)}}
+ if(r.status!=='approved')btn('Approuver et publier','ok',set('approved'));
+ if(r.status==='approved')btn('Retirer (remettre en attente)','',set('pending'));
+ if(r.status!=='rejected')btn('Refuser','no',set('rejected'));
+ btn('Supprimer','no',function(){if(!confirm('Supprimer définitivement ce texte ?'))return;rpc('marge_admin_delete',{p_key:key,p_id:r.id}).then(load)});
+ return d}
 function load(){rpc('marge_admin_list',{p_key:key}).then(function(rows){
- document.getElementById('e').textContent='';document.getElementById('t').hidden=false;
- var tb=document.querySelector('#t tbody');tb.innerHTML=rows.length?'':'<tr><td colspan=5 class=m>Aucun texte.</td></tr>';
- rows.forEach(function(r){var tr=document.createElement('tr');
-  tr.innerHTML='<td>'+esc((r.published_at||'').slice(0,10))+'</td><td><a target=_blank href="'+(r.lang==='en'?'/en/community/':'/fr/tribune/')+esc(r.slug)+'">'+esc(r.title)+'</a></td><td>'+esc(r.author_name)+'<br><span class=m>'+esc(r.author_email)+'</span></td><td>'+r.words+'</td><td><button class=del>Supprimer</button></td>';
-  tr.querySelector('button').onclick=function(){if(!confirm('Supprimer ce texte ?'))return;rpc('marge_admin_delete',{p_key:key,p_id:r.id}).then(load)};tb.appendChild(tr)})
-}).catch(function(){document.getElementById('e').textContent='Clé invalide.';document.getElementById('t').hidden=true})}
+ document.getElementById('e').textContent='';var o=document.getElementById('out');o.innerHTML='';
+ var g={pending:[],approved:[],rejected:[],draft:[]};rows.forEach(function(r){(g[r.status]||g.draft).push(r)});
+ if(!rows.length)o.innerHTML='<p class=m>Aucun texte.</p>';
+ ['pending','approved','rejected','draft'].forEach(function(s){if(!g[s].length)return;var h=document.createElement('h2');h.textContent=LBL[s]+' ('+g[s].length+')';o.appendChild(h);g[s].forEach(function(r){o.appendChild(card(r))})})
+}).catch(function(){document.getElementById('e').textContent='Clé invalide.';document.getElementById('out').innerHTML=''})}
 document.getElementById('k').onsubmit=function(e){e.preventDefault();key=document.getElementById('key').value;load()};
 </script></body></html>

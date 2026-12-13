@@ -119,7 +119,7 @@ Marge Brief is published by AlturaCom (https://alturacom-production.odoo.com), a
 - [Maya Pilot](https://mayapilot.com): AI community manager for SaaS companies: reads the product’s website and proposes a social media content strategy. Free strategy analysis, no card or account.
 
 ## Community authors
-- [Community voices](https://www.margebrief.com/en/community): pieces by independent authors, published without editorial review, links marked nofollow.
+- [Community voices](https://www.margebrief.com/en/community): pieces by independent authors, reviewed by the editorial team before publication, links marked nofollow.
 - [Tribune des auteurs](https://www.margebrief.com/fr/tribune)
 
 ## Editorial method

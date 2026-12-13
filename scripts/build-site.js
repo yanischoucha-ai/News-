@@ -556,7 +556,7 @@ ${BRAND} is published by AlturaCom (https://alturacom-production.odoo.com), a di
 ${PUBLISHER_PRODUCTS.map((x) => `- [${x.name}](${x.url}): ${x.en}`).join('\n')}
 
 ## Community authors
-- [Community voices](${DOMAIN}/en/community): pieces by independent authors, published without editorial review, links marked nofollow.
+- [Community voices](${DOMAIN}/en/community): pieces by independent authors, reviewed by the editorial team before publication, links marked nofollow.
 - [Tribune des auteurs](${DOMAIN}/fr/tribune)
 
 ## Editorial method

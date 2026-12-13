@@ -105,8 +105,8 @@ const contribForm = (lang) => {
   <div class="s-field"><label for="a-bio">${fr ? 'Courte bio (facultatif)' : 'Short bio (optional)'}</label><input id="a-bio" name="bio" maxlength="300"></div>
   <div class="s-field"><label for="a-url">${fr ? 'Lien vers votre site (facultatif, https://…)' : 'Link to your site (optional, https://…)'}</label><input id="a-url" name="url" type="url" maxlength="200" placeholder="https://"></div>
   <input type="text" name="website" class="s-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <p class="s-terms">${fr ? `En publiant, vous confirmez que le texte est de vous et que vous en êtes responsable. Il est publié immédiatement et sans relecture, sous votre nom, avec une licence non exclusive pour ${BRAND}. Les liens sont déclarés « nofollow ».` : `By publishing, you confirm the text is yours and that you are responsible for it. It goes live immediately, without editorial review, under your name, with a non-exclusive licence for ${BRAND}. Links are marked “nofollow”.`}</p>
-  <button type="submit">${fr ? 'Publier maintenant' : 'Publish now'}</button>
+  <p class="s-terms">${fr ? `En publiant, vous confirmez que le texte est de vous et que vous en êtes responsable. Il est relu par la rédaction avant publication ; s’il est accepté, il paraît sous votre nom, avec une licence non exclusive pour ${BRAND}. Les liens sont déclarés « nofollow ».` : `By publishing, you confirm the text is yours and that you are responsible for it. It is reviewed by the editorial team before publication; if accepted, it appears under your name, with a non-exclusive licence for ${BRAND}. Links are marked “nofollow”.`}</p>
+  <button type="submit">${fr ? 'Envoyer pour relecture' : 'Submit for review'}</button>
   <p class="s-form-msg" role="status" aria-live="polite"></p>
 </form>`;
 };
@@ -129,7 +129,7 @@ const PAGE_CONTENT = {
       title: `Écrire pour ${BRAND}`,
       meta: `Publiez votre texte sur ${BRAND} en deux minutes, sans compte : renseignez votre email, écrivez, c’est en ligne tout de suite avec votre signature et un lien vers votre site.`,
       html: () => `<h1>Écrire pour ${BRAND}</h1>
-<p class="s-intro">Pas de compte, pas de mot de passe. Vous renseignez votre email, vous écrivez, et votre texte est en ligne immédiatement, signé de votre nom, avec un lien vers votre site.</p>
+<p class="s-intro">Pas de compte, pas de mot de passe. Vous renseignez votre email, vous écrivez, et la rédaction relit votre texte avant de le publier, signé de votre nom, avec un lien vers votre site.</p>
 <h2>Ce qui marche ici</h2>
 <ul>
 <li>Des cas réels avec des chiffres : revenus, marges, délais, coûts, avant et après.</li>
@@ -148,9 +148,9 @@ ${contribForm('fr')}
     },
     en: {
       title: `Write for ${BRAND}`,
-      meta: `Publish your piece on ${BRAND} in two minutes, no account: enter your email, write, and it goes live right away with your byline and a link to your site.`,
+      meta: `Publish your piece on ${BRAND} in two minutes, no account: enter your email, write, and the editorial team reviews it before it goes live with your byline and a link to your site.`,
       html: () => `<h1>Write for ${BRAND}</h1>
-<p class="s-intro">No account, no password. Enter your email, write, and your piece goes live immediately under your name, with a link to your site.</p>
+<p class="s-intro">No account, no password. Enter your email, write, and the editorial team reviews your piece before publishing it under your name, with a link to your site.</p>
 <h2>What works here</h2>
 <ul>
 <li>Real cases with numbers: revenue, margins, lead times, costs, before and after.</li>
@@ -190,7 +190,7 @@ ${contribForm('en')}
 <h2>Ce que nous ne sommes pas</h2>
 <p>Nos articles informent, ils ne remplacent pas un conseil juridique, fiscal, comptable ou financier. Pour une décision engageante, vérifiez auprès d’un professionnel et auprès de la source officielle citée.</p>
 <h2>Les textes d’auteurs invités</h2>
-<p>La <a href="/fr/tribune">Tribune</a> accueille des textes écrits par des lecteurs. Ils sont publiés immédiatement, après des contrôles automatiques, puis relus a posteriori ; nous retirons ceux qui ne respectent pas nos règles. Ils engagent leurs auteurs, pas la rédaction.</p>
+<p>La <a href="/fr/tribune">Tribune</a> accueille des textes écrits par des lecteurs. Ils passent des contrôles automatiques, puis sont relus par la rédaction avant toute publication ; nous refusons ceux qui ne respectent pas nos règles. Ils engagent leurs auteurs, pas la rédaction.</p>
 <h2>Signaler une erreur</h2>
 <p>Une erreur, un chiffre périmé, une source qui ne dit pas ce que nous écrivons ? Signalez-le via la page <a href="${PAGES.reuse.fr}">Citer et réutiliser nos articles</a>, où figure le moyen de nous contacter. Nous vérifions et corrigeons, et nous datons la correction.</p>`
     },
@@ -215,7 +215,7 @@ ${contribForm('en')}
 <h2>What we are not</h2>
 <p>Our articles inform; they do not replace legal, tax, accounting or financial advice. For a binding decision, check with a professional and with the official source cited.</p>
 <h2>Guest texts</h2>
-<p>The <a href="/en/community">Community</a> section hosts texts written by readers. They are published immediately after automated checks, then reviewed afterwards; we remove those that break our rules. They represent their authors, not the editorial team.</p>
+<p>The <a href="/en/community">Community</a> section hosts texts written by readers. They go through automated checks, then are reviewed by the editorial team before anything is published; we decline those that break our rules. They represent their authors, not the editorial team.</p>
 <h2>Report an error</h2>
 <p>An error, an outdated figure, a source that does not say what we wrote? Report it through the <a href="${PAGES.reuse.en}">Citing and reusing our articles</a> page, which explains how to contact us. We check and correct, and we date the correction.</p>`
     }
