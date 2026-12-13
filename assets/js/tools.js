@@ -5,7 +5,7 @@
   var nf = new Intl.NumberFormat(fr ? 'fr-FR' : 'en-US', { maximumFractionDigits: 1 });
   var cur = new Intl.NumberFormat(fr ? 'fr-FR' : 'en-US', { style: 'currency', currency: fr ? 'EUR' : 'USD', maximumFractionDigits: 0 });
   var pct = function (x) { return nf.format(x * 100) + ' %'; };
-  function v(n) { var e = root.querySelector('[name=' + n + ']'); var x = parseFloat(e && e.value); if (!isFinite(x)) return 0; if (e.min !== '') x = Math.max(Number(e.min), x); if (e.max !== '') x = Math.min(Number(e.max), x); return x; }
+  function v(n) { var e = root.querySelector('[name=' + n + ']'); var x = parseFloat(e && e.value); if (!e || !isFinite(x)) return 0; if (e.min !== '') x = Math.max(Number(e.min), x); if (e.max !== '') x = Math.min(Number(e.max), x); return x; }
   function set(i, s) { root.querySelector('#o' + i).textContent = s; }
   var na = '–';
   function money2(x) { return new Intl.NumberFormat(fr ? 'fr-FR' : 'en-US', { style: 'currency', currency: fr ? 'EUR' : 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(x); }
