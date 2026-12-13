@@ -10,6 +10,14 @@ Le propriétaire a donné l'autorisation permanente d'utiliser tous les outils d
 3. Si une page reste illisible (blocage du site), citer ce qui est lu ailleurs et le dire dans l'article et le journal ; ne rien inventer.
 4. Le manager relit à la source, chaque jour, les articles marqués « NON VÉRIFIÉ » du journal (5 crédits au plus), avant toute autre initiative.
 
+
+## Durée du mois et budget : le manager pilote (décision du propriétaire, 13 déc. 2026)
+Le propriétaire autorise l'usage de Firecrawl pour ce projet, à condition que les crédits **durent jusqu'au renouvellement du 4 janv. 2027** et que le site tourne sans lui, sans interruption, tous les jours. Cette règle remplace les anciens plafonds (25 par jour, 775 par cycle, répartition 16/5/4) là où ils la contredisent.
+1. **Budget** : solde estimé au 13 déc. : environ 860 crédits (910 au 6 déc. moins les consommations du journal) ; à recaler avec le tableau de bord quand le propriétaire le montre. Rythme cible : solde ÷ jours restants (environ 38 par jour). Chaque tâche vise une lecture utile, pas un maximum : 7 h jusqu'à 18, manager jusqu'à 10, veille jusqu'à 5, audit jusqu'à 5.
+2. **Le manager pilote** : chaque jour il additionne les crédits du journal, écrit « solde estimé : N, rythme : N/jour » dans sa ligne, et si le solde passe sous le rythme (solde < 38 × jours restants), il baisse les plafonds des tâches ici même. Il ne laisse jamais le solde tomber à 0 avant le 4 janv.
+3. **Pas de navigateur** : aucune tâche n'utilise le navigateur de Claude (intégré ou Chrome) ni la recherche étendue pour lire des pages : trop cher. Ordre : WebSearch standard, WebFetch, puis `firecrawl_scrape` d'une URL précise. Interdits inchangés : `firecrawl_search`, `firecrawl_agent`, Alexandria, données payantes.
+4. **Les tâches se gèrent elles-mêmes** : chacune lit le journal, note ce qu'elle a appris, corrige ses propres erreurs de forme et reprend ce qui n'a pas été fait la veille (articles « NON VÉRIFIÉ », échéances), sans demander ni attendre personne. Le manager contrôle et corrige ce qui échappe aux tâches.
+
 ## Cap fixé par le propriétaire (30 nov. 2026 — hyper important)
 
 Toujours des articles de qualité : c'est ce qui paye à court et à long terme. Le but est d'avoir du trafic, pour promouvoir gratuitement ses applications et potentiellement gagner de l'argent avec le site.
