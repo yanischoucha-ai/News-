@@ -7,7 +7,7 @@ Source unique de vérité pour les 7 tâches planifiées (une par jour de semain
 ## Autonomie des tâches : jamais d'attente d'autorisation (décision du propriétaire, 13 déc. 2026)
 Le propriétaire a donné l'autorisation permanente d'utiliser tous les outils du projet. Aucune tâche (7 h, manager, veille, audit) n'attend une permission ni ne s'arrête sur un refus.
 **Ordre de recherche, révisé le 13 déc. 2026 (la recherche web gratuite de Claude et les agents de lecture consomment les jetons Claude du propriétaire, plus rares que les crédits Firecrawl) :**
-1. Trouver des sources : `firecrawl_search` (2 crédits, `limit` 5, `objective` précis). Pas de WebSearch ni de sous-agent web-fetch, sauf si Firecrawl est en panne ou si le solde du mois est épuisé.
+1. Trouver des sources : `firecrawl_search` (2 crédits, `limit` 5, `objective` précis). Firecrawl s'utilise avec parcimonie (2 ou 3 pages clés par article, jamais deux fois la même page). **Bascule automatique** : si Firecrawl répond « crédits insuffisants », est en panne ou si le solde estimé du journal est à 0, la tâche passe aussitôt à WebSearch (mode standard) puis WebFetch, sans rien demander, et le note dans le journal ; elle revient à Firecrawl dès que les crédits reviennent (renouvellement du 4 janv.).
 2. Lire une page : `firecrawl_scrape` sur l'URL exacte (markdown, onlyMainContent). Le résultat long est sauvegardé dans un fichier : en extraire les chiffres avec un script (grep ou python) au lieu de lire la page entière dans la conversation.
 3. Page bloquée : citer ce qui est lu ailleurs, le dire dans l'article et le journal, ne rien inventer.
 4. Le manager relit à la source, chaque jour, les articles marqués « NON VÉRIFIÉ » du journal avant toute autre initiative.
