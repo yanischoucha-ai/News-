@@ -103,17 +103,7 @@ function fmt(date, lang) {
 }
 
 // ── Partials ─────────────────────────────────────────────────────────────────
-const nlForm = (lang, id, cta, pillar) => {
-  const t = T[lang];
-  return `<form class="s-form" data-s-form="newsletter" data-ok="${esc(t.nlOk)}">
-  <input type="hidden" name="pillar" value="${pillar || 'all'}">
-  <label class="s-sr" for="nl-${id}">${t.emailLabel}</label>
-  <input id="nl-${id}" type="email" name="email" required maxlength="254" placeholder="${t.emailPh}" autocomplete="email">
-  <div class="s-hp" aria-hidden="true" inert><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-  <button type="submit">${esc(cta)}</button>
-  <p class="s-form-msg" role="status" aria-live="polite"></p>
-</form>`;
-};
+const nlForm = (lang) => `<p class="s-soon"><span class="s-pill" role="status">${lang === 'fr' ? 'Newsletter · Bientôt' : 'Newsletter · Coming soon'}</span></p>`;
 
 const newsletter = (lang, pillar) => {
   const t = T[lang];
@@ -190,7 +180,7 @@ const nav = (lang, alt, current) => {
       <a class="mh-write mh-tools-link" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"><span class="mh-new">${lang === 'fr' ? 'Nouveau' : 'New'}</span>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a>
       <a class="mh-write" href="${PAGES.write[lang]}">${esc(t.write)}</a>
       <span class="mh-lang"><a href="${alt.fr}"${lang === 'fr' ? ' aria-current="true"' : ''}>FR</a><a href="${alt.en}"${lang === 'en' ? ' aria-current="true"' : ''}>EN</a></span>
-      <a class="mh-sub" href="${nl}">${m.sub}</a>
+      <span class="mh-sub mh-soon" role="status">${m.sub} · ${lang === 'fr' ? 'Bientôt' : 'Soon'}</span>
       <button class="mh-burger" type="button" aria-expanded="false" aria-controls="mh-menu" aria-label="${menuLbl}"><span class="mh-burger-ico" aria-hidden="true"></span><span class="mh-burger-txt">${menuLbl}</span></button>
     </div>
   </div>
