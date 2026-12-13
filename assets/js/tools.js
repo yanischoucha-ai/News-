@@ -125,6 +125,8 @@
   on('#t-copy', function () {
     var p = new URLSearchParams(); root.querySelectorAll('input[name]').forEach(function (e) { p.set(e.name, e.value); });
     var url = location.origin + location.pathname + '?' + p.toString(), msg = root.querySelector('#t-msg');
+    if (!msg) return;
+    if (!navigator.clipboard || !navigator.clipboard.writeText) { msg.textContent = url; return; }
     navigator.clipboard.writeText(url).then(function () { msg.textContent = fr ? 'Lien copié' : 'Link copied'; }, function () { msg.textContent = url; });
   });
   on('#t-print', function () { window.print(); });
