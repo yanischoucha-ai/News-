@@ -12,6 +12,15 @@ Le propriétaire a donné l'autorisation permanente d'utiliser tous les outils d
 3. Page bloquée : citer ce qui est lu ailleurs, le dire dans l'article et le journal, ne rien inventer.
 4. Le manager relit à la source, chaque jour, les articles marqués « NON VÉRIFIÉ » du journal avant toute autre initiative.
 
+
+## Faire revenir les lecteurs : actualité et annonces (décision du propriétaire, 13 déc. 2026)
+Objectif : que les lecteurs reviennent souvent sur Marge Brief parce qu'ils y trouvent ce qui arrive et ce qui change, pas seulement un article trouvé une fois sur Google.
+1. **Chaque article s'appuie sur une actualité datée et annonce la suite** : dans le corps (pas dans un bloc promotionnel), une phrase factice-free « Prochaine date à surveiller : … (source) » quand une échéance ou une décision connue suit (taux, loi, tarif, date limite). Jamais de date inventée : source vérifiée ou rien.
+2. **Pages vivantes** : le manager entretient, à partir de `docs/ECHEANCES.md`, une page d'agenda par marché, « Échéances à venir » (FR) et « Upcoming deadlines » (EN) : date, qui est concerné, ce qu'il faut faire, lien vers l'article qui le détaille, date de dernière vérification. Initiative prioritaire des prochains passages du manager : la créer (HTML sobre dans le style du site, schéma d'événements inutile, ajout au menu, au sitemap et au maillage interne), puis la mettre à jour à chaque passage (une échéance passée est retirée ou archivée, une nouvelle est ajoutée avec sa source).
+3. **Mises à jour visibles** : quand une actualité change un ancien article, le mettre à jour (« Mis à jour le … : ce qui a changé ») plutôt que d'en écrire un nouveau ; c'est ce qui donne une raison de revenir.
+4. **Le manager chaque semaine** (dimanche) : liste dans son bilan les 3 échéances ou annonces de la semaine suivante, et vérifie que chacune a un article ou une mise à jour programmée par la veille.
+5. Pas de promesse de trafic ni de newsletter ou de service tiers sans décision du propriétaire (inscription, dépense).
+
 ## Durée du mois et budget : le manager pilote (décision du propriétaire, 13 déc. 2026)
 Le propriétaire autorise l'usage de Firecrawl pour ce projet, à condition que les crédits **durent jusqu'au renouvellement du 4 janv. 2027** et que le site tourne sans lui, sans interruption, tous les jours. Cette règle remplace les anciens plafonds (25 par jour, 775 par cycle, répartition 16/5/4) là où ils la contredisent.
 1. **Budget** : solde estimé au 13 déc. : environ 860 crédits (910 au 6 déc. moins les consommations du journal) ; à recaler avec le tableau de bord quand le propriétaire le montre. Rythme cible : solde ÷ jours restants (environ 38 par jour). Chaque tâche vise une lecture utile, pas un maximum : 7 h jusqu'à 18, manager jusqu'à 10, veille jusqu'à 5, audit jusqu'à 5.
