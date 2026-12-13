@@ -16,6 +16,9 @@ const TXT = {
   en: { list: 'Community voices', listDesc: 'Pieces by independent authors: real cases, numbers, field notes. Reviewed by the editorial team before publication.', by: 'By', site: 'Author’s site', note: 'By an independent author, reviewed by the newsroom before publication; it represents its author. Links are marked “nofollow”.', report: 'Report this piece', back: '← Community voices', empty: 'The first pieces are coming. You can write yours.', write: 'Write a piece', min: 'min read', locale: 'en-US', home: 'Home', writeUrl: '/en/author-area', reuse: '/en/content-reuse' },
 };
 const esc = MD.esc;
+function safeAuthorUrl(value) {
+  try { const u = new URL(String(value || '')); return (u.protocol === 'https:' || u.protocol === 'http:') && !u.username && !u.password ? u.href : ''; } catch (_) { return ''; }
+}
 
 async function sb(query) {
   const r = await fetch(`${SB_URL}/rest/v1/marge_posts?${query}`, { headers: { apikey: SB_KEY, Authorization: `Bearer ${SB_KEY}` } });
@@ -64,15 +67,16 @@ module.exports = async (req, res) => {
       const rows = await sb(`select=title,summary,body,author_name,author_bio,author_url,slug,published_at,updated_at,lang&status=eq.approved&lang=eq.${lang}&slug=eq.${encodeURIComponent(String(q.slug).slice(0, 80))}&limit=1`);
       const p = rows[0];
       if (!p) { res.statusCode = 404; return res.send(page(lang, origin, { title: '404', desc: '', urlPath: BASE[lang], robots: 'noindex', main: `<main class="s-page"><h1>404</h1><p><a href="${BASE[lang]}">${t.back}</a></p></main>` })); }
+      const authorUrl = safeAuthorUrl(p.author_url);
       const mins = Math.max(1, Math.round(MD.words(p.body) / 220));
       const desc = p.summary || p.body.replace(/\s+/g, ' ').slice(0, 155);
       const urlPath = `${BASE[lang]}/${p.slug}`;
       const main = `<main class="s-page tr-post"><p class="tr-back"><a href="${BASE[lang]}">${t.back}</a></p>
 <article><h1>${esc(p.title)}</h1>
-<p class="tr-meta">${t.by} <strong>${esc(p.author_name)}</strong> · <time datetime="${p.published_at}">${fmt(p.published_at, lang)}</time> · ${mins} ${t.min}</p>
+<p class="tr-meta">${t.by} <strong>${esc(p.author_name)}</strong> · <time datetime="${esc(p.published_at)}">${fmt(p.published_at, lang)}</time> · ${mins} ${t.min}</p>
 ${p.summary ? `<p class="s-intro">${esc(p.summary)}</p>` : ''}
 <div class="article-body tr-body">${MD.render(p.body)}</div>
-<aside class="tr-author"><strong>${esc(p.author_name)}</strong>${p.author_bio ? `<p>${esc(p.author_bio)}</p>` : ''}${p.author_url ? `<p><a href="${esc(p.author_url)}" rel="nofollow ugc sponsored noopener" target="_blank">${t.site}</a></p>` : ''}</aside>
+<aside class="tr-author"><strong>${esc(p.author_name)}</strong>${p.author_bio ? `<p>${esc(p.author_bio)}</p>` : ''}${authorUrl ? `<p><a href="${esc(authorUrl)}" rel="nofollow ugc sponsored noopener" target="_blank">${t.site}</a></p>` : ''}</aside>
 <p class="tr-note">${t.note} <a href="${t.reuse}">${t.report}</a></p></article></main>`;
       const jsonld = { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: desc, inLanguage: t.locale, datePublished: p.published_at, dateModified: p.updated_at, author: { '@type': 'Person', name: p.author_name }, mainEntityOfPage: origin + urlPath, publisher: { '@type': 'Organization', name: 'Marge Brief' } };
       res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=3600');
