@@ -103,7 +103,7 @@ function fmt(date, lang) {
 }
 
 // ── Partials ─────────────────────────────────────────────────────────────────
-const nlForm = (lang) => `<p class="s-soon"><span class="s-pill" role="status">${lang === 'fr' ? 'Newsletter · Bientôt' : 'Newsletter · Coming soon'}</span></p>`;
+const nlForm = (lang) => `<p class="s-soon"><span class="s-pill" role="status">${lang === 'fr' ? 'La lettre de la semaine : premier numéro à paraître.' : 'The weekly letter: first issue coming soon.'}</span></p>`;
 
 const newsletter = (lang, pillar) => {
   const t = T[lang];
@@ -180,7 +180,7 @@ const nav = (lang, alt, current) => {
       <a class="mh-write mh-tools-link" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"><span class="mh-new">${lang === 'fr' ? 'Nouveau' : 'New'}</span>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a>
       <a class="mh-write" href="${PAGES.write[lang]}">${esc(t.write)}</a>
       <span class="mh-lang"><a href="${alt.fr}"${lang === 'fr' ? ' aria-current="true"' : ''}>FR</a><a href="${alt.en}"${lang === 'en' ? ' aria-current="true"' : ''}>EN</a></span>
-      <span class="mh-sub mh-soon" role="status">${m.sub} · ${lang === 'fr' ? 'Bientôt' : 'Soon'}</span>
+      <span class="mh-sub mh-soon" role="status">${m.sub}, ${lang === 'fr' ? 'à paraître' : 'coming soon'}</span>
       <button class="mh-burger" type="button" aria-expanded="false" aria-controls="mh-menu" aria-label="${menuLbl}"><span class="mh-burger-ico" aria-hidden="true"></span><span class="mh-burger-txt">${menuLbl}</span></button>
     </div>
   </div>
@@ -188,7 +188,7 @@ const nav = (lang, alt, current) => {
     <div class="mh-nav-in">
       <a class="mh-nav-home" href="/${lang}"${current === 'home' ? ' aria-current="page"' : ''}>${esc(t.latest)}</a>
       ${cats}
-      <div class="mh-nav-extra"><a class="mh-nav-tools" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"${current === 'tools' ? ' aria-current="page"' : ''}><span class="mh-new">${lang === 'fr' ? 'Nouveau' : 'New'}</span>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><span class="mh-soon">${m.sub} · ${lang === 'fr' ? 'Bientôt' : 'Soon'}</span></div>
+      <div class="mh-nav-extra"><a class="mh-nav-tools" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"${current === 'tools' ? ' aria-current="page"' : ''}><span class="mh-new">${lang === 'fr' ? 'Nouveau' : 'New'}</span>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><span class="mh-soon">${m.sub}, ${lang === 'fr' ? 'à paraître' : 'coming soon'}</span></div>
     </div>
   </nav>
 </header>

@@ -1009,14 +1009,8 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
 .article-related .ar-q{display:block;font-weight:700;line-height:1.35}.article-related .ar-t{display:block;margin-top:.2rem;font-size:.82em;opacity:.7;line-height:1.35;font-weight:400}
 
 /* Pastille « bientôt » (newsletter pas encore ouverte) */
-.s-pill, .mh-soon { display: inline-block; padding: .35rem .9rem; border-radius: 999px; background: rgba(0,0,0,.06); color: inherit; font-weight: 600; font-size: .85rem; letter-spacing: .01em; border: 1px dashed currentColor; opacity: .8; cursor: default; }
-.s-soon { margin: .8rem 0 0; }
-.mh .mh-soon { color: #4b4b4b; background: #eee; border: 1px dashed #8a8a8a; opacity: 1; white-space: nowrap; }
-@media (max-width: 640px) { .mh .mh-soon { font-size: .68rem; padding: .25rem .55rem; } }
-.mh .mh-sub.mh-soon, .mh .mh-soon { color: #4b4b4b !important; -webkit-text-fill-color: #4b4b4b; }
+/* Newsletter à paraître : mention sobre, style journal */
+.mh .mh-soon, .mh .mh-sub.mh-soon { display: inline-block; background: none !important; border: 0 !important; box-shadow: none; padding: 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: .9rem; color: #6b6b6b !important; -webkit-text-fill-color: #6b6b6b; white-space: nowrap; cursor: default; }
 @media (max-width: 640px) { .mh-tools > .mh-soon { display: none; } }
-/* Pastille newsletter : très visible */
-.mh .mh-soon, .mh .mh-sub.mh-soon { background: var(--ac, #0a7d3c) !important; color: #fff !important; -webkit-text-fill-color: #fff; border: 2px solid var(--ac, #0a7d3c) !important; font-weight: 800; font-size: .95rem; padding: .45rem 1.05rem; box-shadow: 0 0 0 4px rgba(10,125,60,.18); animation: soon-pulse 2s ease-in-out infinite; }
-.s-pill { background: var(--ac, #0a7d3c); color: #fff; border: 2px solid var(--ac, #0a7d3c); font-weight: 800; font-size: 1.25rem; padding: .7rem 1.6rem; box-shadow: 0 0 0 6px rgba(10,125,60,.18); animation: soon-pulse 2s ease-in-out infinite; opacity: 1; }
-@keyframes soon-pulse { 50% { box-shadow: 0 0 0 9px rgba(10,125,60,0); } }
-@media (prefers-reduced-motion: reduce) { .mh .mh-soon, .s-pill { animation: none; } }
+.s-soon { margin: 1rem 0 0; padding-top: .6rem; border-top: 1px solid currentColor; }
+.s-pill { font-family: var(--serif); font-style: italic; font-size: 1rem; font-weight: 400; opacity: .8; }

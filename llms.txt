@@ -130,4 +130,3 @@ Marge Brief is published by AlturaCom (https://alturacom-production.odoo.com), a
 
 ## Reuse and citation
 - [Citing and reusing our articles](https://www.margebrief.com/en/content-reuse): short quotations with attribution and a link to the source are welcome.
-
