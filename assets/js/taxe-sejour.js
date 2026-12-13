@@ -19,12 +19,13 @@
     return a;
   }
   function perNight(base) { var parts = adds().map(function (a) { return [a[0], r2(base * a[1])]; }); return { base: base, parts: parts, total: r2(base + parts.reduce(function (s, p) { return s + p[1]; }, 0)) }; }
+  function effectiveRate() { return Math.min(5, n('rate')); }
   function baseFor(cat) {
     if (cat !== 'nc') return cat === $('cat').value ? n('tarif') : MAX[cat];
     var people = n('adults') + n('minors'), nights = n('nights');
     if (!people || !nights) return 0;
     var cost = n('price') / nights / people;
-    return Math.min(r2(cost * Math.min(5, n('rate')) / 100), n('cap') || MAX.p);
+    return Math.min(r2(cost * effectiveRate() / 100), n('cap') || MAX.p);
   }
   function show() {
     var cat = $('cat').value, nc = cat === 'nc', paris = $('zone').value === 'paris';
@@ -37,9 +38,9 @@
     var h = '<div class="calc-cards"><div class="calc-card"><span>Par adulte et par nuit</span><strong>' + eur(pn.total) + '</strong></div><div class="calc-card"><span>Total à facturer pour le séjour</span><strong>' + eur(total) + '</strong></div></div>';
     h += '<table class="calc-table"><caption>Détail par adulte et par nuit</caption>';
     if (nc) {
-      var people = adults + n('minors'), cost = n('price') / nights / people, raw = r2(cost * n('rate') / 100);
+      var people = adults + n('minors'), cost = n('price') / nights / people, raw = r2(cost * effectiveRate() / 100);
       h += '<tr><th scope="row">Coût de la nuitée par personne (' + eur(n('price')) + ' ÷ ' + nights + ' nuits ÷ ' + people + ' voyageurs)</th><td>' + eur(cost) + '</td></tr>';
-      h += '<tr><th scope="row">Taxe de séjour : ' + String(n('rate')).replace('.', ',') + ' % de ce coût' + (raw > b ? ', plafonnée à ' + eur(b) : '') + '</th><td>' + eur(b) + '</td></tr>';
+      h += '<tr><th scope="row">Taxe de séjour : ' + String(effectiveRate()).replace('.', ',') + ' % de ce coût' + (raw > b ? ', plafonnée à ' + eur(b) : '') + '</th><td>' + eur(b) + '</td></tr>';
     } else h += '<tr><th scope="row">Taxe de séjour (' + LAB[cat] + ')</th><td>' + eur(b) + '</td></tr>';
     pn.parts.forEach(function (p) { h += '<tr><th scope="row">' + p[0] + '</th><td>' + eur(p[1]) + '</td></tr>'; });
     h += '<tr class="calc-sum"><th scope="row">Total par adulte et par nuit</th><td>' + eur(pn.total) + '</td></tr></table>';
