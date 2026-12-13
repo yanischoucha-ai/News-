@@ -2,6 +2,14 @@
 
 Source unique de vérité pour les 7 tâches planifiées (une par jour de semaine, 7h00 Paris). Chaque exécution produit **2 articles : 1 FR + 1 EN**, avec pour objectif d'être les meilleurs articles possibles sur leur sujet : plus utiles, plus précis et mieux sourcés que ce que le lecteur trouve en première page de Google.
 
+
+## Autonomie des tâches : jamais d'attente d'autorisation (décision du propriétaire, 13 déc. 2026)
+Le propriétaire a donné l'autorisation permanente d'utiliser tous les outils du projet. Aucune tâche (7 h, manager, veille, audit) n'attend une permission ni ne s'arrête sur un refus de lecture :
+1. Lire une page : WebFetch/agent web-fetch d'abord ; si la réponse est PROVENANCE_REQUIRED, refus ou absence de réponse, **ne pas réessayer** : lire l'URL exacte avec `firecrawl_scrape` (markdown, onlyMainContent), dans le budget Firecrawl ci-dessous. Jamais `firecrawl_search`, `firecrawl_agent` ni Alexandria.
+2. Rechercher : WebSearch (gratuit) d'abord pour trouver les URL et les extraits.
+3. Si une page reste illisible (blocage du site), citer ce qui est lu ailleurs et le dire dans l'article et le journal ; ne rien inventer.
+4. Le manager relit à la source, chaque jour, les articles marqués « NON VÉRIFIÉ » du journal (5 crédits au plus), avant toute autre initiative.
+
 ## Cap fixé par le propriétaire (30 nov. 2026 — hyper important)
 
 Toujours des articles de qualité : c'est ce qui paye à court et à long terme. Le but est d'avoir du trafic, pour promouvoir gratuitement ses applications et potentiellement gagner de l'argent avec le site.
