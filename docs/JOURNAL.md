@@ -121,3 +121,4 @@ Une ligne par jour, factuelle. Tenu par le manager de 8h.
 - 2026-12-13 (demande du propriétaire) : bouton newsletter remplacé par une pastille « Newsletter · Bientôt » / « Coming soon » (en-tête et bloc newsletter, FR et EN), formulaire d'e-mail retiré (scripts/build-site.js, journal.css). 128 pages régénérées.
 - 2026-12-13 : déploiements Vercel en échec depuis 19 h 30 (ignoreCommand en exit 128 : commit précédent absent du clone partiel). vercel.json corrigé : si le commit précédent est introuvable, Vercel construit. Déploiement OK, pastille newsletter « Bientôt » en ligne. Firecrawl : 0 crédit.
 - 2026-12-13 : mention newsletter rendue sobre (demande du propriétaire) : italique serif gris, sans pastille ni animation ; en-tête « Newsletter, à paraître », bloc « La lettre de la semaine : premier numéro à paraître. » (EN : coming soon).
+- 2026-12-13 : newsletter à venir, puce discrète sans-serif (DA du site, plus de style journal italique). Firecrawl : 0 crédit.
