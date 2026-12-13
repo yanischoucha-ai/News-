@@ -657,5 +657,25 @@
       "fr": "Calculatrice et fournitures de bureau posées sur un bureau",
       "en": "Calculator and office supplies on a desk"
     }
+  },
+  "/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026.html": {
+    "photo": "photo-1686061592689-312bbfb5c055",
+    "page": "https://unsplash.com/photos/a-computer-screen-with-a-bar-chart-on-it-yqaskj8lQBE",
+    "author": "1981 Digital",
+    "authorUrl": "https://unsplash.com/@1981digital",
+    "alt": {
+      "fr": "Un écran d'ordinateur affichant un tableau de bord d'analyse avec un graphique en barres",
+      "en": "A computer screen showing an analytics dashboard with a bar chart"
+    }
+  },
+  "/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026.html": {
+    "photo": "photo-1599658880436-c61792e70672",
+    "page": "https://unsplash.com/photos/person-using-macbook-pro-on-black-table-eveI7MOcSmw",
+    "author": "Myriam Jessier",
+    "authorUrl": "https://unsplash.com/@mjessier",
+    "alt": {
+      "fr": "Une personne consulte un rapport Google Analytics sur un MacBook Pro",
+      "en": "A person reviewing an analytics overview report on a MacBook Pro"
+    }
   }
 }

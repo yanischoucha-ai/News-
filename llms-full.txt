@@ -4,6 +4,152 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Quel taux d'engagement viser, 6,2 % ou 0,45 % ?
+
+URL: https://www.margebrief.com/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026
+Language: fr
+Published: 2026-12-13
+Updated: 2026-12-13
+Publisher: Marge Brief
+
+L'essentiel Les benchmarks d'engagement de Buffer (médiane, 52 millions de posts) et de Socialinsider (moyenne sur abonnés) ne mesurent pas la même chose : sur Instagram, 5,5 % contre 0,45 %. Le seul repère fiable est la médiane de vos propres posts, calculée avec une formule fixe.
+
+Un fondateur qui prépare ses objectifs 2027 tape « bon taux d'engagement Instagram » et tombe sur 5,5 % chez l'un, 0,45 % chez l'autre. Les deux chiffres sont publiés cette année, par deux éditeurs d'outils de suivi qui analysent des dizaines de millions de posts. Aucun des deux ne ment. Ils ne mesurent simplement pas la même chose, et l'écart de 1 à 12 vient presque entièrement de la formule.
+
+## Un même post, trois taux d'engagement
+
+Prenons un exemple inventé pour la démonstration, à remplacer par vos chiffres : un compte Instagram de 5 000 abonnés publie un post qui atteint 1 200 personnes et recueille 66 interactions (j'aime, commentaires, partages, enregistrements), dont 48 j'aime et commentaires.
+
+- Interactions ÷ portée : 66 ÷ 1 200 = 5,5 %.
+
+- Interactions ÷ abonnés : 66 ÷ 5 000 = 1,32 %.
+
+- J'aime et commentaires seuls ÷ abonnés : 48 ÷ 5 000 = 0,96 %.
+
+Le post est le même, le taux va de 0,96 % à 5,5 %. Ce simple jeu de définitions explique déjà l'essentiel de l'écart entre les deux benchmarks.
+
+## Buffer : 52 millions de posts, une médiane, un panel de clients de Buffer
+
+L'étude publiée par Buffer le 5 mars 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) porte sur plus de 52 millions de posts et plus de 200 000 comptes, collectés de janvier 2024 à décembre 2025. Elle donne des taux d'engagement médians pour 2025 : environ 6,2 % pour LinkedIn, 5,6 % pour Facebook, 5,5 % pour Instagram, 4,6 % pour TikTok, 3,6 % pour Threads et 2,5 % pour X. Sur un an, Instagram recule d'environ 26 %, LinkedIn d'environ 5 %, X progresse d'environ 44 %.
+
+Trois réserves, que Buffer écrit lui-même ou que la lecture du texte révèle. Les comptes sont ceux qui utilisent Buffer : « ce n'est pas une vue complète d'un réseau », dit l'éditeur, et la composition du panel peut peser plus sur une médiane que la performance réelle d'une plateforme. La définition du taux flotte : l'article parle d'engagements divisés par la portée, la page de synthèse de la même étude écrit (j'aime + commentaires + partages + enregistrements) ÷ abonnés × 100. Et Buffer prévient qu'une baisse de taux ne signifie pas qu'une plateforme décline.
+
+## Socialinsider : une moyenne sur les abonnés, et une page qui se contredit
+
+La page « 2026 Social Media Benchmarks » (https://www.socialinsider.io/social-media-benchmarks) de Socialinsider, modifiée pour la dernière fois le 4 novembre 2026, publie des moyennes et non des médianes, rapportées aux abonnés. Au troisième trimestre 2026 : 2,50 % pour TikTok, 0,45 % pour Instagram, 0,13 % pour Facebook, 0,10 % pour X. Pour 2025 : 3,70 % pour TikTok, 0,48 % pour Instagram, 0,15 % pour Facebook, 0,12 % pour X. LinkedIn n'est pas couvert par cette page.
+
+Lecture critique : la page annonce 70 millions de posts dans son introduction et 198 millions de posts de 1,16 million de comptes de marques dans un encadré. Elle avertit aussi que chaque plateforme compte les vues à sa façon. Et le taux de TikTok y apparaît à 3,70 % dans un tableau et 3,73 % dans le texte. Ce n'est pas grave pour un ordre de grandeur, mais cela suffit à interdire de citer ces chiffres à la décimale dans un rapport à votre direction.
+
+Instagram donne le meilleur exemple : 5,5 % chez Buffer (médiane, panel Buffer, probablement rapporté à la portée) contre 0,45 % chez Socialinsider (moyenne, rapportée aux abonnés, avec des interactions comptées différemment). Personne n'a tort, personne ne compare la même grandeur.
+
+## 38 millions de membres LinkedIn en France ne sont pas 38 millions de lecteurs
+
+Pour un éditeur de SaaS français qui choisit où publier, un autre chiffre circule : l'audience publicitaire. Le rapport Digital 2026 France (https://datareportal.com/reports/digital-2026-france) de DataReportal (données de fin 2025, tirées des outils publicitaires des plateformes) donne 38,0 millions de membres LinkedIn, soit 57 % de la population, contre 28,2 millions pour Instagram, 31,5 millions pour Facebook, 23,4 millions pour TikTok (18 ans et plus seulement) et 51,5 millions pour YouTube.
+
+Le rapport précise que les chiffres LinkedIn portent sur des membres inscrits, pas sur des utilisateurs actifs mensuels, et que ces audiences publicitaires ne sont pas des personnes uniques. Un compte LinkedIn dormant depuis 2019 compte pour un membre. Pour un fondateur qui vend à des directeurs financiers ou des responsables RH, le vrai calcul est donc plus étroit : combien de vos acheteurs ouvrent LinkedIn chaque semaine, pas combien de comptes existent. Ce nombre, aucun des trois rapports ne le donne.
+
+## Votre repère : la médiane de vos dix derniers posts
+
+La décision à prendre cette semaine est de ne pas inscrire un benchmark externe comme objectif 2027. Prenez plutôt vos 10 derniers posts sur une plateforme, calculez pour chacun les interactions divisées par la portée (ou les impressions, si votre outil ne donne que cela), puis relevez la médiane. Refaites le calcul sur les 10 posts précédents. Si la médiane monte de trimestre en trimestre avec la même formule, vous progressez, quel que soit le chiffre du voisin.
+
+Si vous devez absolument vous situer, ne rapprochez que des chiffres qui partagent la même formule : médiane contre médiane, abonnés contre abonnés. Buffer lui-même qualifie ses résultats de « tendances plutôt que de règles ».
+
+## Sources
+
+- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
+
+- 2026 Social Media Benchmarks (https://www.socialinsider.io/social-media-benchmarks) — Socialinsider, 2026-11-04
+
+- Digital 2026: France (https://datareportal.com/reports/digital-2026-france) — DataReportal, 2025-11
+
+## Les questions qu'on se pose en lisant ces chiffres
+
+### Quel est un bon taux d'engagement sur LinkedIn ?
+
+Buffer donne une médiane d'environ 6,2 % en 2025 sur son panel, mais la formule n'est pas celle de tous les outils. Le bon repère est la médiane de vos propres posts, calculée avec la même formule d'un trimestre à l'autre.
+
+### Comment calculer le taux d'engagement d'un post ?
+
+Interactions divisées par la portée (ou par les abonnés, selon l'outil), multipliées par 100. Le même post peut donner 0,96 % ou 5,5 % selon le dénominateur et les interactions comptées.
+
+### Pourquoi le taux d'engagement baisse-t-il sur Instagram ?
+
+Buffer constate une baisse d'environ 26 % de la médiane entre 2024 et 2025 et précise qu'une baisse de taux ne signifie pas que la plateforme décline : la composition du panel et les formats comptent.
+
+taux d'engagementbenchmarksréseaux sociauxSaaS B2BLinkedIn
+
+Citer cet article : Source : « Quel taux d'engagement viser, 6,2 % ou 0,45 % ? », Marge Brief, 13 décembre 2026, https://www.margebrief.com/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026
+
+---
+
+# What LinkedIn's AI Comment Crackdown Means for SaaS Founders
+
+URL: https://www.margebrief.com/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026
+Language: en
+Published: 2026-12-13
+Updated: 2026-12-13
+Publisher: Marge Brief
+
+The short version LinkedIn says suspected AI comments now get fewer views (over 20% fewer in testing, per a post by its chief product officer relayed on Nov. 15, 2026). There is no public definition of an AI comment and no rollout date. A hand-written reply routine costs about 66 minutes a week at the placeholder volumes used here.
+
+On November 15, 2026, Social Media Today reported that LinkedIn had updated the classifiers that score comments, so that comments it suspects were written by AI get less exposure in the feed. The source is a post by Hari Srinivasan, LinkedIn's chief product officer, who wrote that testing already showed "a >20% reduction in views of slop comments" and that the change would reach everyone "soon". A SaaS founder who built a daily routine around pasted-in or auto-generated comments has a real decision to make this month.
+
+## What LinkedIn said, and what only the press concluded
+
+Two things are on the record. The first is the quote above, relayed by Social Media Today (https://www.socialmediatoday.com/news/linkedin-cracks-down-on-ai-generated-comments/): a test result, measured on comments judged to be slop, not on a profile's overall reach. The second is background from July and August. Fortune reported on July 31 (https://fortune.com/2026/07/31/linkedin-seems-like-ai-slop-button-billions-automated-comments-attempts/) that LinkedIn had added a "Seems like AI slop" button and that Srinivasan described "hundreds of thousands of automated slop comment attempts every day". Fortune's August 25 follow-up (https://www.fortune.com/2026/08/25/1-million-people-clicked-linkedin-ai-slop/) counted more than one million clicks on the button in its first two weeks, and relayed a LinkedIn figure of 40% fewer views on content the platform classified as slop compared with a few weeks earlier.
+
+Now the gaps. LinkedIn has published no definition of an "AI comment"; the detector works on suspicion. Social Media Today says such comments are re-ranked rather than deleted, which is the reporter's reading of the post. The two outlets even disagree on what happened to the "enhance your post" tool: Fortune says it was removed in favor of a proofreading function, Social Media Today says it was relabeled as a proofreader. I could not open Srinivasan's original LinkedIn post, so every LinkedIn quote in this article comes through those pages. Treat the exact wording as unconfirmed until you read the post yourself.
+
+## Where a founder's routine is exposed
+
+The change targets comments, and a founder's comments do two jobs. They answer readers on the founder's own posts, and they put the founder's name under other people's posts. The second job is where tools that draft a reply for every post in your feed are most tempting, and it is also where a classifier hunting for templated text will look first. A short, generic reply ("Great insight, thanks for sharing!") is the pattern the button was built to catch, whether a person or a script typed it.
+
+There is a fair reading in which nothing changes for you. Srinivasan said in the Fortune piece that using AI "isn't always bad", and LinkedIn kept a proofreading tool. A founder who writes a comment and lets a tool fix the grammar is not the target. A founder who clicks "generate reply" forty times a week is closer to it. No source I read says where a classifier draws the line between those two, and the false-positive rate is unpublished.
+
+## Sixty-six minutes a week, with your own numbers swapped in
+
+The honest alternative to automation is a budget you can actually keep. Buffer's 2026 engagement study (https://buffer.com/resources/state-of-social-media-engagement-2026/), published March 5 and covering more than 52 million posts from over 200,000 accounts, found that on LinkedIn about 83% of profiles did better when the author replied to comments, with a reported lift of about 30%. Buffer is explicit that this is observational: the causal arrow could point either way, since active accounts may simply reply more. It is a reason to try, not a promise.
+
+Here is a budget with assumptions you should replace. Say you publish 3 posts a week and each draws 6 comments (a placeholder, check your own analytics). That is 18 replies. At about 2 minutes each, written by hand, you spend 36 minutes. Add 10 comments a week under other people's posts at about 3 minutes each, 30 minutes. Total: 66 minutes. If your own numbers are 4 posts and 10 comments each, the reply side becomes 40 replies and 80 minutes, and you have to cut something, probably the outside comments, since replies on your own posts are the ones Buffer measured.
+
+## Posts that earn a comment worth answering
+
+A founder who cannot think of anything to say usually reaches for a machine at the comment box, because the empty box is the pain. The cure sits upstream: a post that asks a specific question, or states a number someone can disagree with, produces comments you can answer in your own voice in two minutes. If the blocker is deciding what to publish and for whom, a free strategy analysis can set the plan. Maya Pilot, a tool we publish, reads your website and proposes a content strategy in three stages, split roughly 70% attract, 20% engage, 10% convert; its free analysis (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026&utm_content=free-strategy-analysis) takes about two minutes and needs no account. As of this writing its page lists post writing as in the works and publishing as Instagram only, so treat it as a planning aid, not a LinkedIn tool.
+
+## What nobody has measured yet
+
+No independent study I could find measures the effect of the November change on a small SaaS founder's reach. The >20% figure is LinkedIn's own, from a test, on comments it labeled slop. Pangram, the detection vendor cited by Fortune, says more than 40% of long LinkedIn posts it scanned looked fully AI-generated; that is a vendor's count of its own detector's output. Before you change anything, log your comment impressions and replies for two weeks, then compare against the two weeks after the rollout reaches your account. The rollout date has not been announced.
+
+## Sources
+
+- LinkedIn Cracks Down on AI-Generated Comments (https://www.socialmediatoday.com/news/linkedin-cracks-down-on-ai-generated-comments/) — Social Media Today, 2026-11-15
+
+- LinkedIn adds a "Seems like AI slop" button (https://fortune.com/2026/07/31/linkedin-seems-like-ai-slop-button-billions-automated-comments-attempts/) — Fortune, 2026-07-31
+
+- More than 1 million people have clicked LinkedIn's AI slop button (https://www.fortune.com/2026/08/25/1-million-people-clicked-linkedin-ai-slop/) — Fortune, 2026-08-25
+
+- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
+
+## Questions founders are asking about the change
+
+### Does LinkedIn delete comments it thinks are AI-written?
+
+According to Social Media Today's reading of LinkedIn's announcement, suspected AI comments are re-ranked and shown less, not removed. LinkedIn has not published a definition of an AI comment.
+
+### Can I still use AI to help with LinkedIn comments?
+
+LinkedIn has not published a list of allowed uses. Its chief product officer said AI use is not always bad, and the platform kept a proofreading tool. Writing the comment yourself and checking the grammar is the lowest-risk reading.
+
+### Should I reply to every comment on my own posts?
+
+Buffer found about 83% of LinkedIn profiles did better when they replied, with a reported lift near 30%, but the data is observational and cannot prove replying causes the lift. Test it on your own posts for two weeks.
+
+LinkedInSaaSAI commentsalgorithmfounder-led marketing
+
+Cite this article : Source: “What LinkedIn's AI Comment Crackdown Means for SaaS Founders”, Marge Brief, December 13, 2026, https://www.margebrief.com/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026
+
+---
+
 # Facture payée à 60 jours : la trésorerie que ça immobilise
 
 URL: https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026
