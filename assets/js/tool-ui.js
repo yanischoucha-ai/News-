@@ -12,9 +12,11 @@
   var l = document.createElement('span'), val = document.createElement('strong'), see = document.createElement('em');
   see.textContent = fr ? 'Voir le détail' : 'See details'; bar.append(l, val, see);
   var visible = false, past = false;
-  function draw() { var k = key(); if (k) { l.textContent = k[0].textContent; val.textContent = k[1].textContent; } bar.hidden = visible || past || !k; }
+  function draw() { var k = key(); if (k && (!k[0] || !k[1])) k = null; if (k) { l.textContent = k[0].textContent; val.textContent = k[1].textContent; } bar.hidden = visible || past || !k; }
   new IntersectionObserver(function (es) { visible = es[0].isIntersecting; past = !visible && es[0].boundingClientRect.top < 0; draw(); }).observe(out);
   root.addEventListener('input', function () { setTimeout(draw, 0); });
+  root.addEventListener('change', function () { setTimeout(draw, 0); });
+  root.addEventListener('click', function () { setTimeout(draw, 0); });
 })();
 /* Sur grand écran, les volets d'hypothèses sont ouverts d'office. */
 (function () { if (window.matchMedia && matchMedia('(min-width: 60rem)').matches) Array.prototype.forEach.call(document.querySelectorAll('.calc-form .tk-fold'), function (d) { d.open = true; }); })();
