@@ -114,7 +114,7 @@ const newsletter = (lang, pillar) => {
 <h2>${esc(title)}</h2>
 <p class="s-lead">${esc(lead)}</p>
 ${nlForm(lang, 'box', t.nlCta, pillar)}
-<p class="s-form-note">${esc(t.note)}</p>
+
 </div></section>`;
 };
 
@@ -126,7 +126,7 @@ const hero = (lang, gateway) => {
 <h1>${esc(t.heroH1)}</h1>
 <p class="s-hero-sub">${esc(t.heroSub)}</p>
 ${nlForm(lang, 'hero', t.heroCta)}
-<p class="s-form-note">${esc(t.note)}</p>
+
 <ul class="s-proof">${t.proof.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
 ${gateway ? `<p class="s-hero-alt">${esc(t.gatewayLabel)} <a href="/${other}">${esc(t.gateway)}</a></p>` : ''}
 </div></header>`;
@@ -188,7 +188,7 @@ const nav = (lang, alt, current) => {
     <div class="mh-nav-in">
       <a class="mh-nav-home" href="/${lang}"${current === 'home' ? ' aria-current="page"' : ''}>${esc(t.latest)}</a>
       ${cats}
-      <div class="mh-nav-extra"><a class="mh-nav-tools" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"${current === 'tools' ? ' aria-current="page"' : ''}><span class="mh-new">${lang === 'fr' ? 'Nouveau' : 'New'}</span>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><a class="mh-nav-cta" href="${nl}">${m.sub}</a></div>
+      <div class="mh-nav-extra"><a class="mh-nav-tools" href="/${lang}/${lang === 'fr' ? 'outils' : 'tools'}"${current === 'tools' ? ' aria-current="page"' : ''}><span class="mh-new">${lang === 'fr' ? 'Nouveau' : 'New'}</span>${lang === 'fr' ? 'Outils gratuits' : 'Free tools'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><span class="mh-soon">${m.sub} · ${lang === 'fr' ? 'Bientôt' : 'Soon'}</span></div>
     </div>
   </nav>
 </header>
@@ -272,7 +272,7 @@ function buildLangIndex(lang, published, schedule) {
 <a class="j-daily" href="#actu"><span class="j-daily-dot" aria-hidden="true"></span><strong>${esc(m.calH)}</strong><span class="j-daily-sub">${esc(m.dailySub)}</span></a>
 <div class="j-wrap"><div class="j-top">${leadHtml}<aside><h2 class="j-side-h"><span>${m.top}</span></h2>${side.map((a) => jItem(a, lang, false)).join('')}</aside></div></div>
 ${toolsSection(lang)}
-<section class="j-nl" id="newsletter"><div class="j-nl-in"><div><h2>${esc(m.nlH)}</h2><p>${esc(m.nlP)}</p></div><div>${nlForm(lang, 'home', t.nlCta)}<p class="s-form-note">${esc(t.note)}</p></div></div></section>
+<section class="j-nl" id="newsletter"><div class="j-nl-in"><div><h2>${esc(m.nlH)}</h2><p>${esc(m.nlP)}</p></div><div>${nlForm(lang, 'home', t.nlCta)}</div></div></section>
 <div class="j-wrap">${catSecs}</div>
 <div style="height:2.5rem"></div>`;
   wr(`${lang}/index.html`, shell({
