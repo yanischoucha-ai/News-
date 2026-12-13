@@ -5,7 +5,7 @@
   var nf = new Intl.NumberFormat(fr ? 'fr-FR' : 'en-US', { maximumFractionDigits: 1 });
   var cur = new Intl.NumberFormat(fr ? 'fr-FR' : 'en-US', { style: 'currency', currency: fr ? 'EUR' : 'USD', maximumFractionDigits: 0 });
   var pct = function (x) { return nf.format(x * 100) + ' %'; };
-  function v(n) { var e = root.querySelector('[name=' + n + ']'); var x = parseFloat(e && e.value); if (!e || !isFinite(x)) return 0; if (e.min !== '') x = Math.max(Number(e.min), x); if (e.max !== '') x = Math.min(Number(e.max), x); return x; }
+  function v(n) { var e = root.querySelector('[name=' + n + ']'); var x = parseFloat(e && e.value); if (!e || !isFinite(x)) return 0; if (e.min != null && e.min !== '') x = Math.max(Number(e.min), x); if (e.max != null && e.max !== '') x = Math.min(Number(e.max), x); return x; }
   function set(i, s) { root.querySelector('#o' + i).textContent = s; }
   var na = '–';
   function money2(x) { return new Intl.NumberFormat(fr ? 'fr-FR' : 'en-US', { style: 'currency', currency: fr ? 'EUR' : 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(x); }
@@ -120,7 +120,7 @@
   root.addEventListener('submit', function (e) { e.preventDefault(); });
   // lien partageable : les valeurs sont reprises depuis l'adresse
   var q = new URLSearchParams(location.search);
-  root.querySelectorAll('input[name]').forEach(function (e) { var x = q.get(e.name); if (x !== null && x.trim() !== '' && isFinite(Number(x))) { var value = Number(x); if (e.min !== '') value = Math.max(Number(e.min), value); if (e.max !== '') value = Math.min(Number(e.max), value); e.value = value; } });
+  root.querySelectorAll('input[name]').forEach(function (e) { var x = q.get(e.name); if (x !== null && x.trim() !== '' && isFinite(Number(x))) { var value = Number(x); if (e.min != null && e.min !== '') value = Math.max(Number(e.min), value); if (e.max != null && e.max !== '') value = Math.min(Number(e.max), value); e.value = value; } });
   function on(i, f) { var e = root.querySelector(i); if (e) e.addEventListener('click', f); }
   on('#t-copy', function () {
     var p = new URLSearchParams(); root.querySelectorAll('input[name]').forEach(function (e) { p.set(e.name, e.value); });
