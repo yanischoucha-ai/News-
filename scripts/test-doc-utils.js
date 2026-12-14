@@ -1,10 +1,10 @@
-const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const PDFLib=require('../assets/vendor/pdf-lib-1.17.1.min.js');
 const qrcode=require('../assets/vendor/qrcode-generator-1.4.4.js');
 const source=fs.readFileSync(path.join(__dirname,'../assets/js/mb-doc.js'),'utf8');
 const window={PDFLib},store={};
 const localStorage={getItem:k=>store[k]??null,setItem:(k,v)=>{store[k]=v},removeItem:k=>{delete store[k]}};
-vm.runInNewContext(source,{window,localStorage,navigator:{},location:{protocol:'http:',hostname:'localhost',pathname:'/fr/outils'},Promise,Date,Blob,console,URL,Intl,isFinite,parseFloat},{timeout:1000});
+new Function('window','localStorage','navigator','location',source)(window,localStorage,{}, {protocol:'http:',hostname:'localhost',pathname:'/fr/outils'});
 const D=window.MBDOC;
 for(const [v,n] of [['1 234,56',1234.56],['$1,234.56',1234.56],['1.234,56',1234.56],['abc',0]])assert.equal(D.num(v),n);
 assert.match(D.esc('<"'),/&lt;&quot;/);
