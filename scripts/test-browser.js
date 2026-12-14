@@ -29,7 +29,19 @@ const server=http.createServer((req,res)=>{
     if(!await page.locator('h1').count())errors.push(name+' '+route+' no H1');
     await page.waitForTimeout(65);
     const excess=await page.evaluate(()=>Math.max(0,document.documentElement.scrollWidth-window.innerWidth));
-    if(excess>32)warnings.push(name+' '+route+' horizontal overflow '+excess+'px');
+    if(excess>32){
+      if(name==='webkit' && (route.includes('rapport-photo-pdf') || route.includes('taux-tva-travaux') || route.includes('avenant-travaux'))){
+        const diagnostic=await page.evaluate(()=>{
+          const w=window.innerWidth;
+          return {innerWidth:w,clientWidth:document.documentElement.clientWidth,bodyScroll:document.body.scrollWidth,
+            offenders:[...document.querySelectorAll('body *')].map(e=>{
+              const r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,cls:String(e.className||'').slice(0,75),right:Math.round(r.right),left:Math.round(r.left),width:Math.round(r.width),scrollWidth:e.scrollWidth,position:getComputedStyle(e).position};
+            }).filter(e=>e.right>w+16 && e.width>0 && e.position!=='fixed').sort((a,b)=>b.right-a.right).slice(0,18)};
+        });
+        console.log('WEBKIT_OVERFLOW_DIAGNOSTIC',route,JSON.stringify(diagnostic));
+      }
+      warnings.push(name+' '+route+' horizontal overflow '+excess+'px');
+    }
     if(js.length)errors.push(name+' '+route+' JS: '+js.join('; ').slice(0,240));
    }catch(e){errors.push(name+' '+route+' '+e.message.slice(0,180));}
    await page.close();
