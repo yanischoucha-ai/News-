@@ -152,15 +152,34 @@ m.addEventListener('click',function(e){var x=e.target.closest('button[data-f]');
 var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(['all','hotes','artisans','saas'].indexOf(f)!==-1)set(f,false);else set('all',false);})();</script>
 </main>`;
 }
-// Toutes les façons de chercher un outil : chaque formulation est un lien vers l'outil (ancres variées, FR et EN séparés).
+// A short human-first route to the most common jobs. Keep other synonyms in internal search,
+// not as hundreds of duplicate anchors on the public landing page.
 function words(EX, lang, esc) {
   const fr = lang === 'fr';
-  const rows = EX.toolsFor(lang).filter((t) => EX.NAMES[t.id] && EX.NAMES[t.id][lang] && EX.NAMES[t.id][lang].length).map((t) => {
-    const sh = (SHORT[t.id] && SHORT[t.id][lang]) ? SHORT[t.id][lang][0] : t[lang].title;
-    const list = EX.NAMES[t.id][lang].slice(0, 10);
-    return `<li><strong>${esc(sh)}</strong> <span>${list.map((n) => `<a href="${EX.toolPath(t, lang)}">${esc(n)}</a>`).join(' · ')}</span></li>`;
-  });
-  return `<section class="tx-words" id="${fr ? 'avec-vos-mots' : 'in-your-words'}"><h2>${fr ? 'Cherchez avec vos mots' : 'Search in your own words'}</h2><p class="tx-sub">${fr ? 'Chaque outil a plusieurs noms. Cliquez sur celui que vous auriez tapé.' : 'Each tool goes by several names. Click the one you would have typed.'}</p><ul>${rows.join('')}</ul></section>`;
+  const picks = fr ? [
+    ['sejour', 'Calculer la taxe de séjour'],
+    ['nuits', 'Compter mes nuits Airbnb (90 ou 120 jours)'],
+    ['fees', 'Trouver le bon prix après les frais Airbnb'],
+    ['lien', 'Relancer une facture impayée'],
+    ['photo', 'Créer un rapport photo en PDF'],
+    ['tarif', 'Calculer mon tarif horaire'],
+    ['marge', 'Fixer un prix qui garde ma marge'],
+    ['contenu', 'Mesurer la rentabilité de mes articles SEO'],
+  ] : [
+    ['concierge', 'Calculate Airbnb property management fees'],
+    ['livret', 'Create a free Airbnb welcome book'],
+    ['hotes', 'Estimate net vacation rental profit'],
+    ['lien', 'Check my mechanics lien deadline'],
+    ['photo', 'Turn jobsite photos into a PDF'],
+    ['tarif', 'Calculate my hourly contractor rate'],
+    ['marge', 'Find the right markup and margin'],
+    ['contenu', 'Calculate content marketing payback'],
+  ];
+  const available=EX.toolsFor(lang), rows=picks.map(([id,label])=>{
+    const t=available.find(x=>x.id===id);
+    return t ? '<li><a href="'+EX.toolPath(t,lang)+'">'+esc(label)+'</a></li>' : '';
+  }).filter(Boolean);
+  return '<section class="tx-words" id="'+(fr ? 'acces-rapide' : 'quick-access')+'"><h2>'+(fr ? 'Accès rapide selon votre besoin' : 'Quick access by task')+'</h2><p class="tx-sub">'+(fr ? 'Choisissez ce que vous voulez faire, pas un nom de logiciel.' : 'Pick the job you need done, not a software category.')+'</p><ul>'+rows.join('')+'</ul></section>';
 }
 function indexLd(EX, lang, DOMAIN, title) {
   return [
