@@ -30,6 +30,8 @@ jobs:
         run: node scripts/audit-seo.js
       - name: Audit every tool
         run: node scripts/audit-tools.js
+      - name: Audit internal links and article-to-tool journeys
+        run: node scripts/audit-internal-links.js
       - name: Install headless mobile browsers
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1

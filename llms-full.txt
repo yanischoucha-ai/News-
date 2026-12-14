@@ -196,32 +196,6 @@ La décision à prendre cette semaine est de ne pas inscrire un benchmark extern
 
 Si vous devez absolument vous situer, ne rapprochez que des chiffres qui partagent la même formule : médiane contre médiane, abonnés contre abonnés. Buffer lui-même qualifie ses résultats de « tendances plutôt que de règles ».
 
-## Sources
-
-- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
-
-- 2026 Social Media Benchmarks (https://www.socialinsider.io/social-media-benchmarks) — Socialinsider, 2026-11-04
-
-- Digital 2026: France (https://datareportal.com/reports/digital-2026-france) — DataReportal, 2025-11
-
-## Les questions qu'on se pose en lisant ces chiffres
-
-### Quel est un bon taux d'engagement sur LinkedIn ?
-
-Buffer donne une médiane d'environ 6,2 % en 2025 sur son panel, mais la formule n'est pas celle de tous les outils. Le bon repère est la médiane de vos propres posts, calculée avec la même formule d'un trimestre à l'autre.
-
-### Comment calculer le taux d'engagement d'un post ?
-
-Interactions divisées par la portée (ou par les abonnés, selon l'outil), multipliées par 100. Le même post peut donner 0,96 % ou 5,5 % selon le dénominateur et les interactions comptées.
-
-### Pourquoi le taux d'engagement baisse-t-il sur Instagram ?
-
-Buffer constate une baisse d'environ 26 % de la médiane entre 2024 et 2025 et précise qu'une baisse de taux ne signifie pas que la plateforme décline : la composition du panel et les formats comptent.
-
-taux d'engagementbenchmarksréseaux sociauxSaaS B2BLinkedIn
-
-Citer cet article : Source : « Quel taux d'engagement viser, 6,2 % ou 0,45 % ? », Marge Brief, 13 décembre 2026, https://www.margebrief.com/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026
-
 ---
 
 # What LinkedIn's AI Comment Crackdown Means for SaaS Founders
@@ -261,34 +235,6 @@ A founder who cannot think of anything to say usually reaches for a machine at t
 ## What nobody has measured yet
 
 No independent study I could find measures the effect of the November change on a small SaaS founder's reach. The >20% figure is LinkedIn's own, from a test, on comments it labeled slop. Pangram, the detection vendor cited by Fortune, says more than 40% of long LinkedIn posts it scanned looked fully AI-generated; that is a vendor's count of its own detector's output. Before you change anything, log your comment impressions and replies for two weeks, then compare against the two weeks after the rollout reaches your account. The rollout date has not been announced.
-
-## Sources
-
-- LinkedIn Cracks Down on AI-Generated Comments (https://www.socialmediatoday.com/news/linkedin-cracks-down-on-ai-generated-comments/) — Social Media Today, 2026-11-15
-
-- LinkedIn adds a "Seems like AI slop" button (https://fortune.com/2026/07/31/linkedin-seems-like-ai-slop-button-billions-automated-comments-attempts/) — Fortune, 2026-07-31
-
-- More than 1 million people have clicked LinkedIn's AI slop button (https://www.fortune.com/2026/08/25/1-million-people-clicked-linkedin-ai-slop/) — Fortune, 2026-08-25
-
-- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
-
-## Questions founders are asking about the change
-
-### Does LinkedIn delete comments it thinks are AI-written?
-
-According to Social Media Today's reading of LinkedIn's announcement, suspected AI comments are re-ranked and shown less, not removed. LinkedIn has not published a definition of an AI comment.
-
-### Can I still use AI to help with LinkedIn comments?
-
-LinkedIn has not published a list of allowed uses. Its chief product officer said AI use is not always bad, and the platform kept a proofreading tool. Writing the comment yourself and checking the grammar is the lowest-risk reading.
-
-### Should I reply to every comment on my own posts?
-
-Buffer found about 83% of LinkedIn profiles did better when they replied, with a reported lift near 30%, but the data is observational and cannot prove replying causes the lift. Test it on your own posts for two weeks.
-
-LinkedInSaaSAI commentsalgorithmfounder-led marketing
-
-Cite this article : Source: “What LinkedIn's AI Comment Crackdown Means for SaaS Founders”, Marge Brief, December 13, 2026, https://www.margebrief.com/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026
 
 ---
 
@@ -334,36 +280,6 @@ Un acompte à la commande ne se négocie pas toujours. Le conseil pratique : sur
 ## La décision de la semaine : négocier le délai, pas seulement le prix
 Si vos factures sont payées à plus de 45 jours et que votre trésorerie ne couvre pas deux mois de charges fixes, commencez par les CGV : précisez la date de départ du délai, la méthode du « fin de mois » et le taux de pénalités. Service-public indique que l'indemnité de 40 € doit figurer dans les CGV et sur la facture. Pour une hausse de prix, le raisonnement est différent : elle protège la marge, pas la trésorerie. L'article sur la hausse de 20 % en micro-entreprise en donne le calcul, à rapprocher de celui-ci.
 La limite de ce calcul : il n'utilise pas vos délais réels. Relevez-les sur vos trois dernières factures payées, par client, et refaites le tableau avec votre chiffre d'affaires. Un écart de 15 jours sur 120 000 € HT représente près de 4 932 € de trésorerie.
-
-## Sources
-
-- Délais de paiement entre professionnels et pénalités de retard (https://entreprendre.service-public.gouv.fr/vosdroits/F23211) — Service-Public Entreprendre (DILA, Ministère de l'économie), 2026-08-07
-
-- Délais de paiement : les règles à connaître (https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/delais-de-paiement-les-regles-connaitre) — DGCCRF, economie.gouv.fr, 2025-12-23
-
-- Délais de paiement entre professionnels et pénalités de retard (règles par secteur) (https://entreprendre.service-public.gouv.fr/vosdroits/F33343) — Service-Public Entreprendre, 2026-08-07
-
-## Questions fréquentes
-
-### Quel délai de paiement maximum entre professionnels en France ?
-
-Le maximum est de 60 jours nets à compter de la date d'émission de la facture, à condition de le prévoir dans les CGV ou de le convenir. Le 45 jours fin de mois doit être écrit dans le contrat. Sans accord, le délai est de 30 jours à compter de la réception des marchandises ou de l'exécution de la prestation.
-
-### Quel taux de pénalités de retard appliquer en 2026 ?
-
-Le taux recommandé est le taux de refinancement de la BCE majoré de 10 points. Service-public l'indique à 12,40 % pour le second semestre 2026 (refinancement à 2,40 % au 1er juillet). Les pénalités courent sans rappel, et une indemnité forfaitaire de 40 € s'ajoute pour chaque facture impayée.
-
-### Combien coûte réellement 30 jours de retard sur une facture de 6 000 € ?
-
-Au taux de 12,40 %, 6 000 € × 12,40 % × 30 ÷ 365 font 61,15 €, auxquels s'ajoutent 40 € d'indemnité, soit 101,15 €. Le calcul reste une estimation : il dépend de la date de paiement indiquée sur la facture.
-
-### Les règles de délai valent-elles pour les travaux chez un particulier ?
-
-Les pages lues ici parlent uniquement de professionnels. Pour un particulier, les règles ne sont pas les mêmes et cet article ne les couvre pas : vérifiez le contrat de travaux et les textes applicables avant de fixer un délai.
-
-trésoreriedélai de paiementartisanpénalités de retardmicro-entreprise
-
-Citer cet article : Source : « Facture payée à 60 jours : la trésorerie que ça immobilise », Marge Brief, 12 décembre 2026, https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026
 
 ---
 
@@ -591,38 +507,6 @@ Si vous manquez au moins deux appels par mois sur des chantiers de plusieurs cen
 
 Ce qui reste incertain : le prix de 99 € vient d'une page éditeur datée de mars 2026 et sans mention hors taxe ou toutes taxes comprises, les pages tarifs de Fonio et d'Aircall n'ont pas été lues, et aucune étude française ne mesure le gain réel d'un assistant vocal sur le chiffre d'affaires d'un artisan. Information générale, pas un conseil d'achat.
 
-## Sources
-
-- Intelligence artificielle et artisanat : usages, conditions de réussite et cadre de confiance (https://www.entreprises.gouv.fr/decryptages-de-nos-experts/intelligence-artificielle-et-artisanat-usages-conditions-de-reussite-et) — Direction générale des Entreprises (entreprises.gouv.fr), 7 octobre 2026
-
-- Artisans : 97% des sites ne répondent jamais tout de suite à un client (https://journaldunet.com/martech/1558239-artisans-97-des-sites-ne-repondent-jamais-tout-de-suite-a-un-client) — Journal du Net, 27 novembre 2026
-
-- Assistant téléphonique IA : guide TPE/PME 2026 (prix, éditeur) (https://www.fonio.ai/fr/news-cool-stuff/assistant-telephonique-ia-guide-tpe-pme-2026) — Fonio, 26 mars 2026, copie du 9 décembre 2026
-
-- Agent vocal IA pour petites entreprises : guide d'achat (éditeur) (https://aircall.io/fr/blog/agent-vocal-ia-petites-entreprises/) — Aircall, modifié le 4 novembre 2026
-
-## Questions fréquentes
-
-### Combien d'appels manqués faut-il récupérer pour rentabiliser un assistant vocal à 99 € par mois ?
-
-Cela dépend de votre panier, de votre marge et de votre taux de transformation. Avec des chantiers de 450 €, 40 % de marge et 30 % de transformation, il faut récupérer environ 2 appels par mois ; avec des dépannages à 120 €, environ 6.
-
-### Existe-t-il un chiffre officiel sur les appels manqués des artisans ?
-
-Pas à notre connaissance. Le relevé du JDN du 27 novembre 2026 mesure les moyens de réponse immédiate écrite des sites (97,3 % n'en ont aucun), pas le décroché au téléphone.
-
-### Quelle part des artisans utilise déjà l'IA ?
-
-La DGE cite 27 % des chefs d'entreprise artisanale (chiffre attribué à France Num, sans date ni échantillon) et moins de 10 % des entreprises du BTP, dans un décryptage du 7 octobre 2026.
-
-### Que faire sans payer d'abonnement ?
-
-Un répondeur avec les horaires réels et un SMS automatique après appel manqué qui demande la commune, une photo et le problème, avec une promesse de rappel à heure fixe.
-
-appels manquésassistant vocal IAartisandevis
-
-Citer cet article : Source : « Combien d'appels manqués faut-il récupérer pour qu'un assistant vocal d'artisan soit rentable », Marge Brief, 11 décembre 2026, https://www.margebrief.com/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026
-
 ---
 
 # Jobber's AI Receptionist bills by conversation, so count yours before the 100th
@@ -700,40 +584,6 @@ Aloware, a phone software vendor, reports that 35.8% of 40,166 inbound calls acr
 If you already pay for Jobber and your log shows at least three lost calls a month on jobs worth $150 or more in gross profit, turn on the add-on for one billing cycle, set the escalation policy for emergencies, and review the conversation log weekly. If your volume sits under 40 conversations a month or your average job is small, a missed-call text from your own phone costs nothing and the add-on will not pay. If you are on Plus, the Receptionist is already included, so the break-even question disappears and the only cost is setup time.
 
 What could change this: Jobber's pricing page, which we could not read, might show different plan prices or a different add-on structure than the help article, and we found no independent study measuring how many extra jobs an AI receptionist books. This is general information, not purchasing advice.
-
-## Sources
-
-- Receptionist powered by Jobber AI (help article) (https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/) — Jobber, updated December 10, 2026
-
-- AI Receptionist (feature page) (https://getjobber.com/features/ai-receptionist/) — Jobber, modified September 2026
-
-- Smith.ai receptionist plans and pricing (https://smith.ai/pricing) — Smith.ai, read December 11, 2026
-
-- Ruby plans and pricing (https://www.ruby.com/pricing) — Ruby, read December 11, 2026
-
-- Best answering services for contractors (vendor data, August 2026) (https://aloware.com/blog/best-answering-services-for-contractors) — Aloware, August 7, 2026
-
-## Frequently asked questions
-
-### How much does Jobber's AI Receptionist cost?
-
-According to Jobber's help article updated December 10, 2026, the add-on costs $99 a month for Core, Connect and Grow plans and includes 100 conversations, then $0.79 per extra conversation. It is included in Plus with unlimited conversations.
-
-### What counts as a conversation?
-
-A call counts when the Receptionist actively engages the caller; spam and no-interaction calls are not counted. A text conversation starts at the first reply and stays open up to 24 hours.
-
-### What happens when I reach 100 conversations?
-
-The administrator chooses to continue with overage charges at $0.79 per conversation or to pause the Receptionist, which cannot book or act while paused.
-
-### How many recovered calls pay for the add-on?
-
-At $160 gross profit per job and 25% of recovered calls booking, about 2.5 calls a month; at 40%, about 1.5. Replace both inputs with your own numbers.
-
-JobberAI receptionistmissed callscontractors
-
-Cite this article : Source: “Jobber's AI Receptionist bills by conversation, so count yours before the 100th”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026
 
 ---
 
@@ -1159,40 +1009,6 @@ The money you pull out can go into a channel where the lead is yours alone: a Go
 
 This is business information, not financial or legal advice. Prices and terms were taken from third-party pages dated between Aug. and Dec. 2026 and from the FTC release; Angi's own pricing page could not be read, so check your agreement.
 
-## Sources
-
-- FTC Order Requires HomeAdvisor to Pay Up To $7.2 Million and Stop Deceptively Marketing Its Leads (https://www.ftc.gov/news-events/news/press-releases/2023/01/ftc-order-requires-homeadvisor-pay-72-million-stop-deceptively-marketing-its-leads-home-improvement) — Federal Trade Commission, 2023-01-23
-
-- Angi Leads reviews (homeadvisorpros.com) (https://ca.trustpilot.com/review/homeadvisorpros.com) — Trustpilot, 2026-11-01
-
-- What is Angi? How it works, costs, and ROI explained (https://www.housecallpro.com/resources/what-is-angis-list-how-angi-works/) — Housecall Pro, 2026-08-18
-
-- Are Angi Leads Worth It? What They Cost Compared With Your Own Quote Form (https://www.involve.me/blog/are-angi-leads-worth-it) — involve.me, 2026-12-02
-
-- Angi Leads Reviews: What Contractors Really Pay (2026) (https://hookagency.com/blog/angi-leads-reviews/) — Hook Agency, 2026-11-03
-
-## Frequently asked questions
-
-### How much does an Angi lead cost a contractor?
-
-Angi does not publish a price list. Contractor-reported figures collected by Housecall Pro run from $15 to $85 per lead, and one agency reports up to about $300 for a single lead. Treat these as estimates and compute your own break-even.
-
-### What close rate do I need for Angi leads to pay off?
-
-Close rate must be at least the lead price divided by gross profit per job. At $85 a lead and $1,500 gross profit, that is 5.7%, or about 1 job in 18 leads.
-
-### Can I get a refund for a bad Angi lead?
-
-As reported by involve.me from Angi's help center, you can claim a credit within 45 days, you should call the homeowner within 24 hours, credits expire after six months, and annual subscriptions get none. Check your own agreement.
-
-### What did the FTC say about HomeAdvisor's leads?
-
-In a proposed 2023 order the FTC alleged false or unsupported claims since at least mid-2014 about lead quality and about how often leads turn into jobs, with up to $7.2 million in redress. We did not verify the final order.
-
-Angilead costscontractorsbreak-even
-
-Cite this article : Source: “What an Angi lead costs per job, and the close rate that breaks even”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/angi-leads-cost-per-job-close-rate-break-even-2026
-
 ---
 
 # Quels e-mails envoyer pendant l'essai gratuit d'un SaaS ?
@@ -1353,40 +1169,6 @@ Software Advice's community guidelines, last updated May 4, 2026, allow "nominal
 
 Prices and policies above were read on December 11, 2026 and change often; G2 states that the Starter price applies to the first year only.
 
-## Sources
-
-- New G2 Research: AI Is Reshaping How B2B Software Deals Are Won and Lost (https://company.g2.com/news/buyer-behavior-2026) — G2, 2026-07-22
-
-- G2 External Pricing Guide FY26 (https://sell.g2.com/hubfs/G2-External-Pricing-Guide-PDF-FY26.pdf?hsLang=en) — G2, 2026-02
-
-- G2 Brings Four Leading Software Marketplaces Together To Help Brands Win the Answer in the Agentic Era (press release, Nov. 10, 2026) (https://www.webull.com/news/15900073194287104) — G2 via Webull, 2026-11-10
-
-- Software Advice vendor listing FAQ and community guidelines (https://www.softwareadvice.com/vendor-listing-faq/) — Software Advice, 2026-05
-
-- Why Your Deals Are Being Shaped Before Your Reps Enter the Room (https://learn.g2.com/how-ai-is-shaping-deals-in-2026) — G2, 2026-07-16
-
-## Frequently asked questions
-
-### How much does a G2 plan cost for a small software company?
-
-G2's February 2026 price guide lists Free at $0 and Starter at $299 a month or $2,999 for the first year, for new customers with 1 to 100 employees and fewer than 7 profiles. Professional and Enterprise are quoted by sales.
-
-### Can I collect reviews on G2 for free?
-
-Yes. The Free plan includes a claimed profile and basic review collection without gift cards, and the Users Love Us badge comes after 20 reviews with a 4.0 average rating. It does not include profile analytics.
-
-### Do reviews influence AI chatbot recommendations of software?
-
-G2 reports that a 10% increase in reviews correlates with a 2% increase in AI citations, based on a Kevin Indig analysis of 30,000 citations. It is a correlation published by a company that sells review services.
-
-### Is it allowed to offer gift cards for software reviews?
-
-Software Advice allows nominal incentives offered equally to all participants regardless of rating and not contingent on a positive review. G2's guidelines cap incentives at $100, while its price guide lists larger credits, so confirm with G2 before a campaign.
-
-G2software reviewsSaaS marketingreview sitespricing
-
-Cite this article : Source: “Is a Paid G2 Plan Worth It for a Small SaaS in 2026?”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/g2-paid-plan-worth-it-small-saas-reviews-2026
-
 ---
 
 # Short-term rental occupancy: the wrong number to track
@@ -1436,36 +1218,6 @@ Under these inputs the higher-rate listing ranks first at every stay length, but
 - Net revenue per available night, compared with the same month last year and with the market average for the listing's size and area.
 Occupancy still has a job. It tells you whether demand exists at your price. When occupancy falls after a rate rise, the fall is the signal to read: the rate has moved past what your market accepts, and the net figure will show it before the occupancy does.
 Some limits apply. AirDNA's figures are estimates built from its own listing data, not audited payouts, and the midyear forecast may be revised. The worked example uses round inputs. Use your payout statements and your own booking calendar for the decision.
-
-## Sources
-
-- U.S. Review July 2026 (https://airdna.co/blog/u.s.-review-july-2026) — AirDNA, 2026-08-13
-
-- U.S. 2026 and 2027 Outlook Midyear Update (https://www.airdna.co/blog/u.s.-mid-year-outlook-report-2026) — AirDNA, 2026-07-08
-
-- Simplifying Airbnb service fees (https://www.airbnb.com/resources/hosting-homes/a/simplifying-airbnb-service-fees-746) — Airbnb (Resource Center for hosts), 2026-10-13
-
-## Frequently asked questions
-
-### Is occupancy a good measure of how well an Airbnb performs?
-
-Not on its own. Occupancy ignores the nightly rate. In July 2026 AirDNA reports a US average of 68.4% occupancy at a $317.55 average daily rate, and a listing booked half as often at a higher rate can earn more per available night.
-
-### What is net revenue per available night?
-
-Net revenue per available night is what a listing earns from each night it is open for booking, after the platform fee and the cleaning cost per stay. In the worked example, a listing at 68% occupancy and $200 a night nets $94.52 per available night after a 15.5% fee and a $90 clean, against $111.75 for a listing at 50% and $300 a night.
-
-### Did Airbnb change its host fee in 2026?
-
-Airbnb says it moved hosts who use property or channel management software to a single host-paid fee of 15.5% on October 13, 2026. Its page does not state how the change applies to each US account, so check your own payout statement.
-
-### What US occupancy does AirDNA forecast for 2026?
-
-AirDNA's midyear update, published July 8, 2026, forecasts average US occupancy of 57.4% for 2026 and 57.5% for 2027, compared with a pre-COVID average of 57%.
-
-occupancyrevenue per nightAirbnb feesproperty managementAirDNA
-
-Cite this article : Source: “Short-term rental occupancy: the wrong number to track”, Marge Brief, December 7, 2026, https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
 
 ---
 
@@ -1622,38 +1374,6 @@ Pour décider quoi mettre dans ces documents, une stratégie de contenu vaut mie
 
 Les moyennes de pages d'entreprise ne disent rien de votre audience française ni de votre niche. Le tableau de LinkedIn ne mesure pas le plus important pour un SaaS, les demandes de démonstration ou les inscriptions à l'essai : suivez-les avec un lien suivi et un champ « Comment nous avez-vous connus ? » dans votre formulaire. Et si vos posts à documents réussissent, vérifiez que le texte d'introduction reste lisible avant le « voir plus », car c'est lui qui décide du premier clic.
 
-## Sources
-
-- 2026 LinkedIn Benchmarks (2,45 millions de posts, 26 000 pages) (https://www.socialinsider.io/social-media-benchmarks/linkedin) — Socialinsider, 2026-03
-
-- Metricool's 2026 LinkedIn Study Reveals the Rise of Invisible Interactions as Video Performance Slips (https://metricool.com/press-release-linkedin-study-2026/) — Metricool, 2026-04-14
-
-- LinkedIn details new creator insights options (https://www.socialmediatoday.com/news/linkedin-details-new-creator-insights-options/873675/) — Social Media Today, 2026-11-03
-
-- LinkedIn updates, news, and features (mise à jour du 2 décembre 2026) (https://socialbee.com/blog/linkedin-updates-news-features/) — SocialBee, 2026-12-02
-
-## Questions fréquentes
-
-### Quel format de post LinkedIn a le meilleur engagement en 2026 ?
-
-Selon Socialinsider, le document natif (PDF) mène avec 7,00 % en 2025, puis plusieurs images avec 6,45 % ; au troisième trimestre 2026, les deux sont à 6,40 %. Metricool classe aussi les carrousels et les posts à plusieurs images devant les images seules et la vidéo.
-
-### Les sondages valent-ils le coup pour un petit SaaS ?
-
-Les études divergent. Metricool leur attribue les impressions moyennes les plus hautes sur les pages d'entreprise, Socialinsider seulement au-delà de 50 000 abonnés, avec un engagement de 3,60 % au troisième trimestre 2026. Testez-en un ou deux avant d'en faire une habitude.
-
-### Faut-il abandonner la vidéo sur LinkedIn ?
-
-Non, mais elle rapporte moins qu'on le croit. Metricool constate que la vidéo est le format le plus utilisé sur les profils personnels tout en faisant moins bien que les carrousels, et Socialinsider relève 36 % de vues de vidéo en moins sur un an. Gardez-la pour ce qu'un document ne montre pas, comme une démonstration.
-
-### Ces chiffres valent-ils pour mon profil de fondateur ?
-
-Socialinsider mesure des pages d'entreprise. Metricool mesure pages et profils et trouve un engagement 63 % plus élevé sur les profils. L'ordre des formats a des chances de se retrouver chez vous, les niveaux non : utilisez les statistiques de votre propre compte pour le vérifier.
-
-LinkedInformat de postSaaSSocialinsiderMetricoolengagement
-
-Citer cet article : Source : « Quel format de post LinkedIn pour un SaaS en 2026 ? Les études comparées », Marge Brief, 6 décembre 2026, https://www.margebrief.com/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026
-
 ---
 
 # Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers
@@ -1717,40 +1437,6 @@ For scale, run the theoretical ceiling. If a case involved a rule violation and 
 Team posting policy, adapted from the FTC's examples: If you post about our product, say in the post that you work here ("I work at Acme" or "my company's new feature"). If we give you a perk, a free plan or money for a post, start the post with "Acme gave me X" or "Ad." Never write that you used something you did not. We will ask you to fix or delete a post that skips this, and we review team posts once a month.
 
 An hour a month is enough: search your company name on LinkedIn, open posts by employees, partners and anyone you gave a perk, and log what you find. This article is information, not legal advice, and state laws on endorsements vary. A lawyer who handles advertising law should review any policy that goes beyond a three-line team note.
-
-## Sources
-
-- FTC's Endorsement Guides: What People Are Asking (https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking) — Federal Trade Commission, 2023-06
-
-- Advertisement Endorsements (The FTC's Endorsement Guides: Being Up-Front With Consumers) (https://www.ftc.gov/news-events/topics/truth-advertising/advertisement-endorsements) — Federal Trade Commission, 2026-12
-
-- Scrutiny Over Influencer Marketing and Endorsements Continues to Heat Up in 2026 (https://www.morganlewis.com/pubs/2026/10/scrutiny-over-influencer-marketing-and-endorsements-continues-to-heat-up-in-2026) — Morgan Lewis, 2026-10-12
-
-- Civil Penalty Inflation Adjustments (FR Doc. 2026-18853) (https://public-inspection.federalregister.gov/2026-18853.pdf) — Federal Register, 2026-09-15
-
-- FTC Publishes Inflation-Adjusted Civil Penalty Amounts for 2025 (https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-publishes-inflation-adjusted-civil-penalty-amounts-2025) — Federal Trade Commission, 2025-02-11
-
-## Frequently asked questions
-
-### Does a SaaS founder have to disclose that she owns the product she posts about?
-
-Not when ownership is obvious from the post. The FTC's page says no disclosure is necessary when it is obvious that a brand belongs to the person posting, and that the fact should be disclosed when it is not clear. Naming your role in a comment on someone else's thread removes the doubt.
-
-### Do employees have to disclose they work for the company when they repost a launch post?
-
-If the share could be viewed as promoting a product, yes. The FTC's sample wording is "Check out my company's great new product." A profile that lists the employer is not enough, because readers of a feed post may not know where the author works.
-
-### Is #employee or the platform's paid-partnership label enough?
-
-Probably not by itself. The FTC says consumers will likely not understand "#employee" and that a built-in disclosure tool is no guarantee of a clear and conspicuous disclosure. Say "I work for XYZ" in the text, near the start.
-
-### Can the FTC fine a company for an employee post without a disclosure?
-
-The Guides are not regulations, so the agency can investigate and sue, and a $53,088 per-violation ceiling applies to rule violations and practices already put on notice. A company is expected to run a program to remind employees, and it is responsible for monitoring if it encouraged the posts.
-
-FTCLinkedInendorsement guidesSaaSdisclosureemployee advocacy
-
-Cite this article : Source: “Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers”, Marge Brief, December 6, 2026, https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026
 
 ---
 
@@ -3619,44 +3305,6 @@ Si vous vendez aux États-Unis, surveillez-le : un fil qui donnerait plus de poi
 
 La décision à prendre tient en deux cas. Si vous publiez moins de trois fois par semaine, ne testez pas les horaires : fixez-en un où vous serez présent l'heure suivante, car Buffer observe sur LinkedIn environ 30 % d'engagement en plus quand l'auteur répond aux commentaires, une corrélation et non une preuve de causalité. Entre trois et quatre posts, le test à 80 % de confiance prend de 18 à 24 semaines : lancez-le seulement s'il ne vous coûte rien. À cinq posts par semaine avec une audience stable, il tient en 15 semaines et peut valoir la peine.
 
-## Sources
-
-- The Best Time to Post on LinkedIn in 2026: 4.8 Million Posts Analyzed (https://buffer.com/resources/best-time-to-post-on-linkedin/) — Buffer, 2026-09-09
-
-- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
-
-- Best times to post on LinkedIn in 2026 (https://sproutsocial.com/insights/best-times-to-post-on-linkedin/) — Sprout Social, 2026-03-31
-
-- The best time to post on LinkedIn (2025 data) (https://blog.hootsuite.com/best-time-to-post-on-linkedin/) — Hootsuite, 2026-10-14
-
-- Best Time to Post on LinkedIn (https://metricool.com/best-time-to-post-on-linkedin/) — Metricool, 2026-07-03
-
-- LinkedIn Tests a Network Feed That Prioritizes Posts From People You Know (https://techjournal.org/linkedin-network-feed-test) — TechJournal, 2026-10-17
-
-- LinkedIn Tests Network and For You: What B2B Teams Need to Know (https://pettauer.net/en/linkedin-tests-network-and-for-you-what-b2b-teams-need-to-know/) — Ritchie Pettauer, 2026-10-29
-
-## Questions fréquentes
-
-### Quelle est la meilleure heure pour poster sur LinkedIn en 2026 ?
-
-Il n'y a pas de consensus : Buffer met en tête le mercredi à 16 h (4,8 millions de posts), Sprout Social conseille au logiciel le mardi et le mercredi entre 10 h et 16 h. Aucune heure n'est recommandée par plus de deux des quatre barèmes comparés le 29 novembre 2026 (tableau logiciel et tech pour Sprout, barèmes généraux par jour pour les trois autres).
-
-### Faut-il publier sur LinkedIn le week-end ?
-
-Les barèmes de Sprout Social, Hootsuite et Metricool classent le week-end parmi les moins bons moments, et Buffer y observe aussi moins d'engagement. Si vous n'avez que ce moment, Buffer cite le samedi à 9 h comme son meilleur créneau du week-end.
-
-### Combien de posts faut-il pour savoir quel horaire fonctionne ?
-
-Avec une dispersion de 0,8, il faut 62 posts par créneau pour confirmer un gain de 50 % au seuil de 95 %, et 36 à 80 %. Votre chiffre dépend de la dispersion de vos propres impressions.
-
-### L'heure de publication compte-t-elle plus que le contenu ?
-
-Non selon le rapport de Buffer du 5 mars 2026, qui place le contenu en premier et range l'horaire et la fréquence parmi les leviers secondaires. Ces résultats viennent d'observations et ne démontrent pas de causalité.
-
-LinkedInSaaS B2Bheure de publicationtest A/B
-
-Citer cet article : Source : « Quand publier sur LinkedIn : 4 études, aucun accord », Marge Brief, 29 novembre 2026, https://www.margebrief.com/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026
-
 ---
 
 # Best Time to Post on LinkedIn for SaaS: Test Your Own
@@ -3782,44 +3430,6 @@ It adds a variable to watch. On October 15, 2026, LinkedIn announced a test of a
 So the two reports do not establish whether the tab is, or will stay, chronological. If it gave more weight to recency, publish time would matter more for reaching existing followers. Pettauer's summary of LinkedIn's March 2026 engineering post lists freshness among the ranking signals, with no published weight. This week, check whether your own account shows the tab and add a note to your log on the day it appears, since posts before and after may not be comparable.
 
 The call comes down to your volume. Under three posts a week, skip timing tests: pick an hour when you can answer comments, because Buffer found LinkedIn engagement about 30% higher on posts where the author replied, a correlation that does not prove cause. At three or four, the 80% test takes 18 to 24 weeks. At five or more with a steady audience, it takes 15 weeks and may be worth running.
-
-## Sources
-
-- The Best Time to Post on LinkedIn in 2026: 4.8 Million Posts Analyzed (https://buffer.com/resources/best-time-to-post-on-linkedin/) — Buffer, 2026-09-09
-
-- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
-
-- Best times to post on LinkedIn in 2026 (https://sproutsocial.com/insights/best-times-to-post-on-linkedin/) — Sprout Social, 2026-03-31
-
-- The best time to post on LinkedIn (2025 data) (https://blog.hootsuite.com/best-time-to-post-on-linkedin/) — Hootsuite, 2026-10-14
-
-- Best Time to Post on LinkedIn (https://metricool.com/best-time-to-post-on-linkedin/) — Metricool, 2026-07-03
-
-- LinkedIn Tests a Network Feed That Prioritizes Posts From People You Know (https://techjournal.org/linkedin-network-feed-test) — TechJournal, 2026-10-17
-
-- LinkedIn Tests Network and For You: What B2B Teams Need to Know (https://pettauer.net/en/linkedin-tests-network-and-for-you-what-b2b-teams-need-to-know/) — Ritchie Pettauer, 2026-10-29
-
-## Frequently asked questions
-
-### What is the best time to post on LinkedIn in 2026?
-
-Benchmarks disagree: Buffer ranks Wednesday at 4 p.m. local first from 4.8 million posts, while Sprout Social points software companies to Tuesday and Wednesday, 10 a.m. to 4 p.m. No weekday hour appears in more than two of the four sources compared on November 29, 2026 (Sprout's software and tech table against the general daily picks of the other three).
-
-### What Eastern time should a B2B SaaS post on LinkedIn?
-
-Posting 1:00 to 3:59 p.m. ET puts all four continental time zones inside Sprout's Wednesday software window of 10 a.m. to 4 p.m. local. Posting 6:00 to 7:59 p.m. ET does the same for Buffer's 3 to 8 p.m. window.
-
-### How many posts do I need to A/B test LinkedIn posting times?
-
-With a log-impression spread of 0.8, you need 62 posts per slot to detect a 50% lift at 95% confidence, or 36 per slot at 80% confidence. Measure your own spread first, because a value of 0.5 cuts the first figure to 24.
-
-### Does posting time matter more than content on LinkedIn?
-
-Not according to Buffer's March 5, 2026 report, which puts content first and treats timing and frequency as a secondary layer. The findings are observational and do not prove cause.
-
-LinkedInB2B SaaSposting timeA/B testing
-
-Cite this article : Source: “Best Time to Post on LinkedIn for SaaS: Test Your Own”, Marge Brief, November 29, 2026, https://www.margebrief.com/en/best-time-to-post-linkedin-b2b-saas-test-2026
 
 ---
 
@@ -5076,42 +4686,6 @@ Modèle de semaine à copier : mardi, un texte sur une question reçue d'un clie
 
 Cette recommandation ne s'applique pas si votre audience est très restreinte (quelques centaines d'abonnés ciblés) : l'étude de Buffer ne distingue pas ce cas, et un post par semaine très ciblé peut y suffire. À surveiller dans les semaines à venir : l'effet réel de Profile Relevance sur la portée, qu'aucune étude ouverte ne mesure encore.
 
-## Sources
-
-- How Often Should You Post on LinkedIn in 2026? Data From 2 Million+ Posts (https://buffer.com/resources/how-often-to-post-on-linkedin/) — Buffer, 2025-08-28
-
-- How Often to Post to LinkedIn (analyse et méthodologie de Julian Winternheimer) (https://symphonious-shortbread-cd2770.netlify.app/posts/linkedin-posting-frequency/) — Buffer, Data Blog, 2025-08-01
-
-- The State of Social Media Engagement in 2026: 52M+ Posts Analyzed (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
-
-- 2026 LinkedIn Benchmarks (2,45 millions de posts) (https://www.socialinsider.io/blog/linkedin-content-study/) — Socialinsider, 2026-11-06
-
-- LinkedIn updates its Feed algorithm (https://www.socialmediatoday.com/news/linkedin-updates-its-feed-algorithm/814638/) — Social Media Today, 2026-03-12
-
-- LinkedIn Product Updates: November 2026 Recap (https://influent.co/blog/linkedin-updates-november-2026) — Influent, 2026-11-14
-
-## Questions fréquentes
-
-### Combien de fois par semaine un SaaS doit-il publier sur LinkedIn ?
-
-Entre 2 et 5 fois, d'après l'étude de Buffer sur environ 2 millions de posts (août 2025) : c'est la tranche où le taux d'engagement par post gagne 0,23 point pour une baisse de portée par post de 41,6 impressions. Aucune étude citée ici n'isole les éditeurs de logiciels.
-
-### Publier plus souvent fait-il baisser l'engagement ?
-
-Pas le taux d'engagement : dans l'étude de Buffer il monte avec la fréquence (+1,40 point à 11 posts et plus). Ce qui baisse, c'est la portée de chaque post (-650 impressions à 11 posts et plus), et Buffer précise que ce lien n'est pas démontré comme causal.
-
-### Quel format LinkedIn offre le meilleur taux d'engagement ?
-
-Le document natif (carrousel PDF) : 7,00 % en 2025 et 6,40 % au troisième trimestre 2026 d'après Socialinsider, contre 4,50 % puis 3,50 % pour le texte. Les posts avec lien sont les moins engageants (2,50 % au troisième trimestre 2026).
-
-### Faut-il répondre aux commentaires pour mieux performer ?
-
-Buffer constate que les comptes LinkedIn qui répondent aux commentaires obtiennent en moyenne 30 % d'engagement de plus (environ 2 millions de posts sur six réseaux, 83 % des profils LinkedIn étudiés en profitent). C'est une corrélation, pas une preuve de causalité.
-
-LinkedIncommunity managementSaaSfréquence de publicationalgorithme
-
-Citer cet article : Source : « Fréquence de publication SaaS : ce que disent les données », Marge Brief, 22 novembre 2026, https://www.margebrief.com/fr/frequence-publication-saas-linkedin-donnees-2026
-
 ---
 
 # SaaS Founder LinkedIn Posting Frequency: What the Data Says
@@ -5191,44 +4765,6 @@ Thirty minutes a week buys two short text posts of 15 minutes each; skip documen
 For choosing topics, a spreadsheet is enough: list 10 customer questions you answered by email this month and one product metric you can disclose. If you want a prompt for a topic mix, a free strategy analysis for SaaS sites is available from a social content strategy analysis for SaaS (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=saas-founder-linkedin-posting-frequency-timing-data-2026&utm_content=social-content-strategy-analysis) (about two minutes, no card or account; a tool from the same company that publishes this site).
 
 The advice fails in two cases. If your buyers are not on LinkedIn (developer tools sold through GitHub, for example), none of this data applies. And if 3 posts a week would make each one generic, drop to 2: Buffer's own author says low-quality content posted often does not perform. What remains uncertain is how Profile Relevance changes reach per post, which no open dataset measures yet.
-
-## Sources
-
-- How Often to Post to LinkedIn (analysis and methodology by Julian Winternheimer) (https://symphonious-shortbread-cd2770.netlify.app/posts/linkedin-posting-frequency/) — Buffer Data Blog, 2025-08-01
-
-- How Often Should You Post on LinkedIn in 2026? Data From 2 Million+ Posts (https://buffer.com/resources/how-often-to-post-on-linkedin/) — Buffer, 2025-08-28
-
-- The State of Social Media Engagement in 2026: 52M+ Posts Analyzed (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
-
-- The Best Time to Post on LinkedIn in 2026: 4.8 Million Posts Analyzed (https://buffer.com/resources/best-time-to-post-on-linkedin/) — Buffer, 2026-09-09
-
-- 2026 LinkedIn Benchmarks (2.45 million posts) (https://www.socialinsider.io/blog/linkedin-content-study/) — Socialinsider, 2026-11-06
-
-- LinkedIn Product Updates: November 2026 Recap (https://influent.co/blog/linkedin-updates-november-2026) — Influent, 2026-11-14
-
-- LinkedIn updates its Feed algorithm (https://www.socialmediatoday.com/news/linkedin-updates-its-feed-algorithm/814638/) — Social Media Today, 2026-03-12
-
-## Frequently asked questions
-
-### How often should a SaaS founder post on LinkedIn?
-
-Two to five times a week, based on Buffer's analysis of about 2 million LinkedIn posts: that range raised engagement rate by 0.23 points per post over 1-post weeks while reach per post fell by only 41.6 impressions. No study cited here isolates software companies.
-
-### Does posting more often reduce reach on LinkedIn?
-
-Per post, yes: in Buffer's regression reach per post fell by 41.6, 184.0 and 650.2 impressions at 2-5, 6-10 and 11 or more posts a week. Total reach still rose, and the engagement rate rose too, so the loss is in efficiency per post.
-
-### What is the best time to post on LinkedIn in 2026?
-
-Buffer's September 9, 2026 study of 4.8 million posts found 3 p.m. to 8 p.m. on weekdays strongest, with Wednesday at 4 p.m. first. Buffer says its own March 2026 data ranks timing as the least important of the three levers, so test your audience before changing your schedule.
-
-### Which LinkedIn format has the highest engagement rate?
-
-Native documents (PDF carousels): 7.00% in 2025 and 6.40% in Q3 2026 according to Socialinsider, against 4.50% and 3.50% for text posts. Posts with links had the lowest rates, 3.25% in 2025 and 2.50% in Q3 2026.
-
-LinkedInSaaSposting frequencysocial mediafounder-led marketing
-
-Cite this article : Source: “SaaS Founder LinkedIn Posting Frequency: What the Data Says”, Marge Brief, November 22, 2026, https://www.margebrief.com/en/saas-founder-linkedin-posting-frequency-timing-data-2026
 
 ---
 
@@ -6047,38 +5583,6 @@ With three listings the risk is in the small stays: a long weekend for your fami
 ## What this analysis leaves out
 
 It does not cover state and local rules, which vary by city: registration, permits, lodging taxes and caps on nights. It does not decide your federal classification, which depends on the services you provide and your hours. It also uses an illustrative time cost; your minutes per turnover will differ, and they are the number that drives the decision.
-
-## Sources
-
-- Publication 925: Passive Activity and At-Risk Rules (2025), Rental Activities (https://www.irs.gov/publications/p925) — Internal Revenue Service, 2025
-
-- Topic no. 415, Renting residential and vacation property (https://www.irs.gov/taxtopics/tc415) — Internal Revenue Service, 2026-11
-
-- Simplifying Airbnb service fees: a single 15.5% host fee (https://www.airbnb.com/resources/hosting-homes/a/simplifying-airbnb-service-fees-746) — Airbnb, 2026-10
-
-- Airbnb host-only fee increase: migration dates (https://www.smoobu.com/en/blog/airbnb-host-only-fee-increase/) — Smoobu, 2026-10
-
-## Frequently asked questions
-
-### How do I estimate the time cost of managing three listings?
-
-Log your minutes per turnover for a month, multiply by turnovers per month, divide by 60 and multiply by the hourly value of your time. The result is your monthly cost of manual management.
-
-### What fee does Airbnb charge hosts now?
-
-Airbnb describes a single service fee of 15.5% paid by hosts. Check a recent payout statement for the percentage actually deducted on your listings.
-
-### Why does average stay length matter for taxes?
-
-Per IRS Publication 925, if the average customer use is 7 days or less the activity is not a rental activity for passive-loss purposes, so classification can depend on material participation instead.
-
-### When does a rental unit I also use count as my residence?
-
-Per IRS Topic 415, when your personal-use days exceed the greater of 14 days or 10% of the days rented at a fair price. Rental expense deductions are then limited.
-
-short-term rentalAirbnb feesIRSscalingtime tracking
-
-Cite this article : Source: “Going From 2 to 3 Short-Term Rentals: The Time Math and the U.S. Tax Rules That Start to Matter”, Marge Brief, November 18, 2026, https://www.margebrief.com/en/airbnb-host-plateau-3-listings
 
 ---
 

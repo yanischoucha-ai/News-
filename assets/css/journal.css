@@ -1053,3 +1053,9 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
 .pr-tool .pr-grid > .s-field { min-width: 0; overflow-x: clip; }
 .pr-tool .pr-grid > .s-field select { display: block; min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 .pr-tool .pr-grid > .s-field input:not([type="checkbox"]) { max-width: 100%; min-width: 0; }
+
+/* Task-first discovery on the free-tool directory: fewer, clearer, tappable links. */
+.tx-words ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: .65rem; }
+.tx-words li a { display: flex; align-items: center; min-height: 3.2rem; box-sizing: border-box; padding: .8rem 1rem; border: 1px solid #d5ded6; border-radius: 12px; background: #fff; color: var(--ink); text-decoration: none; font-weight: 650; line-height: 1.35; transition: border-color .16s ease, box-shadow .16s ease; }
+.tx-words li a:hover, .tx-words li a:focus-visible { border-color: var(--ac); box-shadow: 0 0 0 2px rgba(13, 118, 65, .12); }
+@media (prefers-reduced-motion: reduce) { .tx-words li a { transition: none; } }
