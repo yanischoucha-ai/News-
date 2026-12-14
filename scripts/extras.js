@@ -754,9 +754,12 @@ ${SEO[t.id][lang].faq.map((f) => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
 ${SEO[t.id][lang].promo ? `<h2>${fr ? 'Pour aller plus loin' : 'Going further'}</h2><p>${SEO[t.id][lang].promo}</p>` : ''}
 
 
-${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}</h2><ul>${related.map((a) => `<li><a href="${a.url}">${a.title}</a></li>`).join('')}</ul>` : ''}
-<h2>${fr ? 'Autres outils gratuits' : 'Other free tools'}</h2>
-<ul class="tk-others">${others.map((o) => `<li><a href="${toolPath(o, lang)}">${o[lang].title}</a></li>`).join('')}<li><a href="${fr ? '/fr/outils' : '/en/tools'}">${fr ? 'Voir tous les outils gratuits' : 'Browse all free tools'}</a></li></ul>
+<aside class="tk-discover" aria-label="${fr ? 'À découvrir aussi' : 'Explore more'}">
+<h2>${fr ? 'À découvrir aussi' : 'Explore more'}</h2>
+${related.length ? `<div class="tk-discover-group"><h3>${fr ? 'Articles liés' : 'Related articles'}</h3><ul>${related.map((a) => `<li><a href="${a.url}">${a.title}</a></li>`).join('')}</ul></div>` : ''}
+<div class="tk-discover-group"><h3>${fr ? 'Autres outils gratuits' : 'Other free tools'}</h3>
+<ul class="tk-others">${others.map((o) => `<li><a href="${toolPath(o, lang)}">${o[lang].title}</a></li>`).join('')}<li><a href="${fr ? '/fr/outils' : '/en/tools'}">${fr ? 'Voir tous les outils gratuits' : 'Browse all free tools'}</a></li></ul></div>
+</aside>
 </section>`;
 }
 
