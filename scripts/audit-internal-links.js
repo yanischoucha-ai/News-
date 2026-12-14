@@ -6,6 +6,8 @@ const base='https://www.margebrief.com';
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 const pages=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
 const issues=[],links=new Map(),articleToTool=[],toolPaths=pages.filter(p=>/\/(outils|tools)\//.test(p));
+const rewrites=JSON.parse(fs.readFileSync(path.join(root,'vercel.json'),'utf8')).rewrites||[];
+const dynamicAt=(pathname)=>rewrites.some(r=>r.source===pathname && /^\/api\//.test(r.destination||'') && fs.existsSync(path.join(root, String(r.destination).split(/[?]/)[0].replace(/^\//,''))+'.js'));
 function fileAt(pathname){
   let clean;try{clean=decodeURIComponent(pathname)}catch(e){return null}
   const rel=clean.replace(/^\/+|\/+$/g,'');
@@ -24,7 +26,7 @@ for(const page of pages){
     let dest;try{dest=new URL(href,page)}catch(e){issues.push('Malformed link from '+page+': '+href);continue}
     if(dest.origin!==base)continue;
     const target=base+dest.pathname.replace(/\/$/,'');
-    if(!fileAt(dest.pathname))issues.push('Broken internal link from '+u.pathname+' to '+dest.pathname);
+    if(!fileAt(dest.pathname)&&!dynamicAt(dest.pathname))issues.push('Broken internal link from '+u.pathname+' to '+dest.pathname);
     if(target!==base+u.pathname.replace(/\/$/,''))outgoing.add(target);
     if(/\/(outils|tools)\//.test(dest.pathname) && /^\/(fr|en)\/[^/]+$/.test(u.pathname))articleToTool.push({article:u.pathname,tool:dest.pathname});
   }
