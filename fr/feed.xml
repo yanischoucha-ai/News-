@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Marge Brief (FR)</title>
     <link>https://www.margebrief.com/fr</link>
@@ -12,6 +12,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026</guid>
       <pubDate>Mon, 14 Dec 2026 06:00:00 GMT</pubDate>
       <description>INSEE : 60 % des nuitées d'Occitanie en juillet-août, 60 % hors été en Pays de la Loire. Le seuil en nuitées vendues, calculé zone par zone.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Quel taux d'engagement viser, 6,2 % ou 0,45 % ?</title>
@@ -19,6 +20,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026</guid>
       <pubDate>Sun, 13 Dec 2026 06:00:00 GMT</pubDate>
       <description>Buffer donne 5,5 % sur Instagram, Socialinsider 0,45 % : mêmes plateformes, formules différentes. Comment lire ces benchmarks et fixer un repère fiable.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Facture payée à 60 jours : la trésorerie que ça immobilise</title>
@@ -26,6 +28,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026</guid>
       <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
       <description>72 000 € de chiffre d'affaires à 60 jours de délai bloquent 11 836 € de trésorerie, contre 5 918 € à 30 jours. Calcul, pénalités 2026 (12,40 %) et limites.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/facture-payee-60-jours-tresorerie-artisan-calcul-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Fin du régime simplifié de TVA au 1er janvier 2027 : CA3 et acomptes</title>
@@ -33,6 +36,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes</guid>
       <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
       <description>Le régime simplifié de TVA disparaît le 1er janvier 2027 : bascule automatique au réel normal, CA3 trimestrielle sous 1 M€, pas d'acomptes en 2027 pour un exercice civil. Exemple chiffré.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.jpg" medium="image"/>
     </item>
     <item>
       <title>Combien d'appels manqués faut-il récupérer pour qu'un assistant vocal d'artisan soit rentable</title>
@@ -40,6 +44,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026</guid>
       <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
       <description>Un assistant vocal à 99 € par mois se rentabilise à 1 ou 2 appels récupérés si le chantier vaut des centaines d'euros. Calcul du seuil, limites et alternative gratuite.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Peut-on interdire Airbnb en copropriété ? Oui, à deux tiers</title>
@@ -47,6 +52,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026</guid>
       <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
       <description>Le Conseil constitutionnel a validé le 19 mars 2026 le vote à deux tiers contre les meublés de tourisme, mais seulement avec une clause d'habitation bourgeoise.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Numéro d'enregistrement meublé de tourisme : pas avant 2027</title>
@@ -54,6 +60,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027</guid>
       <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
       <description>Le téléservice national d'enregistrement des meublés de tourisme n'ouvrira qu'au premier trimestre 2027, selon la DGE (26 nov. 2026). Ce que le loueur fait d'ici là.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027.jpg" medium="image"/>
     </item>
     <item>
       <title>Sous-traiter des travaux aidés en 2027, faut-il être RGE ?</title>
@@ -61,6 +68,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation</guid>
       <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
       <description>Au 1er janvier 2027, l'entreprise qui facture des travaux aidés sous-traités doit être qualifiée. Qui est visé, calcul d'amortissement d'une qualification, sanctions.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation.jpg" medium="image"/>
     </item>
     <item>
       <title>Quels e-mails envoyer pendant l'essai gratuit d'un SaaS ?</title>
@@ -68,6 +76,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026</guid>
       <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
       <description>Essai gratuit SaaS : bienvenue et mot de passe sont des e-mails de service, une offre est de la prospection (CNIL, 10 juin 2026). Sanctions : 20 000 € au plus.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>CFE : qui doit payer avant le 15 décembre 2026, et combien ?</title>
@@ -75,6 +84,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/cfe-qui-paie-avant-15-decembre-2026</guid>
       <pubDate>Mon, 07 Dec 2026 06:00:00 GMT</pubDate>
       <description>CFE 2026 : date limite du 15 décembre, exonération des micro-entrepreneurs selon le chiffre d'affaires de 2024, seuil de 5 000 € pour les meublés, calcul.</description>
+      
     </item>
     <item>
       <title>Quel format de post LinkedIn pour un SaaS en 2026 ? Les études comparées</title>
@@ -82,6 +92,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026</guid>
       <pubDate>Sun, 06 Dec 2026 06:00:00 GMT</pubDate>
       <description>Documents et carrousels devant, liens derniers : Socialinsider (2,45 M de posts) et Metricool (673 658 posts) comparés, avec un calcul de mix à refaire.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/format-post-linkedin-saas-document-carrousel-video-etudes-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Facture électronique artisan, que risquez-vous au 1er janvier ?</title>
@@ -89,6 +100,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027</guid>
       <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
       <description>Facture électronique : dès le 1er janvier 2027, pas de plateforme agréée = mise en demeure puis 500 €. Émission en sept. 2027, 50 € par facture, plafond 15 000 €.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/facture-electronique-micro-entreprise-artisan-sanctions-2027.jpg" medium="image"/>
     </item>
     <item>
       <title>Trafic non-marque SaaS : mesurer ce que rapporte le contenu</title>
@@ -96,6 +108,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026</guid>
       <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
       <description>Retirer les clics de marque change le ROI d'un blog SaaS : de 3,4 à 9,7 mois dans notre exemple. Le filtre est dans l'API Search Console depuis le 16 nov. 2026.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/trafic-non-marque-saas-search-console-roi-contenu-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Taxe de séjour 2027 : barème inchangé, surtaxe en vue</title>
@@ -103,6 +116,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale</guid>
       <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
       <description>Le barème 2027 de la taxe de séjour reste celui de 2026 (de 0,20 € à 4,90 €). Mais votre commune peut monter, et le Sénat a voté une surtaxe régionale de 30 %.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/taxe-de-sejour-2027-bareme-surtaxe-regionale.jpg" medium="image"/>
     </item>
     <item>
       <title>Avis Google artisan : combien en faut-il et ce qui change</title>
@@ -110,6 +124,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026</guid>
       <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
       <description>Avis Google artisan : combien d'avis à 5 étoiles pour passer de 4,4 à 4,6, les 4 règles Google changées fin 2026 et ce que risque un faux avis en France.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/avis-google-artisan-combien-en-faut-il-regles-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Rendement net d'un meublé : le calcul avant d'acheter</title>
@@ -117,6 +132,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026</guid>
       <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
       <description>Studio meublé de 30 m² : rendement brut 5,1 %, net 3,6 % à Lyon, cash-flow de −299 € par mois. Le calcul sur trois villes avec taux, loyers et fiscalité de 2026.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Fin du cuivre au 31 janvier 2027 : garder vos appels</title>
@@ -124,6 +140,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe</guid>
       <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
       <description>Artisans : vérifiez si votre ligne cuivre s'arrête le 31 janvier 2027, gardez votre numéro fixe, évitez la coupure et chiffrez le coût des appels perdus.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe.jpg" medium="image"/>
     </item>
     <item>
       <title>Logiciel conciergerie Airbnb : lequel selon vos logements</title>
@@ -131,6 +148,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026</guid>
       <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
       <description>Logiciel de gestion de location courte durée : prix lus le 1er décembre 2026 pour 1, 3 et 10 logements, ce qu'Airbnb fait déjà gratuitement et le seuil de rentabilité.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Community manager SaaS : fondateur, freelance ou IA ?</title>
@@ -138,6 +156,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026</guid>
       <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
       <description>Réseaux sociaux d'un petit SaaS : coût réel du fondateur, d'un freelance (140 € par jour selon Codeur, nov. 2026), d'une agence ou d'un outil, avec la grille de choix.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026.jpg" medium="image"/>
     </item>
     <item>
       <title>Check-in autonome Airbnb : ce que change le 20 novembre</title>
@@ -145,6 +164,7 @@
       <guid isPermaLink="true">https://www.margebrief.com/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026</guid>
       <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
       <description>Check-in autonome Airbnb après le 20 novembre 2026 : appli imposée interdite, boîte à clés en copropriété, fiche de police et seuil de rentabilité à 287 €.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
