@@ -1,0 +1,18 @@
+name: Notify search engines of updated pages
+on:
+  schedule:
+    - cron: '37 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # Use the deployed sitemap; local builds can precede the live deployment.
+      - run: node scripts/indexnow.js --live
