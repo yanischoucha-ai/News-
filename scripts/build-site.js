@@ -13,6 +13,7 @@ const C = require('./site-config');
 
 const { BRAND, DOMAIN, CATS, PAGES, T, PAGE_CONTENT, catPath, NOINDEX, pillarForDate } = C;
 const EX = require('./extras');
+const ARTICLE_LINKS = require('./article-links');
 Object.assign(PAGES, EX.PAGES); Object.assign(PAGE_CONTENT, EX.CONTENT);
 const SLUG_CAT = {};
 let LISTED = []; // articles indexables, du plus récent au plus ancien
@@ -415,7 +416,7 @@ function processArticle(file, lang) {
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));
   }
   const pcx = SLUG_CAT[slug];
-  if (pcx) { const tl = EX.toolsFor(lang).find((t) => (t.articles || []).includes(slug)) || EX.toolsFor(lang).find((t) => html.replace(/<!--S:TOOLBOX-->[\s\S]*?<!--\/S:TOOLBOX-->/, '').includes(`href="${EX.toolPath(t, lang)}"`)); // pas d'outil par défaut hors sujet (5 déc. 2026)
+  if (pcx) { const tl = EX.toolsFor(lang).find((t) => (t.articles || []).includes(slug)) || ARTICLE_LINKS.suggestedTool(slug, lang, EX.toolsFor(lang)) || EX.toolsFor(lang).find((t) => html.replace(/<!--S:TOOLBOX-->[\s\S]*?<!--\/S:TOOLBOX-->/, '').includes(`href="${EX.toolPath(t, lang)}"`)); // pas d'outil par défaut hors sujet (5 déc. 2026)
     // Réponse d'action en tête d'article (GEO) : la phrase que les IA et Google peuvent reprendre, avec l'outil qui fait le calcul.
     if (!tl) html = html.replace(/\s*<!--S:TOOLTOP-->[\s\S]*?<!--\/S:TOOLTOP-->/, '');
     if (tl) { const sh = (TUI.SHORT && TUI.SHORT[tl.id] && TUI.SHORT[tl.id][lang]) || [tl[lang].title, tl[lang].desc]; const top = `<p class="article-tooltop">${lang === 'fr' ? 'Pour le faire avec vos chiffres' : 'To do it with your own numbers'} : <a href="${EX.toolPath(tl, lang)}">${esc(sh[0])}</a>, ${lang === 'fr' ? 'outil gratuit et sans compte' : 'a free tool, no signup'}. ${esc(sh[1])}</p>`; html = setBlock(html, 'TOOLTOP', top, (h, bb) => h.replace(/(<div class="article-summary">[\s\S]*?<\/div>)/, (m) => `${m}\n${bb}`)); }
@@ -430,7 +431,16 @@ function processArticle(file, lang) {
   const same = LISTED.filter((a) => a.lang === lang && a.cat === SLUG_CAT[slug]);
   const at = same.findIndex((a) => a.slug === slug);
   if (at !== -1 && same.length > 1) {
-    const next = [1, 2, 3].filter((i) => i < same.length).map((i) => same[(at + i) % same.length]);
+    const normalize = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]{5,}/g) || [];
+    const stop = new Set(['airbnb','saas','short','rental','location','calcul','2026','2027','avec','pour','from','that','votre','their','about','before','after','comment','combien','quelle','quels','which','guide','cette','these','quelle','entre','using','business']);
+    const tokens = (a) => new Set(normalize(a.title).filter((w) => !stop.has(w)));
+    const subject = tokens(same[at]);
+    const srcTool = EX.toolsFor(lang).find((t) => (t.articles || []).includes(slug)) || ARTICLE_LINKS.suggestedTool(slug, lang, EX.toolsFor(lang));
+    const next = same.filter((a) => a.slug !== slug).map((a) => {
+      const theirTool = EX.toolsFor(lang).find((t) => (t.articles || []).includes(a.slug)) || ARTICLE_LINKS.suggestedTool(a.slug, lang, EX.toolsFor(lang));
+      const overlap = [...tokens(a)].filter((w) => subject.has(w)).length;
+      return { article: a, score: overlap * 2 + (srcTool && theirTool && srcTool.id === theirTool.id ? 4 : 0) };
+    }).sort((a,b) => b.score - a.score || b.article.date.localeCompare(a.article.date)).slice(0,3).map((x) => x.article);
     const rel = `<aside class="article-related"><strong>${lang === 'fr' ? 'À lire aussi' : 'Read next'}</strong><ul>${next.map((a) => { const ri = imgOf(a.slug); return `<li><a href="${prettyUrl(a.slug)}">${ri ? `<img src="${ri.sm}" alt="" width="160" height="90" loading="lazy" decoding="async">` : ''}${(() => { const q = QUESTIONS[prettyUrl(a.slug)]; return q ? `<span><b class="ar-q">${esc(q)}</b><small class="ar-t">${esc(a.title)}</small></span>` : `<span>${esc(a.title)}</span>`; })()}</a></li>`; }).join('')}</ul></aside>`;
     html = setBlock(html, 'RELATED', rel, (h, b) => h.replace(/(<div class="article-nav-links">|<\/article>)/, (m) => `${b}\n        ${m}`));
   }
@@ -642,7 +652,12 @@ function buildTool(t, lang, listed) {
   const alt = t.langs ? (t.langs.includes('en') ? { fr: TOOL_HOME('fr'), en: urlPath } : { fr: urlPath, en: TOOL_HOME('en') }) : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
   const mine = listed.filter((a) => a.lang === lang);
   const picked = mine.filter((a) => (t.articles || []).includes(a.slug));
-  const related = [...picked, ...mine.filter((a) => a.cat === (t.cat || t.id) && !picked.includes(a))].slice(0, 5).map((a) => ({ url: prettyUrl(a.slug), title: esc(a.title) }));
+  const candidates = mine.filter((a) => a.cat === (t.cat || t.id) && !picked.includes(a)).map((a) => ({
+    article:a,
+    relevant: ARTICLE_LINKS.suggestedTool(a.slug, lang, EX.toolsFor(lang))?.id === t.id
+  }));
+  const related = [...picked, ...candidates.sort((a,b) => Number(b.relevant) - Number(a.relevant) || b.article.date.localeCompare(a.article.date)).map(x => x.article)]
+    .slice(0,5).map((a) => ({ url: prettyUrl(a.slug), title: esc(a.title) }));
   const seo = EX.SEO[t.id][lang];
   const extraLd = [
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: seo.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
