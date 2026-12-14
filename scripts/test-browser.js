@@ -69,7 +69,7 @@ const server=http.createServer((req,res)=>{
     await qr.locator('#wb-wipe').click();
     if(await qr.locator('#wb-library option').count()!==1)errors.push(name+' welcome-book erase did not clear properties');
     await qr.locator('#wb-import').setInputFiles({name:'welcome-books.json',mimeType:'application/json',buffer:bytes});
-    await qr.locator('#wb-library option').nth(2).waitFor({timeout:5000});
+    await qr.waitForFunction(()=>document.querySelectorAll('#wb-library option').length===3,null,{timeout:5000});
     await qr.locator('#wb-library').selectOption({label:'Maison'});
     if(await qr.locator('#wb-ssid').inputValue()!=='Autre-Wifi')errors.push(name+' welcome-book backup import lost data');
     if(qrErrors.length)errors.push(name+' welcome-book '+qrErrors.join('; '));
