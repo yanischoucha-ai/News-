@@ -30,13 +30,13 @@ const server=http.createServer((req,res)=>{
     await page.waitForTimeout(65);
     const excess=await page.evaluate(()=>Math.max(0,document.documentElement.scrollWidth-window.innerWidth));
     if(excess>32){
-      if(name==='webkit' && (route.includes('rapport-photo-pdf') || route.includes('taux-tva-travaux') || route.includes('avenant-travaux'))){
+      if(name==='webkit' && (route.includes('facture-impayee') || route.includes('taux-tva-travaux') || route.includes('avenant-travaux'))){
         const diagnostic=await page.evaluate(()=>{
           const w=window.innerWidth;
           return {innerWidth:w,clientWidth:document.documentElement.clientWidth,bodyScroll:document.body.scrollWidth,
             offenders:[...document.querySelectorAll('body *')].map(e=>{
               const r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,cls:String(e.className||'').slice(0,75),right:Math.round(r.right),left:Math.round(r.left),width:Math.round(r.width),scrollWidth:e.scrollWidth,position:getComputedStyle(e).position};
-            }).filter(e=>e.right>w+16 && e.width>0 && e.position!=='fixed').sort((a,b)=>b.right-a.right).slice(0,18)};
+            }).filter(e=>(e.right>w+16 || e.scrollWidth>e.width+28) && e.width>0 && e.position!=='fixed').sort((a,b)=>(b.scrollWidth-b.width)-(a.scrollWidth-a.width)).slice(0,25)};
         });
         console.log('WEBKIT_OVERFLOW_DIAGNOSTIC',route,JSON.stringify(diagnostic));
       }
