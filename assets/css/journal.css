@@ -1026,3 +1026,17 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
   .s-tool-form, .calc-form fieldset, .calc-out, .s-tool-out { padding: .9rem; }
 }
 @media (prefers-reduced-motion: reduce) { .s-tool input, .s-tool select, .s-tool textarea { transition: none; } }
+
+/* Fix WebKit mobile intrinsic widths: the "coming soon" badge must not force the header wider. */
+@media (max-width: 640px) {
+  .mh .mh-tools > .mh-soon, .mh .mh-tools > .mh-sub.mh-soon { display: none !important; }
+  .mh-bar, .mh-tools { min-width: 0; }
+  .mh-tools { gap: .45rem; }
+}
+/* Native WebKit select elements with long labels must shrink inside the tax calculator grid. */
+.tv-tool .pr-grid > *, .tv-tool .s-field, .tv-tool .tk-in { min-width: 0; max-width: 100%; }
+.tv-tool select { width: 100%; min-width: 0; max-width: 100%; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 560px) {
+  .tv-tool .pr-grid { grid-template-columns: minmax(0, 1fr); }
+  .co-sigs { grid-template-columns: minmax(0, 1fr); }
+}
