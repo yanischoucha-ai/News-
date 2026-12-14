@@ -1048,3 +1048,8 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
   .pr-tool .pr-grid > .s-field { min-width: 0; max-width: 100%; overflow-x: hidden; }
   .pr-tool .pr-grid .s-field select { display: block; min-width: 0; max-width: 100%; width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 }
+
+/* Safari/WebKit reports native long select option text as scrollable content even when the select box fits. */
+.pr-tool .pr-grid > .s-field { min-width: 0; overflow-x: clip; }
+.pr-tool .pr-grid > .s-field select { display: block; min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.pr-tool .pr-grid > .s-field input:not([type="checkbox"]) { max-width: 100%; min-width: 0; }
