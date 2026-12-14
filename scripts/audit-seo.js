@@ -16,6 +16,12 @@ for(const url of urls){
   const desc=html.match(/<meta\s+name="description"\s+content="([^"]*)"/i)?.[1]?.trim();
   const canonical=html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i)?.[1];
   if(!title||!desc||!canonical)errors.push('Missing SEO metadata: '+url);
+  if(title && title.length>95)warnings.push('Title unusually long: '+url);
+  if(desc && (desc.length<45||desc.length>190))warnings.push('Description length: '+url);
+  if(/\/(outils|tools)\//.test(url)){
+    if(/class="tk-needs"|class="s-aka"/.test(html))errors.push('Keyword dump in tool: '+url);
+    if((html.match(/<h1\b/g)||[]).length!==1)errors.push('Missing or multiple H1 on tool: '+url);
+  }
   if(canonical&&canonical!==url)warnings.push('Canonical differs: '+url+' -> '+canonical);
   if(title){if(titles.has(title))warnings.push('Duplicate title: '+url+' / '+titles.get(title));else titles.set(title,url);}
   if(!/<html[^>]+lang=/i.test(html))errors.push('Missing language: '+url);

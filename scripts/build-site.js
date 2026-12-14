@@ -256,7 +256,8 @@ const jItem = (a, lang, withDesc) => `<a class="j-item${imgOf(a.slug) ? ' has-im
 
 // Exemple chiffré d'un calculateur (valeurs par défaut), pour llms.txt.
 const toolExample = (t, l = 'en') => { if (t.custom || !t[l] || !t[l].fields || t.id === 'hotes') return ''; try { const v = require('./prerender-tools').prerender(t.id, l, t[l].fields).verdict; return v ? (l === 'fr' ? ` Exemple avec les valeurs par défaut : ${v}` : ` Worked example with the default inputs: ${v}`) : ''; } catch (e) { return ''; } };
-const TOOLS_UPDATED = '2026-12-05'; // dernière refonte des outils : à changer quand un outil change vraiment
+const TOOLS_UPDATED = '2026-12-14'; // modification réelle des 31 pages d'outils (copy, liens, métadonnées)
+const toolModified = (t) => t.updated && t.updated > TOOLS_UPDATED ? t.updated : TOOLS_UPDATED;
 const parisToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
 
 function buildLangIndex(lang, published, schedule) {
@@ -495,7 +496,7 @@ ${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${freq}</
   Object.values(PAGES).filter((pg) => pg !== PAGES.search).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], null, 'yearly', '0.3', pg))));
   const HLR = { fr: 'fr-FR', en: 'en-US' };
   out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR));
-  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => out.push(url(EX.toolPath(t, l), t.updated || TOOLS_UPDATED, 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR))));
+  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => out.push(url(EX.toolPath(t, l), toolModified(t), 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR))));
   published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), modifiedOf(a), 'monthly', '0.8')));
   wr('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${out.join('\n')}\n</urlset>\n`);
 }
@@ -650,7 +651,7 @@ function buildTool(t, lang, listed) {
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
     lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, single: !!t.langs, region: true, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
-    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { alternateName: EX.NAMES[t.id][lang], featureList: EX.NAMES[t.id].feat[lang], keywords: [...EX.NAMES[t.id][lang], ...((EX.QUERIES[t.id] || {})[lang] || [])].join(', ') } : {}), description: c.desc, abstract: (require('./tool-geo').BRIEF[t.id] || {})[lang] || c.desc, url: DOMAIN + urlPath, inLanguage: lang === 'fr' ? 'fr-FR' : 'en-US', countriesSupported: lang === 'fr' ? 'FR' : 'US', areaServed: { '@type': 'Country', name: lang === 'fr' ? 'France' : 'United States' }, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: t.updated || TOOLS_UPDATED, isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { featureList: EX.NAMES[t.id].feat[lang] } : {}), description: c.desc, abstract: (require('./tool-geo').BRIEF[t.id] || {})[lang] || c.desc, url: DOMAIN + urlPath, inLanguage: lang === 'fr' ? 'fr-FR' : 'en-US', countriesSupported: lang === 'fr' ? 'FR' : 'US', areaServed: { '@type': 'Country', name: lang === 'fr' ? 'France' : 'United States' }, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: toolModified(t), isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
   }));
 }
 

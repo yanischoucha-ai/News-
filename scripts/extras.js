@@ -651,12 +651,78 @@ Object.keys(TS.MORE).forEach((id) => Object.keys(TS.MORE[id]).forEach((l) => {
 // SEO par pays : titres courts (affichés en entier par Google, ≤ 60 caractères avec « | Marge Brief »)
 // et descriptions de moins de 160 caractères, avec les mots que chaque pays tape.
 const TITLES = {
-  fr: { photo: 'Rapport photo PDF gratuit : chantier, état des lieux', co: 'Avenant de travaux : modèle gratuit signé PDF', lien: 'Pénalités de retard facture : calcul, exemple, relance', fees: 'Calculateur frais Airbnb 15,5 % : prix à afficher', livret: 'Livret d’accueil Airbnb PDF gratuit + QR code Wi-Fi', hotes: 'Simulateur location courte durée : rentabilité Airbnb', artisans: 'Coût d’un appel manqué : calculateur artisan', tarif: 'Taux horaire artisan auto-entrepreneur : calcul gratuit', social: 'Rentabilité réseaux sociaux SaaS : calculateur', contenu: 'ROI du contenu SEO d’un SaaS : calculateur', saas: 'Calcul du CAC, payback et LTV d’un SaaS', sejour: 'Calcul taxe de séjour 2027 (non classé, Paris)', nuits: 'Compteur 120 jours Airbnb (ou 90) : gratuit', tva: 'Taux de TVA travaux 2026 : 5,5 %, 10 % ou 20 %', marge: 'Calcul taux de marge et taux de marque', concierge: 'Commission conciergerie Airbnb : pourcentage et calcul' },
-  en: { photo: 'Free photo report PDF for job sites & rentals', co: 'Free change order form (sign on your phone)', strhours: 'STR material participation hours log (free)', lien: 'Mechanics lien deadline calculator: 18 states, free', fees: 'Airbnb host fees 2026 (15.5%) & Vrbo fee calculator', livret: 'Free Airbnb welcome book template + Wi-Fi QR', hotes: 'Short-term rental profit calculator (free)', artisans: 'Missed call cost calculator for contractors', tarif: 'Contractor Hourly Rate Calculator 2026', social: 'SaaS social media ROI calculator (free)', contenu: 'SaaS Content ROI & Payback Calculator', saas: 'CAC payback & LTV calculator for SaaS', nuits: 'Augusta rule tracker: IRS 14-day rental rule', marge: 'Markup vs margin calculator + chart (free)', concierge: 'Airbnb Management Fee Calculator' },
+  "fr": {
+    "photo": "Rapport photo PDF gratuit : chantier, état des lieux",
+    "co": "Avenant travaux supplémentaires : PDF à signer",
+    "lien": "Facture impayée : calcul pénalités et lettre PDF",
+    "fees": "Frais Airbnb et Booking : simulateur de prix gratuit",
+    "livret": "Livret d’accueil Airbnb gratuit : PDF et QR Wi-Fi",
+    "hotes": "Rentabilité Airbnb : calculateur du revenu net",
+    "artisans": "Appel manqué artisan : calcul de la marge perdue",
+    "tarif": "Calculateur taux horaire artisan : charges et marge",
+    "social": "ROI réseaux sociaux SaaS : calculateur gratuit",
+    "contenu": "ROI SEO SaaS : rentabilité des articles de blog",
+    "saas": "CAC et payback SaaS : calculateur LTV gratuit",
+    "sejour": "Taxe de séjour 2026-2027 : simulateur Airbnb",
+    "nuits": "Compteur nuits Airbnb : limite 120 ou 90 jours",
+    "tva": "TVA travaux 5,5 %, 10 % ou 20 % : simulateur",
+    "marge": "Taux de marge et taux de marque : calculateur",
+    "concierge": "Commission conciergerie Airbnb : calcul rentable"
+  },
+  "en": {
+    "photo": "Free Photo Report PDF for Contractors & Rentals",
+    "co": "Free Change Order Form PDF with Customer Signature",
+    "strhours": "STR Material Participation Tracker: Hours Log",
+    "lien": "Mechanics Lien Deadline Calculator for 18 States",
+    "fees": "Airbnb & Vrbo Fee Calculator: Host Payout",
+    "livret": "Free Airbnb Welcome Book Template with Wi-Fi QR",
+    "hotes": "Short-Term Rental Profit Calculator: Net Income",
+    "artisans": "Missed Call Cost Calculator for Contractors",
+    "tarif": "Contractor Hourly Rate Calculator: Labor & Overhead",
+    "social": "SaaS Social Media ROI Calculator: CAC & Payback",
+    "contenu": "SaaS Content Marketing ROI & Payback Calculator",
+    "saas": "CAC Payback & LTV Calculator for SaaS",
+    "nuits": "Augusta Rule 14-Day Rental Tracker: Free Log",
+    "marge": "Markup vs Margin Calculator: Price & Profit",
+    "concierge": "Airbnb Property Management Fee Calculator"
+  }
 };
 const DESCS = {
-  fr: { co: 'Modèle d’avenant de travaux gratuit : lignes HT, TVA 10 % ou 5,5 %, nouveau total et délai, photos, signature du client sur le téléphone, PDF.', lien: 'Calcul gratuit des pénalités de retard (12,40 % au 2e semestre 2026) et de l’indemnité de 40 €, relances et mise en demeure en PDF.', fees: 'Le prix à afficher sur Airbnb (frais hôte 15,5 %), Booking.com et Abritel pour garder le même versement par nuit et pour le ménage. Gratuit.', livret: 'Livret d’accueil gratuit pour location saisonnière : modèle PDF en français ou en anglais, QR code Wi-Fi et affichette. Sans compte.', social: 'Coût de vos posts, clients payants amenés, coût par client et délai de récupération des réseaux sociaux de votre SaaS. Gratuit.', contenu: 'MRR apporté par vos articles, coût du contenu et mois où il se rembourse, selon trafic, inscriptions et churn de votre SaaS. Gratuit.', sejour: 'Taxe de séjour 2027 (barème inchangé) : 1 à 5 % pour un meublé non classé avec plafond, tarifs par étoiles, taxes additionnelles, mineurs exonérés, Paris.', nuits: 'Additionnez vos nuits Airbnb, Booking, Abritel et directes pour ne pas dépasser 120 jours (ou 90 à Paris) de location de votre résidence principale.', tva: 'Taux de TVA de vos travaux en 3 questions (10 %, 5,5 % ou 20 %, chaudière, solaire), calcul TTC et mention à faire certifier sur le devis.', marge: 'Taux de marge, taux de marque et coefficient à partir d’un coût et d’un prix HT, et le prix pour garder la marge visée. Gratuit, sans inscription.' },
-  en: { co: 'Free change order form: line items, markup, new contract sum and completion date, photos and customer signature on your phone. PDF, no signup.', lien: 'Free mechanics lien deadline calculator for 18 states (CA, TX, FL, NY, GA, NC, WA, CO, AZ, IL, PA, OH, VA, NJ, MI, TN, MA, SC), with reminder and final notice letters in PDF.', nuits: 'Free Augusta rule tracker: log rental days across Airbnb, Vrbo, direct and business use and see how many of your 14 tax-free days are left.', marge: 'Free markup vs margin calculator: profit, markup, margin and multiplier, plus the price and markup needed for your target margin.' },
+  "fr": {
+    "photo": "Créez un rapport photo de chantier ou d’état des lieux avec légendes et dates. Exportez en PDF depuis votre téléphone, sans compte.",
+    "co": "Créez un avenant chiffré : travaux ajoutés, prix HT, TVA, délai et signatures sur téléphone. Téléchargez le PDF gratuitement.",
+    "lien": "Calculez les pénalités de retard d’une facture et générez une relance ou mise en demeure en PDF. Suivi gratuit des impayés.",
+    "fees": "Comparez les frais hôte Airbnb, Booking et Abritel. Calculez le prix à afficher pour conserver votre revenu net par nuit.",
+    "livret": "Créez un livret d’accueil personnalisé pour votre location saisonnière, avec Wi-Fi, accès et bonnes adresses. PDF gratuit.",
+    "hotes": "Simulez les nuits louées, commissions, ménage et charges de votre location courte durée. Résultat net mensuel et rendement gratuit.",
+    "artisans": "Estimez le nombre de clients et la marge perdus quand vous manquez des appels. Calculez le seuil de rentabilité d’une permanence.",
+    "tarif": "Calculez votre tarif horaire minimum selon revenu souhaité, charges et heures facturables. Simulation gratuite pour artisans.",
+    "social": "Évaluez le coût de production des posts, les clients payants obtenus et le délai de récupération. Simulez votre ROI social SaaS.",
+    "contenu": "Mesurez coûts, trafic, conversions et MRR d’un blog SaaS. Découvrez à quel mois votre investissement en contenu est rentabilisé.",
+    "saas": "Calculez votre coût d’acquisition, délai de récupération et LTV selon ARPA, marge brute et churn. Outil gratuit, sans compte.",
+    "sejour": "Calculez la taxe de séjour selon le classement, le tarif et les nuits, avec plafonds et taxes locales. Vérifiez le barème communal.",
+    "nuits": "Comptez les nuits louées sur Airbnb, Booking et en direct pour suivre le plafond annuel de votre résidence principale.",
+    "tva": "Déterminez le taux de TVA applicable aux travaux selon logement et prestation. Calculez HT, TVA, TTC et mention sur le devis.",
+    "marge": "Saisissez coût et prix de vente HT : calculez taux de marge, taux de marque, coefficient et prix cible. Gratuit, sans compte.",
+    "concierge": "Comparez les revenus en gestion directe et avec une conciergerie selon commission et occupation. Calculez votre seuil de rentabilité."
+  },
+  "en": {
+    "photo": "Turn jobsite or rental inspection photos into a dated, captioned PDF on your phone. Free report builder, no signup required.",
+    "co": "Create a change order with line items, contract price, schedule and signatures. Download a PDF directly from your phone.",
+    "strhours": "Log your short-term rental participation hours and activities for tax records. Free tracker with a printable record.",
+    "lien": "Check construction lien and notice deadlines by state. Create reminder and notice PDFs; verify local rules before filing.",
+    "fees": "Compare Airbnb and Vrbo host fees and estimate the listing price needed for your target payout. Free, no signup.",
+    "livret": "Build a printable vacation rental welcome book with check-in details, house rules and Wi-Fi QR code. Download your PDF for free.",
+    "hotes": "Estimate Airbnb or vacation rental revenue, cleaning, platform fees, monthly net profit and yield with your own occupancy rates.",
+    "artisans": "Estimate lost jobs, revenue and profit from unanswered calls and compare with an answering service cost. Free contractor tool.",
+    "tarif": "Calculate your minimum billable hourly rate from pay goals, overhead and working hours. Test scenarios for your service business.",
+    "social": "Estimate content costs, paying customers from social and acquisition payback. Free calculator for organic SaaS marketing.",
+    "contenu": "Model blog production cost, organic visits, conversion, churn and MRR to estimate content marketing break-even.",
+    "saas": "Calculate SaaS customer acquisition cost, payback months, lifetime value and LTV/CAC from ARPA, gross margin and churn.",
+    "nuits": "Track days rented under the IRS 14-day rule, including direct stays and Airbnb. Keep records and review tax eligibility.",
+    "marge": "Convert markup to margin, calculate selling price and see the multiplier for a target margin. Free contractor pricing tool.",
+    "concierge": "Compare property manager commission, occupancy and self-managing costs. Calculate the break-even fee and annual net income."
+  }
 };
 ['fr', 'en'].forEach((l) => { Object.keys(TITLES[l]).forEach((id) => { if (SEO[id] && SEO[id][l]) SEO[id][l].seo = TITLES[l][id]; }); Object.keys(DESCS[l]).forEach((id) => { if (SEO[id] && SEO[id][l]) SEO[id][l].desc = DESCS[l][id]; }); });
 NAMES.social.fr.push('calculateur rentabilité LinkedIn', 'ROI community manager SaaS', 'coût d’acquisition organique', 'les réseaux sociaux rapportent-ils des clients', 'calcul coût par lead réseaux sociaux');
@@ -678,7 +744,7 @@ Object.assign(QUERIES, {
 // Bloc commun sous chaque outil : questions fréquentes, articles liés, autres outils
 function toolMore(t, lang, related) {
   const fr = lang === 'fr';
-  const others = toolsFor(lang).filter((o) => o.id !== t.id);
+  const others = toolsFor(lang).filter((o) => o.id !== t.id && (o.cat || o.id) === (t.cat || t.id)).slice(0, 6);
   const TI = require('./tool-intents'); const steps = TI.stepsFor(t, lang); const need = (TI.NEED[t.id] || {})[lang];
   return `<section class="s-tool-more">
 ${steps ? `<h2 id="mode-emploi">${fr ? `Mode d’emploi en ${steps.length} étapes` : `How to use it in ${steps.length} steps`}</h2><ol class="tk-steps">${steps.map((x) => `<li>${x}</li>`).join('')}</ol>` : ''}
@@ -686,11 +752,11 @@ ${(() => { const cp = (TI.COMPARE[t.id] || {})[lang]; if (!cp) return ''; return
 <h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>
 ${SEO[t.id][lang].faq.map((f) => `<h3>${f[0]}</h3><p>${f[1]}</p>`).join('\n')}
 ${SEO[t.id][lang].promo ? `<h2>${fr ? 'Pour aller plus loin' : 'Going further'}</h2><p>${SEO[t.id][lang].promo}</p>` : ''}
-${need ? `<h2 id="${fr ? 'vous-cherchez' : 'you-asked'}">${fr ? 'Vous êtes au bon endroit si vous cherchez…' : 'You are in the right place if you searched for…'}</h2><ul class="tk-needs">${need.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}
-${NAMES[t.id] ? `<p class="s-aka"><strong>${fr ? 'Vous le cherchiez peut-être sous un autre nom :' : 'You may know it by another name:'}</strong> ${NAMES[t.id][lang].join(' · ')}.</p>` : ''}
+
+
 ${related.length ? `<h2>${fr ? 'Pour comprendre et agir' : 'Understand and act'}</h2><ul>${related.map((a) => `<li><a href="${a.url}">${a.title}</a></li>`).join('')}</ul>` : ''}
 <h2>${fr ? 'Autres outils gratuits' : 'Other free tools'}</h2>
-<ul class="tk-others">${others.map((o) => { const n = (NAMES[o.id] || {})[lang] || []; const alt = n.length ? n[(t.id.length * 7 + o.id.length * 3 + o.id.charCodeAt(0)) % n.length] : ''; return `<li><a href="${toolPath(o, lang)}">${o[lang].title}</a>${alt ? ` <small>${fr ? 'ou' : 'or'} <a href="${toolPath(o, lang)}">${alt}</a></small>` : ''}</li>`; }).join('')}</ul>
+<ul class="tk-others">${others.map((o) => `<li><a href="${toolPath(o, lang)}">${o[lang].title}</a></li>`).join('')}<li><a href="${fr ? '/fr/outils' : '/en/tools'}">${fr ? 'Voir tous les outils gratuits' : 'Browse all free tools'}</a></li></ul>
 </section>`;
 }
 

@@ -85,18 +85,18 @@
     "desc": "US occupancy was 68.4% in July 2026 but is forecast at 57.4% for the year. Net revenue per available night after fees and cleaning ranks listings better."
   },
   "/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.html": {
-    "title": "Fin du régime simplifié de TVA 2027 : CA3 et acomptes",
-    "desc": "Régime simplifié de TVA supprimé au 1er janvier 2027 : bascule automatique, CA3 sous 1 M€, pas d'acomptes en 2027 pour un exercice civil. Exemple chiffré."
+    "title": "TVA 2027 : fin du régime simplifié, CA3 et acomptes",
+    "desc": "Calendrier et exemple chiffré de la bascule prévue du régime simplifié de TVA pour les artisans : déclaration CA3 et acomptes."
   },
   "/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026.html": {
-    "title": "Assistant vocal artisan : combien d'appels pour rentabiliser",
+    "title": "Assistant vocal IA artisan : coût et seuil rentable",
     "description": "Un assistant vocal à 99 € par mois se rentabilise avec 1 à 2 appels récupérés si le chantier vaut des centaines d'euros. Calcul, limites, alternative gratuite.",
-    "desc": "Un assistant vocal à 99 € par mois se rentabilise dès 1 ou 2 appels récupérés si le chantier vaut des centaines d'euros. Seuil, limites et alternative gratuite."
+    "desc": "Combien d’appels faut-il récupérer pour rentabiliser un assistant vocal ? Calcul selon valeur du chantier, marge et coût mensuel."
   },
   "/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026.html": {
-    "title": "Jobber AI Receptionist: $99 for 100 Conversations, Then?",
+    "title": "Jobber AI Receptionist Pricing: 100-Call Limit Math",
     "description": "Jobber's $99 AI Receptionist includes 100 conversations, then $0.79 each. The cost curve, break-even in recovered jobs and the setup conditions it leaves out.",
-    "desc": "Jobber's $99 AI Receptionist includes 100 conversations, then $0.79 each. The cost curve, the break-even in recovered jobs and the setup it leaves out."
+    "desc": "Cost breakdown of Jobber's AI Receptionist at $99 for 100 conversations, with overage pricing and the jobs needed to break even."
   },
   "/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026.html": {
     "desc": "Airbnb collects lodging tax on its own bookings in some states; direct bookings stay with you. Texas and Illinois rules, a worked example and a checklist."
@@ -115,10 +115,27 @@
     "desc": "G2 Starter costs $299 a month or $2,999 the first year; Free covers reviews. G2's 2026 data on reviews and AI, the Nov. 10 four-site change, and the break-even."
   },
   "/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math.html": {
-    "title": "Sole Proprietor Estimated Tax Due Jan 15, 2027: Cash Math",
-    "desc": "The 2026 fourth estimated payment is due January 15, 2027. Safe harbor: the lower of 90% of this year's tax or 100% of last year's, with worked cases."
+    "title": "Estimated Tax Due Jan 15, 2027: Sole Proprietor Guide",
+    "desc": "Fourth 2026 estimated tax payment deadline, safe-harbor calculations and worked examples for U.S. sole proprietors."
   },
   "/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026.html": {
-    "title": "Nuitées hors été d'un meublé de tourisme : données INSEE"
+    "title": "Meublés de tourisme : nuitées hors été selon l’INSEE",
+    "desc": "Comparaison INSEE Occitanie et Pays de la Loire : saisonnalité des nuitées de meublés de tourisme et seuil de rentabilité selon la région."
+  },
+  "/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math.html": {
+    "title": "Airbnb 2027 Revenue Forecast: AirDNA's 4.1% Explained",
+    "desc": "AirDNA projects U.S. RevPAR growth for 2027. See a one-property income example after rising costs and what the forecast does not guarantee."
+  },
+  "/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026.html": {
+    "title": "Taux d’engagement Instagram 2026 : quels benchmarks ?",
+    "desc": "Buffer et Socialinsider publient des taux d’engagement différents. Comparez les méthodes de calcul avant de fixer un objectif SaaS."
+  },
+  "/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026.html": {
+    "title": "Facture à 60 jours : quel impact sur la trésorerie ?",
+    "desc": "Exemple chiffré du besoin de trésorerie quand une facture est payée à 60 jours plutôt qu’à 30 jours, et rappels sur les pénalités."
+  },
+  "/fr/7-outils-ia-business-2026.html": {
+    "title": "Outils IA petite entreprise : prix et comparatif 2026",
+    "desc": "Comparez les prix de sept outils IA pour une petite entreprise, les usages à tester et le coût mensuel d’une pile avant de vous abonner."
   }
 }
