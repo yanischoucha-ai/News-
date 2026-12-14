@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Will your Airbnb earn 4.1% more in 2027?](https://www.margebrief.com/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math): AirDNA forecasts U.S. RevPAR +4.1% for 2027, but the same home gains about 2.9%. Worked net math: $72 a month after 3.7% cost inflation.
 - [What LinkedIn's AI Comment Crackdown Means for SaaS Founders](https://www.margebrief.com/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026): LinkedIn re-ranks suspected AI comments (>20% fewer views in tests, Nov. 15, 2026). What is confirmed, what is not, and a 66-minute weekly reply budget.
 - [Estimated Tax Due Jan 15, 2027: Sole Proprietor Cash Math](https://www.margebrief.com/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math): The 2026 fourth estimated payment is due January 15, 2027. Safe harbor math: the lower of 90% of this year's tax or 100% of last year's, with three worked cases.
 - [Jobber's AI Receptionist bills by conversation, so count yours before the 100th](https://www.margebrief.com/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026): Jobber's $99 AI Receptionist includes 100 conversations, then $0.79 each. See the cost curve, the break-even in recovered jobs and the setup conditions it leaves out.
@@ -44,6 +45,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Quelles nuitées espérer hors été avec un meublé de tourisme ?](https://www.margebrief.com/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026): INSEE : 60 % des nuitées d'Occitanie en juillet-août, 60 % hors été en Pays de la Loire. Le seuil en nuitées vendues, calculé zone par zone.
 - [Quel taux d'engagement viser, 6,2 % ou 0,45 % ?](https://www.margebrief.com/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026): Buffer donne 5,5 % sur Instagram, Socialinsider 0,45 % : mêmes plateformes, formules différentes. Comment lire ces benchmarks et fixer un repère fiable.
 - [Facture payée à 60 jours : la trésorerie que ça immobilise](https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026): 72 000 € de chiffre d'affaires à 60 jours de délai bloquent 11 836 € de trésorerie, contre 5 918 € à 30 jours. Calcul, pénalités 2026 (12,40 %) et limites.
 - [Fin du régime simplifié de TVA au 1er janvier 2027 : CA3 et acomptes](https://www.margebrief.com/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes): Le régime simplifié de TVA disparaît le 1er janvier 2027 : bascule automatique au réel normal, CA3 trimestrielle sous 1 M€, pas d'acomptes en 2027 pour un exercice civil. Exemple chiffré.
