@@ -522,9 +522,10 @@ function buildFeeds(listed) {
       <guid isPermaLink="true">${DOMAIN}${prettyUrl(a.slug)}</guid>
       <pubDate>${rfc(a.date)}</pubDate>
       <description>${esc(a.desc || '')}</description>
+      ${imgOf(a.slug) ? `<media:content url="${DOMAIN}${imgOf(a.slug).big}" medium="image"/>` : ''}
     </item>`);
     wr(`${lang}/feed.xml`, `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>${BRAND} (${lang.toUpperCase()})</title>
     <link>${DOMAIN}/${lang}</link>
