@@ -4,6 +4,148 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Quelles nuitées espérer hors été avec un meublé de tourisme ?
+
+URL: https://www.margebrief.com/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026
+Language: fr
+Published: 2026-12-14
+Updated: 2026-12-14
+Publisher: Marge Brief
+
+En résumé : Selon l'INSEE, l'Occitanie a vendu 17,1 millions de nuitées d'avril à août 2026 pour 654 M€ (-2 %) avec 3 % de logements en plus. Avec 11 000 € de charges et 111 € la nuit, un meublé doit vendre environ 117 nuits par an, dont 29 à 65 hors d'avril-août selon la zone.
+
+Deux chiffres de l'INSEE semblent se contredire. En Occitanie, juillet et août concentrent 60 % des nuitées de locations de plateformes d'avril à août 2026. Dans les Pays de la Loire, 60 % des nuitées de plateformes de 2024 tombent en dehors de ces deux mois. Un propriétaire qui lit l'un ou l'autre en tire des conclusions opposées sur son logement.
+
+## Pourquoi ces deux 60 % ne se comparent pas
+
+La note de l'INSEE Occitanie (Flash n° 159, parue le 3 décembre 2026) mesure cinq mois, d'avril à août 2026, à partir de l'observatoire du locatif en plateforme d'AD'OCC et de France Tourisme Observation. Les 60 % y sont donc une part de ces cinq mois, pas de l'année.
+
+L'étude Insee Analyses Pays de la Loire n° 155 (février 2026) porte sur l'année 2024 entière, avec des données transmises à Eurostat par Airbnb, Booking, Expedia Group et Tripadvisor, que l'INSEE qualifie d'expérimentales. Elle compte 7,6 millions de nuitées de plateformes dans la région, dont 60 % hors juillet-août, avec +51 % en mars et +41 % en novembre par rapport à 2023.
+
+Aucune des deux pages ne donne de chiffre d'hiver pour les plateformes. Ce qu'on peut dire : la saison longue existe dans une région où les vacances scolaires et les week-ends comptent, et rien ne la garantit sur le littoral ou à la campagne occitane. Les chiffres qui suivent servent à calculer votre cas, pas à le prédire.
+
+## Ce que l'Occitanie a vendu d'avril à août 2026
+
+Selon l'INSEE, le parc de locations entières proposées sur les plateformes occitanes compte en moyenne 109 100 logements par mois, soit 3 % de plus qu'en 2025. Les nuitées estimées atteignent 17 142,1 milliers, en hausse de 0,8 %, pour un taux d'occupation de 44,3 %, en hausse de 1,2 point. Le chiffre d'affaires s'élève à 654 millions d'euros hors frais de plateforme, en baisse de 2 %.
+
+Avec une offre en hausse de 3 % et un chiffre d'affaires en baisse de 2 %, le revenu moyen par logement a reculé d'environ 4,9 % (0,98 divisé par 1,03, moins 1). Ce calcul est le nôtre et suppose que l'offre moyenne mesure bien le nombre de logements qui se partagent ce chiffre d'affaires.
+
+| Zone (avril à août 2026) | Taux d'occupation | Nuitées, évolution sur un an |
+
+| Littoral | 46,8 % | -0,1 % |
+
+| Campagne | 42,1 % | +1,2 % |
+
+| Pyrénées | 33,9 % | +2,8 % |
+
+| Toulouse | 57,3 % | +0,4 % |
+
+| Montpellier | 53,4 % | -5,6 % |
+
+Source : INSEE Flash Occitanie n° 159, figure 3, lu le 14 décembre 2026. Sur le littoral, l'occupation de juillet-août atteint 71 %, ce qui signifie que le reste de la période tourne beaucoup plus bas. Pour mémoire, les hôtels de France ont gagné 2,5 % de nuitées au premier trimestre 2026 (INSEE, Informations rapides n° 120, 21 mai 2026), pendant que les hébergements de vacances et de courte durée en perdaient 1,7 %.
+
+## Environ 111 € la nuit vendue : un calcul à refaire
+
+L'INSEE ne publie pas le prix moyen. On peut en tirer un ordre de grandeur. Les 13,3 millions de nuits proposées, multipliées par 44,3 % d'occupation, donnent environ 5,89 millions de nuits de logement vendues. Divisé en 654 millions d'euros, cela fait 111 € par nuit vendue, et 49 € par nuit proposée.
+
+Réserve : ce calcul suppose que les 13,3 millions de nuits et le taux d'occupation portent sur la même base. Il vaut pour une moyenne régionale sur cinq mois dominés par l'été. En hiver, le prix de la nuit est plus bas, et le seuil ci-dessous monte.
+
+## Combien de nuits faut-il vendre hors été pour couvrir ses charges ?
+
+Prenons un meublé qui supporte 11 000 € de charges fixes par an (taxe foncière, assurance, charges de copropriété, abonnements, consommables : un exemple, à remplacer par vos chiffres) et une commission de plateforme de 15,5 % sur le prix de la nuit, ménage facturé au voyageur et sans effet sur le résultat. À 111 € la nuit, il reste 93,8 € net par nuit. Le seuil est 11 000 divisé par 93,8, soit 117 nuits par an, 32 % d'occupation.
+
+Si l'on suppose le logement proposé les 153 nuits d'avril à août et vendu au taux moyen de sa zone, voici ce qu'il reste à trouver entre septembre et mars :
+
+| Zone | Nuits vendues avril-août | Nuits à vendre le reste de l'année pour atteindre 117 |
+
+| Toulouse | 88 | 29 |
+
+| Montpellier | 82 | 35 |
+
+| Littoral | 72 | 45 |
+
+| Campagne | 64 | 53 |
+
+| Pyrénées | 52 | 65 |
+
+Ces nombres sont arrondis. Si votre prix net est plus bas, le seuil change vite : à 80 € la nuit, il faut 163 nuits, et à 140 €, 93 nuits.
+
+## Ce qu'il faut regarder cette semaine
+
+Comparez votre calendrier de janvier à mars aux mêmes dates de l'an dernier, puis calculez votre propre seuil avec le calculateur de rentabilité du site ou la méthode de l'article sur le rendement net d'un meublé. Si votre seuil dépasse ce que votre zone a vendu l'été dernier de plus de 50 nuits, le logement dépend de la basse saison et la question se pose avant l'achat ou le renouvellement du bail, pas après.
+
+Pour vendre des nuits hors été sur plusieurs plateformes sans double réservation, il faut un calendrier commun : c'est le cas d'un agenda partagé entre Airbnb et Booking (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026&utm_content=agenda-commun-airbnb-booking), que propose Résidence Manager, un outil que nous éditons.
+
+Ces données sont de l'information, pas un conseil de gestion ou fiscal. Les chiffres d'hiver des plateformes ne figurent dans aucune des pages lues : le prochain relevé de l'observatoire AD'OCC pour l'automne permettra de vérifier le seuil.
+
+---
+
+# Will your Airbnb earn 4.1% more in 2027?
+
+URL: https://www.margebrief.com/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math
+Language: en
+Published: 2026-12-14
+Updated: 2026-12-14
+Publisher: Marge Brief
+
+In short: AirDNA's 2027 outlook puts U.S. RevPAR up 4.1%, but its own table shows the same home charging about 2.2% more. In the worked example, revenue of $60,000 rises about $1,748, and after costs grow 3.7% the gain is about $72 a month.
+
+On December 10, 2026, AirDNA put the 2027 U.S. short-term rental forecast at 57.7% occupancy and revenue per available rental (RevPAR) up 4.1%. Before you plan a year around that figure, look at the line two rows below it in the same table: same-listing rates, up 2.2%.
+
+## What AirDNA published on December 10
+
+AirDNA's 2027 outlook report, dated December 10, 2026, forecasts U.S. occupancy at 57.7% for 2027, from an estimated 57.3% in 2026. It puts average daily rate (ADR) growth at 3.3%, RevPAR growth at 4.1%, supply growth at 1.1% and demand growth at 2.3%. Its own summary says demand grows about twice as fast as listings in 2027.
+
+The report also states where the revenue growth comes from: pricier homes are pulling up the average nightly rate, "while the same home charges only about 2% more." The table agrees: the same-listing rate index (RRI) is forecast at +2.2% for 2027.
+
+## Why +4.1% for the market becomes +2.9% for one home
+
+A host cannot bank a market average, because the average moves when the mix of homes moves. For a home that stays the same, two forecast numbers matter: the +2.2% same-listing rate and the occupancy move from 57.3% to 57.7%, which is 0.7% more booked nights on the same calendar.
+
+Multiply them: 1.022 &times; (57.7 &divide; 57.3) = 1.029. A home that earned $60,000 in 2026 would earn about $61,748 in 2027, a gain of $1,748. The $60,000 is a round example, not an AirDNA figure. Replace it with your own 2026 total from Airbnb's earnings report.
+
+## $72 a month: what is left once costs rise 3.7%
+
+Revenue is only half of the calculation. The Bureau of Labor Statistics' November 2026 CPI release, published December 10, shows the all-items index up 3.7% over 12 months, electricity up 3.7% and natural gas up 3.5%. Take 3.7% as the rise in everything a host pays except the mortgage.
+
+Example home, 2026: $60,000 revenue, $24,000 of operating costs (platform fees, cleaning, utilities, supplies, software, insurance) and $18,000 of mortgage interest, which leaves $18,000. In 2027 the same costs become $24,888, a rise of $888. With revenue at $61,748 and interest unchanged on a fixed-rate loan, profit becomes $18,860. That is $860 more, or $72 a month.
+
+The break-even is a single division: operating costs &times; cost inflation &divide; revenue. Here $24,000 &times; 3.7% = $888, and $888 &divide; $60,000 = 1.48%. Your revenue has to grow 1.48% just to keep profit flat. The forecast clears that bar by about 1.4 points. Most of the headline gain is already spent before it reaches you.
+
+| 2027 rate growth for your home | Revenue | Profit after costs +3.7% | Change vs. 2026 |
+
+| 0% (rates frozen, occupancy as forecast) | $60,419 | $17,531 | -$469 (-$39 a month) |
+
+| +2.2% (AirDNA same-listing forecast) | $61,748 | $18,860 | +$860 (+$72 a month) |
+
+| +4.0% (market RevPAR-style gain) | $62,836 | $19,948 | +$1,948 (+$162 a month) |
+
+Assumptions: $60,000 revenue, $24,000 operating costs, $18,000 fixed mortgage interest, occupancy up 0.7% as forecast. Change the three inputs to yours; the short-term rental profit calculator on this site runs the same logic with fees and taxes.
+
+## The 2026 forecast missed by 3.6 points
+
+AirDNA is open about its own record. A year ago it forecast 2026 RevPAR growth of 0.6%. For January through October 2026 the actual figure was 4.2%. ADR was forecast at +1.5% and came in at +3.9%. Demand went the other way: forecast +4.1%, actual +1.7% over the same ten months. Full-year 2026 occupancy is on track for 57.3%, against the 56.7% AirDNA forecast.
+
+A forecaster that misses in both directions in the same year tells a host not to build a budget on the middle case. The 0% row in the table is the one that should still work for you.
+
+## Where the growth is, and where it is not
+
+AirDNA's October review, published November 10 and updated December 11, splits the market by place. Small city and rural listings grew 5.7% in October while urban listings fell 1.6% and coastal resort listings fell 0.4%. Small city and rural demand rose 8.4% on 5.7% more listings. Urban demand rose 1.1% as listings fell 1.6%. The Repeat Rent Index rose 7.1% for the month, against an ADR gain of 3.1%, a four-point gap that shows how much of the average-rate move is mix.
+
+The same review reports nights on the books as of November 8: ahead of last year for every month from November through April, including January +9.7% and March +10.1%, but ski markets for December through March down 6.0%. A mountain host should read that last number before any national average.
+
+The squeeze also sits on the financing side. For a typical 2- to 4-bedroom rental, AirDNA reports monthly revenue less interest on an 80% loan of $562 in October, against $953 a year earlier and $1,150 on average in 2019. As a return on a 20% down payment, that is 5.9%, against 10.2% a year ago. The 30-year mortgage rate was 7.18% on November 5. If your loan is adjustable or you plan to refinance in 2027, run the table with a higher interest line, because that line moves more than rates do.
+
+## A 2027 budget that survives a wrong forecast
+
+Set the planning case at zero rate growth and occupancy as booked today. If profit holds in that row, the forecast is a bonus. If it does not, the cost lines are where to work, since the rate is set by your market. The 1.48% break-even also shows how little room a cleaning price rise or a utility bill leaves.
+
+Turnover coordination is the cost line that hosts control most directly. Cleaner no-shows and missed checkout messages cost real nights. Résidence Manager (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=airdna-2027-outlook-airbnb-income-forecast-one-home-net-math&utm_content=checkout-cleaning-tasks), a tool we publish, creates a cleaning task for each checkout and sends the cleaner a checklist on a phone, and the host sees when it is done. It has a free Solo plan for one listing, no card needed.
+
+Before January, check three things. First, what your own 2026 revenue and cost lines were, from your earnings report and bank feed. Second, the nights already on your calendar for January through April against the same dates last year. Third, whether a mountain or a large-city location changes your case, using the segment figures above. This is general information, not tax or financial advice.
+
+---
+
 # Quel taux d'engagement viser, 6,2 % ou 0,45 % ?
 
 URL: https://www.margebrief.com/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026
