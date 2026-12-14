@@ -10,6 +10,15 @@ function body(lang) {
 ${require('./tools-ui').toolHead('livret', lang, t('Livret d’accueil Airbnb gratuit : PDF et QR code Wi-Fi', 'Free Airbnb welcome book maker: PDF and Wi-Fi QR code'), t('Remplissez les rubriques (des exemples sont proposés), choisissez la langue de vos voyageurs, et téléchargez un livret d’accueil en PDF prêt à imprimer ou à envoyer, avec un QR code qui connecte au Wi-Fi en un scan et une affichette Wi-Fi à poser dans le logement. Le texte se copie aussi dans le manuel de la maison d’Airbnb. <strong>Sans compte, rien n’est envoyé</strong> : tout reste dans votre navigateur.', 'Fill in the sections (examples are provided), pick your guests’ language, and download a welcome book PDF ready to print or send, with a QR code that joins the Wi-Fi in one scan and a Wi-Fi sign to put up in the home. The text also copies into Airbnb’s house manual. <strong>No account, nothing uploaded</strong>: it all stays in your browser.'), t(['Gratuit, sans inscription', 'QR code Wi-Fi', 'Français ou anglais', 'Gardé sur votre appareil'], ['Free, no signup', 'Wi-Fi QR code', 'English or French', 'Saved on your device']))}
 <noscript><p class="pr-warn">${t('Cet outil a besoin de JavaScript.', 'This tool needs JavaScript.')}</p></noscript>
 <div class="pr-app">
+<section class="pr-step wb-library">
+<h2>${t('Mes logements', 'My properties')}</h2>
+<p>${t('Gardez plusieurs livrets sur cet appareil et retrouvez-les pour mettre à jour le Wi-Fi, les horaires ou les consignes.', 'Keep several welcome books on this device and return to update Wi-Fi, check-in times or instructions.')}</p>
+<div class="s-field"><label for="wb-library">${t('Livret en cours', 'Current welcome book')}</label><select id="wb-library"></select></div>
+<div class="pr-bar"><button type="button" id="wb-new">${t('Nouveau brouillon', 'New draft')}</button><button type="button" id="wb-saveas">${t('Enregistrer comme logement', 'Save as property')}</button><button type="button" id="wb-rename">${t('Renommer', 'Rename')}</button><button type="button" id="wb-remove">${t('Supprimer ce logement', 'Delete this property')}</button></div>
+<p class="s-form-note">${t('Sauvegarde automatique dans ce navigateur. Pour changer d’appareil ou éviter de perdre vos livrets, exportez une sauvegarde et importez-la sur l’autre appareil. Le fichier contient les mots de passe Wi-Fi : conservez-le en lieu sûr.', 'Automatically saved in this browser. To switch devices or keep a backup, export your books and import them on the other device. The file includes Wi-Fi passwords: store it safely.')}</p>
+<div class="pr-bar"><button type="button" id="wb-export">${t('Exporter mes livrets', 'Export my books')}</button><label class="pr-secondary wb-import">${t('Importer une sauvegarde', 'Import a backup')}<input id="wb-import" type="file" accept="application/json,.json" aria-label="${t('Importer une sauvegarde JSON de livrets', 'Import a JSON backup of welcome books')}"></label></div>
+<p id="wb-library-status" role="status" aria-live="polite"></p>
+</section>
 <section class="pr-step">
 <h2>1. ${t('Le logement', 'The home')}</h2>
 <div class="pr-grid">
