@@ -27,6 +27,12 @@ jobs:
         run: node scripts/audit-seo.js
       - name: Audit every tool
         run: node scripts/audit-tools.js
+      - name: Install headless mobile browsers
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium webkit
+      - name: Test all tools on mobile Chromium and WebKit
+        run: node scripts/test-browser.js
       - name: Report generated changes
         run: git status --short | head -150
       - name: Save tested generated pages to the PR branch
