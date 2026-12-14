@@ -25,11 +25,14 @@ function card(r){
  if(r.status!=='rejected')btn('Refuser','no',set('rejected'));
  btn('Supprimer','no',function(){if(!confirm('Supprimer définitivement ce texte ?'))return;rpc('marge_admin_delete',{p_key:key,p_id:r.id}).then(load)});
  return d}
-function load(){rpc('marge_admin_list',{p_key:key}).then(function(rows){
+var last='';
+function load(auto){rpc('marge_admin_list',{p_key:key}).then(function(rows){
+ var sig=JSON.stringify(rows);if(auto===true&&sig===last)return;last=sig;
  document.getElementById('e').textContent='';var o=document.getElementById('out');o.innerHTML='';
  var g={pending:[],approved:[],rejected:[],draft:[]};rows.forEach(function(r){(g[r.status]||g.draft).push(r)});
  if(!rows.length)o.innerHTML='<p class=m>Aucun texte.</p>';
  ['pending','approved','rejected','draft'].forEach(function(s){if(!g[s].length)return;var h=document.createElement('h2');h.textContent=LBL[s]+' ('+g[s].length+')';o.appendChild(h);g[s].forEach(function(r){o.appendChild(card(r))})})
 }).catch(function(){document.getElementById('e').textContent='Clé invalide.';document.getElementById('out').innerHTML=''})}
-document.getElementById('k').onsubmit=function(e){e.preventDefault();key=document.getElementById('key').value;load()};
+document.getElementById('k').onsubmit=function(e){e.preventDefault();key=document.getElementById('key').value;last='';load()};
+setInterval(function(){if(key&&!document.hidden)load(true)},60000);
 </script></body></html>
