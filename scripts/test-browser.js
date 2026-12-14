@@ -58,6 +58,40 @@ const server=http.createServer((req,res)=>{
    if(!download.suggestedFilename().endsWith('.pdf'))errors.push(name+' welcome-book output is not PDF');
   }catch(e){errors.push(name+' welcome-book '+e.message.slice(0,250));}
   await qr.close();
+  // End-to-end signed PDF: exercise the signature canvas, export, and actual PDF bytes.
+  for(const [route,prefix] of [
+    ['/fr/outils/avenant-travaux-supplementaires','av'],
+    ['/en/tools/change-order-form','co']
+  ]){
+    const p=await context.newPage(), sign='#'+prefix+'-sig2';
+    const pErrors=[];p.on('pageerror',e=>pErrors.push(e.message));
+    try{
+      await p.goto(origin+route,{waitUntil:'domcontentloaded'});
+      await p.locator('#'+prefix+'-scope').fill('Extra work signed on a phone');
+      const b=await p.locator(sign).boundingBox();
+      if(!b)throw Error('Signature canvas missing');
+      const x=Math.round(b.x+Math.min(30,b.width/4)),y=Math.round(b.y+Math.min(30,b.height/4));
+      for(const [type,dx,dy] of [['pointerdown',0,0],['pointermove',20,10],['pointermove',55,20],['pointerup',55,20]]){
+        await p.locator(sign).dispatchEvent(type,{pointerId:1,clientX:x+dx,clientY:y+dy});
+      }
+      const [download]=await Promise.all([p.waitForEvent('download',{timeout:15000}),p.locator('#'+prefix+'-go').click()]);
+      const data=fs.readFileSync(await download.path());
+      if(data.subarray(0,5).toString()!=='%PDF-')errors.push(name+' '+route+' invalid PDF header');
+      const status=await p.locator('#'+prefix+'-status').textContent();
+      if(/Pas encore signé|Not signed by/i.test(status))errors.push(name+' '+route+' simulated signature missing from PDF flow');
+      if(pErrors.length)errors.push(name+' '+route+' '+pErrors.join('; ').slice(0,250));
+    }catch(e){errors.push(name+' '+route+' signed PDF '+e.message.slice(0,240));}
+    await p.close();
+  }
+  const unpaid=await context.newPage();
+  try{
+    await unpaid.goto(origin+'/fr/outils/facture-impayee-relance-penalites-retard',{waitUntil:'domcontentloaded'});
+    await unpaid.locator('#ip-client').fill('Client test');
+    await unpaid.locator('#ip-amount').fill('3600');
+    const [download]=await Promise.all([unpaid.waitForEvent('download',{timeout:15000}),unpaid.locator('#ip-pdf').click()]);
+    if(fs.readFileSync(await download.path()).subarray(0,5).toString()!=='%PDF-')errors.push(name+' invoice reminder invalid PDF');
+  }catch(e){errors.push(name+' invoice reminder PDF '+e.message.slice(0,240));}
+  await unpaid.close();
   await context.close();await browser.close();
  }
  server.close();
