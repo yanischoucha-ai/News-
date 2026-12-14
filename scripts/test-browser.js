@@ -34,9 +34,9 @@ const server=http.createServer((req,res)=>{
         const diagnostic=await page.evaluate(()=>{
           const w=window.innerWidth;
           return {innerWidth:w,clientWidth:document.documentElement.clientWidth,bodyScroll:document.body.scrollWidth,
-            offenders:[...document.querySelectorAll('body *')].map(e=>{
-              const r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,cls:String(e.className||'').slice(0,75),right:Math.round(r.right),left:Math.round(r.left),width:Math.round(r.width),scrollWidth:e.scrollWidth,position:getComputedStyle(e).position};
-            }).filter(e=>(e.right>w+16 || e.scrollWidth>e.width+28) && e.width>0 && e.position!=='fixed').sort((a,b)=>(b.scrollWidth-b.width)-(a.scrollWidth-a.width)).slice(0,25)};
+            offenders:[document.documentElement,document.body,...document.querySelectorAll('body *')].map(e=>{
+              const r=e.getBoundingClientRect();return {tag:e.tagName,id:e.id,cls:String(e.className||'').slice(0,75),right:Math.round(r.right),left:Math.round(r.left),width:Math.round(r.width),scrollWidth:e.scrollWidth,clientWidth:e.clientWidth,position:getComputedStyle(e).position,overflowX:getComputedStyle(e).overflowX,pseudo: getComputedStyle(e,'::after').content};
+            }).filter(e=>(e.right>w+16 || e.scrollWidth>e.clientWidth+28) && e.width>0).sort((a,b)=>(b.scrollWidth-b.clientWidth)-(a.scrollWidth-a.clientWidth)).slice(0,25)};
         });
         console.log('WEBKIT_OVERFLOW_DIAGNOSTIC',route,JSON.stringify(diagnostic));
       }
