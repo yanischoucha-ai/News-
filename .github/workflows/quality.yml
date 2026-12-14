@@ -4,12 +4,14 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   quality:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -27,3 +29,18 @@ jobs:
         run: node scripts/audit-tools.js
       - name: Report generated changes
         run: git status --short | head -150
+      - name: Save tested generated pages to the PR branch
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          set -euo pipefail
+          git add -A -- index.html fr en sitemap.xml llms.txt llms-full.txt assets/data/search.json
+          if git diff --cached --quiet; then
+            echo "Generated pages are already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "build: synchronize generated pages after validation [skip ci]"
+          git push origin "HEAD:refs/heads/${HEAD_REF}"
