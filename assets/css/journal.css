@@ -1040,3 +1040,11 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
   .tv-tool .pr-grid { grid-template-columns: minmax(0, 1fr); }
   .co-sigs { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Safari/WebKit: long native option labels may inflate a grid item's scrollWidth
+   despite a visually narrow select. Contain only the field, not the whole page. */
+@media (max-width: 560px) {
+  .pr-tool .pr-grid { grid-template-columns: minmax(0, 1fr); }
+  .pr-tool .pr-grid > .s-field { min-width: 0; max-width: 100%; overflow-x: hidden; }
+  .pr-tool .pr-grid .s-field select { display: block; min-width: 0; max-width: 100%; width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+}
