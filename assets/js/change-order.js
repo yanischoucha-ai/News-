@@ -57,10 +57,10 @@
   /* ---------- photos ---------- */
   function shrink(file) {
     var load = window.createImageBitmap ? createImageBitmap(file, { imageOrientation: 'from-image' }).catch(function () { return createImageBitmap(file); }) : Promise.reject();
-    return load.catch(function () { return new Promise(function (ok, ko) { var im = new Image(), u = URL.createObjectURL(file); im.onload = function () { ok(im); }; im.onerror = ko; im.src = u; }); }).then(function (b) {
+    return load.catch(function () { return new Promise(function (ok, ko) { var im = new Image(), u = URL.createObjectURL(file); im.onload = function () { URL.revokeObjectURL(u); ok(im); }; im.onerror = function (e) { URL.revokeObjectURL(u); ko(e); }; im.src = u; }); }).then(function (b) {
       var w = b.width || b.naturalWidth, h = b.height || b.naturalHeight, s = Math.min(1, 1400 / Math.max(w, h)), c = document.createElement('canvas');
-      c.width = Math.round(w * s); c.height = Math.round(h * s); c.getContext('2d').drawImage(b, 0, 0, c.width, c.height); if (b.close) b.close();
-      return new Promise(function (ok) { c.toBlob(function (bl) { ok({ blob: bl, url: URL.createObjectURL(bl), cap: '' }); }, 'image/jpeg', 0.8); });
+      c.width = Math.max(1, Math.round(w * s)); c.height = Math.max(1, Math.round(h * s)); c.getContext('2d').drawImage(b, 0, 0, c.width, c.height); if (b.close) b.close();
+      return new Promise(function (ok, ko) { c.toBlob(function (bl) { if (!bl) { ko(new Error('Image encoding failed')); return; } ok({ blob: bl, url: URL.createObjectURL(bl), cap: '' }); }, 'image/jpeg', 0.8); });
     });
   }
   function renderPhotos() {
