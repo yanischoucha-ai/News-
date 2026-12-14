@@ -1,0 +1,26 @@
+// Static SEO audit of every sitemap page. Run after build-site.js.
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.join(__dirname,'..');
+const sitemap = fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+const seen = new Set(), titles = new Map(), errors=[], warnings=[];
+for(const url of urls){
+  if(seen.has(url))errors.push('Duplicate URL: '+url); seen.add(url);
+  const u=new URL(url), rel=u.pathname.replace(/^\/|\/$/g,'');
+  const candidates=rel?[rel+'.html',rel+'/index.html']:['index.html'];
+  const file=candidates.map(p=>path.join(root,p)).find(p=>fs.existsSync(p));
+  if(!file){errors.push('Missing page: '+url);continue;}
+  const html=fs.readFileSync(file,'utf8');
+  const title=html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.trim();
+  const desc=html.match(/<meta\s+name="description"\s+content="([^"]*)"/i)?.[1]?.trim();
+  const canonical=html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i)?.[1];
+  if(!title||!desc||!canonical)errors.push('Missing SEO metadata: '+url);
+  if(canonical&&canonical!==url)warnings.push('Canonical differs: '+url+' -> '+canonical);
+  if(title){if(titles.has(title))warnings.push('Duplicate title: '+url+' / '+titles.get(title));else titles.set(title,url);}
+  if(!/<html[^>]+lang=/i.test(html))errors.push('Missing language: '+url);
+  if(/<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html))errors.push('Noindex in sitemap: '+url);
+  for(const m of html.matchAll(/<script\s+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)){try{JSON.parse(m[1]);}catch(e){errors.push('Invalid JSON-LD: '+url);}}
+}
+console.log(JSON.stringify({pages:urls.length,tools:urls.filter(u=>/\/(outils|tools)\//.test(u)).length,errors,warnings},null,2));
+if(errors.length)process.exitCode=1;

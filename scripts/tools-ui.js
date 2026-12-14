@@ -149,7 +149,7 @@ ${words(EX, lang, esc)}
 <section class="tl-faq tx-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
 <script>(function(){var K='mb-tools-aud',m=document.querySelector('.tx-page'),t=document.querySelectorAll('.tx-tabs button'),g=document.querySelectorAll('.tx-group');function set(f,save){m.setAttribute('data-f',f);t.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false');});g.forEach(function(e){e.hidden=f==='pick'||(f!=='all'&&e.getAttribute('data-g')!==f);});if(save)try{localStorage.setItem(K,f);}catch(e){}}
 m.addEventListener('click',function(e){var x=e.target.closest('button[data-f]');if(!x)return;var f=x.getAttribute('data-f');set(f,true);if(!x.closest('.tx-tabs'))m.querySelector('.tx-tabs').scrollIntoView({block:'start'});});
-var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(f&&document.querySelector('.tx-tabs [data-f="'+f+'"]'))set(f,false);else if(matchMedia('(max-width:43.99rem)').matches)set('pick',false);})();</script>
+var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(['all','hotes','artisans','saas'].indexOf(f)!==-1)set(f,false);else set('all',false);})();</script>
 </main>`;
 }
 // Toutes les façons de chercher un outil : chaque formulation est un lien vers l'outil (ancres variées, FR et EN séparés).

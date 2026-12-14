@@ -5,11 +5,17 @@
   else root.MargeMD = factory();
 })(typeof self !== 'undefined' ? self : this, function () {
   var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+  function emphasis(s) {
+    return esc(s).replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+  }
   function inline(s) {
-    s = esc(s);
-    s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, function (m, t, u) { return '<a href="' + u + '" rel="nofollow ugc noopener" target="_blank">' + t + '</a>'; });
-    s = s.replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
-    return s;
+    var re = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, out = '', last = 0, m;
+    while ((m = re.exec(s))) {
+      out += emphasis(s.slice(last, m.index));
+      out += '<a href="' + esc(m[2]) + '" rel="nofollow ugc noopener" target="_blank">' + emphasis(m[1]) + '</a>';
+      last = re.lastIndex;
+    }
+    return out + emphasis(s.slice(last));
   }
   function render(md) {
     var blocks = String(md || '').replace(/\r\n?/g, '\n').split(/\n{2,}/), out = [];

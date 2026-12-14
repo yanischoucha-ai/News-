@@ -47,9 +47,9 @@
   function renderQr() {
     var box = $('qr');
     if (!v('ssid')) { box.innerHTML = '<p>' + UI.qrNo + '</p>'; return; }
-    var q = qr(wifiStr()); if (!q) { box.innerHTML = ''; return; }
+    var q; try { q = qr(wifiStr()); } catch (e) { box.textContent = PAGE === 'en' ? 'Wi-Fi details are too long for a QR code.' : 'Les informations Wi-Fi sont trop longues pour un QR code.'; return; } if (!q) { box.textContent = PAGE === 'en' ? 'QR code unavailable.' : 'QR code indisponible.'; return; }
     box.innerHTML = q.createSvgTag(5, 4) + '<p>' + UI.qrOk + '</p>';
-    var svg = box.querySelector('svg'); if (svg) { svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'QR code Wi-Fi ' + D.esc(v('ssid'))); }
+    var svg = box.querySelector('svg'); if (svg) { svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'QR code Wi-Fi ' + v('ssid')); }
   }
   function drawQr(K, page, text, x, y, size) {
     var q = qr(text); if (!q) return;

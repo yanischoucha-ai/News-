@@ -1,0 +1,52 @@
+name: Marge Brief quality gate
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  quality:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: find scripts assets/js api -name '*.js' -type f -print0 | xargs -0 -n1 node --check
+      - name: Test calculators
+        run: node scripts/test-calculators.js
+      - name: Test PDF and QR
+        run: node scripts/test-doc-utils.js
+      - name: Generate the website without deploying
+        run: node scripts/build-site.js
+      - name: Audit sitemap
+        run: node scripts/audit-seo.js
+      - name: Audit every tool
+        run: node scripts/audit-tools.js
+      - name: Install headless mobile browsers
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium webkit
+      - name: Test all tools on mobile Chromium and WebKit
+        run: node scripts/test-browser.js
+      - name: Report generated changes
+        run: git status --short | head -150
+      - name: Save tested generated pages to the PR branch
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          set -euo pipefail
+          git add -A -- index.html fr en sitemap.xml llms.txt llms-full.txt assets/data/search.json
+          if git diff --cached --quiet; then
+            echo "Generated pages are already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "build: synchronize generated pages after validation [skip ci]"
+          git push origin "HEAD:refs/heads/${HEAD_REF}"

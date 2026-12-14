@@ -71,7 +71,7 @@
   function viaImg(blob) {
     return new Promise(function (ok, ko) {
       var u = URL.createObjectURL(blob); var im = new Image();
-      im.onload = function () { ok(im); }; im.onerror = function () { URL.revokeObjectURL(u); ko(new Error('decode')); }; im.src = u;
+      im.onload = function () { URL.revokeObjectURL(u); ok(im); }; im.onerror = function () { URL.revokeObjectURL(u); ko(new Error('decode')); }; im.src = u;
     });
   }
   function dims(b) { return { w: b.width || b.naturalWidth, h: b.height || b.naturalHeight }; }
@@ -102,7 +102,7 @@
       var x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(bmp, 0, 0, c.width, c.height);
       if (bmp.close) bmp.close();
       drawAnn(x, it.ann, c.width, c.height); if (stamp) drawStamp(x, it, c.width, c.height);
-      return new Promise(function (ok) { c.toBlob(function (b) { ok({ blob: b, w: c.width, h: c.height }); }, 'image/jpeg', q); });
+      return new Promise(function (ok, ko) { c.toBlob(function (b) { if (!b) { ko(new Error('Image encoding failed')); return; } ok({ blob: b, w: c.width, h: c.height }); }, 'image/jpeg', q); });
     });
   }
   function thumb(it) {

@@ -1016,3 +1016,40 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
 .s-soon { margin: 1rem 0 0; }
 .s-pill { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--border); border-radius: 999px; padding: .3rem .75rem; font-family: var(--sans); font-style: normal; font-size: .74rem; font-weight: 500; letter-spacing: .04em; color: var(--muted); }
 .s-pill::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: #c9c9c4; }
+
+/* Mobile calculator readability and safe-area clearance. */
+@media (max-width: 480px) {
+  .s-tool-out dl > div, .calc-card { min-width: 0; overflow-wrap: anywhere; }
+  .s-tool-out dd, .calc-card strong { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .s-tool-bar { bottom: max(.6rem, env(safe-area-inset-bottom)); flex-wrap: wrap; }
+  .s-tool-bar strong { white-space: normal; overflow-wrap: anywhere; }
+  .s-tool-form, .calc-form fieldset, .calc-out, .s-tool-out { padding: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) { .s-tool input, .s-tool select, .s-tool textarea { transition: none; } }
+
+/* Fix WebKit mobile intrinsic widths: the "coming soon" badge must not force the header wider. */
+@media (max-width: 640px) {
+  .mh .mh-tools > .mh-soon, .mh .mh-tools > .mh-sub.mh-soon { display: none !important; }
+  .mh-bar, .mh-tools { min-width: 0; }
+  .mh-tools { gap: .45rem; }
+}
+/* Native WebKit select elements with long labels must shrink inside the tax calculator grid. */
+.tv-tool .pr-grid > *, .tv-tool .s-field, .tv-tool .tk-in { min-width: 0; max-width: 100%; }
+.tv-tool select { width: 100%; min-width: 0; max-width: 100%; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 560px) {
+  .tv-tool .pr-grid { grid-template-columns: minmax(0, 1fr); }
+  .co-sigs { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Safari/WebKit: long native option labels may inflate a grid item's scrollWidth
+   despite a visually narrow select. Contain only the field, not the whole page. */
+@media (max-width: 560px) {
+  .pr-tool .pr-grid { grid-template-columns: minmax(0, 1fr); }
+  .pr-tool .pr-grid > .s-field { min-width: 0; max-width: 100%; overflow-x: hidden; }
+  .pr-tool .pr-grid .s-field select { display: block; min-width: 0; max-width: 100%; width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+}
+
+/* Safari/WebKit reports native long select option text as scrollable content even when the select box fits. */
+.pr-tool .pr-grid > .s-field { min-width: 0; overflow-x: clip; }
+.pr-tool .pr-grid > .s-field select { display: block; min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.pr-tool .pr-grid > .s-field input:not([type="checkbox"]) { max-width: 100%; min-width: 0; }
