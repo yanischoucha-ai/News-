@@ -49,6 +49,7 @@ const server=http.createServer((req,res)=>{
   const qr=await context.newPage();const qrErrors=[];qr.on('pageerror',e=>qrErrors.push(e.message));
   try{
    await qr.goto(origin+'/fr/outils/livret-accueil-airbnb-gratuit',{waitUntil:'domcontentloaded'});
+    let profileName='Studio';qr.on('dialog',d=>d.accept(d.type()==='prompt'?profileName:undefined));
    await qr.locator('#wb-name').fill('Logement test');
    await qr.locator('#wb-ssid').fill('Café;Paris');
    await qr.locator('#wb-pass').fill('secret:mot');
@@ -56,6 +57,22 @@ const server=http.createServer((req,res)=>{
    if(qrErrors.length)errors.push(name+' welcome-book '+qrErrors.join('; '));
    const [download]=await Promise.all([qr.waitForEvent('download',{timeout:15000}),qr.locator('#wb-pdf').click()]);
    if(!download.suggestedFilename().endsWith('.pdf'))errors.push(name+' welcome-book output is not PDF');
+    await qr.locator('#wb-saveas').click();
+    if(await qr.locator('#wb-library option').count()!==2)errors.push(name+' welcome-book first property not saved');
+    await qr.locator('#wb-new').click();
+    await qr.locator('#wb-name').fill('Maison test');await qr.locator('#wb-ssid').fill('Autre-Wifi');
+    profileName='Maison';await qr.locator('#wb-saveas').click();
+    await qr.locator('#wb-library').selectOption({label:'Studio'});
+    if(await qr.locator('#wb-ssid').inputValue()!=='Café;Paris')errors.push(name+' welcome-book profile switch lost Wi-Fi');
+    const [backup]=await Promise.all([qr.waitForEvent('download',{timeout:15000}),qr.locator('#wb-export').click()]);
+    const bytes=fs.readFileSync(await backup.path());
+    await qr.locator('#wb-wipe').click();
+    if(await qr.locator('#wb-library option').count()!==1)errors.push(name+' welcome-book erase did not clear properties');
+    await qr.locator('#wb-import').setInputFiles({name:'welcome-books.json',mimeType:'application/json',buffer:bytes});
+    await qr.waitForFunction(()=>document.querySelectorAll('#wb-library option').length===3,null,{timeout:5000});
+    await qr.locator('#wb-library').selectOption({label:'Maison'});
+    if(await qr.locator('#wb-ssid').inputValue()!=='Autre-Wifi')errors.push(name+' welcome-book backup import lost data');
+    if(qrErrors.length)errors.push(name+' welcome-book '+qrErrors.join('; '));
   }catch(e){errors.push(name+' welcome-book '+e.message.slice(0,250));}
   await qr.close();
   await context.close();await browser.close();

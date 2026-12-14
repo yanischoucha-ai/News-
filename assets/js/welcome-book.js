@@ -25,8 +25,21 @@
     en: { name: 'Lakeview Cottage', address: '48 Shore Rd, Lake George, NY 12845', host: 'Sarah', phone: '(555) 010-0000', welcome: 'Thanks for choosing our cottage. Everything you need for your stay is here; for anything else, text me, I answer fast.', in: '16:00', out: '11:00', access: 'Your door code arrives in the Airbnb message thread on the day of arrival. The keypad is on the side door, by the driveway.', parking: 'Two cars in the driveway. No street parking from Nov 1 to Apr 1 (snow plowing).', checkout: 'Start the dishwasher.\nLeave used towels in the tub.\nTake trash and recycling to the bins by the garage.\nSet the thermostat to 62°F.\nLock the side door: press the lock button on the keypad.', ssid: 'Lakeview-Guest', pass: 'canoe-season-2026', rules: 'No smoking anywhere on the property.\nNo parties or events.\nQuiet hours 10 pm to 8 am.\nMaximum guests: the number on your booking.', equip: 'Thermostat: hallway, set between 62 and 72°F.\nFireplace: gas, switch on the left wall, never leave it on unattended.\nWasher and dryer: basement, detergent on the shelf.', trash: 'Trash pickup Tuesday morning: roll the bins to the road Monday night.', hospital: 'Glens Falls Hospital, 100 Park St', pharma: 'CVS, 1 Main St', tips: [['Coffee', 'Bay Road Coffee', 'Opens at 6:30, great breakfast sandwiches'], ['Hike', 'Prospect Mountain', 'About 2 hours round trip, views over the lake']] },
   };
 
-  var S = D.get(KEY) || { v: 1, f: {}, tips: [], hidden: false, credit: true };
-  function save() { D.set(KEY, S); }
+  var LIBKEY = 'mb-welcome-books-v1';
+  var legacy = D.get(KEY);
+  function blank() { return { v: 1, f: {}, tips: [], hidden: false, credit: true }; }
+  function copy(x) { return JSON.parse(JSON.stringify(x)); }
+  var library = D.get(LIBKEY);
+  if (!library || library.v !== 1 || !Array.isArray(library.items)) library = { v: 1, current: null, draft: legacy || blank(), items: [] };
+  var current = library.items.find(function (x) { return x.id === library.current; });
+  if (!current) library.current = null;
+  var S = copy(current ? current.data : library.draft || blank());
+  function save() {
+    D.set(KEY, S);
+    var item = library.items.find(function (x) { return x.id === library.current; });
+    if (item) item.data = copy(S); else library.draft = copy(S);
+    D.set(LIBKEY, library);
+  }
   function v(k) { return String(S.f[k] == null ? '' : S.f[k]).trim(); }
   function sep() { return lang() === 'en' ? ': ' : ' : '; }
   function lang() { return v('blang') === 'en' || (!v('blang') && PAGE === 'en') ? 'en' : 'fr'; }
@@ -81,7 +94,8 @@
 
   /* ---------- Champs ---------- */
   function fillFields() {
-    IDS.forEach(function (k) { var el = $(k); if (!el) return; if (S.f[k] !== undefined) el.value = S.f[k]; });
+    var defaults = { blang: PAGE, country: PAGE === 'fr' ? 'FR' : 'US', sec: 'WPA', size: PAGE === 'fr' ? 'a4' : 'letter' };
+    IDS.forEach(function (k) { var el = $(k); if (!el) return; el.value = S.f[k] === undefined ? (defaults[k] || '') : S.f[k]; });
     $('hidden').checked = !!S.hidden; $('credit').checked = S.credit !== false;
     renderTips(); renderQr();
   }
@@ -101,8 +115,88 @@
   /* textes par défaut quand les zones sont vides : l'exemple de la langue de la page sert de modèle visible */
   ['welcome', 'access', 'parking', 'checkout', 'rules', 'equip', 'trash'].forEach(function (k) { var el = $(k); if (el && !el.placeholder) el.placeholder = EX[PAGE][k]; });
   $('example').addEventListener('click', example);
-  $('wipe').addEventListener('click', function () { if (!confirm(UI.ask)) return; D.set(KEY, null); S = { v: 1, f: {}, tips: [], hidden: false, credit: true }; IDS.forEach(function (k) { var el = $(k); if (el && el.tagName !== 'SELECT') el.value = ''; }); fillFields(); status(UI.wiped); });
+  $('wipe').addEventListener('click', function () { if (!confirm(PAGE === 'fr' ? 'Effacer tous les livrets et logements enregistrés sur cet appareil ?' : 'Erase every saved welcome book and property on this device?')) return; D.set(KEY, null); D.set(LIBKEY, null); library = { v: 1, current: null, draft: blank(), items: [] }; S = blank(); fillFields(); renderLibrary(); status(UI.wiped); });
   function status(t) { $('status').textContent = t; }
+
+  /* Plusieurs logements sans compte : les changements du livret ouvert sont sauvegardés automatiquement. */
+  function libraryStatus(frText, enText) { $('library-status').textContent = PAGE === 'fr' ? frText : enText; }
+  function renderLibrary() {
+    var select = $('library'); select.textContent = '';
+    var draft = document.createElement('option'); draft.value = ''; draft.textContent = PAGE === 'fr' ? 'Brouillon' : 'Draft'; select.appendChild(draft);
+    library.items.forEach(function (item) { var option = document.createElement('option'); option.value = item.id; option.textContent = item.name; select.appendChild(option); });
+    select.value = library.current || '';
+    $('rename').disabled = $('remove').disabled = !library.current;
+    $('saveas').disabled = library.items.length >= 12;
+  }
+  function nameInput(initial) {
+    var answer = prompt(PAGE === 'fr' ? 'Nom du logement (80 caractères maximum)' : 'Property name (up to 80 characters)', initial || '');
+    return answer === null ? null : answer.trim().slice(0, 80);
+  }
+  $('library').addEventListener('change', function () {
+    save(); library.current = this.value || null;
+    var item = library.items.find(function (x) { return x.id === library.current; });
+    S = copy(item ? item.data : library.draft || blank());
+    save(); fillFields(); renderLibrary(); libraryStatus('Livret chargé.', 'Welcome book loaded.');
+  });
+  $('new').addEventListener('click', function () {
+    var oldDraft = library.draft || blank();
+    if ((Object.keys(oldDraft.f).some(function (key) { return String(oldDraft.f[key]).trim() && key !== 'blang'; }) || oldDraft.tips.length) && !confirm(PAGE === 'fr' ? 'Remplacer le brouillon existant ? Enregistrez-le comme logement pour le garder.' : 'Replace the existing draft? Save it as a property first to keep it.')) return;
+    save(); library.current = null; library.draft = blank(); S = blank(); save(); fillFields(); renderLibrary();
+    libraryStatus('Nouveau brouillon prêt.', 'New draft ready.');
+  });
+  $('saveas').addEventListener('click', function () {
+    if (library.items.length >= 12) { libraryStatus('12 logements au maximum.', 'Maximum of 12 properties.'); return; }
+    var name = nameInput(v('name')); if (name === null) return;
+    if (!name) { libraryStatus('Donnez un nom au logement.', 'Enter a property name.'); return; }
+    save(); var id = 'home-' + Date.now() + '-' + Math.random().toString(36).slice(2, 9);
+    library.items.push({ id: id, name: name, data: copy(S) }); library.current = id;
+    save(); renderLibrary(); libraryStatus('Logement enregistré. Les modifications suivantes seront sauvegardées automatiquement.', 'Property saved. Future edits will be saved automatically.');
+  });
+  $('rename').addEventListener('click', function () {
+    var item = library.items.find(function (x) { return x.id === library.current; }); if (!item) return;
+    var name = nameInput(item.name); if (name === null) return;
+    if (!name) { libraryStatus('Donnez un nom au logement.', 'Enter a property name.'); return; }
+    item.name = name; save(); renderLibrary(); libraryStatus('Logement renommé.', 'Property renamed.');
+  });
+  $('remove').addEventListener('click', function () {
+    var item = library.items.find(function (x) { return x.id === library.current; }); if (!item) return;
+    if (!confirm((PAGE === 'fr' ? 'Supprimer définitivement le livret « ' : 'Permanently delete the welcome book “') + item.name + (PAGE === 'fr' ? ' » sur cet appareil ?' : '” from this device?'))) return;
+    library.items = library.items.filter(function (x) { return x.id !== item.id; }); library.current = null;
+    S = copy(library.draft || blank()); save(); fillFields(); renderLibrary(); libraryStatus('Logement supprimé.', 'Property deleted.');
+  });
+  $('export').addEventListener('click', function () {
+    save();
+    if (!confirm(PAGE === 'fr' ? 'Cette sauvegarde contient les mots de passe Wi-Fi et les coordonnées de vos logements. L’enregistrer sur cet appareil ?' : 'This backup includes Wi-Fi passwords and property contact details. Save it on this device?')) return;
+    var file = new Blob([JSON.stringify({ format: 'marge-brief-welcome-books', v: 1, library: library }, null, 2)], { type: 'application/json' });
+    var url = URL.createObjectURL(file), a = document.createElement('a'); a.href = url; a.download = 'marge-brief-livrets.json'; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 30000); libraryStatus('Sauvegarde téléchargée.', 'Backup downloaded.');
+  });
+  function validBook(book) {
+    if (!book || typeof book !== 'object' || !book.f || typeof book.f !== 'object' || Array.isArray(book.f) || !Array.isArray(book.tips) || book.tips.length > 12) return null;
+    var clean = blank();
+    IDS.forEach(function (key) { if (typeof book.f[key] === 'string') clean.f[key] = book.f[key].slice(0, 10000); });
+    clean.tips = book.tips.map(function (row) { return Array.isArray(row) ? [0, 1, 2].map(function (i) { return String(row[i] == null ? '' : row[i]).slice(0, 1000); }) : null; });
+    if (clean.tips.some(function (row) { return !row; })) return null;
+    clean.hidden = !!book.hidden; clean.credit = book.credit !== false;
+    return clean;
+  }
+  $('import').addEventListener('change', function () {
+    var input = this, file = input.files && input.files[0]; if (!file) return;
+    if (file.size > 1024 * 1024) { libraryStatus('Fichier trop volumineux (1 Mo maximum).', 'File too large (1 MB maximum).'); input.value = ''; return; }
+    file.text().then(function (text) {
+      var payload = JSON.parse(text), incoming = payload.library;
+      if (payload.format !== 'marge-brief-welcome-books' || payload.v !== 1 || !incoming || !Array.isArray(incoming.items) || incoming.items.length > 12) throw new Error('format');
+      var items = incoming.items.map(function (item, i) {
+        var book = validBook(item.data);
+        if (!book || typeof item.name !== 'string' || !item.name.trim()) throw new Error('item');
+        return { id: 'import-' + Date.now() + '-' + i, name: item.name.trim().slice(0, 80), data: book };
+      });
+      var draft = validBook(incoming.draft); if (!draft) throw new Error('draft');
+      if (!confirm(PAGE === 'fr' ? 'Remplacer les livrets enregistrés sur cet appareil par ceux du fichier ?' : 'Replace the welcome books saved on this device with those in the file?')) return;
+      library = { v: 1, current: null, draft: draft, items: items }; S = copy(draft);
+      save(); fillFields(); renderLibrary(); libraryStatus('Sauvegarde importée. Choisissez un logement dans la liste.', 'Backup imported. Select a property from the list.');
+    }).catch(function () { libraryStatus('Sauvegarde invalide : aucun livret modifié.', 'Invalid backup: no welcome books changed.'); }).then(function () { input.value = ''; });
+  });
 
   /* ---------- Contenu commun (PDF et texte) ---------- */
   function lines(s) { return String(s || '').split('\n').map(function (x) { return x.trim(); }).filter(Boolean); }
@@ -227,6 +321,7 @@
 
   fillFields();
   if (!S.f.blang) { S.f.blang = PAGE; $('blang').value = PAGE; }
+  save(); renderLibrary();
   /* les bibliothèques sont chargées en « defer » : le QR s'affiche dès que qrcode est prêt */
   if (!window.qrcode) window.addEventListener('load', renderQr); else renderQr();
   if (D.offline) D.offline();
