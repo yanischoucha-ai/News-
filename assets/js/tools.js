@@ -121,6 +121,58 @@
   // lien partageable : les valeurs sont reprises depuis l'adresse
   var q = new URLSearchParams(location.search);
   root.querySelectorAll('input[name]').forEach(function (e) { var x = q.get(e.name); if (x !== null && x.trim() !== '' && isFinite(Number(x))) { var value = Number(x); if (e.min != null && e.min !== '') value = Math.max(Number(e.min), value); if (e.max != null && e.max !== '') value = Math.min(Number(e.max), value); e.value = value; } });
+  if (typeof localStorage !== 'undefined') {
+  var scenarioName = root.querySelector('#tk-scenario-name');
+  var scenarioList = root.querySelector('#tk-scenario-list');
+  var scenarioMsg = root.querySelector('#tk-scenario-msg');
+  var scenarioKey = 'margebrief:scenarios:' + id + ':' + (fr ? 'fr' : 'en');
+  var scenarios = [];
+  try {
+    var saved = JSON.parse(localStorage.getItem(scenarioKey) || '[]');
+    if (Array.isArray(saved)) scenarios = saved.filter(function (s) { return s && typeof s.name === 'string' && s.values && typeof s.values === 'object'; }).slice(0, 20);
+  } catch (e) { scenarioMsg.textContent = fr ? 'Le stockage local est indisponible sur cet appareil.' : 'Local storage is unavailable on this device.'; }
+  function drawScenarios(selected) {
+    scenarioList.replaceChildren();
+    var first = document.createElement('option'); first.value = ''; first.textContent = fr ? 'Choisir un scénario' : 'Choose a scenario'; scenarioList.appendChild(first);
+    scenarios.forEach(function (s, i) { var option = document.createElement('option'); option.value = String(i); option.textContent = s.name; scenarioList.appendChild(option); });
+    scenarioList.value = selected === undefined ? '' : String(selected);
+  }
+  function saveScenarios() {
+    try { localStorage.setItem(scenarioKey, JSON.stringify(scenarios)); return true; }
+    catch (e) { scenarioMsg.textContent = fr ? 'Enregistrement impossible sur cet appareil.' : 'Could not save on this device.'; return false; }
+  }
+  drawScenarios();
+  on('#tk-scenario-save', function () {
+    var name = scenarioName.value.trim();
+    if (!name) { scenarioMsg.textContent = fr ? 'Donnez un nom au scénario.' : 'Name this scenario.'; scenarioName.focus(); return; }
+    var values = {}; root.querySelectorAll('form input[name]').forEach(function (e) { values[e.name] = e.value; });
+    var index = scenarios.findIndex(function (s) { return s.name.toLocaleLowerCase() === name.toLocaleLowerCase(); });
+    if (index >= 0 && !window.confirm(fr ? 'Remplacer ce scénario ?' : 'Replace this scenario?')) return;
+    if (index < 0 && scenarios.length >= 20) { scenarioMsg.textContent = fr ? 'Limite de 20 scénarios : supprimez-en un avant de continuer.' : 'Limit of 20 scenarios: delete one before saving another.'; return; }
+    var next = scenarios.slice(); if (index < 0) { index = next.length; next.push({ name: name, values: values }); } else next[index] = { name: name, values: values };
+    var previous = scenarios; scenarios = next;
+    if (!saveScenarios()) { scenarios = previous; return; }
+    drawScenarios(index); scenarioMsg.textContent = fr ? 'Scénario enregistré sur cet appareil.' : 'Scenario saved on this device.';
+  });
+  scenarioList.addEventListener('change', function () {
+    var s = scenarios[Number(scenarioList.value)]; if (scenarioList.value === '' || !s) return;
+    root.querySelectorAll('form input[name]').forEach(function (e) {
+      var value = s.values[e.name]; if (value === undefined || !isFinite(Number(value))) return;
+      var n = Number(value); if (e.min !== '') n = Math.max(Number(e.min), n); if (e.max !== '') n = Math.min(Number(e.max), n);
+      e.value = String(n);
+    });
+    scenarioName.value = s.name; history.replaceState(null, '', location.pathname); run();
+    scenarioMsg.textContent = fr ? 'Scénario chargé.' : 'Scenario loaded.';
+  });
+  on('#tk-scenario-delete', function () {
+    var index = scenarioList.value === '' ? -1 : Number(scenarioList.value);
+    if (index < 0 || !scenarios[index]) { scenarioMsg.textContent = fr ? 'Choisissez un scénario à supprimer.' : 'Choose a scenario to delete.'; return; }
+    if (!window.confirm(fr ? 'Supprimer « ' + scenarios[index].name + ' » ?' : 'Delete “' + scenarios[index].name + '”?')) return;
+    var previous = scenarios; scenarios = scenarios.filter(function (_, i) { return i !== index; });
+    if (!saveScenarios()) { scenarios = previous; return; }
+    drawScenarios(); scenarioName.value = ''; scenarioMsg.textContent = fr ? 'Scénario supprimé.' : 'Scenario deleted.';
+  });
+  }
   function on(i, f) { var e = root.querySelector(i); if (e) e.addEventListener('click', f); }
   function resultUrl() {
     var p = new URLSearchParams(); root.querySelectorAll('input[name]').forEach(function (e) { p.set(e.name, e.value); });

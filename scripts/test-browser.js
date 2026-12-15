@@ -91,6 +91,25 @@ const server=http.createServer((req,res)=>{
    if(priceErrors.length)errors.push(name+' fee-price '+priceErrors.join('; '));
   }catch(e){errors.push(name+' fee-price '+e.message.slice(0,250));}
   await prices.close();
+  for(const [route,field] of [['/fr/outils/calcul-taux-de-marge-taux-de-marque','cost'],['/en/tools/markup-vs-margin-calculator','cost']]){
+   const calc=await context.newPage();const calcErrors=[];calc.on('pageerror',e=>calcErrors.push(e.message));
+   try{
+    await calc.goto(origin+route,{waitUntil:'domcontentloaded'});
+    calc.on('dialog',d=>d.accept());
+    await calc.locator('[name='+field+']').fill('120');
+    await calc.locator('#tk-scenario-name').fill('Studio');await calc.locator('#tk-scenario-save').click();
+    await calc.locator('[name='+field+']').fill('220');
+    await calc.locator('#tk-scenario-name').fill('Maison');await calc.locator('#tk-scenario-save').click();
+    await calc.locator('#tk-scenario-list').selectOption({label:'Studio'});
+    if(await calc.locator('[name='+field+']').inputValue()!=='120')errors.push(name+' '+route+' scenario switch lost input');
+    await calc.reload();await calc.locator('#tk-scenario-list').selectOption({label:'Maison'});
+    if(await calc.locator('[name='+field+']').inputValue()!=='220')errors.push(name+' '+route+' scenario reload lost input');
+    await calc.locator('#tk-scenario-delete').click();
+    if(await calc.locator('#tk-scenario-list option').count()!==2)errors.push(name+' '+route+' scenario delete failed');
+    if(calcErrors.length)errors.push(name+' '+route+' '+calcErrors.join('; '));
+   }catch(e){errors.push(name+' '+route+' '+e.message.slice(0,250));}
+   await calc.close();
+  }
   await context.close();await browser.close();
  }
  server.close();
