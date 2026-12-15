@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.margebrief.com/</loc>
     <lastmod>2026-12-15</lastmod>
@@ -206,6 +207,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/rapport-photo-pdf"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-photo-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/photo-report-pdf</loc>
@@ -214,6 +216,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/rapport-photo-pdf"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/photo-report-pdf"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-photo-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires</loc>
@@ -222,6 +225,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/change-order-form"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-co-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/change-order-form</loc>
@@ -230,12 +234,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/avenant-travaux-supplementaires"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/change-order-form"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-co-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/str-material-participation-tracker</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-strhours-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard</loc>
@@ -244,6 +250,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-lien-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator</loc>
@@ -252,6 +259,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/facture-impayee-relance-penalites-retard"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/mechanics-lien-deadline-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-lien-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote</loc>
@@ -260,6 +268,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-fees-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator</loc>
@@ -268,6 +277,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/prix-airbnb-booking-frais-hote"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-vrbo-fee-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-fees-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit</loc>
@@ -276,6 +286,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-welcome-book-template"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-livret-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/airbnb-welcome-book-template</loc>
@@ -284,6 +295,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/livret-accueil-airbnb-gratuit"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-welcome-book-template"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-livret-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree</loc>
@@ -292,6 +304,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/short-term-rental-profit-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-hotes-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/short-term-rental-profit-calculator</loc>
@@ -300,6 +313,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-location-courte-duree"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/short-term-rental-profit-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-hotes-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque</loc>
@@ -308,6 +322,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/missed-call-cost-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-artisans-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/missed-call-cost-calculator</loc>
@@ -316,6 +331,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-cout-appel-manque"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/missed-call-cost-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-artisans-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan</loc>
@@ -324,6 +340,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-tarif-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator</loc>
@@ -332,6 +349,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-tarif-horaire-artisan"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/contractor-hourly-rate-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-tarif-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas</loc>
@@ -340,6 +358,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/saas-social-media-roi-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-social-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/saas-social-media-roi-calculator</loc>
@@ -348,6 +367,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-rentabilite-reseaux-sociaux-saas"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/saas-social-media-roi-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-social-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas</loc>
@@ -356,6 +376,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/saas-content-roi-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-contenu-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/saas-content-roi-calculator</loc>
@@ -364,6 +385,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-roi-contenu-seo-saas"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/saas-content-roi-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-contenu-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation</loc>
@@ -372,6 +394,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/cac-payback-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-saas-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/cac-payback-calculator</loc>
@@ -380,12 +403,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calculateur-cac-delai-recuperation"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/cac-payback-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-saas-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calcul-taxe-de-sejour</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-sejour-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/compteur-nuits-120-jours-residence-principale</loc>
@@ -394,6 +419,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compteur-nuits-120-jours-residence-principale"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/augusta-rule-14-day-rental-tracker"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-nuits-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/augusta-rule-14-day-rental-tracker</loc>
@@ -402,12 +428,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compteur-nuits-120-jours-residence-principale"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/augusta-rule-14-day-rental-tracker"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-nuits-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/taux-tva-travaux-5-5-10-20</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-tva-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/calcul-taux-de-marge-taux-de-marque</loc>
@@ -416,6 +444,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calcul-taux-de-marge-taux-de-marque"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/markup-vs-margin-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-marge-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/markup-vs-margin-calculator</loc>
@@ -424,6 +453,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/calcul-taux-de-marge-taux-de-marque"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/markup-vs-margin-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-marge-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils/commission-conciergerie-airbnb-calcul</loc>
@@ -432,6 +462,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/commission-conciergerie-airbnb-calcul"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-property-management-fee-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-concierge-fr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools/airbnb-property-management-fee-calculator</loc>
@@ -440,126 +471,147 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/commission-conciergerie-airbnb-calcul"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-property-management-fee-calculator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-concierge-en.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/do-contractors-need-ai-census-construction-under-10-percent-2026</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/do-contractors-need-ai-census-construction-under-10-percent-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/facture-payee-60-jours-tresorerie-artisan-calcul-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/sole-proprietor-estimated-tax-jan-15-2027-cash-math.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/angi-leads-cost-per-job-close-rate-break-even-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/angi-leads-cost-per-job-close-rate-break-even-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/g2-paid-plan-worth-it-small-saas-reviews-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/g2-paid-plan-worth-it-small-saas-reviews-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/cfe-qui-paie-avant-15-decembre-2026</loc>
@@ -572,299 +624,349 @@
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/format-post-linkedin-saas-document-carrousel-video-etudes-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/facture-electronique-micro-entreprise-artisan-sanctions-2027.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/1099-nec-2000-threshold-contractors-file-by-february-1-2027.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/trafic-non-marque-saas-search-console-roi-contenu-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/ahrefs-vs-semrush-small-saas-3-month-cost-2026</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/ahrefs-vs-semrush-small-saas-3-month-cost-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/taxe-de-sejour-2027-bareme-surtaxe-regionale.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/avis-google-artisan-combien-en-faut-il-regles-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/contractor-markup-vs-margin-2026-material-prices</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/contractor-markup-vs-margin-2026-material-prices.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/short-term-rental-break-even-7-percent-mortgage-350k-600k-900k-2026</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/short-term-rental-break-even-7-percent-mortgage-350k-600k-900k-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/fcc-text-opt-out-rules-november-25-2026-contractors.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/str-loophole-2026-bonus-depreciation-cost-segregation-math</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/str-loophole-2026-bonus-depreciation-cost-segregation-math.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/contractor-deposit-limits-by-state-2026</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/contractor-deposit-limits-by-state-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/airbnb-cleaning-app-turnover-software-cost-2026</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/airbnb-cleaning-app-turnover-software-cost-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/quand-publier-linkedin-saas-b2b-etudes-test-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/best-time-to-post-linkedin-b2b-saas-test-2026</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/best-time-to-post-linkedin-b2b-saas-test-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/augmenter-prix-micro-entreprise-seuil-tva-2026</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/augmenter-prix-micro-entreprise-seuil-tva-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/1099-rate-vs-w2-salary-2027-math</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/1099-rate-vs-w2-salary-2027-math.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/calendrier-editorial-saas-notion-airtable-tableur-2026</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/calendrier-editorial-saas-notion-airtable-tableur-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/saas-content-calendar-notion-vs-airtable-vs-sheets-2026</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/saas-content-calendar-notion-vs-airtable-vs-sheets-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/tarif-horaire-artisan-2026-calcul-avant-augmentation.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/trade-pricing-2026-hourly-rate-that-holds-margin</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/trade-pricing-2026-hourly-rate-that-holds-margin.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/loi-le-meur-2026-regles-hotes-airbnb-amortissement-lmnp</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/loi-le-meur-2026-regles-hotes-airbnb-amortissement-lmnp.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/us-short-term-rental-rules-4-checks-before-you-buy-2026</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/us-short-term-rental-rules-4-checks-before-you-buy-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/relance-devis-automatique-artisan-make-zapier-main-2026</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/relance-devis-automatique-artisan-make-zapier-main-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/conciergerie-airbnb-ou-seul-seuil-euros-par-heure-2026</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/conciergerie-airbnb-ou-seul-seuil-euros-par-heure-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/self-manage-airbnb-vs-property-manager-hours-break-even-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/frequence-publication-saas-linkedin-donnees-2026</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/frequence-publication-saas-linkedin-donnees-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/saas-founder-linkedin-posting-frequency-timing-data-2026</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/saas-founder-linkedin-posting-frequency-timing-data-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/micro-entreprise-ou-sasu-seuil-frais-calcul-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/sole-proprietor-llc-s-corp-salary-share-math-2026</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/sole-proprietor-llc-s-corp-salary-share-math-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/devis-repondre-vite-sans-y-passer-2h-par-jour</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/devis-repondre-vite-sans-y-passer-2h-par-jour.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/contractor-google-reviews-2026-rating-math-policy</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/contractor-google-reviews-2026-rating-math-policy.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/investir-location-courte-duree-2026</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/investir-location-courte-duree-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/airbnb-host-plateau-3-listings</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/airbnb-host-plateau-3-listings.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/honest-guide-ai-tools-contractors-2026</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/honest-guide-ai-tools-contractors-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/ia-pour-artisans-comment-se-lancer</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/ia-pour-artisans-comment-se-lancer.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/ai-for-hvac-plumbing-contractors</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/ai-for-hvac-plumbing-contractors.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/automatiser-conciergerie-airbnb</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/automatiser-conciergerie-airbnb.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/en/airbnb-host-concierge-app-2026</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/airbnb-host-concierge-app-2026.jpg</image:loc></image:image>
   </url>
 </urlset>
