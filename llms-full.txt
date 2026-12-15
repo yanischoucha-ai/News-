@@ -914,22 +914,22 @@ Limites : la DGE ne donne ni date précise d'ouverture ni durée de la période 
 URL: https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026
 Language: en
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-15
 Publisher: Marge Brief
 
-In short: For payments through a third-party network, a 1099-K is required only if gross payments exceed $20,000 and transactions exceed 200, per the IRS instructions (12/2026). Hosts under the test still report all rental income, and rental income may go on Schedule E or Schedule C.
+In short: A third-party payment network generally must issue a federal 1099-K when gross payments exceed $20,000 and transactions exceed 200. Card processors have no federal minimum, states can set lower thresholds, and a platform may send a form below the federal threshold. Report rental income even without a form; the right tax schedule depends on the rental activity.
 
 ## The test the IRS states: more than $20,000 and more than 200 transactions
 
-For payments through a third-party network, the IRS instructions for Form 1099-K (12/2026) say a settlement organization reports a payee's transactions only if the gross amount exceeds $20,000 and the number of transactions exceeds 200. Both conditions have to be met. The IRS news release IR-2025-107 (October 23, 2025) explains that the One, Big, Beautiful Bill "retroactively reinstated" the threshold in place before the American Rescue Plan Act of 2021. That page is now marked historical, so the instructions are the better citation.
+For payments through a third-party network, the IRS instructions for Form 1099-K (12/2026) generally require federal reporting when gross payments exceed $20,000 and the number of transactions exceeds 200. Both conditions have to be met for that federal network reporting requirement. This is not a promise that a host below the test will receive no form: the IRS says card transactions have no federal minimum, states may impose lower thresholds, and a network can issue a form below the federal threshold. The IRS news release IR-2025-107 (October 23, 2025) explains that the law reinstated the earlier network threshold.
 
 The IRS pages we read do not give a year-by-year table of thresholds, so this article states only the current test. Houfy, a vacation-rental platform, says in a November 29, 2026 blog post that earlier IRS announcements used lower transition figures; the IRS pages do not list those numbers, and we could not confirm them.
 
 ## Three hosts, one test
 
-Worked examples, with invented numbers to run the test on your own records. The rule: form required only if gross is over $20,000 and transactions are over 200.
+Worked examples, with invented numbers to illustrate the federal third-party network reporting test. The results below are not predictions of whether a host actually receives a form: card processing, state rules, backup withholding or voluntary issuance can change that outcome.
 
-| Host | Gross payments 2026 | Transactions | Form under the test |
+| Host | Gross payments 2026 | Transactions | Federal network reporting required? |
 
 | A: one cabin | $18,500 | 120 | No (gross under $20,000) |
 
@@ -937,7 +937,7 @@ Worked examples, with invented numbers to run the test on your own records. The 
 
 | C: three units, short stays | $24,000 | 210 | Yes (both exceeded) |
 
-Host C gets a form because 210 is above 200 and $24,000 is above $20,000. Host B has the same gross but 150 payments, so the test is not met. The number of transactions is what trips up hosts with many short stays and modest revenue.
+Under this federal network test, Host C crosses both thresholds, while Host B does not. A host in any row could still receive a form for another reason. The number of transactions is what can trip up hosts with many short stays.
 
 ## No form does not mean no income
 
@@ -949,25 +949,25 @@ The IRS says rental income "may be reported on Schedule E or Schedule C." It giv
 
 ## Does Airbnb or Vrbo send the form?
 
-We could not read Airbnb's own help article on tax forms, so we cannot say what Airbnb issues or under which rule. Houfy tells hosts to look in the tax documents section of their Airbnb account and to check who received and processed each Vrbo payment. The difference matters: Houfy says payments processed directly by card carry no federal minimum, while payment apps and marketplaces use the $20,000 and 200 test. The IRS instructions page we read states only the third-party network test. If a form arrives with the wrong amount, the IRS tells you not to contact it: "Don't contact the IRS. We can't correct your Form 1099-K." Ask the payer for a corrected form and keep your records.
+We could not verify Airbnb's or Vrbo's own issuance rules for every payment arrangement. Check each platform's tax documents and identify who actually processed the payment. The IRS distinguishes direct payment card processing, which has no federal minimum, from third-party network payments, which use the $20,000 and 200-transaction federal test. If a form arrives with the wrong amount, ask the issuer for a corrected form and keep your records; the IRS cannot correct the issuer's form for you.
 
 ## Personal items and forms that should not exist
 
 The IRS page lists three cases where a 1099-K should not have been issued to you: it reports personal payments from family or friends, it belongs to someone else, or it duplicates a form you already received. In those cases the IRS says to contact the issuer immediately, ask for a corrected form showing a zero amount, keep records, and not wait to file. For a host, the usual version is a guest's deposit that was refunded, or a payment between co-owners that went through the same account as rental income.
 
-If the gross amount on a correct form still overstates your income, the IRS says to report the gross amount at the top of Schedule 1 (Form 1040) and subtract the difference, with the reason noted. Keep the platform's payout report, the refund records and the booking calendar together: they are the documents that explain the difference if the IRS asks.
+Do not automatically move ordinary rental receipts to Schedule 1 just because a correct Form 1099-K shows gross payments before fees or refunds. The IRS discusses a Schedule 1 offset for a form received in error or with incorrect information when the issuer cannot correct it; its separate rental example reports rental activity on Schedule E. Reconcile the form to your own records and ask a tax preparer how to report refunds, fees and any genuinely incorrect form. Keep the platform's payout report, refund records and booking calendar together.
 
 ## Host with several channels: how the count works against you
 
-The 200-transaction count is per payee and per payer, not per property and not across companies. A host with $15,000 through Airbnb, $9,000 through Vrbo and $6,000 by direct bank transfer may receive no 1099-K at all, because no single payer crossed $20,000, even though total rental income is $30,000. The reverse also happens: one payer reports a number that includes taxes and cleaning fees you passed through to others. The form is a payer's record, and your tax return has to be built from your own records of everything received.
+The network test is applied to payments handled by the relevant settlement organization for a payee, not separately to each property. A host with $15,000 through one platform, $9,000 through another and $6,000 by direct bank transfer may be below the federal network requirement for each platform while still having $30,000 in receipts to reconcile. The host could nonetheless receive a form because of card processing, state rules or voluntary issuance. Confirm who the actual payer is before treating two brands as separate settlement organizations. A form may include amounts such as fees or refunds that require reconciliation with your records.
 
 Example, with invented figures: a host collects $26,000 through a payment app across 230 payments. Refunds of $1,400 and platform fees of $3,120 are not netted in Box 1a. Net rental receipts are $26,000 - $1,400 - $3,120 = $21,480 before cleaning, supplies and local taxes. The form shows $26,000; the return should show the real picture, with the difference explained and documented.
 
 ## What to do before the forms arrive
 
-Houfy says payment companies send recipient copies by January 31 of the following year, so 2026 forms should arrive in early February 2027; the IRS pages we read do not state this deadline. Until then, export your 2026 payouts from each platform and from any direct payments, total the gross by channel, and compare with your own booking calendar. If a form shows more than you actually received, you will have the numbers to ask for a correction. Use the short-term rental profit calculator to see how fees and refunds change net income.
+The IRS says payment companies must furnish recipient copies by January 31 of the following year. January 31, 2027 falls on a Sunday; check the current IRS instructions and your account for the applicable 2027 date. Export your 2026 payouts from each platform and from direct payments, total the gross by channel, and compare with your booking calendar. If a form is wrong, these records help you request a correction. Use the short-term rental profit calculator to see how fees and refunds change net income.
 
-Open points: some states set lower thresholds than the federal test (Houfy cites Massachusetts at $600, which we did not verify), the IRS dates for filing and furnishing statements sit in a separate publication we did not read, and Airbnb's own treatment is unconfirmed. Information read December 10 to 11, 2026.
+Open points: state thresholds and each platform's actual form issuance can differ. This article was checked against IRS guidance on December 15, 2026; it is general information, not individual tax advice.
 
 ---
 
