@@ -528,6 +528,10 @@ body > .s-newsletter, main .s-newsletter { margin: 2.5rem auto; }
 /* Outils, recherche, sources */
 .s-tool-form{display:grid;gap:.9rem;max-width:36rem;margin:1.2rem 0}
 .s-tool-out{background:#f4f6f3;border:1px solid #dfe5dc;border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0;max-width:36rem}
+.ts-ledger #ts-ledger-summary,.ts-ledger .ts-ledger-table{max-width:100%;overflow-x:auto}
+.ts-ledger .calc-table{min-width:36rem}
+.ts-ledger-table button{font:inherit;border:1px solid var(--border);background:#fff;border-radius:7px;padding:.4rem .7rem;cursor:pointer}
+.ts-ledger #ts-ledger-status{color:var(--ac)}
 .tk-scenarios{border:1px solid var(--border);border-radius:14px;padding:1rem 1.2rem;margin:1rem 0;background:var(--bg2)}
 .tk-scenarios h2{margin:0 0 .4rem;font:700 1.1rem var(--sans)}
 .tk-scenarios p{margin:.4rem 0;color:var(--muted)}

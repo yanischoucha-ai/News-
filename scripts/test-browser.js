@@ -91,6 +91,25 @@ const server=http.createServer((req,res)=>{
    if(priceErrors.length)errors.push(name+' fee-price '+priceErrors.join('; '));
   }catch(e){errors.push(name+' fee-price '+e.message.slice(0,250));}
   await prices.close();
+  const tax=await context.newPage();const taxErrors=[];tax.on('pageerror',e=>taxErrors.push(e.message));
+  try{
+   await tax.goto(origin+'/fr/outils/calcul-taxe-de-sejour',{waitUntil:'domcontentloaded'});
+   tax.on('dialog',d=>d.accept());
+   await tax.locator('#ts-month').fill('2027-01');await tax.locator('#ts-booking').fill('Direct 1042');
+   await tax.locator('#ts-add-booking').click();
+   if(await tax.locator('#ts-ledger-rows tbody tr').count()!==1)errors.push(name+' tax ledger did not save direct booking');
+   await tax.locator('#ts-collector').selectOption('platform');await tax.locator('#ts-booking').fill('Airbnb 2043');
+   await tax.locator('#ts-add-booking').click();await tax.reload();
+   if(await tax.locator('#ts-ledger-rows tbody tr').count()!==2)errors.push(name+' tax ledger lost bookings on reload');
+   if(!await tax.locator('#ts-ledger-summary').innerText().then(s=>s.includes('2027-01')&&s.includes('48,78')))errors.push(name+' tax ledger monthly totals missing');
+   const [taxCsv]=await Promise.all([tax.waitForEvent('download',{timeout:15000}),tax.locator('#ts-export-bookings').click()]);
+   const taxText=fs.readFileSync(await taxCsv.path(),'utf8');
+   if(!taxCsv.suggestedFilename().endsWith('.csv')||!taxText.includes('Direct 1042')||!taxText.includes('Airbnb 2043'))errors.push(name+' tax ledger CSV missing bookings');
+   await tax.locator('#ts-ledger-rows button').first().click();
+   if(await tax.locator('#ts-ledger-rows tbody tr').count()!==1)errors.push(name+' tax ledger deletion failed');
+   if(taxErrors.length)errors.push(name+' tax ledger '+taxErrors.join('; '));
+  }catch(e){errors.push(name+' tax ledger '+e.message.slice(0,250));}
+  await tax.close();
   for(const [route,field] of [['/fr/outils/calcul-taux-de-marge-taux-de-marque','cost'],['/en/tools/markup-vs-margin-calculator','cost']]){
    const calc=await context.newPage();const calcErrors=[];calc.on('pageerror',e=>calcErrors.push(e.message));
    try{
