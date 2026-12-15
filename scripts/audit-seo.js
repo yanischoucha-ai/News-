@@ -26,6 +26,11 @@ for(const url of urls){
   if(title){if(titles.has(title))warnings.push('Duplicate title: '+url+' / '+titles.get(title));else titles.set(title,url);}
   if(!/<html[^>]+lang=/i.test(html))errors.push('Missing language: '+url);
   if(/<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html))errors.push('Noindex in sitemap: '+url);
+  const entry=sitemap.match(new RegExp('<url>\\s*<loc>'+url.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'<\\/loc>([\\s\\S]*?)<\\/url>'))?.[1]||'';
+  for(const image of entry.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)){
+    const img=new URL(image[1]);
+    if(img.origin!=='https://www.margebrief.com'||!fs.existsSync(path.join(root,img.pathname)))errors.push('Missing or external sitemap image: '+image[1]);
+  }
   for(const m of html.matchAll(/<script\s+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)){try{JSON.parse(m[1]);}catch(e){errors.push('Invalid JSON-LD: '+url);}}
 }
 console.log(JSON.stringify({pages:urls.length,tools:urls.filter(u=>/\/(outils|tools)\//.test(u)).length,errors,warnings},null,2));
