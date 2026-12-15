@@ -4,6 +4,140 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Faut-il emprunter pour financer de l'IA quand on est artisan ?
+
+URL: https://www.margebrief.com/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027
+Language: fr
+Published: 2026-12-15
+Updated: 2026-12-15
+Publisher: Marge Brief
+
+La réponse : Annoncé le 2 décembre 2026, le fonds de garantie de 27,5 M€ couvrira des crédits de deux à cinq ans pour les entreprises de moins de 250 salariés. Pour un artisan, emprunter n'a de sens que pour un projet de plusieurs milliers d'euros qui fait signer des chantiers de plus ; un abonnement se règle sur la trésorerie.
+
+Un quart des entreprises artisanales du bâtiment déclarent un besoin de financement, de 25 000 € en moyenne d'après la note de conjoncture du 3e trimestre publiée par la CAPEB le 27 octobre 2026. La CAPEB ne dit pas à quoi servirait cet argent, mais elle dit d'où vient le besoin : 30 % des entreprises voient leur trésorerie se détériorer et 28 % signalent des marges en baisse, contre 5 % en hausse. Sur ce terrain fragile, Bercy a annoncé le 2 décembre une garantie publique pour emprunter de quoi s'équiper en IA.
+
+## Ce que le communiqué du 2 décembre annonce, et ce qu'il ne dit pas
+
+Le communiqué n° 1272 du ministère de l'Économie, daté du 2 décembre 2026, mobilise 27,5 millions d'euros du fonds de garantie France Num pour garantir plus de 130 millions d'euros de prêts bancaires, soit un effet de levier de près de cinq. Le dispositif vise les TPE et PME de moins de 250 salariés, pour des prêts de deux à cinq ans, et sera opérationnel au premier trimestre 2027. Le motif invoqué : le coût d'adoption de l'IA est cité comme un frein par environ 40 % des entreprises.
+
+Le texte lu ce 15 décembre ne donne ni le taux, ni le montant minimal ou maximal d'un prêt, ni la part garantie, ni la liste des dépenses éligibles, ni les banques partenaires. Une garantie rassure la banque qui prête ; elle ne rend le crédit ni gratuit ni automatique, et un artisan au bilan fragile devra toujours convaincre son banquier.
+
+## Dans les TPE, l'IA qui se paie reste minoritaire
+
+Le baromètre France Num, publié par la Direction générale des Entreprises le 28 septembre 2026 sur plus de 9 000 entreprises, compte 40 % de TPE-PME utilisatrices d'IA, soit 14 points de plus en un an, mais seulement 19 % qui utilisent des solutions payantes. Les usages dominants sont la génération de texte, de voix ou d'images (34 %) et les assistants ou chatbots (24 %) ; 11 % seulement automatisent des tâches. Parmi les utilisateurs de solutions payantes, 85 % jugent l'impact positif sur leur activité, contre 68 % pour l'ensemble des utilisateurs.
+
+Ces chiffres sont déclaratifs, tous secteurs confondus, et « impact positif » est un ressenti : le baromètre ne dit ni ce que coûtent ces outils ni ce qu'ils rapportent. Dans les priorités numériques 2026-2027 des dirigeants, l'IA arrive à 18 %, loin derrière la réforme de la facturation électronique (39 %). Pour situer l'IA dans un atelier ou une entreprise du bâtiment, notre analyse sur les usages d'IA qui valent leur prix pour un artisan donne les ordres de grandeur.
+
+## Ce que coûtent 3 000, 10 000 et 25 000 € empruntés à 5 %
+
+Aucun taux n'est publié. Le tableau suppose 5 % par an à titre d'exemple, à remplacer par l'offre de votre banque, et une marge brute de 500 € par chantier récupéré, également à remplacer. Le nombre de chantiers est le total remboursé (capital et intérêts) divisé par 500 €.
+
+| Montant emprunté | Durée | Mensualité | Intérêts payés | Chantiers à gagner en plus sur la durée |
+
+| 3 000 € | 36 mois | 89,91 € | 236,86 € | 6,5 (0,18 par mois) |
+
+| 3 000 € | 60 mois | 56,61 € | 396,82 € | 6,8 (0,11 par mois) |
+
+| 10 000 € | 36 mois | 299,71 € | 789,52 € | 21,6 (0,60 par mois) |
+
+| 10 000 € | 60 mois | 188,71 € | 1 322,74 € | 22,6 (0,38 par mois) |
+
+| 25 000 € | 36 mois | 749,27 € | 1 973,81 € | 53,9 (1,50 par mois) |
+
+| 25 000 € | 60 mois | 471,78 € | 3 306,85 € | 56,6 (0,94 par mois) |
+
+À 5 % sur 36 mois, 10 000 € coûtent 299,71 € par mois : l'outil financé doit faire signer 0,6 chantier supplémentaire chaque mois pendant trois ans, alors que la CAPEB mesure une activité en recul de 1 % sur un an au 3e trimestre 2026. Un chantier « en plus » doit aussi être un chantier que l'entreprise n'aurait pas eu sans l'outil, ce qui est la partie difficile à prouver. Information générale, pas un conseil financier.
+
+## Un abonnement à 100 € par mois n'a rien à emprunter
+
+La plupart des outils d'IA qu'un artisan peut utiliser tout de suite (assistant qui répond au téléphone, relance de devis, rédaction d'annonces) se paient à l'abonnement. À 100 € par mois, trois ans coûtent 3 600 € répartis sur 36 échéances : emprunter pour cela ajoute des intérêts à une dépense qu'on peut arrêter en un mois si elle ne rapporte rien. Le mieux est de payer sur la trésorerie, de tester un mois et de compter les chantiers récupérés ; le calcul du seuil de rentabilité d'un assistant vocal et celui de la relance automatique des devis se refont avec vos chiffres.
+
+Notre position : en dessous d'environ 3 000 € de dépense, ne pas emprunter ; entre 3 000 et 10 000 €, n'emprunter que si le seuil du tableau est atteignable avec des demandes de devis que l'entreprise perd déjà aujourd'hui ; au-delà de 10 000 €, un prêt garanti peut valoir un dossier, à condition que le projet soit d'un seul tenant (site qui reçoit et trie les demandes de devis, raccord à un logiciel de gestion, formation) et amorti en moins de 24 mois. Ces seuils sont un jugement de la rédaction, pas une règle de l'État. Pour chiffrer le volet site, on peut demander un devis gratuit à une agence de communication digitale (https://alturacom-production.odoo.com?utm_source=margebrief&utm_medium=article&utm_campaign=pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027&utm_content=agence-de-communication-digitale), qui édite aussi ce média.
+
+Le cas où il ne faut pas emprunter : quand le besoin réel est de la trésorerie. Un prêt présenté comme un projet d'IA mais utilisé pour payer des charges ajoute une mensualité à une activité qui recule, et c'est le profil que la note de conjoncture de la CAPEB décrit pour près d'un tiers des entreprises (30 % de trésoreries qui se dégradent).
+
+## Ce qui s'ouvre au premier trimestre 2027
+
+Prochaine date à surveiller : le premier trimestre 2027, période annoncée par le communiqué du 2 décembre pour l'ouverture du fonds de garantie, avec les conditions détaillées (taux, plafonds, dépenses éligibles) qui manquent aujourd'hui. Le plan « Osez l'IA » prévoit aussi un appel à manifestation d'intérêt pour de nouveaux Ambassadeurs IA dès décembre 2026, 2 000 Diag Data IA déployés par Bpifrance sur deux ans, et l'actualisation du catalogue d'offreurs de solutions IA dès avril 2027. Son objectif affiché pour 2030 est de 50 % des TPE utilisatrices d'IA, contre 40 % mesuré en 2026 par le baromètre.
+
+## Sources
+
+- Plan « Osez l'IA » : mobilisation des 27,5 M€ du fonds de garantie France Num (communiqué n° 1272) (https://presse.economie.gouv.fr/plan-osez-lia-roland-lescure-et-anne-le-henanff-mobilisent-les-275-meur-du-fonds-de-garantie-francenum-afin-de-soutenir-plus-de-130-meur-de-prets-aux-entreprises/) — Ministère de l'Économie, des Finances et de la Souveraineté industrielle, 2026-12-02
+
+- Baromètre France Num 2026 : quatre TPE-PME sur dix utilisent désormais l'intelligence artificielle (https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence) — Direction générale des Entreprises, 2026-09-28
+
+- Artisanat du bâtiment : l'activité recule encore (conjoncture du 3e trimestre 2026) (https://www.capeb.fr/actualites/artisanat-du-batiment-l-activite-recule-encore-le-mouvement-laissez-nous-travailler-s-amplifie) — CAPEB, 2026-10-27
+
+## Questions posées sur le prêt garanti pour l'IA
+
+### Qui pourra bénéficier du prêt garanti pour l'IA ?
+
+Le communiqué du 2 décembre 2026 vise les TPE et PME de moins de 250 salariés, pour des prêts de deux à cinq ans, à partir du premier trimestre 2027. Taux, plafonds et dépenses éligibles ne sont pas précisés dans ce texte.
+
+### Le fonds de garantie finance-t-il un abonnement à un outil d'IA ?
+
+Le communiqué parle de « projets d'adoption de l'IA » sans lister de dépenses éligibles. Tant que les conditions ne sont pas publiées, on ne peut pas dire si un abonnement mensuel est finançable, et un abonnement à 100 € par mois se paie sans emprunt.
+
+### Combien de TPE-PME utilisent l'IA en France ?
+
+Le baromètre France Num du 28 septembre 2026 compte 40 % de TPE-PME utilisatrices d'IA (14 points de plus en un an), dont 19 % avec des solutions payantes.
+
+IAartisansfinancementprêt garantiOsez l'IACAPEB
+
+Citer cet article : Source : « Faut-il emprunter pour financer de l'IA quand on est artisan ? », Marge Brief, 15 décembre 2026, https://www.margebrief.com/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027
+
+---
+
+# Under 10% of construction firms use AI. Does yours need to?
+
+URL: https://www.margebrief.com/en/do-contractors-need-ai-census-construction-under-10-percent-2026
+Language: en
+Published: 2026-12-15
+Updated: 2026-12-15
+Publisher: Marge Brief
+
+The short version: Census Bureau survey data show AI use below 10% in construction and under 20% for firms with four or fewer employees. Whether it applies to you comes down to missed inquiries, close rate and gross profit per job: at Jobber's $99 add-on, about one missed inquiry a month can already cover the cost.
+
+Among businesses with no plans to use AI, the most common reason given is that it does not apply to their operations. That finding comes from the Census Bureau's AI supplement, published in April 2026 and tabulated by the Minneapolis Fed on May 29. For a plumbing, roofing or HVAC owner it is a fair answer until someone does the arithmetic, and the arithmetic is short.
+
+## Who the Census counts as an AI user, and who it doesn't
+
+Between December 14, 2025 and May 3, 2026, the Census Bureau's Business Trends and Outlook Survey found AI use hovering between 17% and 20% of U.S. businesses, with 19.8% as of May 3 and 20% to 23% expecting to use it within six months. Use did not change significantly among firms with fewer than 20 employees over those six months, and fewer than 20% of firms with four or fewer employees reported any AI use, per the bureau's May 26 write-up. In the April supplement, 30% of firms with at least 250 employees used AI against 17% of firms under 20 employees, and the Minneapolis Fed reports that fewer than 10% of businesses in construction, agriculture, transportation, and accommodation and food services did.
+
+One caution before quoting these numbers. In November 2025 the survey changed its question from AI use "in producing goods or services" to use "in any business function," and the Minneapolis Fed notes that the share doubled from about 10% to 20% across that change. A contractor who asks ChatGPT to tidy an email now counts as a user. The jump is partly a wording effect, and the construction figure is for the whole sector, not only crews of five.
+
+## "It doesn't apply to my business" is a claim you can test
+
+The Minneapolis Fed's own reading of the gap is that large firms handle higher volumes of repetitive work, such as thousands of customer inquiries or invoices, where automation pays. In the Fed's tabulation, roughly 20% of non-planners cite safety concerns and a similar share lack knowledge of what AI can do. A small contractor has the same test to run at a smaller scale, and it takes three numbers: how many inquiries reach you in a month, how many of those you cannot answer while you are on a job, and what a won job leaves you in gross profit.
+
+If you answer nearly everything live, the third number never gets used and the Census respondents are right about you. If three or four inquiries a month go to voicemail and you lose most of them, the question changes from "does AI apply" to "what does it cost per recovered job."
+
+## What Jobber's December 10 help-center update lets you compute
+
+Jobber's help article on its AI Receptionist, updated December 10, 2026, states that the add-on costs $99 per month and includes 100 conversations per billing cycle, with each conversation beyond that costing $0.79. The Plus plan includes the Receptionist with unlimited conversations. Conversations tagged "Spam" or "No conversation" do not count, and a text conversation stays open up to 24 hours before a new one starts. Jobber emails you at 75% and 100% of your allowance, and you can set the add-on to pause or to continue and bill overages. That is one vendor's price, and other answering services bill differently, but it turns "does it apply" into a table.
+
+| Conversations in a month | Monthly cost | Cost per conversation | Jobs to break even at $400 gross profit | Jobs to break even at $900 gross profit |
+
+| 40 | $99.00 | $2.48 | 0.25 | 0.11 |
+
+| 100 | $99.00 | $0.99 | 0.25 | 0.11 |
+
+| 150 | $138.50 | $0.92 | 0.35 | 0.15 |
+
+| 250 | $217.50 | $0.87 | 0.54 | 0.24 |
+
+Even at 250 conversations, the add-on pays for itself with about half of one $400 job a month. The binding constraint is therefore not the price. It is whether there are missed inquiries to recover. The rule that falls out: the add-on pays when missed inquiries per month exceed $99 divided by (close rate times gross profit per job). With a 20% close rate and $400 of gross profit that is 1.24 missed inquiries a month; at $900 it is 0.55. The 20% close rate is an example to replace with your own, and conversations that come from existing customers still count against the 100, so the break-even above is a floor, not a forecast.
+
+Two worked cases with that example: a shop that misses one inquiry a month recovers 0.2 of a job, below the 0.25 needed at $400, so the add-on loses money. A shop that misses three recovers 0.6 of a job and covers the cost. The same arithmetic with your own call log is in our breakdown of Jobber's per-conversation billing and the free missed-call cost calculator.
+
+## Where the Census answer holds, and the safety worry behind it
+
+The Census answer holds for a one-truck operation that books by referral and answers its phone, and for a firm whose inquiries are rare but large, such as custom remodels, where a person should have every first conversation. It also holds when the roughly 20% who cite safety concerns have a point: Jobber's help article says the Receptionist can escalate to a team member on words you choose, such as "emergency," "speak to a manager" or "urgent," and keeps transcripts and call recordings, so the escalation list and the transcript review are the controls to set up before turning it on.
+
+Next to watch: the Census Bureau publishes BTOS results every two weeks and its AI supplement asks businesses why they do not use AI, so the construction figure can be checked against newer data instead of this spring's snapshot. The page to watch on the vendor side is the help article itself, which carries its update date at the top.
+
+---
+
 # Quelles nuitées espérer hors été avec un meublé de tourisme ?
 
 URL: https://www.margebrief.com/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026
