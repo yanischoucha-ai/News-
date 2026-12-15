@@ -1038,22 +1038,22 @@ Citer cet article : Source : « Numéro d'enregistrement meublé de tourisme : p
 URL: https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026
 Language: en
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-15
 Publisher: Marge Brief
 
-In short: For payments through a third-party network, a 1099-K is required only if gross payments exceed $20,000 and transactions exceed 200, per the IRS instructions (12/2026). Hosts under the test still report all rental income, and rental income may go on Schedule E or Schedule C.
+In short: A third-party payment network generally must issue a federal 1099-K when gross payments exceed $20,000 and transactions exceed 200. Card processors have no federal minimum, states can set lower thresholds, and a platform may send a form below the federal threshold. Report rental income even without a form; the right tax schedule depends on the rental activity.
 
 ## The test the IRS states: more than $20,000 and more than 200 transactions
 
-For payments through a third-party network, the IRS instructions for Form 1099-K (12/2026) say a settlement organization reports a payee's transactions only if the gross amount exceeds $20,000 and the number of transactions exceeds 200. Both conditions have to be met. The IRS news release IR-2025-107 (October 23, 2025) explains that the One, Big, Beautiful Bill "retroactively reinstated" the threshold in place before the American Rescue Plan Act of 2021. That page is now marked historical, so the instructions are the better citation.
+For payments through a third-party network, the IRS instructions for Form 1099-K (12/2026) generally require federal reporting when gross payments exceed $20,000 and the number of transactions exceeds 200. Both conditions have to be met for that federal network reporting requirement. This is not a promise that a host below the test will receive no form: the IRS says card transactions have no federal minimum, states may impose lower thresholds, and a network can issue a form below the federal threshold. The IRS news release IR-2025-107 (October 23, 2025) explains that the law reinstated the earlier network threshold.
 
 The IRS pages we read do not give a year-by-year table of thresholds, so this article states only the current test. Houfy, a vacation-rental platform, says in a November 29, 2026 blog post that earlier IRS announcements used lower transition figures; the IRS pages do not list those numbers, and we could not confirm them.
 
 ## Three hosts, one test
 
-Worked examples, with invented numbers to run the test on your own records. The rule: form required only if gross is over $20,000 and transactions are over 200.
+Worked examples, with invented numbers to illustrate the federal third-party network reporting test. The results below are not predictions of whether a host actually receives a form: card processing, state rules, backup withholding or voluntary issuance can change that outcome.
 
-| Host | Gross payments 2026 | Transactions | Form under the test |
+| Host | Gross payments 2026 | Transactions | Federal network reporting required? |
 
 | A: one cabin | $18,500 | 120 | No (gross under $20,000) |
 
@@ -1061,7 +1061,7 @@ Worked examples, with invented numbers to run the test on your own records. The 
 
 | C: three units, short stays | $24,000 | 210 | Yes (both exceeded) |
 
-Host C gets a form because 210 is above 200 and $24,000 is above $20,000. Host B has the same gross but 150 payments, so the test is not met. The number of transactions is what trips up hosts with many short stays and modest revenue.
+Under this federal network test, Host C crosses both thresholds, while Host B does not. A host in any row could still receive a form for another reason. The number of transactions is what can trip up hosts with many short stays.
 
 ## No form does not mean no income
 
@@ -1073,27 +1073,33 @@ The IRS says rental income "may be reported on Schedule E or Schedule C." It giv
 
 ## Does Airbnb or Vrbo send the form?
 
-We could not read Airbnb's own help article on tax forms, so we cannot say what Airbnb issues or under which rule. Houfy tells hosts to look in the tax documents section of their Airbnb account and to check who received and processed each Vrbo payment. The difference matters: Houfy says payments processed directly by card carry no federal minimum, while payment apps and marketplaces use the $20,000 and 200 test. The IRS instructions page we read states only the third-party network test. If a form arrives with the wrong amount, the IRS tells you not to contact it: "Don't contact the IRS. We can't correct your Form 1099-K." Ask the payer for a corrected form and keep your records.
+We could not verify Airbnb's or Vrbo's own issuance rules for every payment arrangement. Check each platform's tax documents and identify who actually processed the payment. The IRS distinguishes direct payment card processing, which has no federal minimum, from third-party network payments, which use the $20,000 and 200-transaction federal test. If a form arrives with the wrong amount, ask the issuer for a corrected form and keep your records; the IRS cannot correct the issuer's form for you.
 
 ## Personal items and forms that should not exist
 
 The IRS page lists three cases where a 1099-K should not have been issued to you: it reports personal payments from family or friends, it belongs to someone else, or it duplicates a form you already received. In those cases the IRS says to contact the issuer immediately, ask for a corrected form showing a zero amount, keep records, and not wait to file. For a host, the usual version is a guest's deposit that was refunded, or a payment between co-owners that went through the same account as rental income.
 
-If the gross amount on a correct form still overstates your income, the IRS says to report the gross amount at the top of Schedule 1 (Form 1040) and subtract the difference, with the reason noted. Keep the platform's payout report, the refund records and the booking calendar together: they are the documents that explain the difference if the IRS asks.
+Do not automatically move ordinary rental receipts to Schedule 1 just because a correct Form 1099-K shows gross payments before fees or refunds. The IRS discusses a Schedule 1 offset for a form received in error or with incorrect information when the issuer cannot correct it; its separate rental example reports rental activity on Schedule E. Reconcile the form to your own records and ask a tax preparer how to report refunds, fees and any genuinely incorrect form. Keep the platform's payout report, refund records and booking calendar together.
 
 ## Host with several channels: how the count works against you
 
-The 200-transaction count is per payee and per payer, not per property and not across companies. A host with $15,000 through Airbnb, $9,000 through Vrbo and $6,000 by direct bank transfer may receive no 1099-K at all, because no single payer crossed $20,000, even though total rental income is $30,000. The reverse also happens: one payer reports a number that includes taxes and cleaning fees you passed through to others. The form is a payer's record, and your tax return has to be built from your own records of everything received.
+The network test is applied to payments handled by the relevant settlement organization for a payee, not separately to each property. A host with $15,000 through one platform, $9,000 through another and $6,000 by direct bank transfer may be below the federal network requirement for each platform while still having $30,000 in receipts to reconcile. The host could nonetheless receive a form because of card processing, state rules or voluntary issuance. Confirm who the actual payer is before treating two brands as separate settlement organizations. A form may include amounts such as fees or refunds that require reconciliation with your records.
 
 Example, with invented figures: a host collects $26,000 through a payment app across 230 payments. Refunds of $1,400 and platform fees of $3,120 are not netted in Box 1a. Net rental receipts are $26,000 - $1,400 - $3,120 = $21,480 before cleaning, supplies and local taxes. The form shows $26,000; the return should show the real picture, with the difference explained and documented.
 
 ## What to do before the forms arrive
 
-Houfy says payment companies send recipient copies by January 31 of the following year, so 2026 forms should arrive in early February 2027; the IRS pages we read do not state this deadline. Until then, export your 2026 payouts from each platform and from any direct payments, total the gross by channel, and compare with your own booking calendar. If a form shows more than you actually received, you will have the numbers to ask for a correction. Use the short-term rental profit calculator to see how fees and refunds change net income.
+The IRS says payment companies must furnish recipient copies by January 31 of the following year. January 31, 2027 falls on a Sunday; check the current IRS instructions and your account for the applicable 2027 date. Export your 2026 payouts from each platform and from direct payments, total the gross by channel, and compare with your booking calendar. If a form is wrong, these records help you request a correction. Use the short-term rental profit calculator to see how fees and refunds change net income.
 
-Open points: some states set lower thresholds than the federal test (Houfy cites Massachusetts at $600, which we did not verify), the IRS dates for filing and furnishing statements sit in a separate publication we did not read, and Airbnb's own treatment is unconfirmed. Information read December 10 to 11, 2026.
+Open points: state thresholds and each platform's actual form issuance can differ. This article was checked against IRS guidance on December 15, 2026; it is general information, not individual tax advice.
 
 ## Sources
+
+- Understanding your Form 1099-K (https://www.irs.gov/businesses/understanding-your-form-1099-k) — Internal Revenue Service
+
+- Form 1099-K FAQs: General information (https://www.irs.gov/newsroom/form-1099-k-faqs-general-information) — Internal Revenue Service
+
+- Instructions for Schedule E (https://www.irs.gov/instructions/i1040se) — Internal Revenue Service
 
 - Instructions for Form 1099-K (12/2026) (https://www.irs.gov/instructions/i1099k) — Internal Revenue Service, 2026-06
 
@@ -1109,7 +1115,7 @@ Open points: some states set lower thresholds than the federal test (Houfy cites
 
 ### What is the 1099-K threshold for 2026?
 
-For third-party network payments, the IRS instructions say the gross amount must exceed $20,000 and the number of transactions must exceed 200. Both conditions must be met.
+For third-party network payments, federal reporting generally requires gross payments over $20,000 and more than 200 transactions. Card processing and state rules differ.
 
 ### Do I report rental income if I get no 1099-K?
 
@@ -1844,23 +1850,23 @@ Published: 2026-12-05
 Updated: 2026-12-15
 Publisher: Marge Brief
 
-En résumé : La réception des factures électroniques est obligatoire depuis le 1er septembre 2026 et le Gouvernement a seulement promis de ne pas sanctionner avant fin 2026. L'émission arrive le 1er septembre 2027 pour les TPE et micro-entreprises, avec une amende de 50 € par facture plafonnée à 15 000 € par an. Les amendements votés en novembre pour exempter PME et micro sont tombés le 4 novembre.
+En résumé : La réception des factures électroniques s'applique depuis le 1er septembre 2026 ; l'émission et l'e-reporting concernent les PME et micro-entreprises à partir du 1er septembre 2027. La DGFiP précise que les sanctions de démarrage ne sont pas automatiques en cas de difficulté réelle, documentée et corrigée. Les montants légaux restent applicables aux manquements constatés.
 
-Il reste 26 jours. Le 31 décembre 2026 s'arrête la seule protection dont disposent les artisans qui n'ont pas encore de plateforme agréée : une promesse du Gouvernement de ne pas sanctionner, qui n'a jamais été inscrite dans la loi. Le 1er janvier, la procédure prévue par le code général des impôts redevient applicable telle qu'elle est écrite : mise en demeure, trois mois de délai, puis 500 €.
+La réception des factures électroniques est déjà obligatoire depuis le 1er septembre 2026. Il faut donc choisir une plateforme agréée et conserver la trace des démarches de mise en conformité. Le guide pratique publié par la DGFiP précise qu'une difficulté réelle, documentée et suivie d'actions correctives ne donne pas lieu à une sanction immédiate et automatique pendant le démarrage. Il ne suspend pas l'obligation ni ne garantit une exemption à toute entreprise non équipée.
 
-Ceux qui attendaient un report n'ont plus de raison d'y croire : l'Assemblée l'a voté puis perdu le 4 novembre, le Sénat l'a refusé le 28. L'échéancier qui suit va du plus urgent au plus lointain, avec le coût de chaque retard.
+Les débats du budget 2027 ont envisagé des exceptions, mais les amendements cités ci-dessous ne suffisent pas à modifier le droit en vigueur. Voici le calendrier et les sanctions prévues, à distinguer de leur application au cas par cas.
 
-## 31 décembre 2026 : fin d'une promesse qui n'était pas dans la loi
+## Réception déjà obligatoire : que dit la DGFiP sur les sanctions de démarrage ?
 
 La facturation électronique, au sens de la réforme, n'est pas un PDF envoyé par e-mail. C'est une facture au format structuré, échangée entre deux plateformes agréées (PA) : des opérateurs privés, immatriculés par l'administration, qui transmettent les factures et en envoient les données au fisc. Selon LégiFiscal (5 novembre 2026), il en existe actuellement plus de 150, le plus souvent payantes, depuis que l'État a renoncé en octobre 2024 à son portail public gratuit.
 
-La première étape est déjà en vigueur : depuis le 1er septembre 2026, chaque entreprise assujettie doit être capable de recevoir ses factures par une PA. Pour un plombier en micro-entreprise, cela vise les factures de son grossiste, de son assureur ou de son loueur d'utilitaire. Le Gouvernement, par la voix du ministre délégué David Amiel, a demandé qu'aucune sanction ne soit prononcée d'ici la fin de 2026. LegalVision et LégiFiscal soulignent tous deux que cet engagement est politique : il ne modifie pas le code général des impôts et n'est pas opposable à l'administration.
+La première étape est déjà en vigueur : depuis le 1er septembre 2026, chaque entreprise assujettie doit être capable de recevoir ses factures par une PA. Pour un plombier en micro-entreprise, cela vise les factures de son grossiste, de son assureur ou de son loueur d'utilitaire. Le guide pratique de la DGFiP distingue les difficultés réelles, documentées et corrigées de l'inertie, de l'évitement ou d'un refus durable de se mettre en conformité. Il indique que les sanctions ne sont pas appliquées de manière immédiate et automatique à une entreprise engagée dans une trajectoire sérieuse de correction. Cette approche ne reporte pas l'obligation.
 
-L'engagement expire dans moins de quatre semaines. La sanction prévue pour l'absence de plateforme n'est pas immédiate : la loi prévoit d'abord une mise en demeure de trois mois. C'est donc le premier risque daté, bien avant l'échéance d'émission de septembre 2027.
+L'absence de plateforme expose à la procédure légale de mise en demeure et aux sanctions prévues si la situation persiste. Documentez les difficultés techniques, les échanges avec votre plateforme et les corrections effectuées ; ne supposez pas qu'un changement de date entraîne mécaniquement une amende.
 
 ## 50 € par facture, plafond à 15 000 € : le plombier, l'électricien et l'entreprise de rénovation
 
-Le barème vient de l'article 123 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, résumé par Service-Public Entreprendre. Trois amendes distinctes coexistent, et une première infraction régularisée spontanément ou dans les 30 jours suivant la demande de l'administration n'est pas sanctionnée.
+Le barème vient de l'article 123 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, résumé par Service-Public Entreprendre. Trois sanctions distinctes coexistent. La dispense prévue pour une première infraction réparée rapidement concerne certaines amendes, notamment l'émission et l'e-reporting ; elle ne figure pas dans le texte applicable à l'absence de plateforme de réception, qui suit sa procédure de mise en demeure.
 
 | Manquement | Amende | Plafond annuel | Avant la loi de finances 2026 |
 
@@ -1880,9 +1886,9 @@ Prenons un plombier, un électricien et une entreprise de rénovation imaginaire
 
 | Entreprise de rénovation, 60 factures B2B par mois | 720 | 36 000 € | 15 000 € | 10 800 € |
 
-Le plafond de 15 000 € est atteint dès 300 factures dans l'année, soit 25 par mois. Au-delà, le volume ne change plus rien : une petite entreprise de rénovation risque autant qu'un groupe. Pour l'absence de plateforme, si une mise en demeure arrivait en janvier 2027, la suite serait 500 € en avril, 1 000 € en juillet, 1 000 € en octobre et 1 000 € en janvier 2028 : 3 500 € sur douze mois, sans plafond annoncé. Pour l'e-reporting, 12 transmissions manquées coûtent 6 000 € ; à 30, le plafond de 15 000 € est atteint.
+Le plafond de 15 000 € est atteint dès 300 factures dans l'année, soit 25 par mois. Au-delà, le volume ne change plus rien : une petite entreprise de rénovation risque autant qu'un groupe. Pour l'absence de plateforme, une mise en demeure hypothétique en janvier 2027 pourrait conduire, si le manquement persistait et si les conditions légales étaient réunies, à 500 € puis à des sanctions de 1 000 € par période de trois mois ; ce scénario n'est ni une prévision de contrôle ni une sanction automatique. Pour l'e-reporting, 12 transmissions manquées coûtent 6 000 € ; à 30, le plafond de 15 000 € est atteint.
 
-Pour votre cas : amende annuelle = min(nombre de factures B2B de l'année × 50 € ; 15 000 €). Comparez le résultat au prix annuel de l'abonnement que vous propose votre logiciel de facturation ou votre banque : c'est l'écart entre les deux qui doit décider du calendrier, pas la date limite.
+Pour illustrer le plafond légal en cas de manquements constatés : montant théorique = min(nombre de factures B2B concernées × 50 € ; 15 000 €). Ce calcul ne prédit pas une sanction réelle : les conditions, la régularisation et l'appréciation de l'administration comptent. Comparez surtout les offres de plateforme selon vos besoins et commencez la mise en conformité.
 
 ## Moratoire voté le 3 novembre, perdu le 4, refusé au Sénat le 28
 
@@ -1892,9 +1898,9 @@ Deux mois après l'entrée en vigueur de la réception obligatoire, la réforme 
 
 - Amendements identiques I-1729 et I-2894 (Droite républicaine) : plus ciblés, ils dispensaient à partir du 1er janvier 2027 les « non-assujettis » de fait de recevoir leurs factures par une plateforme. LégiFiscal cite d'abord les micro-entrepreneurs et artisans en franchise en base de TVA, qui doivent s'équiper pour recevoir des factures dont ils ne déduisent aucune TVA. Le fournisseur aurait alors transmis lui-même les données de la facture à l'administration.
 
-Le 4 novembre 2026, l'Assemblée a rejeté la première partie du budget par 458 voix contre 0. Tous les amendements adoptés depuis le 13 octobre sont tombés avec elle, ces trois-là compris. Au Sénat, les mêmes demandes sont revenues et ont échoué : en séance le samedi 28 novembre 2026, les sénateurs ont rejeté tous les amendements sur la facturation électronique, qu'ils excluent les factures de moins de 250 € ou 150 €, les entreprises sous 85 000 € ou 150 000 € de chiffre d'affaires, celles en franchise en base de TVA (amendement I-1385 rect.), ou qu'ils instaurent un moratoire pour les TPE-PME (I-2737) (compte rendu analytique du Sénat ; Clubic, 1er décembre). Le Sénat a ensuite adopté le volet recettes du budget par 194 voix contre 119 ; le vote solennel sur l'ensemble est prévu le 9 décembre 2026, puis la commission mixte paritaire. Un report ne pourrait plus venir que d'un amendement du Gouvernement ou de la commission mixte paritaire, ce qu'aucune annonce ne laisse prévoir au 5 décembre.
+Le 4 novembre 2026, l'Assemblée a rejeté la première partie du budget par 458 voix contre 0. Tous les amendements adoptés depuis le 13 octobre sont tombés avec elle, ces trois-là compris. Au Sénat, les mêmes demandes sont revenues et ont échoué : en séance le samedi 28 novembre 2026, les sénateurs ont rejeté tous les amendements sur la facturation électronique, qu'ils excluent les factures de moins de 250 € ou 150 €, les entreprises sous 85 000 € ou 150 000 € de chiffre d'affaires, celles en franchise en base de TVA (amendement I-1385 rect.), ou qu'ils instaurent un moratoire pour les TPE-PME (I-2737) (compte rendu analytique du Sénat ; Clubic, 1er décembre). Le Sénat a ensuite adopté le volet recettes du budget par 194 voix contre 119. Le sort final d'un éventuel changement doit être vérifié dans la loi de finances publiée, et non déduit du seul vote d'un amendement ou d'un calendrier annoncé début décembre.
 
-Pour un artisan, la conséquence de cette séquence est simple : au 5 décembre 2026, rien n'a changé dans la loi. Préparer son entreprise en pariant sur un report revient à miser sur un texte qui n'existe pas encore.
+À la date de vérification du 15 décembre 2026, les règles officielles consultées maintiennent le calendrier de réception et d'émission. Préparer son entreprise en pariant sur un report revient à miser sur un texte qui n'existe pas encore.
 
 ## Micro-entrepreneur en franchise de TVA : êtes-vous vraiment concerné ?
 
@@ -1912,7 +1918,7 @@ Dans les deux cas, la réception s'applique déjà : vos fournisseurs assujettis
 
 Comptez vos factures adressées à des entreprises sur un mois normal. Ce chiffre dit ce qui presse.
 
-- Si vous n'avez encore aucune plateforme : choisissez-en une avant la fin de l'année, même la plus simple. C'est la seule obligation déjà applicable, et la sanction démarre par une mise en demeure qui laisse trois mois, pas davantage.
+- Si vous n'avez encore aucune plateforme : choisissez une plateforme agréée dès maintenant et documentez vos démarches. L'obligation de réception s'applique déjà ; la procédure légale commence par une mise en demeure de trois mois si l'administration constate le manquement.
 
 - Si vous émettez plus de 25 factures B2B par mois : vous atteignez le plafond de 15 000 € en cas d'erreur systématique. Faites un essai d'émission électronique sur quelques factures bien avant septembre 2027, pour repérer ce qui bloque (fiches clients incomplètes, devis convertis à la main).
 
@@ -1924,11 +1930,17 @@ Avant de signer, posez ces six questions à chaque plateforme : prix annuel tout
 
 ## Commission mixte paritaire, contrôles, prix : trois inconnues
 
-Trois points restent ouverts au 5 décembre 2026. D'abord le projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, mais la commission mixte paritaire de décembre pourrait encore modifier le texte, et cet article sera mis à jour si c'est le cas. Ensuite la pratique de l'administration après le 1er janvier 2027 : la loi fixe des montants, pas la fréquence des contrôles. Enfin le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
+Trois points demandent encore une vérification au 15 décembre 2026. D'abord le projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, mais la commission mixte paritaire de décembre pourrait encore modifier le texte, et cet article sera mis à jour si c'est le cas. Ensuite la pratique des contrôles : le guide de la DGFiP décrit une appréciation des difficultés réelles et documentées, sans calendrier de contrôle garanti. Enfin le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
 
-Prochaine date à surveiller : le vote solennel du Sénat le 9 décembre, puis la commission mixte paritaire. D'ici là, la seule démarche qui ne peut pas attendre janvier est le choix d'une plateforme de réception ; l'essai d'émission peut se faire au premier trimestre 2027. Information générale, pas un conseil juridique ou fiscal : votre expert-comptable ou votre chambre de métiers peut confirmer votre cas.
+Suivez la version définitivement adoptée du budget 2027 avant de conclure à un report ou à une exemption. Choisissez une plateforme de réception dès maintenant et préparez l'émission avant septembre 2027. Information générale, pas un conseil juridique ou fiscal : votre expert-comptable ou votre chambre de métiers peut confirmer votre cas.
 
 ## Sources
+
+- Article 1737 du code général des impôts : sanctions (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546686/2026-03-25) — Légifrance
+
+- Calendrier de la réforme de la facturation électronique (https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation) — DGFiP
+
+- Guide pratique de la facturation électronique : difficultés de démarrage et sanctions (https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf) — DGFiP
 
 - Facturation électronique : les sanctions en cas de non-respect sont renforcées (LF 2026, art. 123) (https://entreprendre.service-public.gouv.fr/actualites/A18802) — Service-Public Entreprendre, 2026-02
 
@@ -1950,7 +1962,7 @@ Prochaine date à surveiller : le vote solennel du Sénat le 9 décembre, puis l
 
 ### Un micro-entrepreneur doit-il passer à la facture électronique ?
 
-Oui, en l'état du droit au 5 décembre 2026 : la réception par une plateforme agréée est obligatoire depuis le 1er septembre 2026 et l'émission le sera au 1er septembre 2027, y compris en franchise en base de TVA. Les amendements qui l'exemptaient sont tombés le 4 novembre 2026.
+Oui, selon les règles publiées au 15 décembre 2026 : la réception par une plateforme agréée est obligatoire depuis le 1er septembre 2026 et l'émission le sera au 1er septembre 2027, y compris en franchise en base de TVA. Les amendements qui l'exemptaient sont tombés le 4 novembre 2026.
 
 ### Quelle amende si je n'émets pas mes factures en électronique ?
 
@@ -1958,7 +1970,7 @@ Oui, en l'état du droit au 5 décembre 2026 : la réception par une plateforme 
 
 ### Que se passe-t-il au 1er janvier 2027 si je n'ai pas de plateforme agréée ?
 
-La promesse du Gouvernement de ne pas sanctionner s'arrête fin 2026. La loi prévoit une mise en demeure de trois mois, puis 500 €, puis 1 000 € tous les trois mois tant que la situation n'est pas régularisée.
+L'obligation de réception s'applique déjà. Si l'administration constate l'absence de plateforme, la loi prévoit une mise en demeure de trois mois avant une éventuelle amende de 500 €, puis de nouvelles mises en demeure et une amende de 1 000 € si le manquement persiste. Le guide de la DGFiP prévoit une appréciation des difficultés réelles, documentées et corrigées ; le 1er janvier ne déclenche pas automatiquement une amende.
 
 ### La facturation électronique est-elle reportée pour les PME en 2027 ?
 
@@ -1966,7 +1978,7 @@ Non. L'Assemblée a voté le 3 novembre 2026 un moratoire pour les PME et micro-
 
 facture électroniquemicro-entrepriseartisansanctionsPLF 2027
 
-Citer cet article : Source : « Facture électronique artisan, que risquez-vous au 1er janvier ? », Marge Brief, 5 décembre 2026, https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027
+Citer cet article : Source : « Facture électronique artisan : obligations et sanctions en 2027 », Marge Brief, 5 décembre 2026, https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027
 
 ---
 
@@ -1975,12 +1987,12 @@ Citer cet article : Source : « Facture électronique artisan, que risquez-vous 
 URL: https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
 Language: en
 Published: 2026-12-05
-Updated: 2026-12-05
+Updated: 2026-12-15
 Publisher: Marge Brief
 
-In short: For payments made in 2026, a business owes Form 1099-NEC only to contractors paid $2,000 or more, due February 1, 2027 because January 31 is a Sunday. Rev. Proc. 2026-35, released November 5, 2026, raises the threshold to $2,100 for 2027 payments. Late or missing forms cost $60 to $340 each, charged separately for the IRS copy and the payee copy.
+In short: For ordinary reportable contractor payments made in 2026, the federal Form 1099-NEC threshold is $2,000 per payee; a form is also required below that amount if federal backup withholding was taken. The filing deadline is February 1, 2027 because January 31 is a Sunday. Rev. Proc. 2026-35 sets the reporting threshold at $2,100 for 2027 payments.
 
-Pay a drywall sub $1,999 in 2026 and you owe the IRS no form for him. Pay him one more dollar and you do, by Monday, February 1, 2027, because January 31 falls on a Sunday. That one-dollar line, set by the One Big Beautiful Bill Act, replaces the $600 trigger most contractors have used for years.
+Pay a drywall sub $1,999 in 2026 for ordinary reportable services and, generally, you do not file a 1099-NEC for that payment. Pay him one more dollar and you do, by Monday, February 1, 2027, because January 31 falls on a Sunday. One exception matters: if you withheld federal income tax under the backup withholding rules, the IRS requires a 1099-NEC regardless of the amount paid. The $2,000 line replaces the old $600 threshold for these payments.
 
 It will not stay put either: on November 5, 2026, the IRS set it at $2,100 for payments made in 2027. Below, a twelve-sub vendor list run under all three rules, then the penalty bill when the forms go out late, and the order in which to work through December.
 
@@ -2068,6 +2080,8 @@ This is general information, not legal or tax advice; a CPA or enrolled agent ca
 
 ## Sources
 
+- Am I required to file a Form 1099? (https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return) — Internal Revenue Service
+
 - Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026) (https://www.irs.gov/pub/irs-prior/i1099mec--2026.pdf) — Internal Revenue Service, 2026
 
 - Rev. Proc. 2026-35: inflation-adjusted items for 2027 (https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) — Internal Revenue Service, 2026-11
@@ -2082,7 +2096,7 @@ This is general information, not legal or tax advice; a CPA or enrolled agent ca
 
 ### Do I need to send a 1099-NEC to a contractor I paid $1,500 in 2026?
 
-No. For payments made in 2026, the federal threshold is $2,000 or more per payee for the year, up from $600. The contractor still owes tax on the $1,500; the threshold only decides whether you file a form.
+Generally no for ordinary reportable services: the federal threshold for 2026 is $2,000 or more per payee. But file a 1099-NEC even below that amount if federal income tax was withheld under the backup withholding rules. The contractor must still report taxable income without a form.
 
 ### When are 2026 Forms 1099-NEC due?
 
