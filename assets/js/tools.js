@@ -122,9 +122,21 @@
   var q = new URLSearchParams(location.search);
   root.querySelectorAll('input[name]').forEach(function (e) { var x = q.get(e.name); if (x !== null && x.trim() !== '' && isFinite(Number(x))) { var value = Number(x); if (e.min != null && e.min !== '') value = Math.max(Number(e.min), value); if (e.max != null && e.max !== '') value = Math.min(Number(e.max), value); e.value = value; } });
   function on(i, f) { var e = root.querySelector(i); if (e) e.addEventListener('click', f); }
-  on('#t-copy', function () {
+  function resultUrl() {
     var p = new URLSearchParams(); root.querySelectorAll('input[name]').forEach(function (e) { p.set(e.name, e.value); });
-    var url = location.origin + location.pathname + '?' + p.toString(), msg = root.querySelector('#t-msg');
+    return location.origin + location.pathname + '?' + p.toString();
+  }
+  var shareButton = root.querySelector('#t-share');
+  if (shareButton && typeof navigator.share === 'function') {
+    shareButton.hidden = false;
+    shareButton.addEventListener('click', function () {
+      navigator.share({ title: document.title, url: resultUrl() }).catch(function (error) {
+        if (error.name !== 'AbortError') root.querySelector('#t-msg').textContent = fr ? 'Utilisez « Copier le lien ».' : 'Use “Copy link” instead.';
+      });
+    });
+  }
+  on('#t-copy', function () {
+    var url = resultUrl(), msg = root.querySelector('#t-msg');
     if (!msg) return;
     if (!navigator.clipboard || !navigator.clipboard.writeText) { msg.textContent = url; return; }
     navigator.clipboard.writeText(url).then(function () { msg.textContent = fr ? 'Lien copié' : 'Link copied'; }, function () { msg.textContent = url; });
