@@ -136,6 +136,32 @@ The Census answer holds for a one-truck operation that books by referral and ans
 
 Next to watch: the Census Bureau publishes BTOS results every two weeks and its AI supplement asks businesses why they do not use AI, so the construction figure can be checked against newer data instead of this spring's snapshot. The page to watch on the vendor side is the help article itself, which carries its update date at the top.
 
+## Sources
+
+- Large Firms With at Least 20 Employees Biggest AI Users (https://www.census.gov/library/stories/2026/05/ai-use-businesses.html) — U.S. Census Bureau, 2026-05-26
+
+- AI adoption in business grows steadily but unevenly (https://www.minneapolisfed.org/article/2026/ai-adoption-in-business-grows-steadily-but-unevenly) — Federal Reserve Bank of Minneapolis, 2026-05-29
+
+- Receptionist, powered by Jobber AI (help article) (https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/) — Jobber, 2026-12-10
+
+## Questions about AI use among contractors
+
+### What share of construction businesses use AI?
+
+Fewer than 10%, according to the Minneapolis Fed's May 29, 2026 summary of the Census Bureau's April 2026 AI supplement. That figure covers the whole construction sector, not only small contractors.
+
+### What percent of small businesses use AI?
+
+Fewer than 20% of firms with four or fewer employees reported AI use in the Census Bureau's survey data from December 2025 to May 3, 2026, and 17% of firms under 20 employees in the April 2026 supplement.
+
+### How many conversations does Jobber's AI Receptionist include?
+
+The $99 per month add-on includes 100 conversations per billing cycle and charges $0.79 for each additional one, per Jobber's help article updated December 10, 2026. The Plus plan includes unlimited conversations.
+
+AIcontractorsCensussmall businessJobber
+
+Cite this article : Source: “Under 10% of construction firms use AI. Does yours need to?”, Marge Brief, December 15, 2026, https://www.margebrief.com/en/do-contractors-need-ai-census-construction-under-10-percent-2026
+
 ---
 
 # Quelles nuitées espérer hors été avec un meublé de tourisme ?
@@ -787,6 +813,38 @@ Ce qu'on ne sait pas encore : la décision ne dit rien du sort des copropriété
 
 Demander au vendeur ou au notaire les trois derniers procès-verbaux d'assemblée générale, les chercher pour les mots « meublé de tourisme », « Airbnb » ou « location de courte durée », et vérifier la présence de la clause d'habitation bourgeoise dans le règlement. Un point à l'ordre du jour sur le sujet, même rejeté, signale un immeuble où le vote reviendra. Le compteur de nuits du site aide à suivre les plafonds si vous louez votre résidence principale.
 
+## Sources
+
+- Décision n° 2025-1186 QPC du 19 mars 2026 (https://www.conseil-constitutionnel.fr/decision/2026/20251186QPC.htm) — Conseil constitutionnel, 2026-03
+
+- Décision 2025-1186 QPC, communiqué de presse (https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2025-1186-qpc-du-19-mars-2026-communique-de-presse) — Conseil constitutionnel, 2026-03
+
+- Locations Airbnb en copropriété : les Sages valident le vote de l'interdiction à la majorité (https://www.quechoisir.org/actualite-locations-airbnb-en-copropriete-les-sages-valident-le-vote-de-l-interdiction-a-la-majorite-n175186/) — Que Choisir, 2026-03
+
+- Votre copropriété veut voter l'interdiction de la courte durée : points à connaître (https://www.village-justice.com/articles/votre-copropriete-veut-voter-interdiction-courte-duree-points-connaitre-pour,54959.html) — Village de la justice, 2025-10
+
+## Questions fréquentes
+
+### Peut-on interdire Airbnb dans une copropriété ?
+
+Oui, à la majorité des deux tiers des voix, uniquement pour les meublés de tourisme hors résidence principale et si le règlement interdit déjà toute activité commerciale dans les lots d'habitation. Le Conseil constitutionnel a jugé ce dispositif conforme le 19 mars 2026.
+
+### Que se passe-t-il si le règlement n'a pas de clause d'habitation bourgeoise ?
+
+Le vote à deux tiers n'est pas possible : l'interdiction exige l'unanimité des copropriétaires, selon Que Choisir (24 mars 2026).
+
+### Un copropriétaire peut-il louer sa résidence principale malgré l'interdiction ?
+
+Oui. L'interdiction ne vise que les lots qui ne sont pas une résidence principale (décision 2025-1186 QPC, § 11). La location de la résidence principale reste plafonnée à 120 jours par an, 90 si la commune le décide.
+
+### Combien de temps pour contester le vote ?
+
+Deux mois à compter de la notification du procès-verbal (article 42 de la loi du 10 juillet 1965, selon Village de la justice), devant le tribunal judiciaire. Celui qui a voté pour ne peut pas contester.
+
+copropriétémeublé de tourismeloi Le MeurConseil constitutionnelAirbnb
+
+Citer cet article : Source : « Peut-on interdire Airbnb en copropriété ? Oui, à deux tiers », Marge Brief, 11 décembre 2026, https://www.margebrief.com/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026
+
 ---
 
 # Does Airbnb collect lodging tax for you? Not all of it
@@ -842,6 +900,40 @@ List every channel that took a booking in 2026: platform, your own site, repeat 
 The same exercise feeds your income-tax records: the short-term rental income on Schedule C or E is reported gross, and lodging tax collected is a pass-through, not income. Use the site's short-term rental profit calculator to see how pass-through taxes sit outside your margin. This is information, not tax or legal advice; sources read December 10 to 11, 2026.
 
 What is not settled here: state rules change often, we read two state government pages, and neither of them lists tax rates. The 60-day change that matters most for hosts is Illinois' July 1 start; we found no newer change from a government source.
+
+## Sources
+
+- Airbnb FAQ, Hotel Occupancy Tax (https://comptroller.texas.gov/taxes/hotel/airbnb-faq.php) — Texas Comptroller of Public Accounts, 2026
+
+- FY 2026-33, Hotel Operators' Occupation Tax Changes, Effective July 1, 2026 (https://tax.illinois.gov/research/publications/bulletins/fy-2026-33.html) — Illinois Department of Revenue, 2026-06
+
+- Pub-106, Hotel Operators' Occupation Tax (https://tax.illinois.gov/research/publications/pubs/hotel-operators-occupation-tax.html) — Illinois Department of Revenue, 2026
+
+- Occupancy tax collection and remittance by Airbnb in Oregon (https://www.airbnb.com/help/article/2324) — Airbnb Help Center, 2026
+
+- Short-term rental lodging tax: Who collects and files? (https://www.avalara.com/mylodgetax/en/blog/2026/09/short-term-rental-lodging-tax-who-collects-and-files.html) — Avalara MyLodgeTax, 2026-09
+
+## Frequently asked questions
+
+### Does Airbnb collect and pay occupancy tax for me?
+
+Only where it has agreed to facilitate collection, and only on bookings made through Airbnb. In Texas it collects the 6% state hotel occupancy tax on its bookings; hosts remain responsible for local taxes and for any direct booking.
+
+### Do I owe lodging tax on a direct booking?
+
+Usually yes. The Texas Comptroller says non-Airbnb rentals remain the host's responsibility to collect and remit, and Illinois treats a host who also books directly as a standard hotel operator who files Form RHM-1.
+
+### What changed in Illinois on July 1, 2026?
+
+Illinois removed the 200-transaction threshold for re-renters and added hosting platforms to the hotel marketplace facilitator definition, with a $100,000 gross receipts test (bulletin FY 2026-33, June 2026).
+
+### What is the penalty for not filing in Texas?
+
+The Comptroller says a host who keeps the state account open without filing zero-receipt reports faces a $50 non-filer penalty. Other penalties and interest can apply to unpaid tax.
+
+lodging taxoccupancy taxAirbnbTexasIllinoisdirect bookings
+
+Cite this article : Source: “Does Airbnb collect lodging tax for you? Not all of it”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026
 
 ---
 
@@ -907,6 +999,38 @@ La DGE indique que l'article 103 de la loi n° 2026-534 du 25 juin 2026 permet d
 
 Limites : la DGE ne donne ni date précise d'ouverture ni durée de la période transitoire, le format du numéro est « en cours de stabilisation », et nos lectures s'arrêtent à des copies de pages. Ce texte informe, il ne remplace pas un conseil juridique.
 
+## Sources
+
+- L'API meublés, guichet unique de centralisation des données d'activité des intermédiaires de meublés de tourisme (https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/lapi-meubles-guichet-unique-de-centralisation) — Direction générale des entreprises (entreprises.gouv.fr), 2026-11
+
+- Mettre son logement en location : les règles évoluent en 2026 (https://www.service-public.gouv.fr/particuliers/actualites/A18880?lang=fr) — service-public.gouv.fr, 2026-07
+
+- Numéro d'enregistrement meublé de tourisme : règles 2026 (https://www.cpim.fr/numero-enregistrement-meuble-tourisme-2026/) — CPIM, 2026-07
+
+- Numéro d'enregistrement d'un meublé de tourisme en 2026 : téléservice national et recours (https://kohenavocats.fr/2026/09/02/numero-enregistrement-meuble-tourisme-2026-teleservice-national-recours/) — Kohen Avocats, 2026-09
+
+## Questions fréquentes
+
+### Quand ouvre le téléservice national pour le numéro d'enregistrement ?
+
+La DGE, dans sa mise à jour du 26 novembre 2026, le prévoit pour le premier trimestre 2027. Des fiches antérieures annonçaient le quatrième trimestre 2026.
+
+### Mon ancien numéro d'enregistrement reste-t-il valable ?
+
+Oui, pendant une période transitoire dont la durée n'est pas précisée. Ensuite, tous les anciens numéros deviendront invalides auprès des intermédiaires, selon la DGE.
+
+### Peut-on s'inscrire à l'API meublés en tant que loueur ?
+
+Non. La DGE indique que les loueurs ne peuvent pas s'inscrire à l'API meublés, réservée aux intermédiaires et aux communes ; ils passeront par le téléservice.
+
+### Quelle amende risque un loueur sans numéro ?
+
+Jusqu'à 10 000 € en l'absence de déclaration et 20 000 € pour une fausse déclaration ou un faux numéro, prononcées par la commune, selon la DGE.
+
+numéro d'enregistrementmeublé de tourismeAPI meublésloi Le Meurtéléservice
+
+Citer cet article : Source : « Numéro d'enregistrement meublé de tourisme : pas avant 2027 », Marge Brief, 11 décembre 2026, https://www.margebrief.com/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027
+
 ---
 
 # Will Airbnb hosts get a 1099-K for 2026? The $20,000 test
@@ -968,6 +1092,40 @@ Example, with invented figures: a host collects $26,000 through a payment app ac
 Houfy says payment companies send recipient copies by January 31 of the following year, so 2026 forms should arrive in early February 2027; the IRS pages we read do not state this deadline. Until then, export your 2026 payouts from each platform and from any direct payments, total the gross by channel, and compare with your own booking calendar. If a form shows more than you actually received, you will have the numbers to ask for a correction. Use the short-term rental profit calculator to see how fees and refunds change net income.
 
 Open points: some states set lower thresholds than the federal test (Houfy cites Massachusetts at $600, which we did not verify), the IRS dates for filing and furnishing statements sit in a separate publication we did not read, and Airbnb's own treatment is unconfirmed. Information read December 10 to 11, 2026.
+
+## Sources
+
+- Instructions for Form 1099-K (12/2026) (https://www.irs.gov/instructions/i1099k) — Internal Revenue Service, 2026-06
+
+- What to do with Form 1099-K (https://www.irs.gov/businesses/what-to-do-with-form-1099-k) — Internal Revenue Service, 2026-11
+
+- About Form 1099-K (https://www.irs.gov/forms-pubs/about-form-1099-k) — Internal Revenue Service, 2026-11
+
+- IRS issues FAQs on Form 1099-K threshold under the One, Big, Beautiful Bill (IR-2025-107) (https://www.irs.gov/newsroom/irs-issues-faqs-on-form-1099-k-threshold-under-the-one-big-beautiful-bill-dollar-limit-reverts-to-20000) — Internal Revenue Service, 2025-10
+
+- Form 1099-K for vacation rental hosts: 2026 rules explained (https://www.houfy.com/blog/form-1099-k-for-vacation-rental-hosts-2026-rules-explained) — Houfy, 2026-11
+
+## Frequently asked questions
+
+### What is the 1099-K threshold for 2026?
+
+For third-party network payments, the IRS instructions say the gross amount must exceed $20,000 and the number of transactions must exceed 200. Both conditions must be met.
+
+### Do I report rental income if I get no 1099-K?
+
+Yes. The IRS says that even without a Form 1099-K, if you received payments for goods, services or property, you must report the income.
+
+### Is everything on my 1099-K taxable?
+
+No. The IRS says a payment reported on the form is not necessarily taxable, and fees, refunds and discounts not adjusted in Box 1a can be deducted from the gross amount.
+
+### Should rental income go on Schedule E or Schedule C?
+
+The IRS says rental income may be reported on Schedule E or Schedule C and does not choose for you. A tax preparer should decide based on your services and participation.
+
+1099-KIRSAirbnbVrborental incomeSchedule E
+
+Cite this article : Source: “Will Airbnb hosts get a 1099-K for 2026? The $20,000 test”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026
 
 ---
 
@@ -1143,6 +1301,40 @@ The money you pull out can go into a channel where the lead is yours alone: a Go
 
 This is business information, not financial or legal advice. Prices and terms were taken from third-party pages dated between Aug. and Dec. 2026 and from the FTC release; Angi's own pricing page could not be read, so check your agreement.
 
+## Sources
+
+- FTC Order Requires HomeAdvisor to Pay Up To $7.2 Million and Stop Deceptively Marketing Its Leads (https://www.ftc.gov/news-events/news/press-releases/2023/01/ftc-order-requires-homeadvisor-pay-72-million-stop-deceptively-marketing-its-leads-home-improvement) — Federal Trade Commission, 2023-01-23
+
+- Angi Leads reviews (homeadvisorpros.com) (https://ca.trustpilot.com/review/homeadvisorpros.com) — Trustpilot, 2026-11-01
+
+- What is Angi? How it works, costs, and ROI explained (https://www.housecallpro.com/resources/what-is-angis-list-how-angi-works/) — Housecall Pro, 2026-08-18
+
+- Are Angi Leads Worth It? What They Cost Compared With Your Own Quote Form (https://www.involve.me/blog/are-angi-leads-worth-it) — involve.me, 2026-12-02
+
+- Angi Leads Reviews: What Contractors Really Pay (2026) (https://hookagency.com/blog/angi-leads-reviews/) — Hook Agency, 2026-11-03
+
+## Frequently asked questions
+
+### How much does an Angi lead cost a contractor?
+
+Angi does not publish a price list. Contractor-reported figures collected by Housecall Pro run from $15 to $85 per lead, and one agency reports up to about $300 for a single lead. Treat these as estimates and compute your own break-even.
+
+### What close rate do I need for Angi leads to pay off?
+
+Close rate must be at least the lead price divided by gross profit per job. At $85 a lead and $1,500 gross profit, that is 5.7%, or about 1 job in 18 leads.
+
+### Can I get a refund for a bad Angi lead?
+
+As reported by involve.me from Angi's help center, you can claim a credit within 45 days, you should call the homeowner within 24 hours, credits expire after six months, and annual subscriptions get none. Check your own agreement.
+
+### What did the FTC say about HomeAdvisor's leads?
+
+In a proposed 2023 order the FTC alleged false or unsupported claims since at least mid-2014 about lead quality and about how often leads turn into jobs, with up to $7.2 million in redress. We did not verify the final order.
+
+Angilead costscontractorsbreak-even
+
+Cite this article : Source: “What an Angi lead costs per job, and the close rate that breaks even”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/angi-leads-cost-per-job-close-rate-break-even-2026
+
 ---
 
 # Quels e-mails envoyer pendant l'essai gratuit d'un SaaS ?
@@ -1302,6 +1494,40 @@ Software Advice's community guidelines, last updated May 4, 2026, allow "nominal
 - A security review is your sales bottleneck: G2's report finds IT security review is the biggest source of delay (39% of buyers, 50% in enterprise), so a public security page may return more than a review plan.
 
 Prices and policies above were read on December 11, 2026 and change often; G2 states that the Starter price applies to the first year only.
+
+## Sources
+
+- New G2 Research: AI Is Reshaping How B2B Software Deals Are Won and Lost (https://company.g2.com/news/buyer-behavior-2026) — G2, 2026-07-22
+
+- G2 External Pricing Guide FY26 (https://sell.g2.com/hubfs/G2-External-Pricing-Guide-PDF-FY26.pdf?hsLang=en) — G2, 2026-02
+
+- G2 Brings Four Leading Software Marketplaces Together To Help Brands Win the Answer in the Agentic Era (press release, Nov. 10, 2026) (https://www.webull.com/news/15900073194287104) — G2 via Webull, 2026-11-10
+
+- Software Advice vendor listing FAQ and community guidelines (https://www.softwareadvice.com/vendor-listing-faq/) — Software Advice, 2026-05
+
+- Why Your Deals Are Being Shaped Before Your Reps Enter the Room (https://learn.g2.com/how-ai-is-shaping-deals-in-2026) — G2, 2026-07-16
+
+## Frequently asked questions
+
+### How much does a G2 plan cost for a small software company?
+
+G2's February 2026 price guide lists Free at $0 and Starter at $299 a month or $2,999 for the first year, for new customers with 1 to 100 employees and fewer than 7 profiles. Professional and Enterprise are quoted by sales.
+
+### Can I collect reviews on G2 for free?
+
+Yes. The Free plan includes a claimed profile and basic review collection without gift cards, and the Users Love Us badge comes after 20 reviews with a 4.0 average rating. It does not include profile analytics.
+
+### Do reviews influence AI chatbot recommendations of software?
+
+G2 reports that a 10% increase in reviews correlates with a 2% increase in AI citations, based on a Kevin Indig analysis of 30,000 citations. It is a correlation published by a company that sells review services.
+
+### Is it allowed to offer gift cards for software reviews?
+
+Software Advice allows nominal incentives offered equally to all participants regardless of rating and not contingent on a positive review. G2's guidelines cap incentives at $100, while its price guide lists larger credits, so confirm with G2 before a campaign.
+
+G2software reviewsSaaS marketingreview sitespricing
+
+Cite this article : Source: “Is a Paid G2 Plan Worth It for a Small SaaS in 2026?”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/g2-paid-plan-worth-it-small-saas-reviews-2026
 
 ---
 
@@ -1574,6 +1800,40 @@ Team posting policy, adapted from the FTC's examples: If you post about our prod
 
 An hour a month is enough: search your company name on LinkedIn, open posts by employees, partners and anyone you gave a perk, and log what you find. This article is information, not legal advice, and state laws on endorsements vary. A lawyer who handles advertising law should review any policy that goes beyond a three-line team note.
 
+## Sources
+
+- FTC's Endorsement Guides: What People Are Asking (https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking) — Federal Trade Commission, 2023-06
+
+- Advertisement Endorsements (The FTC's Endorsement Guides: Being Up-Front With Consumers) (https://www.ftc.gov/news-events/topics/truth-advertising/advertisement-endorsements) — Federal Trade Commission, 2026-12
+
+- Scrutiny Over Influencer Marketing and Endorsements Continues to Heat Up in 2026 (https://www.morganlewis.com/pubs/2026/10/scrutiny-over-influencer-marketing-and-endorsements-continues-to-heat-up-in-2026) — Morgan Lewis, 2026-10-12
+
+- Civil Penalty Inflation Adjustments (FR Doc. 2026-18853) (https://public-inspection.federalregister.gov/2026-18853.pdf) — Federal Register, 2026-09-15
+
+- FTC Publishes Inflation-Adjusted Civil Penalty Amounts for 2025 (https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-publishes-inflation-adjusted-civil-penalty-amounts-2025) — Federal Trade Commission, 2025-02-11
+
+## Frequently asked questions
+
+### Does a SaaS founder have to disclose that she owns the product she posts about?
+
+Not when ownership is obvious from the post. The FTC's page says no disclosure is necessary when it is obvious that a brand belongs to the person posting, and that the fact should be disclosed when it is not clear. Naming your role in a comment on someone else's thread removes the doubt.
+
+### Do employees have to disclose they work for the company when they repost a launch post?
+
+If the share could be viewed as promoting a product, yes. The FTC's sample wording is "Check out my company's great new product." A profile that lists the employer is not enough, because readers of a feed post may not know where the author works.
+
+### Is #employee or the platform's paid-partnership label enough?
+
+Probably not by itself. The FTC says consumers will likely not understand "#employee" and that a built-in disclosure tool is no guarantee of a clear and conspicuous disclosure. Say "I work for XYZ" in the text, near the start.
+
+### Can the FTC fine a company for an employee post without a disclosure?
+
+The Guides are not regulations, so the agency can investigate and sue, and a $53,088 per-violation ceiling applies to rule violations and practices already put on notice. A company is expected to run a program to remind employees, and it is responsible for monitoring if it encouraged the posts.
+
+FTCLinkedInendorsement guidesSaaSdisclosureemployee advocacy
+
+Cite this article : Source: “Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers”, Marge Brief, December 6, 2026, https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026
+
 ---
 
 # Facture électronique artisan, que risquez-vous au 1er janvier ?
@@ -1581,7 +1841,7 @@ An hour a month is enough: search your company name on LinkedIn, open posts by e
 URL: https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027
 Language: fr
 Published: 2026-12-05
-Updated: 2026-12-05
+Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : La réception des factures électroniques est obligatoire depuis le 1er septembre 2026 et le Gouvernement a seulement promis de ne pas sanctionner avant fin 2026. L'émission arrive le 1er septembre 2027 pour les TPE et micro-entreprises, avec une amende de 50 € par facture plafonnée à 15 000 € par an. Les amendements votés en novembre pour exempter PME et micro sont tombés le 4 novembre.
@@ -1667,6 +1927,46 @@ Avant de signer, posez ces six questions à chaque plateforme : prix annuel tout
 Trois points restent ouverts au 5 décembre 2026. D'abord le projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, mais la commission mixte paritaire de décembre pourrait encore modifier le texte, et cet article sera mis à jour si c'est le cas. Ensuite la pratique de l'administration après le 1er janvier 2027 : la loi fixe des montants, pas la fréquence des contrôles. Enfin le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
 
 Prochaine date à surveiller : le vote solennel du Sénat le 9 décembre, puis la commission mixte paritaire. D'ici là, la seule démarche qui ne peut pas attendre janvier est le choix d'une plateforme de réception ; l'essai d'émission peut se faire au premier trimestre 2027. Information générale, pas un conseil juridique ou fiscal : votre expert-comptable ou votre chambre de métiers peut confirmer votre cas.
+
+## Sources
+
+- Facturation électronique : les sanctions en cas de non-respect sont renforcées (LF 2026, art. 123) (https://entreprendre.service-public.gouv.fr/actualites/A18802) — Service-Public Entreprendre, 2026-02
+
+- PLF 2027 : un amendement supprimerait l'obligation de facturation électronique pour les micro-entrepreneurs et autres non-assujettis (https://www.legifiscal.fr/actualites-fiscales/4720-plf-2027-amendement-supprimerait-obligation-facturation-electronique-micro-entrepreneurs-assujettis.html) — LégiFiscal, 2026-11
+
+- Facturation électronique : l'Assemblée vote un moratoire pour les PME en l'absence de portail public (https://www.legifiscal.fr/actualites-fiscales/4718-facturation-electronique-assemblee-vote-moratoire-pme-absence-portail-public.html) — LégiFiscal, 2026-11
+
+- Facturation électronique pour les TPE-PME : un calendrier sous tension (https://www.legalvision.fr/cabinet-formalites-juridiques/tribune-juridique/facturation-electronique-pme-calendrier-2027/) — LegalVision, 2026-11
+
+- Des sanctions plus sévères en cas de non-respect de la facturation électronique (https://www.capeb.fr/actualites/des-sanctions-plus-severes-en-cas-de-non-respect-de-la-facturation-electronique-vesr0i) — CAPEB, 2026-05
+
+- Compte rendu analytique de la séance du 28 novembre 2026 (PLF 2027, articles non rattachés) (https://www.senat.fr/cra/s20261128/s20261128_0.html) — Sénat, 2026-11
+
+- Auto-entrepreneurs : le Sénat vient de doucher les espoirs d'un assouplissement de la facturation électronique (https://www.shango.media/clubic-auto-entrepreneurs-le-senat-vient-de-doucher-les-espoirs-dun-assouplissement-de-la-facturation-electronique-12104373) — Clubic (reprise Shango), 2026-12-01
+
+- Facture électronique : gel de la réforme pour les TPE et les PME ? (mise à jour du 5 novembre) (https://www.solutions-numeriques.com/facture-electronique-gel-de-la-reforme-pour-les-tpe-et-les-pme/) — Solutions Numériques, 2026-11
+
+## Questions fréquentes
+
+### Un micro-entrepreneur doit-il passer à la facture électronique ?
+
+Oui, en l'état du droit au 5 décembre 2026 : la réception par une plateforme agréée est obligatoire depuis le 1er septembre 2026 et l'émission le sera au 1er septembre 2027, y compris en franchise en base de TVA. Les amendements qui l'exemptaient sont tombés le 4 novembre 2026.
+
+### Quelle amende si je n'émets pas mes factures en électronique ?
+
+50 € par facture depuis la loi de finances pour 2026, dans la limite de 15 000 € par an. Ce plafond est atteint dès 300 factures dans l'année, soit 25 par mois ; une première infraction régularisée dans les 30 jours n'est pas sanctionnée.
+
+### Que se passe-t-il au 1er janvier 2027 si je n'ai pas de plateforme agréée ?
+
+La promesse du Gouvernement de ne pas sanctionner s'arrête fin 2026. La loi prévoit une mise en demeure de trois mois, puis 500 €, puis 1 000 € tous les trois mois tant que la situation n'est pas régularisée.
+
+### La facturation électronique est-elle reportée pour les PME en 2027 ?
+
+Non. L'Assemblée a voté le 3 novembre 2026 un moratoire pour les PME et micro-entreprises (101 voix contre 74), mais il est tombé le 4 novembre avec le rejet de la première partie du budget. Au Sénat, le 28 novembre 2026, tous les amendements de seuil, d'exemption de la franchise en base ou de moratoire ont été rejetés.
+
+facture électroniquemicro-entrepriseartisansanctionsPLF 2027
+
+Citer cet article : Source : « Facture électronique artisan, que risquez-vous au 1er janvier ? », Marge Brief, 5 décembre 2026, https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027
 
 ---
 
@@ -1765,6 +2065,40 @@ If the same vendor review shows your subs eating more of each job than you price
 Two points remain open as of December 5, 2026. First, the version of the IRS instructions read here is labeled Rev. December 2026 but carries a June 2026 footer date, so check IRS.gov/Form1099NEC for later changes before filing. Second, state rules differ: several states run their own 1099 filing requirements and thresholds, which this article does not cover, and the $2,000 federal line does not change what your state asks for.
 
 This is general information, not legal or tax advice; a CPA or enrolled agent can confirm how it applies to your business. This month: list every 2026 payee at $2,000 or more, collect their W-9s before the holidays, and file both copies by February 1.
+
+## Sources
+
+- Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026) (https://www.irs.gov/pub/irs-prior/i1099mec--2026.pdf) — Internal Revenue Service, 2026
+
+- Rev. Proc. 2026-35: inflation-adjusted items for 2027 (https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) — Internal Revenue Service, 2026-11
+
+- IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133) (https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts) — Internal Revenue Service, 2026-11
+
+- Information return penalties (https://www.irs.gov/payments/information-return-penalties) — Internal Revenue Service, 2026-12
+
+- What the New 1099 Reporting Rules Mean (https://www.cpapracticeadvisor.com/2026/09/01/what-the-new-1099-reporting-rules-mean/189451/) — CPA Practice Advisor, 2026-09
+
+## Frequently asked questions
+
+### Do I need to send a 1099-NEC to a contractor I paid $1,500 in 2026?
+
+No. For payments made in 2026, the federal threshold is $2,000 or more per payee for the year, up from $600. The contractor still owes tax on the $1,500; the threshold only decides whether you file a form.
+
+### When are 2026 Forms 1099-NEC due?
+
+The legal date is January 31, but January 31, 2027 is a Sunday, so the deadline moves to Monday, February 1, 2027, for both the IRS copy and the copy you give the contractor.
+
+### What is the 1099 threshold for 2027?
+
+Rev. Proc. 2026-35, released November 5, 2026, sets it at $2,100 for payments made in calendar year 2027. Those forms will be due in early 2028.
+
+### How much is the penalty for not filing a 1099-NEC?
+
+For returns due in 2027, $60 per form if up to 30 days late, $130 through August 1, and $340 after August 1 or if never filed. The IRS charges separately for the IRS copy and the payee copy, so an unfiled form can cost $680.
+
+1099-NECcontractorsIRSself-employed2027
+
+Cite this article : Source: “1099-NEC Threshold Is Now $2,000 for Contractors, Due Feb. 1”, Marge Brief, December 5, 2026, https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
 
 ---
 
@@ -2131,6 +2465,42 @@ Google ne publie ni le poids exact des avis dans le classement local, ni la part
 
 La décision à prendre, elle, est simple. Si votre note est sous celle de vos trois concurrents directs ou si votre dernier avis a plus de trois mois, mettez en place le SMS de fin de chantier dès lundi et répondez aux avis en attente. Si votre note dépasse 4,6 avec des avis réguliers, le temps passé sur les avis rapporte moins que celui passé à décrocher le téléphone et à rappeler les devis non signés.
 
+## Sources
+
+- Contenus interdits et soumis à des restrictions (https://support.google.com/business/answer/7400114?hl=fr) — Aide Fiche d'établissement Google, lu le 2026-12-03
+
+- Avis en ligne : attention aux faux commentaires ! (https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/avis-en-ligne-attention-aux-faux-commentaires) — DGCCRF, ministère de l'Économie, 2024-03
+
+- Le nombre d'avis clients explose sur les fiches d'établissements de Google (étude Geolid) (https://www.journaldunet.com/seo/1547275-etude-le-nombre-d-avis-clients-explose-sur-les-fiches-d-etablissements-de-google/) — Journal du Net, 2026-01
+
+- Google vient d'interdire ces contenus sur vos fiches (https://www.guest-suite.com/blog/google-business-profile-contenus-interdits) — Guest Suite, 2026-10
+
+- Google vient de cacher vos avis à une partie de vos clients (https://www.guest-suite.com/blog/google-maps-avis-connexion-obligatoire) — Guest Suite, 2026-10
+
+- Google Maps is now asking users if businesses paid for their reviews (https://ppc.land/google-maps-is-now-asking-users-if-businesses-paid-for-their-reviews/) — PPC Land, 2026-06
+
+## Questions fréquentes
+
+### Combien d'avis Google faut-il pour un artisan ?
+
+Il n'existe pas de seuil officiel. Le bon repère est la fiche de vos trois concurrents directs dans votre commune ; l'étude Geolid de janvier 2026 montre surtout que la régularité compte plus que le volume, mieux vaut quelques avis chaque mois qu'une rafale une fois par an.
+
+### Combien d'avis 5 étoiles pour passer de 4,4 à 4,6 ?
+
+Avec 38 avis à 4,4, il faut 19 avis à 5 étoiles pour atteindre 4,6. La formule : (note visée × avis actuels − note actuelle × avis actuels) ÷ (5 − note visée), arrondie au supérieur.
+
+### Peut-on offrir une remise contre un avis Google ?
+
+Non. Google interdit tout avantage (remise, cadeau, service gratuit) contre un avis et peut supprimer les avis concernés, même anciens. En France, un faux avis est une pratique commerciale trompeuse punie jusqu'à 2 ans de prison et 300 000 € d'amende.
+
+### Faut-il un compte Google pour voir les avis d'un artisan ?
+
+Depuis le 30 septembre 2026, la note et un aperçu restent visibles sans connexion, mais afficher et trier tous les avis demande d'être connecté. Les avis visibles dans l'aperçu, et vos réponses, pèsent donc davantage.
+
+avis GoogleartisansGoogle Business Profilevisibilité locale
+
+Citer cet article : Source : « Avis Google artisan : combien en faut-il et ce qui change », Marge Brief, 3 décembre 2026, https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026
+
 ---
 
 # Contractor Markup vs Margin: 2026 Pricing After Cost Spikes
@@ -2260,7 +2630,7 @@ What remains uncertain: AGC's headline index tracks nonresidential inputs, and i
 URL: https://www.margebrief.com/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026
 Language: fr
 Published: 2026-12-02
-Updated: 2026-12-04
+Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : Pour un studio meublé de 30 m², le rendement brut (4,8 à 5,6 %) tombe à 3,2 à 4,0 % net et le cash-flow reste négatif de 267 à 299 € par mois avec 20 % d'apport et 20 ans à 3,54 %. Le calcul se refait avec votre annonce, avant impôt.
@@ -2713,6 +3083,44 @@ For most small contractors the sensible setup is: honor any clear opt-out the sa
 
 Open questions include whether your platform meets the autodialer definition, how review requests are classified, and how courts will read the new text. The further notice published October 26 asks about further changes; according to ClickPoint, comments were due November 25 and replies are due December 28, 2026. This article was verified on December 4, 2026. It is general information, not legal advice.
 
+## Sources
+
+- Enhancing the Ability of Consumers To Control the Robocalls (final rule, 91 FR 67214) (https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls) — Federal Register, 2026-10-26
+
+- 47 U.S.C. 227, Restrictions on use of telephone equipment (https://www.law.cornell.edu/uscode/text/47/227) — Cornell Legal Information Institute, consulted 2026-12-04
+
+- 47 CFR 64.1200, Delivery restrictions (https://www.law.cornell.edu/cfr/text/47/64.1200) — Cornell Legal Information Institute, consulted 2026-12-04
+
+- Facebook, Inc. v. Duguid (https://supreme.justia.com/cases/federal/us/592/19-511/) — Justia, U.S. Supreme Court, 2021
+
+- FCC confirms TCPA applies to AI technologies that generate human voices (https://www.fcc.gov/document/fcc-confirms-tcpa-applies-ai-technologies-generate-human-voices) — Federal Communications Commission, 2024-02-08
+
+- Act 47 of 2026 (https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2026/0/0047..HTM) — Pennsylvania General Assembly, 2026-07-20
+
+- FCC opt-out rules taking effect November 25, 2026 (vendor summary) (https://www.clickpointsoftware.com/blog/fcc-opt-out-rules-taking-effect-november-25-2026) — ClickPoint Software, 2026
+
+## Frequently asked questions
+
+### Do I have to accept opt-outs other than STOP?
+
+If you designate reply words, you must honor all seven: stop, quit, end, revoke, opt out, cancel and unsubscribe. If you designate no exclusive method, you must process requests made by any reasonable means.
+
+### How fast must a contractor process an opt-out?
+
+Within a reasonable time not to exceed 10 business days from receipt. Suppressing the number the same day is the safer practice, especially when several tools can send messages.
+
+### Does STOP on an appointment reminder block my promotions too?
+
+Under the federal text, a revocation answering an informational message may be applied only to that category. One answering an ad or telemarketing message ends all future marketing contacts. If your tools cannot separate them, suppress everything.
+
+### Can I send a text confirming the opt-out?
+
+Yes, if it only confirms the request and contains no marketing. Within five minutes it is presumed covered by the earlier consent; after that you need to show the delay was reasonable.
+
+TCPAtext opt-outcontractorsFCCcompliance
+
+Cite this article : Source: “FCC Opt-Out Rules Nov. 25: What Contractors Must Fix”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors
+
 ---
 
 # STR Loophole 2026: Is 100% Bonus Depreciation Worth It?
@@ -2907,6 +3315,44 @@ Our call: in a one-third state, take the one-third only when materials justify i
 
 Limits: we read four statutes (California through a mirror of the official code updated January 1, 2024, the others on official or attorney general pages); the other states come from secondary surveys. Rules checked December 1, 2026. This is general information, not legal advice.
 
+## Sources
+
+- Business and Professions Code section 7159.5 (https://california.public.law/codes/ca_bus_and_prof_code_section_7159.5) — California Legislature (via California Public Law mirror), text updated 2024-01-01, consulted 2026-12-01
+
+- Business Regulation section 8-617, Payment before signing contract; deposit limited (https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=gbr&section=8-617) — Maryland General Assembly, consulted 2026-12-01
+
+- HB1499 (2026), Home Improvement Contracts - Deposits (https://www.mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB1499?ys=2026rs) — Maryland General Assembly, 2026-06-30
+
+- General Laws, Chapter 142A, Section 2 (https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section2) — Massachusetts Legislature, consulted 2026-12-01
+
+- 73 P.S. 517.9, Prohibited acts (https://codes.findlaw.com/pa/title-73-ps-trade-and-commerce/pa-st-sect-73-517-9/) — FindLaw (Pennsylvania Statutes), 2026-01-01
+
+- Home improvement contractor registration: frequently asked questions (https://www.attorneygeneral.gov/resources/home-improvement-contractor-registration/contractor-frequently-asked-questions/) — Pennsylvania Office of Attorney General, 2026-06-25
+
+- Contractor deposit limits by state (https://hyreremodel.com/research/contractor-deposit-limits/) — Hyre Remodel, 2026-09
+
+## Frequently asked questions
+
+### How much deposit can a contractor take in California?
+
+For a home improvement contract, the lesser of $1,000 or 10% of the contract amount (Business and Professions Code 7159.5). Later payments may not exceed the value of work performed or material delivered, unless the contractor furnishes a qualifying performance and payment bond.
+
+### Which states limit contractor deposits to one-third?
+
+Among the statutes we read, Maryland (one-third), Massachusetts (greater of one-third or special-order material cost) and Pennsylvania (one-third, plus designated special-order materials, on contracts over $5,000). Secondary surveys also list Maine.
+
+### Can a contractor ask for 50% upfront?
+
+Not in California, Maryland, Massachusetts or Pennsylvania for home improvement work, except the special-order material cases in Massachusetts and Pennsylvania. In states without a cap it is legal but unusual; Maryland's 2026 bill to allow one-half stalled.
+
+### How can a California contractor pay for materials with only $1,000 down?
+
+Put a progress payment in the contract that falls due when the materials are delivered to the site, in dollars and cents. The statute allows payment matching material delivered. A performance and payment bond is the other option.
+
+contractorsdeposithome improvementpayment schedulestate law
+
+Cite this article : Source: “Contractor Deposit Limits by State: What You Can Ask”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/contractor-deposit-limits-by-state-2026
+
 ---
 
 # Logiciel conciergerie Airbnb : lequel selon vos logements
@@ -3025,6 +3471,40 @@ Whatever you choose, the cleaner's hours can matter at tax time: if you rely on 
 
 ## What this comparison does not measure
 We did not run these apps for months: the prices come from each company's own page on December 1, 2026, and they change. Breezeway's card shows both "$19.99/unit/month" and "Starts at $19 / month"; we used $19.99. Hostaway, Properly and OwnerRez were not re-checked that day and are left out rather than quoted from memory. Payment processing fees vary by method and are not in the totals.
+
+## Sources
+
+- Pricing (https://turno.com/pricing/) — Turno, 2026-12
+
+- Breezeway pricing (https://www.breezeway.io/breezeway-pricing) — Breezeway, 2026-12
+
+- Hospitable pricing & subscription costs (https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs) — Hospitable, 2026-12
+
+- How is the booking fee calculated (https://help.vrbo.com/articles/How-is-the-booking-fee-calculated) — Vrbo Help, 2026-11
+
+- Co-hosts (https://www.airbnb.com/help/article/1534) — Airbnb Help Center, 2026-12
+
+## Frequently asked questions
+
+### Is there a free Airbnb cleaning app?
+
+Yes, for one property. As of December 1, 2026, Turno, Breezeway and Hospitable each have a free tier for a single listing, and Turno stays free for unlimited properties if you hire only cleaners from its marketplace.
+
+### How much does turnover software cost for 3 Airbnbs?
+
+From $0 with Turno's marketplace cleaners to $30 a month with Turno and your own cleaners, about $60 with Breezeway Host Essentials, and $74 with Hospitable Professional, which also syncs Airbnb, Vrbo and Booking.com.
+
+### How do I schedule my Airbnb cleaner automatically?
+
+Connect your Airbnb calendar to a turnover app: each checkout then creates a cleaning job with a checklist for the cleaner. Airbnb alone can give a cleaner calendar-only co-host access, but it does not send jobs or checklists.
+
+### When is a cleaning app worth paying for?
+
+When it saves more time than it costs. At $25 an hour, a $30 monthly plan pays for itself if it saves about 4 minutes on each of 18 turnovers a month.
+
+Airbnb cleaning appturnover softwareTurnoBreezewayHospitable
+
+Cite this article : Source: “Airbnb Cleaning App: What Turnover Software Costs”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/airbnb-cleaning-app-turnover-software-cost-2026
 
 ---
 
@@ -3574,7 +4054,7 @@ The call comes down to your volume. Under three posts a week, skip timing tests:
 URL: https://www.margebrief.com/fr/augmenter-prix-micro-entreprise-seuil-tva-2026
 Language: fr
 Published: 2026-11-28
-Updated: 2026-11-28
+Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : Dans notre exemple, une hausse de 20 % supporte 21 % de chantiers en moins tant que vous restez en franchise de TVA. Au-delà de 37 500 €, avec des particuliers à 20 %, le même volume peut rapporter moins que prévu : il faut 75 chantiers pour égaler 62 en franchise.
@@ -4208,7 +4688,7 @@ BLS is scheduled to release September 2026 compensation data on December 16. It 
 URL: https://www.margebrief.com/fr/loi-le-meur-2026-regles-hotes-airbnb-amortissement-lmnp
 Language: fr
 Published: 2026-11-25
-Updated: 2026-11-27
+Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : La résidence principale est plafonnée à 120 jours et les amendes vont jusqu'à 20 000 € selon le manquement. Le téléservice national n'est pas ouvert. Le plafond LMNP du budget 2027 n'est pas définitif : le Sénat a voté le 24 novembre une exception pour les locations déjà en cours. Dans notre exemple, ce plafond coûterait environ 1 425 € par an.
@@ -4500,6 +4980,42 @@ Sur le cadre légal, vérifié le 24 nov. 2026 : la CNIL (page du 10 juin 2026) 
 
 La limite de ce calcul : les 5 minutes, les 6 heures d'installation et les 45 € de l'heure sont des hypothèses. Refaites-le avec votre chronomètre sur dix relances réelles ; si le résultat tombe sous 6 devis par mois, ne payez rien.
 
+## Sources
+
+- Zapier Pricing (référence tarifaire, mise à jour 24 nov. 2026) (https://zapier.com/pricing.md) — Zapier, 2026-11
+
+- Pricing & Subscription Packages (https://www.make.com/en/pricing) — Make, 2026-11
+
+- Adjustments to plans and pricing (crédits supplémentaires +25 %) (https://help.make.com/adjustments-to-plans-and-pricing.md) — Make Help Center, 2025-11
+
+- « Laissez-nous travailler ! » : la CAPEB réitère sa demande d'être reçue au plus haut niveau (https://www.capeb.fr/actualites/-laissez-nous-travailler-la-capeb-reitere-sa-demande-d-etre-recue-au-plus-haut-niveau) — CAPEB, 2026-11-05
+
+- Relancer un devis ? (https://www.capeb.fr/actualites/relancer-un-devis) — CAPEB, 2022-08-29
+
+- Communications par voie électronique aux prospects et clients : quelles règles respecter ? (https://www.cnil.fr/fr/communication-electronique-quelles-regles) — CNIL, 2026-06-10
+
+## Questions fréquentes
+
+### Combien de devis par mois faut-il pour automatiser les relances ?
+
+Avec 3 relances de 5 minutes par devis et 45 € de l'heure, la relance manuelle coûte 11,25 € par devis. Compte tenu de 6 heures d'installation et d'1 heure de maintenance par mois, le seuil est d'environ 6 devis par mois avec un outil gratuit et 8 avec Zapier Pro.
+
+### Make ou Zapier : lequel est le moins cher pour relancer des devis ?
+
+Au 24 nov. 2026, Make offre 1 000 crédits gratuits (environ 125 devis par mois avec 8 crédits par devis) alors que la formule gratuite de Zapier se limite à 100 tâches et à des Zaps en deux étapes. Pour une séquence de trois relances, Zapier démarre à 19,99 $ par mois en facturation annuelle.
+
+### Peut-on relancer un client par e-mail ou SMS sans son accord ?
+
+La CNIL distingue la prospection commerciale, soumise au consentement pour les particuliers, des messages liés à un service demandé. Une relance limitée au devis demandé, sans promotion et avec un moyen de s'opposer, s'en rapproche, mais la CNIL ne traite pas ce cas précis : ce n'est pas un conseil juridique.
+
+### Faut-il aussi appeler après l'envoi d'un devis ?
+
+Oui pour les devis élevés : la CAPEB recommande un appel de courtoisie quelques jours après l'envoi, puis un second appel plus décisionnaire. Un seuil pratique est de téléphoner au-delà de deux fois votre panier moyen, après le premier rappel automatique.
+
+devisrelanceautomatisationMakeZapierartisan
+
+Citer cet article : Source : « Relance de devis automatique : Make, Zapier ou à la main ? », Marge Brief, 24 novembre 2026, https://www.margebrief.com/fr/relance-devis-automatique-artisan-make-zapier-main-2026
+
 ---
 
 # Contractor Estimate Follow-Up: Zapier vs Make vs By Hand
@@ -4580,6 +5096,44 @@ On the research side, a 2011 Harvard Business Review study by Oldroyd, McElheran
 
 The limit of this math: the five minutes, six setup hours and $60 hourly value are assumptions. Time ten real follow-ups with a stopwatch; if the threshold lands below 6 estimates a month, spend nothing. Information only, not legal advice, checked Nov. 24, 2026.
 
+## Sources
+
+- Zapier Pricing (pricing reference, updated Nov. 24, 2026) (https://zapier.com/pricing.md) — Zapier, 2026-11
+
+- Pricing & Subscription Packages (https://www.make.com/en/pricing) — Make, 2026-11
+
+- Adjustments to plans and pricing (extra credits cost 25% more) (https://help.make.com/adjustments-to-plans-and-pricing.md) — Make Help Center, 2025-11
+
+- Report and Order and Further Notice of Proposed Rulemaking, CG Docket No. 02-278 (FCC 26-67) (https://docs.fcc.gov/public/attachments/FCC-26-67A1.pdf) — Federal Communications Commission, 2026-10-01
+
+- FCC Revises TCPA Consent Revocation Framework and Seeks Comment on Additional Robocall Consumer Protection Measures (https://www.mintz.com/insights-center/viewpoints/2776/2026-11-16-fcc-revises-tcpa-consent-revocation-framework-and-seeks) — Mintz, 2026-11-16
+
+- How to Follow Up on Quotes to Win More Jobs (vendor guide) (https://www.housecallpro.com/resources/how-to-follow-up-on-quote/) — Housecall Pro, 2025-10
+
+- The Short Life of Online Sales Leads (abstract) (https://scholarsarchive.byu.edu/facpub/9711) — Harvard Business Review via BYU ScholarsArchive, 2011
+
+## Frequently asked questions
+
+### How many estimates a month justify automating follow-ups?
+
+With three five-minute follow-ups per estimate and a $60 hour, doing it by hand costs $15 per estimate. After 6 hours of setup and 1 hour of upkeep a month, the break-even is about 6 estimates a month with a free tool and 8 with Zapier Professional.
+
+### Is Zapier or Make cheaper for estimate follow-ups?
+
+As of Nov. 24, 2026, Make's free plan gives 1,000 credits (about 125 estimates a month at 8 credits each), while Zapier's free plan allows 100 tasks and only two-step Zaps. Zapier Professional starts at $19.99 a month billed annually for 750 tasks.
+
+### Can a contractor text estimate follow-ups automatically?
+
+Texts sent with an autodialer require prior express consent under the TCPA, and the FCC's Oct. 1, 2026 order lets senders designate an exclusive opt-out such as a STOP reply, clearly disclosed. Whether your setup counts as an autodialer is a legal question; ask a lawyer before building a text step.
+
+### When should you follow up on an estimate?
+
+Housecall Pro suggests 24 to 48 hours after sending, 4 to 5 days after that, and a final message a week later. That is vendor guidance, not a measured result; for large jobs, phone the day after the first reminder.
+
+estimatesfollow-upautomationZapierMakecontractors
+
+Cite this article : Source: “Contractor Estimate Follow-Up: Zapier vs Make vs By Hand”, Marge Brief, November 24, 2026, https://www.margebrief.com/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026
+
 ---
 
 # Conciergerie Airbnb ou gestion seul : le seuil en €/heure
@@ -4587,7 +5141,7 @@ The limit of this math: the five minutes, six setup hours and $60 hourly value a
 URL: https://www.margebrief.com/fr/conciergerie-airbnb-ou-seul-seuil-euros-par-heure-2026
 Language: fr
 Published: 2026-11-23
-Updated: 2026-11-27
+Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : Une conciergerie devient moins chère que la gestion seul quand votre heure vaut plus que la commission d'un séjour divisée par les heures qu'il vous prend (40 €/h à 20 % et 1 h 30). Taux 2026 de 15 à 25 %, base de calcul à exiger par écrit, et budget 2027 pas encore définitif.
@@ -5004,6 +5558,50 @@ Si vos frais réels sont sous 35 % du chiffre d'affaires et que vous restez sous
 
 Limites de l'analyse : un seul profil (célibataire, une part, BIC de services, barème 2025 faute de barème 2026) ; ni ACRE, ni versement libératoire de l'impôt (1,7 % du chiffre d'affaires en BIC de services, soumis à des plafonds de revenu fiscal de référence), ni cotisation foncière, ni TVA ; charges de la SASU à ±3 % près. Un foyer avec enfants, un conjoint imposé ou des revenus salariés changent les seuils de quelques points.
 
+## Sources
+
+- 2026 : nouveaux seuils de chiffre d'affaires ou de recettes (https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/toutes-les-actualites/2026--modification-des-seuils-de.html) — Urssaf, autoentrepreneur.urssaf.fr, 2026-02-20
+
+- L'essentiel du statut : taux de cotisations, versement libératoire, Acre (https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/lessentiel-du-statut.html) — Urssaf, autoentrepreneur.urssaf.fr, 2026-11
+
+- Régime fiscal de la micro-entreprise (abattements forfaitaires) (https://entreprendre.service-public.gouv.fr/vosdroits/F23267) — Service Public Entreprendre, 2026-11
+
+- Impôt sur les sociétés (IS) : taux, déclaration, paiement (https://entreprendre.service-public.gouv.fr/vosdroits/F23575) — Service Public Entreprendre, 2026-02-17
+
+- Comment fonctionne le prélèvement forfaitaire unique (PFU) ? (https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mes-autres-impots-et-taxes/comment-fonctionne-le-prelevement-forfaitaire-unique-pfu) — economie.gouv.fr (Bercy infos), 2026-10-20
+
+- Barème de l'impôt sur le revenu 2026 (revenus 2025) (https://www.service-public.gouv.fr/particuliers/vosdroits/F1419) — Service-public.gouv.fr, 2026
+
+- Les revenus d'activité des non-salariés en 2024 (Insee Première n° 2114) (https://www.insee.fr/fr/statistiques/9013403) — Insee, 2026-06-30
+
+- Simulateur de revenus pour dirigeant de SAS(U) (https://mon-entreprise.urssaf.fr/simulateurs/sasu) — Urssaf, mon-entreprise.urssaf.fr, 2026-07
+
+- Franchise en base de TVA (https://entreprendre.service-public.gouv.fr/vosdroits/F21746) — Service Public Entreprendre, consultée le 25/11/2026
+
+- Suivi du projet de loi de finances 2027 (https://www.cpim.fr/rapport-courson-amortissement-lmnp-plf-2027/) — CPIM, mis à jour le 24/11/2026
+
+## Questions fréquentes
+
+### À partir de quel chiffre d'affaires la SASU est-elle plus avantageuse que la micro-entreprise ?
+
+Le chiffre d'affaires seul ne tranche pas : c'est la part de frais réels. Dans notre simulation (artisan en services, célibataire), la SASU passe devant au-delà de 53 % de frais à 30 000 € de CA, 44 % à 60 000 € et 36 % à 83 600 €. En dessous, la micro-entreprise laisse plus de net.
+
+### Quel est le plafond de chiffre d'affaires de la micro-entreprise en 2026 ?
+
+83 600 € pour les prestations de services et 203 100 € pour la vente de marchandises, selon l'Urssaf (page mise à jour le 20 février 2026). Le seuil est proratisé la première année : 70 087 € pour un début d'activité le 1er mars 2026 en services.
+
+### Combien de cotisations paie un micro-entrepreneur artisan en 2026 ?
+
+21,2 % du chiffre d'affaires pour les prestations de services commerciales et artisanales (BIC), 25,6 % pour les autres prestations de services (BNC), d'après l'Urssaf. Elles se calculent sur le chiffre d'affaires encaissé, sans déduction des frais réels.
+
+### Quel est le taux de la flat tax sur les dividendes d'une SASU en 2026 ?
+
+31,4 % depuis le 1er janvier 2026 : 12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux, selon economie.gouv.fr (fiche du 20 octobre 2026). Il s'ajoute à l'impôt sur les sociétés payé par la SASU, à 15 % jusqu'à 42 500 € de bénéfice.
+
+micro-entrepriseSASUstatut artisancotisations URSSAFflat taxtrésorerie
+
+Citer cet article : Source : « Micro-entreprise ou SASU en 2026 : le seuil qui compte n'est pas le chiffre d'affaires, c'est la part de frais », Marge Brief, 21 novembre 2026, https://www.margebrief.com/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026
+
 ---
 
 # Sole Proprietor vs. LLC vs. S-Corp: The Salary Share That Decides Whether the Election Pays (2026 Math)
@@ -5131,7 +5729,7 @@ Cite this article : Source: “Sole Proprietor vs. LLC vs. S-Corp: The Salary Sh
 URL: https://www.margebrief.com/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027
 Language: fr
 Published: 2026-11-20
-Updated: 2026-12-04
+Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : Pour un meublé de tourisme au gaz, une pompe à chaleur air/eau se rembourse en 3 à 10 ans selon les primes CEE obtenues et le prix du gaz. MaPrimeRénov' exige une location en résidence principale et le gouvernement annonce sa fin pour ces équipements au 1er janvier 2027.
@@ -5356,6 +5954,48 @@ Practical order for this week: get your last 12 months of electric bills and add
 
 The 50% saving is a DOE general figure; actual savings depend on climate, sizing, ductwork and thermostat settings, and cold-climate performance varies by model. The installed price is an assumption and real quotes in 2026 vary widely by region and by whether ducts exist. Vacancy matters too: if your unit sits empty with the heat set low, the savings come from the nights you host. This is information, not tax advice; the tax points were checked against IRS pages on Nov. 21, 2026 and rules can change, so confirm with a qualified preparer before filing.
 
+## Sources
+
+- Energy Efficient Home Improvement Credit (https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit) — Internal Revenue Service, 2026-11
+
+- FAQs for modification of sections 25C, 25D, 25E, 30C, 30D, 45L, 45W and 179D under the OBBB (FS-2025-05) (https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25C-25D-25E-30C-30D-45L-45W-and-179D-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb) — Internal Revenue Service, 2025-08
+
+- Publication 527 (2025), Residential Rental Property (https://www.irs.gov/publications/p527) — Internal Revenue Service, 2025
+
+- Publication 946 (2025), How To Depreciate Property (https://www.irs.gov/publications/p946) — Internal Revenue Service, 2025
+
+- Electric Power Monthly, Table 5.6.A (average price by state, September 2026) (https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — U.S. Energy Information Administration, 2026-11
+
+- Pump Up Your Savings with Heat Pumps (https://www.energy.gov/articles/pump-your-savings-heat-pumps) — U.S. Department of Energy, 2023-05
+
+- Home Energy Rebates Program (https://www.energy.gov/scep/home-energy-rebate-programs) — U.S. Department of Energy, 2026-07
+
+- DOE energy-efficiency rebates delayed as winter heating season begins (https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/doe-energy-efficiency-rebates-delayed-as-winter-heating-season-begins-106906796) — S&P Global Market Intelligence, 2026-10
+
+- IRS Notice 2026-11: 100% Bonus Depreciation for Real Estate (https://www.cbiz.com/insights/article/irs-notice-2026-11-100-bonus-depreciation-for-real-estate) — CBIZ, 2026-03
+
+## Frequently asked questions
+
+### Can I claim the heat pump tax credit on a short-term rental in 2026?
+
+No. The Section 25C credit is not allowed for property placed in service after Dec. 31, 2025, and the IRS says landlords who do not live in the home could not claim it even before that date.
+
+### How is a heat pump depreciated in a rental property?
+
+Publication 527 treats a furnace added to residential rental property as part of that property, depreciated straight-line over 27.5 years. A $12,000 system gives about $436 a year, or $418 in the first year if installed in January.
+
+### How long does a heat pump take to pay back in a rental?
+
+At the U.S. average 18.17 cents per kWh and 9,000 kWh of resistance heating, a $12,000 system saves about $818 a year: 14.7 years simple payback, 16.5 years after tax at 24%. If you must replace failed equipment anyway, the extra cost pays back in about 5.5 years.
+
+### Are DOE home energy rebates available for rental properties in 2026?
+
+As of mid-October 2026, only West Virginia and Florida had federal approval for revised programs (S&P Global); Oregon and California reported approvals in November. Whether a short-term rental qualifies depends on each state's rules, so check your state energy office before buying.
+
+heat pumpshort-term rentaldepreciationrental taxenergy rebates
+
+Cite this article : Source: “Heat Pump for a US Short-Term Rental: The Federal Credit Is Gone, and the Payback Math Depends on Your Electric Rate”, Marge Brief, November 20, 2026, https://www.margebrief.com/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026
+
 ---
 
 # Devis : répondre dans l'heure sans y passer 2 h par jour (calcul et gabarit)
@@ -5453,6 +6093,50 @@ Le lien avec le devis : le devis signé ouvre la chaîne qui se termine par une 
 Lundi : relevez vos demandes de devis des trois derniers mois, comptez combien ont été signées, et calculez votre taux et votre panier moyen. Mardi : mesurez le temps réel d'un devis type et créez un modèle court qui reprend toutes les mentions ci-dessus. Mercredi : enregistrez les deux messages d'accusé de réception dans votre téléphone. Jeudi : fixez vos deux créneaux quotidiens de dix minutes. Vendredi : demandez à votre comptable quelle plateforme agréée il recommande et à quelle date.
 
 La recommandation tranche ainsi : si vous signez moins d'un devis sur quatre et que votre carnet est court, mettez en place l'accusé de réception et le devis court dès cette semaine, car le coût est de quelques dizaines d'euros de temps par mois. Si votre carnet dépasse dix semaines et que vous signez plus d'un devis sur trois, ne cherchez pas à répondre plus vite : refusez plus tôt. Entre ces deux situations, testez l'accusé de réception pendant un mois et comparez. Dans tous les cas, refaites le calcul dans trois mois avec des chiffres mesurés, parce que les nôtres sont un exemple et que le vôtre sera différent.
+
+## Sources
+
+- Devis obligatoire : activités concernées (travaux et dépannage du bâtiment) (https://entreprendre.service-public.gouv.fr/vosdroits/F31144) — Service Public Entreprendre (DILA), 2022-09
+
+- Facturation électronique : guide pratique de démarrage au 1er septembre 2026 (https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf) — DGFiP, impots.gouv.fr, 2026-07
+
+- Note de conjoncture, 3e trimestre 2026 (https://www.capeb.fr/www/capeb/media/document/capeb-note-3-trimestre-2026-v2.pdf) — CAPEB, 2026-10
+
+- Devis obligatoire : comment ça marche ? (https://www.economie.gouv.fr/entreprises/gerer-sa-comptabilite-et-ses-demarches/devis-obligatoire-comment-ca-marche) — economie.gouv.fr, 2023-10-27
+
+- Garantie décennale des constructeurs (https://entreprendre.service-public.gouv.fr/vosdroits/F2034) — Service Public Entreprendre, 2026-04-10
+
+- Déchets : devis et tri, les nouveautés au 1er juillet 2021 (https://www.capeb.fr/actualites/dechets-devis-et-tri-les-nouveautes-au-1er-juillet-2021) — CAPEB, 2021
+
+- Facturation électronique entre entreprises : coup d'envoi de la réforme (https://www.economie.gouv.fr/actualites/facturation-electronique-entre-entreprises-coup-denvoi-de-la-reforme) — economie.gouv.fr, 2026-09-01
+
+- Devis artisan : répondre vite pour signer plus de chantiers (source éditeur, chiffres non sourcés) (https://batiup.com/blog/devis-artisan-repondre-vite-signer-chantiers) — BatiUp, 2026-03-16
+
+- The Short Life of Online Sales Leads (résumé public) (https://hbr.org/2011/03/the-short-life-of-online-sales-leads) — Harvard Business Review, 2011-03
+
+- Facture électronique 2026 : en retard sur la conformité ? (article partenaire) (https://siecledigital.fr/2026/10/28/facture-electronique-2026-en-retard-sur-la-conformite-votre-expert-comptable-peut-encore-vous-aider/) — Siècle Digital, 2026-10-28
+
+## Questions fréquentes
+
+### Quel est le taux de signature moyen d'un devis d'artisan ?
+
+Aucune source officielle ne le publie pour le bâtiment français. Les chiffres vus en ligne viennent d'éditeurs d'outils, sans étude citée. Le plus fiable est le vôtre : divisez le nombre de devis signés par le nombre de devis envoyés sur trois mois.
+
+### Un devis d'artisan doit-il être gratuit ?
+
+Pas forcément : selon service-public.fr, le devis du bâtiment peut être gratuit ou payant, mais il doit l'indiquer, avec son coût s'il est payant. Pour les services à la personne, le ministère de l'Économie indique un devis obligatoirement gratuit à partir de 100 € TTC par mois.
+
+### Quelles mentions un devis de plomberie ou d'électricité doit-il contenir ?
+
+Date, identité de l'entreprise et du client, lieu et nature des travaux, décompte détaillé en quantités et prix, taux horaire TTC, frais de déplacement éventuels, total HT et TTC avec TVA, durée de validité, mention gratuit ou payant, date de début et durée des travaux, gestion des déchets pour les travaux concernés et attestation d'assurance décennale jointe.
+
+### Un artisan doit-il recevoir des factures électroniques depuis septembre 2026 ?
+
+Oui : depuis le 1er septembre 2026, toutes les entreprises assujetties à la TVA doivent pouvoir en recevoir via une plateforme agréée, selon le guide de la DGFiP de juillet 2026. L'obligation d'émission des TPE et PME commence le 1er septembre 2027.
+
+devisartisanstaux de signaturefacture électroniquebâtiment
+
+Citer cet article : Source : « Devis : répondre dans l'heure sans y passer 2 h par jour (calcul et gabarit) », Marge Brief, 19 novembre 2026, https://www.margebrief.com/fr/devis-repondre-vite-sans-y-passer-2h-par-jour
 
 ---
 

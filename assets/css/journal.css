@@ -860,6 +860,10 @@ html{scroll-padding-top:var(--mh-h,7.5rem)}
 #sh-native{background:var(--ink);border-color:var(--ink);color:#fff}
 #sh-native[hidden]{display:none}
 .article-tool{margin:2rem 0}
+.article-tool h2{font:700 .78rem/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--ink);margin:0 0 .65rem}
+.article-legislative-update{margin:1rem 0 1.3rem;padding:.85rem 1rem;border-left:3px solid var(--ac);background:#f5f7f3;font:.9rem/1.55 var(--sans)}
+.article-legislative-update strong{display:block;color:var(--ink)}
+.article-legislative-update p{margin:.35rem 0 0}
 .article-tool a{display:flex;gap:.9rem;align-items:flex-start;padding:1.1rem 1.2rem;background:#f6f8f5;border:1px solid #dfe7e0;border-radius:18px;color:inherit;text-decoration:none}
 .article-tool a:hover{border-color:var(--ac)}
 .article-tool a>span:not(.tl-ico){display:flex;flex-direction:column;gap:.35rem;align-items:flex-start}
