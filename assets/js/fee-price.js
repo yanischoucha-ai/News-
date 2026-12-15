@@ -9,13 +9,26 @@
     : { keep: 'You keep per stay', nightsC: ' nights + cleaning', airList: 'Airbnb nightly price to list', over: ' over your payout', vList: 'Vrbo nightly price to list', direct: function (w) { return 'Each stay booked direct instead of ' + w; }, saved: 'saved in fees', ch: 'Channel', nl: 'Nightly price to list', cl: 'Cleaning fee to list', fs: 'Fees per stay', fy: 'Fees per year', based: function (n, st) { return 'Based on ' + n + ' nights a year, about ' + st + ' stays.'; }, shift: function (w, a) { return ' Shifting 10% of those stays from ' + w + ' to direct bookings would save about <strong>' + a + ' a year</strong> in fees, before the cost of your booking website and your time.'; }, split: function (o, k, n, pc, l, y, nn) { return '<strong>Split fee to host-only fee:</strong> at ' + o + ' a night on the split fee you kept ' + k + '. To keep it now, list <strong>' + n + '</strong> (+' + pc + '). If you left the price at ' + o + ', you lose ' + l + ' a night, about ' + y + ' over ' + nn + ' nights.'; }, season: 'Season or day type', sp: 'Payout per night', rm: 'Remove ', sh: 'Season', yk: 'You keep', copied: 'Table copied.', copyFail: 'Copy failed: select the table instead.', linkOk: 'Link copied.', linkAsk: 'Copy this link:', addS: { n: 'Weekend', p: 180 }, seasons: [{ n: 'Low season', p: 120 }, { n: 'Mid season', p: 150 }, { n: 'Peak season', p: 220 }] };
   var IDS = ['night', 'clean', 'stay', 'nights', 'old', 'oldfee', 'fa', 'fv', 'fb', 'fbp', 'fd', 'fdx'];
   var DEF = FR ? { night: 90, clean: 50, stay: 3, nights: 150, old: '', oldfee: 3, fa: 15.5, fv: 12, fb: 15, fbp: 0, fd: 1.5, fdx: 0.25 } : { night: 150, clean: 90, stay: 3, nights: 180, old: '', oldfee: 3, fa: 15.5, fv: 12, fb: 15, fbp: 2, fd: 2.9, fdx: 0.3 };
-  var S = D.get(KEY) || {};
-  if (!S.v) S = { v: 1, f: {}, seasons: L.seasons.map(function (x) { return { n: x.n, p: x.p }; }) };
+  var LIBKEY = FR ? 'mb-frais-prix-scenarios-v1' : 'mb-fee-price-scenarios-v1';
+  function fresh() { return { v: 1, f: {}, seasons: L.seasons.map(function (x) { return { n: x.n, p: x.p }; }) }; }
+  function copy(x) { return JSON.parse(JSON.stringify(x)); }
+  var previous = D.get(KEY), book = D.get(LIBKEY);
+  if (!book || book.v !== 1 || !Array.isArray(book.items)) book = { v: 1, current: null, draft: previous && previous.v ? previous : fresh(), items: [] };
+  var selected = book.items.find(function (x) { return x.id === book.current; });
+  if (!selected) book.current = null;
+  var S = copy(selected ? selected.data : book.draft || fresh());
+  if (!S || !S.f || !Array.isArray(S.seasons)) S = fresh();
   var q = new URLSearchParams(location.search);
+  if (IDS.some(function (k) { return q.has(k); }) || q.has('s')) { book.current = null; S = copy(S); }
   IDS.forEach(function (k) { if (q.has(k)) S.f[k] = q.get(k); });
-  if (q.has('s')) { try { S.seasons = JSON.parse(q.get('s')); } catch (e) { } }
+  if (q.has('s')) { try { var seasons = JSON.parse(q.get('s')); if (Array.isArray(seasons)) S.seasons = seasons.slice(0, 12).filter(function (x) { return x && typeof x.n === 'string' && isFinite(+x.p); }).map(function (x) { return { n: x.n.slice(0, 80), p: Math.max(0, +x.p) }; }); } catch (e) { } }
   function val(k) { var v = S.f[k]; if (v === undefined || v === '') return DEF[k] === '' ? 0 : +DEF[k]; return D.num(v); }
-  function save() { D.set(KEY, S); }
+  function save() {
+    D.set(KEY, S);
+    var item = book.items.find(function (x) { return x.id === book.current; });
+    if (item) item.data = copy(S); else book.draft = copy(S);
+    D.set(LIBKEY, book);
+  }
   var m = FR ? D.eur : D.money;
   function pct(x) { return (Math.round(x * 10) / 10).toLocaleString(FR ? 'fr-FR' : 'en-US') + (FR ? ' %' : '%'); }
 
@@ -73,6 +86,54 @@
     return Array.from(t.rows).map(function (r) { return Array.from(r.cells).map(function (c) { return c.firstChild && c.firstChild.textContent ? c.firstChild.textContent : c.textContent; }).join('\t'); }).join('\n');
   }
   function flash(t) { $('msg').textContent = t; setTimeout(function () { $('msg').textContent = ''; }, 2500); }
+  function scenarioMessage(frText, enText) { $('scenario-msg').textContent = FR ? frText : enText; }
+  function renderScenarioList() {
+    var select = $('scenario'); select.textContent = '';
+    var draft = document.createElement('option'); draft.value = ''; draft.textContent = FR ? 'Brouillon' : 'Draft'; select.appendChild(draft);
+    book.items.forEach(function (item) { var option = document.createElement('option'); option.value = item.id; option.textContent = item.name; select.appendChild(option); });
+    select.value = book.current || '';
+    $('rename').disabled = $('remove').disabled = !book.current;
+    $('saveas').disabled = book.items.length >= 10;
+  }
+  function scenarioName(original) {
+    var name = prompt(FR ? 'Nom de la simulation (80 caractères maximum)' : 'Scenario name (up to 80 characters)', original || '');
+    return name === null ? null : name.trim().slice(0, 80);
+  }
+  function applyScenario() {
+    IDS.forEach(function (k) { var el = $(k); if (el) el.value = S.f[k] === undefined ? '' : S.f[k]; });
+    renderSeasons(); render(); renderScenarioList();
+  }
+  $('scenario').addEventListener('change', function () {
+    save(); book.current = this.value || null;
+    var item = book.items.find(function (x) { return x.id === book.current; });
+    S = copy(item ? item.data : book.draft || fresh()); save(); applyScenario();
+    scenarioMessage('Simulation chargée.', 'Scenario loaded.');
+  });
+  $('new').addEventListener('click', function () {
+    if (Object.keys(book.draft.f || {}).length && !confirm(FR ? 'Remplacer le brouillon actuel ? Enregistrez-le pour le garder.' : 'Replace the current draft? Save it first to keep it.')) return;
+    save(); book.current = null; book.draft = fresh(); S = fresh(); save(); applyScenario();
+    scenarioMessage('Nouveau brouillon prêt.', 'New draft ready.');
+  });
+  $('saveas').addEventListener('click', function () {
+    if (book.items.length >= 10) { scenarioMessage('10 simulations au maximum.', 'Maximum of 10 scenarios.'); return; }
+    var name = scenarioName(''); if (name === null) return;
+    if (!name) { scenarioMessage('Indiquez un nom.', 'Enter a name.'); return; }
+    save(); var id = 'scenario-' + Date.now() + '-' + Math.random().toString(36).slice(2, 9);
+    book.items.push({ id: id, name: name, data: copy(S) }); book.current = id; save(); renderScenarioList();
+    scenarioMessage('Simulation enregistrée. Les modifications suivantes seront sauvegardées.', 'Scenario saved. Future edits will be saved.');
+  });
+  $('rename').addEventListener('click', function () {
+    var item = book.items.find(function (x) { return x.id === book.current; }); if (!item) return;
+    var name = scenarioName(item.name); if (name === null) return;
+    if (!name) { scenarioMessage('Indiquez un nom.', 'Enter a name.'); return; }
+    item.name = name; save(); renderScenarioList(); scenarioMessage('Simulation renommée.', 'Scenario renamed.');
+  });
+  $('remove').addEventListener('click', function () {
+    var item = book.items.find(function (x) { return x.id === book.current; }); if (!item) return;
+    if (!confirm((FR ? 'Supprimer la simulation « ' : 'Delete the scenario “') + item.name + (FR ? ' » ?' : '”?'))) return;
+    book.items = book.items.filter(function (x) { return x.id !== item.id; }); book.current = null;
+    S = copy(book.draft || fresh()); save(); applyScenario(); scenarioMessage('Simulation supprimée.', 'Scenario deleted.');
+  });
 
   IDS.forEach(function (k) {
     var el = $(k); if (!el) return;
@@ -82,13 +143,29 @@
   });
   $('seasons').addEventListener('input', function (e) { var row = e.target.closest('[data-i]'); if (!row) return; S.seasons[+row.dataset.i][e.target.dataset.k] = e.target.value; save(); renderGrid(); });
   $('seasons').addEventListener('click', function (e) { var i = e.target.getAttribute('data-rm'); if (i === null) return; S.seasons.splice(+i, 1); save(); renderSeasons(); renderGrid(); });
-  $('addseason').addEventListener('click', function () { S.seasons.push({ n: L.addS.n, p: L.addS.p }); save(); renderSeasons(); renderGrid(); });
+  $('addseason').addEventListener('click', function () { if (S.seasons.length >= 12) { flash(FR ? '12 saisons au maximum.' : 'Maximum of 12 seasons.'); return; } S.seasons.push({ n: L.addS.n, p: L.addS.p }); save(); renderSeasons(); renderGrid(); });
   $('copy').addEventListener('click', function () { var t = tableText('fp-table') + (S.seasons.length ? '\n\n' + tableText('fp-gridt') : ''); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { flash(L.copied); }, function () { flash(L.copyFail); }); });
+  $('csv').addEventListener('click', function () {
+    var delimiter = FR ? ';' : ',';
+    function safe(cell) {
+      var value = String(cell == null ? '' : cell).replace(/[\r\n\t]/g, ' ');
+      if (/^[\s]*[=+@-]/.test(value)) value = "'" + value;
+      return '"' + value.replace(/"/g, '""') + '"';
+    }
+    function section(id, title) {
+      var table = document.getElementById(id); if (!table) return [];
+      return [[title]].concat(Array.from(table.rows).map(function (row) { return Array.from(row.cells).map(function (cell) { return cell.textContent.trim().replace(/\s+/g, ' '); }); }));
+    }
+    var rows = section('fp-table', FR ? 'Prix par canal' : 'Prices by channel').concat([[]], section('fp-gridt', FR ? 'Prix par saison' : 'Prices by season'));
+    var blob = new Blob(['\ufeff' + rows.map(function (row) { return row.map(safe).join(delimiter); }).join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    var url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = FR ? 'prix-airbnb-booking.csv' : 'airbnb-vrbo-prices.csv'; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 30000); flash(FR ? 'CSV téléchargé.' : 'CSV downloaded.');
+  });
   $('link').addEventListener('click', function () {
     var u = new URL(location.href.split('?')[0]); IDS.forEach(function (k) { if (S.f[k] !== undefined && S.f[k] !== '') u.searchParams.set(k, S.f[k]); }); u.searchParams.set('s', JSON.stringify(S.seasons));
     (navigator.clipboard ? navigator.clipboard.writeText(u.toString()) : Promise.reject()).then(function () { flash(L.linkOk); }, function () { prompt(L.linkAsk, u.toString()); });
   });
   $('print').addEventListener('click', function () { window.print(); });
-  renderSeasons(); render();
+  save(); renderSeasons(); render(); renderScenarioList();
   if (D.offline) D.offline();
 })();
