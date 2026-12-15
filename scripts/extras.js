@@ -797,7 +797,7 @@ ${require('./tools-ui').toolHead(t.id, lang, c.title, c.intro)}
 ${c.fields.map((f) => F(f[0], f[1], f[2])).join('\n')}
 </form>
 <section class="s-tool-out" aria-live="polite"><h2>${fr ? 'Résultat' : 'Result'}</h2><dl>${c.out.map((o, i) => `<div><dt>${o}</dt><dd id="o${i}">–</dd></div>`).join('')}</dl><p id="overdict" class="s-tool-verdict"></p>${c.warn ? `<p id="owarn" hidden>${c.warn}</p>` : ''}<table class="calc-table" id="osens"></table>
-<div class="calc-actions"><button type="button" id="t-copy">${fr ? 'Copier le lien de ce calcul' : 'Copy the link to this calculation'}</button><button type="button" id="t-print">${fr ? 'Imprimer ou enregistrer en PDF' : 'Print or save as PDF'}</button><button type="button" id="t-reset">${fr ? 'Réinitialiser' : 'Reset'}</button><span id="t-msg" role="status"></span></div></section>
+<div class="calc-actions"><button type="button" id="t-share" hidden>${fr ? 'Partager ce calcul' : 'Share this calculation'}</button><button type="button" id="t-copy">${fr ? 'Copier le lien de ce calcul' : 'Copy the link to this calculation'}</button><button type="button" id="t-print">${fr ? 'Imprimer ou enregistrer en PDF' : 'Print or save as PDF'}</button><button type="button" id="t-reset">${fr ? 'Réinitialiser' : 'Reset'}</button><span id="t-msg" role="status"></span></div></section>
 <h2>${fr ? 'Comment c’est calculé' : 'How it is calculated'}</h2>
 <ul>${c.how.map((h) => `<li>${h}</li>`).join('')}</ul>
 <h2>${fr ? 'Limites' : 'Limits'}</h2>
