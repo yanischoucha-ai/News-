@@ -4671,7 +4671,7 @@ Le test de 30 jours : notez l'heure de début et de fin de chaque tâche liée �
 URL: https://www.margebrief.com/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026
 Language: en
 Published: 2026-11-23
-Updated: 2026-11-23
+Updated: 2026-12-15
 Publisher: Marge Brief
 
 In short: A property manager's fee scales with your revenue, not your hours, so the right test is dollars per hour of work removed: $76.90 at 20% on $60,000 and 3 hours a week. Fee ranges, a flat 2026 market, and Airbnb's fall tools are covered, with a table to redo with your own numbers.
@@ -4704,7 +4704,7 @@ The $60,000 revenue figure is an illustrative example used by iGMS, not a market
 
 ## How many hours does that fee actually buy?
 
-The break-even is simple: the fee divided by the hours you would spend, which gives the hourly value of your time at which the two options cost the same. At the BLS median hourly wage for all occupations ($24.51 in May 2025, from the Occupational Outlook Handbook (https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm)), a $12,000 fee buys 490 hours a year, or 9.4 hours a week; at 30% ($18,000) it buys 734 hours, or 14.1 hours a week. The weekly hours below per listing are assumptions, not measurements: time yourself for a month.
+The break-even is simple: the fee divided by the hours you would spend, which gives the hourly value of your time at which the two options cost the same. At the BLS median hourly wage for all occupations ($24.51 in May 2025, from the BLS May 2025 occupational wage table (https://www.bls.gov/news.release/archives/ocwage_05152026.htm)), a $12,000 fee buys 490 hours a year, or 9.4 hours a week; at 30% ($18,000) it buys 734 hours, or 14.1 hours a week. The weekly hours below per listing are assumptions, not measurements: time yourself for a month.
 
 | Manager fee | Fee per year | Break-even at 2 h/week | at 3 h/week | at 5 h/week |
 
@@ -4715,6 +4715,8 @@ The break-even is simple: the fee divided by the hours you would spend, which gi
 | 30% | $18,000 | $173.10/h | $115.40/h | $69.20/h |
 
 Read it this way: if one listing takes you 3 hours a week and the manager charges 20%, you are paying $76.90 for each hour of work removed. Unless your time is worth more than that, or the hours are impossible to fit around a job or a distance, self-managing wins on cost. For five identical listings the arithmetic scales together: a 20% fee is $60,000 a year against 780 hours of work at 3 hours a week each, the same $76.90 an hour.
+
+Test the manager’s actual quote, not just the percentage. If you earned $40,000 after platform fees at 60% occupancy, spent $400 self-managing and a manager promises 70% occupancy but a nightly rate 10% lower, revenue would be $42,000. At a 25% fee plus $2,000 in first-year setup and other costs, you would keep $29,500 versus $39,600 self-managing. The manager would need about 92.4% occupancy to match you. Enter the promised rate as 90% and the extra annual costs in our property management fee calculator, then save separate scenarios for competing quotes. The forecast needs comparable properties and the same platform fee assumptions.
 
 The weak point of this model is capacity, not price. Five listings do not need five times the work on a quiet week, but they can need it on a Saturday with three turnovers, a locked-out guest and a cleaner who cancels. The linear model understates that peak load. That is an assumption to test, not a finding: count the weeks in the last quarter in which you could not have left your phone for a day.
 
@@ -4728,7 +4730,7 @@ The same report warns hosts against discounting when pacing looks soft, since th
 
 Hostaway's October 7, 2026 summary of Airbnb's fall update reports that hosts with six or more listings are getting a redesigned multi-listing calendar with bulk changes to pricing and availability, rolling out as the default desktop calendar, and that hosts with five or fewer listings get AI earnings insights. Airbnb is also adding a top-rated-guest discount: hosts can offer 15% off to guests rated at least 4.8 with three or more reviews. Airbnb says a June–July 2026 pilot showed participating hosts earned 11% more and had 14% more nights booked; that figure comes from Airbnb through Hostaway and has not been independently verified.
 
-On the support side, Airbnb said in August that nearly 45% of issues started with its AI assistant were resolved without a human agent. For a host this can remove some routine messages but also means the guest may talk to Airbnb before talking to you, so state clearly who to contact for property problems. Airbnb has not clarified how its new dynamic pricing tool relates to Smart Pricing. This week, the practical step is to open the new calendar if you have six or more listings and measure how many minutes a price change takes before and after.
+On the support side, Airbnb said in August that nearly 45% of issues started with its AI assistant were resolved without a human agent. For a host this can remove some routine messages but also means the guest may talk to Airbnb before talking to you, so state clearly who to contact for property problems. Airbnb has not clarified how its new dynamic pricing tool relates to Smart Pricing. If you have six or more listings, open the new calendar and measure how many minutes a price change takes before and after.
 
 If you keep self-managing, the cleaner is where the hours go: our comparison of Airbnb cleaning apps prices turnover software at 1, 3 and 10 listings.
 

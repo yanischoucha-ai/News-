@@ -129,6 +129,17 @@ const server=http.createServer((req,res)=>{
    }catch(e){errors.push(name+' '+route+' '+e.message.slice(0,250));}
    await calc.close();
   }
+  const manager=await context.newPage();const managerErrors=[];manager.on('pageerror',e=>managerErrors.push(e.message));
+  try{
+   await manager.goto(origin+'/en/tools/airbnb-property-management-fee-calculator',{waitUntil:'domcontentloaded'});
+   for(const [field,value] of Object.entries({rev:'40000',occd:'60',occc:'70',adr:'90',rate:'25',mgrfixed:'2000',tools:'400',pf:'0'}))await manager.locator('[name='+field+']').fill(value);
+   if(!await manager.locator('#o1').innerText().then(s=>s.includes('29,500')))errors.push(name+' manager net ignores nightly rate or fixed costs');
+   if(!await manager.locator('#o3').innerText().then(s=>s.includes('92.4')))errors.push(name+' manager break-even ignores nightly rate or fixed costs');
+   await manager.locator('[name=adr]').fill('70');
+   if(!await manager.locator('#o3').innerText().then(s=>s.includes('Unreachable')))errors.push(name+' manager impossible occupancy not explained');
+   if(managerErrors.length)errors.push(name+' manager '+managerErrors.join('; '));
+  }catch(e){errors.push(name+' manager '+e.message.slice(0,250));}
+  await manager.close();
   await context.close();await browser.close();
  }
  server.close();
