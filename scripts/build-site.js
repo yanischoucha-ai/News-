@@ -222,7 +222,7 @@ function shell({ lang, title, desc, urlPath, alt, jsonld, body, type = 'website'
   <meta name="robots" content="${ROBOTS}">
   ${feedLink(lang)}
   <link rel="canonical" href="${url}">
-  ${single ? '' : `<link rel="alternate" hreflang="${HL.fr}" href="${DOMAIN}${alt.fr}">
+${single ? '' : `  <link rel="alternate" hreflang="${HL.fr}" href="${DOMAIN}${alt.fr}">
   <link rel="alternate" hreflang="${HL.en}" href="${DOMAIN}${alt.en}">`}${region ? `\n  <meta property="og:locale" content="${HL[lang].replace('-', '_')}">` : ''}${urlPath === '/fr' || urlPath === '/en' ? `\n  <link rel="alternate" hreflang="x-default" href="${DOMAIN}/">` : ''}
   <meta property="og:site_name" content="${BRAND}">
   <meta property="og:title" content="${esc(title)}">
@@ -508,7 +508,7 @@ ${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${freq}</
   out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR));
   EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => {
     const picture = `/assets/img/og/tool-${t.id}-${l}.png`;
-    out.push(url(EX.toolPath(t, l), toolModified(t), 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR, fs.existsSync(path.join(ROOT, picture.slice(1))) ? picture : null));
+    out.push(url(EX.toolPath(t, l), toolModified(t), 'monthly', '0.7', t.langs || t.translated === false ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR, fs.existsSync(path.join(ROOT, picture.slice(1))) ? picture : null));
   }));
   published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), modifiedOf(a), 'monthly', '0.8', null, undefined, imgOf(a.slug)?.big)));
   wr('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml"\n        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${out.join('\n')}\n</urlset>\n`);
@@ -652,7 +652,7 @@ function applyNoindex() {
 
 function buildTool(t, lang, listed) {
   const c = t[lang]; const urlPath = EX.toolPath(t, lang);
-  const alt = t.langs ? (t.langs.includes('en') ? { fr: TOOL_HOME('fr'), en: urlPath } : { fr: urlPath, en: TOOL_HOME('en') }) : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
+  const alt = t.langs || t.translated === false ? { fr: lang === 'fr' ? urlPath : TOOL_HOME('fr'), en: lang === 'en' ? urlPath : TOOL_HOME('en') } : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
   const mine = listed.filter((a) => a.lang === lang);
   const picked = mine.filter((a) => (t.articles || []).includes(a.slug));
   const candidates = mine.filter((a) => a.cat === (t.cat || t.id) && !picked.includes(a)).map((a) => ({
@@ -668,7 +668,7 @@ function buildTool(t, lang, listed) {
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[BRAND, `/${lang}`], [lang === 'fr' ? 'Outils gratuits' : 'Free tools', TOOL_HOME(lang)], [c.title, urlPath]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: DOMAIN + u })) },
   ].map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('');
   wr(urlPath.slice(1) + '.html', shell({
-    lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, single: !!t.langs, region: true, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
+    lang, title: `${seo.seo} | ${BRAND}`, desc: seo.desc || c.desc, urlPath, alt, single: !!t.langs || t.translated === false, region: true, ogImage: `/assets/img/og/tool-${t.id}-${lang}.png`, body: EX.toolBody(t, lang, related).replace(/<\/main>\s*$/, () => `${extraLd}\n</main>`), current: t.cat || t.id,
     jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, ...(EX.NAMES[t.id] ? { featureList: EX.NAMES[t.id].feat[lang] } : {}), description: c.desc, abstract: (require('./tool-geo').BRIEF[t.id] || {})[lang] || c.desc, url: DOMAIN + urlPath, inLanguage: lang === 'fr' ? 'fr-FR' : 'en-US', countriesSupported: lang === 'fr' ? 'FR' : 'US', areaServed: { '@type': 'Country', name: lang === 'fr' ? 'France' : 'United States' }, isAccessibleForFree: true, operatingSystem: 'Any (web browser)', browserRequirements: 'Requires JavaScript', applicationCategory: t.id === 'photo' ? 'UtilitiesApplication' : 'BusinessApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'fr' ? 'EUR' : 'USD' }, publisher: { '@type': 'Organization', name: BRAND, url: DOMAIN + '/' }, screenshot: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, image: `${DOMAIN}/assets/img/og/tool-${t.id}-${lang}.png`, datePublished: t.date || '2026-11-21', dateModified: toolModified(t), isPartOf: { '@type': 'CollectionPage', name: lang === 'fr' ? 'Outils gratuits' : 'Free tools', url: DOMAIN + (lang === 'fr' ? '/fr/outils' : '/en/tools') } },
   }));
 }
