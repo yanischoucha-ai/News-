@@ -75,6 +75,22 @@ const server=http.createServer((req,res)=>{
     if(qrErrors.length)errors.push(name+' welcome-book '+qrErrors.join('; '));
   }catch(e){errors.push(name+' welcome-book '+e.message.slice(0,250));}
   await qr.close();
+  const prices=await context.newPage();const priceErrors=[];prices.on('pageerror',e=>priceErrors.push(e.message));
+  try{
+   await prices.goto(origin+'/fr/outils/prix-airbnb-booking-frais-hote',{waitUntil:'domcontentloaded'});
+   let title='Studio';prices.on('dialog',d=>d.accept(d.type()==='prompt'?title:undefined));
+   await prices.locator('#fp-night').fill('95');await prices.locator('#fp-saveas').click();
+   await prices.locator('#fp-new').click();title='Maison';
+   await prices.locator('#fp-night').fill('140');await prices.locator('#fp-saveas').click();
+   await prices.locator('#fp-scenario').selectOption({label:'Studio'});
+   if(await prices.locator('#fp-night').inputValue()!=='95')errors.push(name+' fee-price switching lost scenario');
+   await prices.reload();
+   if(await prices.locator('#fp-night').inputValue()!=='95')errors.push(name+' fee-price reload lost scenario');
+   const [csv]=await Promise.all([prices.waitForEvent('download',{timeout:15000}),prices.locator('#fp-csv').click()]);
+   if(!csv.suggestedFilename().endsWith('.csv')||!fs.readFileSync(await csv.path(),'utf8').includes('Airbnb'))errors.push(name+' fee-price CSV missing prices');
+   if(priceErrors.length)errors.push(name+' fee-price '+priceErrors.join('; '));
+  }catch(e){errors.push(name+' fee-price '+e.message.slice(0,250));}
+  await prices.close();
   await context.close();await browser.close();
  }
  server.close();

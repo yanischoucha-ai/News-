@@ -371,14 +371,16 @@ const SEO = {
       ['Pourquoi +15,5 % ne suffit pas à couvrir 15,5 % de frais ?', 'Parce que les frais sont pris sur le prix augmenté. 100 € + 15,5 % = 115,50 € ; Airbnb en garde 15,5 %, il vous reste 97,60 €. Pour garder 100 €, il faut afficher 118,34 €.'],
       ['Quelle est la commission de Booking.com en France ?', 'Booking.com indique que sa commission varie selon le pays, le type d’établissement et l’emplacement, sans publier de taux unique. Entrez le taux de votre extranet : les 15 % proposés ne sont qu’un exemple.'],
       ['Combien économise une réservation directe ?', 'Avec les valeurs par défaut, un séjour de 3 nuits à 90 € plus 50 € de ménage coûte environ 59 € de frais sur Airbnb contre environ 5 € de frais de carte Stripe (1,5 % + 0,25 €) en direct, avant le coût de votre site et de votre temps.'],
-      ['La taxe de séjour entre-t-elle dans le calcul ?', 'Non. Elle est collectée pour la commune puis reversée : elle ne change ni vos recettes ni les frais des plateformes.']],
+      ['La taxe de séjour entre-t-elle dans le calcul ?', 'Non. Elle est collectée pour la commune puis reversée : elle ne change ni vos recettes ni les frais des plateformes.'],
+      ['Puis-je conserver plusieurs simulations de prix ?', 'Oui. Enregistrez jusqu’à 10 simulations sur cet appareil, retrouvez vos prix et vos saisons, puis exportez les tableaux en CSV. Un lien partagé ouvre une copie indépendante.']],
       promo: 'Vous louez sur Airbnb et Booking ? Résidence Manager, une plateforme éditée par la même société que ce média, <a href="https://www.residencemanager.online/?utm_source=margebrief&amp;utm_medium=outil&amp;utm_campaign=prix-airbnb-booking&amp;utm_content=centraliser-airbnb-booking">réunit Airbnb, Booking et le ménage au même endroit</a>, avec une checklist de ménage sur le téléphone de la personne de ménage à chaque départ. La formule Solo est gratuite pour un logement.' },
     en: { seo: 'Airbnb, Vrbo and Booking.com fee calculator (2026)', desc: 'Free calculator for Airbnb’s 15.5% host-only fee and Vrbo’s 12% commission: the nightly price and cleaning fee to list on each channel to keep the same payout.', faq: [
       ['How much should I raise my Airbnb price for the 15.5% host-only fee?', 'To keep a payout P, list P ÷ 0.845, about 18.3% above the payout you want. If you were on the 3% split fee, list 0.97 ÷ 0.845 = 1.148 times your old price, about 14.8% more.'],
       ['What does Vrbo charge hosts since October 29, 2026?', 'A 12% commission on the rental amount and host fees such as cleaning and pet fees, not on taxes, refundable deposits or Vrbo’s traveler service fee. Hosts for whom Vrbo collects payment no longer pay a separate processing fee.'],
       ['Is Airbnb’s fee charged on the cleaning fee?', 'Airbnb says its service fees are a percentage of the nightly price and any fees charged by the host, excluding taxes and the guest service fee. The calculator applies the fee to cleaning too.'],
       ['How much does a direct booking save?', 'With the default rates, a $540 stay costs about $99 in Airbnb fees and about $16.40 in Stripe card fees, so each stay moved to direct saves about $82.60 before your website and time.'],
-      ['Are the fee rates up to date?', 'Airbnb and Vrbo rates were read on their own pages on December 1, 2026. Booking.com commission varies by property: enter yours.']] },
+      ['Are the fee rates up to date?', 'Airbnb and Vrbo rates were read on their own pages on December 1, 2026. Booking.com commission varies by property: enter yours.'],
+      ['Can I save several pricing scenarios?', 'Yes. Save up to 10 scenarios on this device, reopen your prices and seasons, and download the tables as CSV. A shared link opens a separate copy.']] },
   },
   strhours: {
     en: { seo: 'STR material participation tracker: free hours log', desc: 'Free short-term rental hours log: checks the IRS 7-day average stay rule and the 500- and 100-hour material participation tests, exports a PDF for your CPA.', faq: [
@@ -608,7 +610,7 @@ const NAMES = {
   fees: {
     fr: ['calculateur frais Airbnb', 'calcul commission Airbnb 15,5 %', 'frais hôte Airbnb calcul', 'calculateur commission Booking', 'calcul prix location saisonnière après commission', 'prix Abritel après commission', 'simulateur frais plateformes location saisonnière', 'combien prend Airbnb sur une réservation', 'augmenter son prix Airbnb', 'frais partagés ou frais uniques Airbnb', 'économie réservation directe location saisonnière', 'grille tarifaire location saisonnière par saison'],
     en: ['Airbnb fee calculator', 'Airbnb host-only fee calculator', 'Airbnb 15.5% fee calculator', 'Vrbo fee calculator', 'Vrbo 12% commission calculator', 'Booking.com commission calculator', 'vacation rental pricing calculator', 'direct booking savings calculator', 'Airbnb price increase calculator', 'Airbnb host service fee percentage 2026', 'Airbnb host fees 2026'],
-    feat: { fr: ['Prix à afficher sur Airbnb, Abritel, Booking.com et en direct', 'Frais de ménage par plateforme', 'Frais par séjour et par an', 'Passage des frais partagés aux frais uniques', 'Grille par saison', 'Lien partageable et tableau à copier', 'Gardé sur votre appareil'], en: ['Price to list on Airbnb, Vrbo, Booking.com and direct', 'Cleaning fee per channel', 'Fees per stay and per year', 'Split-fee to host-only repricing', 'Season price grid', 'Shareable link and copyable table', 'Saved on your device'] } },
+    feat: { fr: ['Prix à afficher sur Airbnb, Abritel, Booking.com et en direct', 'Frais de ménage par plateforme', 'Frais par séjour et par an', 'Passage des frais partagés aux frais uniques', 'Grille par saison', 'Jusqu’à 10 simulations gardées sur l’appareil', 'Tableau CSV et lien partageable'], en: ['Price to list on Airbnb, Vrbo, Booking.com and direct', 'Cleaning fee per channel', 'Fees per stay and per year', 'Split-fee to host-only repricing', 'Season price grid', 'Up to 10 saved scenarios on this device', 'CSV download and shareable link'] } },
   strhours: {
     en: ['material participation log', 'material participation tracker', 'STR loophole hours log', 'Airbnb hours log for taxes', 'short-term rental time log', 'rental property hours tracker', 'IRS 7-day rule average stay calculator', '100-hour test tracker', '500-hour test tracker', 'vacation rental material participation spreadsheet'],
     feat: { en: ['IRS 7-day average stay check', '14-day / 10% personal use check', 'Test 1 (500 hours) and Test 3 (100 hours and more than anyone) as you log', 'Spouse hours pooled', 'Cleaner and co-host hours, with an estimate from turnovers', 'Several properties', 'PDF log and CSV spreadsheet for your CPA', 'Backup file to move devices', 'Works offline', 'Nothing uploaded'] } },
@@ -694,7 +696,7 @@ const DESCS = {
     "photo": "Créez un rapport photo de chantier ou d’état des lieux avec légendes et dates. Exportez en PDF depuis votre téléphone, sans compte.",
     "co": "Créez un avenant chiffré : travaux ajoutés, prix HT, TVA, délai et signatures sur téléphone. Téléchargez le PDF gratuitement.",
     "lien": "Calculez les pénalités de retard d’une facture et générez une relance ou mise en demeure en PDF. Suivi gratuit des impayés.",
-    "fees": "Comparez les frais hôte Airbnb, Booking et Abritel. Calculez le prix à afficher pour conserver votre revenu net par nuit.",
+    "fees": "Calculez le prix Airbnb, Booking ou Abritel pour garder votre versement. Gardez plusieurs scénarios et exportez les tarifs en CSV.",
     "livret": "Créez et retrouvez vos livrets d’accueil par logement : PDF gratuit, QR Wi-Fi, sauvegarde locale et export. Sans compte.",
     "hotes": "Simulez les nuits louées, commissions, ménage et charges de votre location courte durée. Résultat net mensuel et rendement gratuit.",
     "artisans": "Estimez le nombre de clients et la marge perdus quand vous manquez des appels. Calculez le seuil de rentabilité d’une permanence.",
@@ -713,7 +715,7 @@ const DESCS = {
     "co": "Create a change order with line items, contract price, schedule and signatures. Download a PDF directly from your phone.",
     "strhours": "Log your short-term rental participation hours and activities for tax records. Free tracker with a printable record.",
     "lien": "Check construction lien and notice deadlines by state. Create reminder and notice PDFs; verify local rules before filing.",
-    "fees": "Compare Airbnb and Vrbo host fees and estimate the listing price needed for your target payout. Free, no signup.",
+    "fees": "Compare Airbnb, Vrbo and Booking fees to find your listing price. Save pricing scenarios and export a CSV. Free, no signup.",
     "livret": "Create a free PDF welcome book with Wi-Fi QR code. Save books for several properties and export a backup. No account.",
     "hotes": "Estimate Airbnb or vacation rental revenue, cleaning, platform fees, monthly net profit and yield with your own occupancy rates.",
     "artisans": "Estimate lost jobs, revenue and profit from unanswered calls and compare with an answering service cost. Free contractor tool.",

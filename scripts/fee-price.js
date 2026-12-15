@@ -1,6 +1,14 @@
 // Outil (édition américaine uniquement) : prix à afficher sur Airbnb, Vrbo, Booking.com et en direct pour garder le même versement.
 // Tout se passe dans le navigateur (assets/js/fee-price.js) : rien n'est envoyé, réglages gardés sur l'appareil.
 const num = (id, label, ph, unit = '$', extra = '') => `<div class="s-field"><label for="fp-${id}">${label}</label><span class="tk-in"><input id="fp-${id}" type="number" inputmode="decimal" min="0" step="0.01" placeholder="${ph}"${extra}><span class="tk-u" aria-hidden="true">${unit}</span></span></div>`;
+const scenarioPanel = (fr) => `<section class="pr-step fp-scenarios">
+<h2>${fr ? 'Mes simulations' : 'My scenarios'}</h2>
+<p>${fr ? 'Gardez plusieurs hypothèses de prix, de saison et de frais sur cet appareil pour les reprendre plus tard.' : 'Save several pricing, season and fee assumptions on this device to revisit them later.'}</p>
+<div class="s-field"><label for="fp-scenario">${fr ? 'Simulation en cours' : 'Current scenario'}</label><select id="fp-scenario"></select></div>
+<div class="pr-bar"><button type="button" id="fp-new">${fr ? 'Nouveau brouillon' : 'New draft'}</button><button type="button" id="fp-saveas">${fr ? 'Enregistrer la simulation' : 'Save scenario'}</button><button type="button" id="fp-rename">${fr ? 'Renommer' : 'Rename'}</button><button type="button" id="fp-remove">${fr ? 'Supprimer' : 'Delete'}</button></div>
+<p class="s-form-note">${fr ? 'Les simulations sont gardées dans ce navigateur. Un lien partagé ouvre une copie indépendante et ne modifie pas votre simulation enregistrée.' : 'Scenarios are kept in this browser. A shared link opens an independent copy without changing a saved scenario.'}</p>
+<span id="fp-scenario-msg" role="status" aria-live="polite"></span>
+</section>`;
 
 function body(lang) {
   if (lang === 'fr') return bodyFr();
@@ -8,6 +16,7 @@ function body(lang) {
 ${require('./tools-ui').toolHead('fees', 'en', 'Airbnb, Vrbo and Booking.com fee calculator: the price to list to keep your payout', 'Airbnb moved hosts to a 15.5% host-only fee in 2026 and Vrbo switched to a flat 12% commission on October 29, 2026. Enter what you want to receive per night and for cleaning: the calculator gives the nightly price and cleaning fee to list on each channel, what each one keeps, and what a direct booking saves you. <strong>No account, nothing uploaded.</strong>', ['Free, no signup', 'Fee rates checked Dec 1, 2026', 'Season price grid', 'Saved on your device'])}
 <noscript><p class="pr-warn">This tool needs JavaScript.</p></noscript>
 <div class="pr-app">
+${scenarioPanel(false)}
 <section class="pr-step">
 <h2>1. What you want to receive</h2>
 <div class="pr-grid">
@@ -38,7 +47,7 @@ ${num('fdx', 'Direct booking: fixed fee per payment', '0.30')}
 <section class="pr-step fp-res" aria-live="polite">
 <h2>3. What to list on each channel</h2>
 <div id="fp-out"></div>
-<div class="calc-actions"><button type="button" id="fp-copy">Copy the table</button><button type="button" id="fp-link">Copy a link with my numbers</button><button type="button" id="fp-print">Print or save as PDF</button><span id="fp-msg" role="status"></span></div>
+<div class="calc-actions"><button type="button" id="fp-copy">Copy the table</button><button type="button" id="fp-csv">Download CSV</button><button type="button" id="fp-link">Copy a link with my numbers</button><button type="button" id="fp-print">Print or save as PDF</button><span id="fp-msg" role="status"></span></div>
 </section>
 
 <section class="pr-step">
@@ -82,6 +91,7 @@ function bodyFr() {
 ${require('./tools-ui').toolHead('fees', 'fr', 'Prix Airbnb, Booking et Abritel : le tarif à afficher pour garder le même versement', 'Airbnb fait passer les hôtes à des frais de service uniques de 15,5 % payés par l’hôte, Booking.com prend une commission qui varie selon l’établissement, et Vrbo (Abritel) a changé sa commission le 29 octobre 2026. Indiquez ce que vous voulez toucher par nuit et pour le ménage : le calculateur donne le prix et les frais de ménage à afficher sur chaque plateforme, ce que chacune garde, et ce que vous économisez en direct. <strong>Sans compte, rien n’est envoyé.</strong>', ['Gratuit, sans inscription', 'Taux lus le 1er déc. 2026', 'Grille par saison', 'Gardé sur votre appareil'])}
 <noscript><p class="pr-warn">Cet outil a besoin de JavaScript.</p></noscript>
 <div class="pr-app">
+${scenarioPanel(true)}
 <section class="pr-step">
 <h2>1. Ce que vous voulez toucher</h2>
 <div class="pr-grid">
@@ -112,7 +122,7 @@ ${num('fdx', 'Réservation directe : partie fixe par paiement', '0.25', '€')}
 <section class="pr-step fp-res" aria-live="polite">
 <h2>3. Le prix à afficher sur chaque plateforme</h2>
 <div id="fp-out"></div>
-<div class="calc-actions"><button type="button" id="fp-copy">Copier le tableau</button><button type="button" id="fp-link">Copier un lien avec mes chiffres</button><button type="button" id="fp-print">Imprimer ou enregistrer en PDF</button><span id="fp-msg" role="status"></span></div>
+<div class="calc-actions"><button type="button" id="fp-copy">Copier le tableau</button><button type="button" id="fp-csv">Télécharger le CSV</button><button type="button" id="fp-link">Copier un lien avec mes chiffres</button><button type="button" id="fp-print">Imprimer ou enregistrer en PDF</button><span id="fp-msg" role="status"></span></div>
 </section>
 
 <section class="pr-step">
