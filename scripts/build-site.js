@@ -495,10 +495,10 @@ function buildHome() {
 // ── Sitemap ──────────────────────────────────────────────────────────────────
 function buildSitemap(published) {
   const latest = published.map((a) => a.date).sort().pop() || new Date().toISOString().slice(0, 10);
-  const url = (loc, lastmod, freq, prio, alt, hl = { fr: 'fr', en: 'en' }) => `  <url>
+  const url = (loc, lastmod, freq, prio, alt, hl = { fr: 'fr', en: 'en' }, image) => `  <url>
     <loc>${DOMAIN}${loc}</loc>
 ${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${freq}</changefreq>
-    <priority>${prio}</priority>${alt ? `\n    <xhtml:link rel="alternate" hreflang="${hl.fr}" href="${DOMAIN}${alt.fr}"/>\n    <xhtml:link rel="alternate" hreflang="${hl.en}" href="${DOMAIN}${alt.en}"/>` : ''}
+    <priority>${prio}</priority>${alt ? `\n    <xhtml:link rel="alternate" hreflang="${hl.fr}" href="${DOMAIN}${alt.fr}"/>\n    <xhtml:link rel="alternate" hreflang="${hl.en}" href="${DOMAIN}${alt.en}"/>` : ''}${image ? `\n    <image:image><image:loc>${DOMAIN}${image}</image:loc></image:image>` : ''}
   </url>`;
   const out = [url('/', latest, 'daily', '1.0'), url('/fr', latest, 'daily', '0.9', { fr: '/fr', en: '/en' }), url('/en', latest, 'daily', '0.9', { fr: '/fr', en: '/en' })];
   CATS.forEach((c) => ['fr', 'en'].forEach((l) => out.push(url(catPath(l, c.id), latest, 'daily', '0.7', { fr: catPath('fr', c.id), en: catPath('en', c.id) }))));
@@ -506,9 +506,12 @@ ${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${freq}</
   Object.values(PAGES).filter((pg) => pg !== PAGES.search).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], null, 'yearly', '0.3', pg))));
   const HLR = { fr: 'fr-FR', en: 'en-US' };
   out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR));
-  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => out.push(url(EX.toolPath(t, l), toolModified(t), 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR))));
-  published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), modifiedOf(a), 'monthly', '0.8')));
-  wr('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${out.join('\n')}\n</urlset>\n`);
+  EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => {
+    const picture = `/assets/img/og/tool-${t.id}-${l}.png`;
+    out.push(url(EX.toolPath(t, l), toolModified(t), 'monthly', '0.7', t.langs ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR, fs.existsSync(path.join(ROOT, picture.slice(1))) ? picture : null));
+  }));
+  published.filter((a) => !NOINDEX.includes(a.slug)).forEach((a) => out.push(url(prettyUrl(a.slug), modifiedOf(a), 'monthly', '0.8', null, undefined, imgOf(a.slug)?.big)));
+  wr('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml"\n        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${out.join('\n')}\n</urlset>\n`);
 }
 
 
