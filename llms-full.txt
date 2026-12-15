@@ -1360,10 +1360,10 @@ Some limits apply. AirDNA's figures are estimates built from its own listing dat
 URL: https://www.margebrief.com/fr/cfe-qui-paie-avant-15-decembre-2026
 Language: fr
 Published: 2026-12-07
-Updated: 2026-12-07
+Updated: 2026-12-15
 Publisher: Marge Brief
 
-En résumé : La CFE 2026 se paie au plus tard le 15 décembre pour les entreprises qui ne sont ni mensualisées ni prélevées à l'échéance, quand la cotisation est de 3 000 € ou moins. Un micro-entrepreneur est exonéré si son chiffre d'affaires de 2024 n'a pas dépassé 5 000 €. Un loueur en meublé hors résidence principale la doit au-delà de 5 000 € de recettes. Le total ajoute 1,12 % de taxe additionnelle et 1 % de frais de gestion.
+En résumé : La CFE 2026 se paie au plus tard le 15 décembre pour les entreprises qui ne sont ni mensualisées ni prélevées à l'échéance, quel que soit son montant, si un solde est dû. Le seuil de 3 000 € concerne l'acompte de juin. Un micro-entrepreneur est exonéré si son chiffre d'affaires de 2024 n'a pas dépassé 5 000 €. Un loueur en meublé hors résidence principale la doit au-delà de 5 000 € de recettes. Le total ajoute 1,12 % de taxe additionnelle et 1 % de frais de gestion.
 
 ## Micro-entrepreneur ou loueur en meublé : qui paie
 Un micro-entrepreneur n'a pas besoin de local pour devoir la CFE : une activité exercée à domicile ou chez ses clients suffit. En revanche, il existe une exonération fondée sur le chiffre d'affaires. Pour savoir si la CFE est due, la règle regarde l'avant-dernière année, appelée N-2. Pour la CFE 2026, c'est donc le chiffre d'affaires hors taxes de 2024 qui compte. S'il n'a pas dépassé 5 000 €, l'entreprise ne paie pas. Pour une activité créée en 2025, c'est le chiffre d'affaires de sa première année qui sert, recalculé sur douze mois au prorata du temps d'exploitation si besoin.
@@ -1389,7 +1389,7 @@ Pour refaire le calcul avec votre avis, la formule s'écrit ainsi : total = (CFE
 Un micro-entrepreneur dont le chiffre d'affaires dépasse 5 000 € mais reste faible peut aussi se voir appliquer une cotisation minimum. La fiche officielle donne pour 2026 une fourchette de 250 € à 597 € pour les entreprises dont le chiffre d'affaires de N-2 ne dépasse pas 10 000 €, selon la commune. Ce minimum ne joue que lorsque l'exonération de 5 000 € ne s'applique pas.
 
 ## Trouver l'avis et payer en ligne
-L'avis de CFE n'est pas envoyé par la poste. Il est dématérialisé et se trouve dans le compte fiscal en ligne de l'entreprise, sur service-public.fr. Il indique le montant et le délai à respecter. Ne rien recevoir par courrier ne change donc pas l'obligation : il faut aller le chercher dans le compte. Le paiement se fait en ligne, par télérèglement, depuis l'espace professionnel sur impots.gouv.fr.
+L'avis de CFE n'est pas envoyé par la poste. Il est dématérialisé et se trouve dans l'espace professionnel de l'entreprise sur impots.gouv.fr, rubrique « Consulter » puis « Avis CFE ». Il indique le montant et le délai à respecter. Ne rien recevoir par courrier ne change donc pas l'obligation : il faut aller le chercher dans le compte. Le paiement se fait en ligne, par télérèglement, depuis l'espace professionnel sur impots.gouv.fr.
 Pour vérifier en quelques minutes, il suffit de trois questions. Votre CFE est-elle prélevée à l'échéance ? Si oui, rien à faire le 15 décembre. Votre avis indique-t-il un montant ? Si oui, notez le délai qu'il donne, même s'il diffère du 15 décembre. Êtes-vous dans la première année d'activité ? Si oui, l'exonération suppose la déclaration 1447-C-SD, traitée plus bas.
 
 ## Une entreprise créée cette année
@@ -1403,6 +1403,8 @@ Une micro-entreprise est exonérée de CFE pendant sa première année d'activit
 - Les dates : elles ont été lues le 7 décembre 2026 sur le calendrier fiscal et sur les fiches service-public. Une mise à jour reste possible.
 
 ## Sources
+
+- Consulter et payer l’avis CFE (https://www.impots.gouv.fr/professionnel/questions/comment-puis-je-acceder-mon-avis-de-cfe-et-le-payer) — impots.gouv.fr (lu le 15 déc. 2026)
 
 - Calendrier fiscal, décembre 2026 (CFE et/ou IFER, solde) (https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-12) — impots.gouv.fr (lu le 7 déc. 2026), 2026-12
 
