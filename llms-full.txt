@@ -1581,26 +1581,26 @@ An hour a month is enough: search your company name on LinkedIn, open posts by e
 URL: https://www.margebrief.com/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027
 Language: fr
 Published: 2026-12-05
-Updated: 2026-12-05
+Updated: 2026-12-15
 Publisher: Marge Brief
 
-En résumé : La réception des factures électroniques est obligatoire depuis le 1er septembre 2026 et le Gouvernement a seulement promis de ne pas sanctionner avant fin 2026. L'émission arrive le 1er septembre 2027 pour les TPE et micro-entreprises, avec une amende de 50 € par facture plafonnée à 15 000 € par an. Les amendements votés en novembre pour exempter PME et micro sont tombés le 4 novembre.
+En résumé : La réception des factures électroniques s'applique depuis le 1er septembre 2026 ; l'émission et l'e-reporting concernent les PME et micro-entreprises à partir du 1er septembre 2027. La DGFiP précise que les sanctions de démarrage ne sont pas automatiques en cas de difficulté réelle, documentée et corrigée. Les montants légaux restent applicables aux manquements constatés.
 
-Il reste 26 jours. Le 31 décembre 2026 s'arrête la seule protection dont disposent les artisans qui n'ont pas encore de plateforme agréée : une promesse du Gouvernement de ne pas sanctionner, qui n'a jamais été inscrite dans la loi. Le 1er janvier, la procédure prévue par le code général des impôts redevient applicable telle qu'elle est écrite : mise en demeure, trois mois de délai, puis 500 €.
+La réception des factures électroniques est déjà obligatoire depuis le 1er septembre 2026. Il faut donc choisir une plateforme agréée et conserver la trace des démarches de mise en conformité. Le guide pratique publié par la DGFiP précise qu'une difficulté réelle, documentée et suivie d'actions correctives ne donne pas lieu à une sanction immédiate et automatique pendant le démarrage. Il ne suspend pas l'obligation ni ne garantit une exemption à toute entreprise non équipée.
 
-Ceux qui attendaient un report n'ont plus de raison d'y croire : l'Assemblée l'a voté puis perdu le 4 novembre, le Sénat l'a refusé le 28. L'échéancier qui suit va du plus urgent au plus lointain, avec le coût de chaque retard.
+Les débats du budget 2027 ont envisagé des exceptions, mais les amendements cités ci-dessous ne suffisent pas à modifier le droit en vigueur. Voici le calendrier et les sanctions prévues, à distinguer de leur application au cas par cas.
 
-## 31 décembre 2026 : fin d'une promesse qui n'était pas dans la loi
+## Réception déjà obligatoire : que dit la DGFiP sur les sanctions de démarrage ?
 
 La facturation électronique, au sens de la réforme, n'est pas un PDF envoyé par e-mail. C'est une facture au format structuré, échangée entre deux plateformes agréées (PA) : des opérateurs privés, immatriculés par l'administration, qui transmettent les factures et en envoient les données au fisc. Selon LégiFiscal (5 novembre 2026), il en existe actuellement plus de 150, le plus souvent payantes, depuis que l'État a renoncé en octobre 2024 à son portail public gratuit.
 
-La première étape est déjà en vigueur : depuis le 1er septembre 2026, chaque entreprise assujettie doit être capable de recevoir ses factures par une PA. Pour un plombier en micro-entreprise, cela vise les factures de son grossiste, de son assureur ou de son loueur d'utilitaire. Le Gouvernement, par la voix du ministre délégué David Amiel, a demandé qu'aucune sanction ne soit prononcée d'ici la fin de 2026. LegalVision et LégiFiscal soulignent tous deux que cet engagement est politique : il ne modifie pas le code général des impôts et n'est pas opposable à l'administration.
+La première étape est déjà en vigueur : depuis le 1er septembre 2026, chaque entreprise assujettie doit être capable de recevoir ses factures par une PA. Pour un plombier en micro-entreprise, cela vise les factures de son grossiste, de son assureur ou de son loueur d'utilitaire. Le guide pratique de la DGFiP distingue les difficultés réelles, documentées et corrigées de l'inertie, de l'évitement ou d'un refus durable de se mettre en conformité. Il indique que les sanctions ne sont pas appliquées de manière immédiate et automatique à une entreprise engagée dans une trajectoire sérieuse de correction. Cette approche ne reporte pas l'obligation.
 
-L'engagement expire dans moins de quatre semaines. La sanction prévue pour l'absence de plateforme n'est pas immédiate : la loi prévoit d'abord une mise en demeure de trois mois. C'est donc le premier risque daté, bien avant l'échéance d'émission de septembre 2027.
+L'absence de plateforme expose à la procédure légale de mise en demeure et aux sanctions prévues si la situation persiste. Documentez les difficultés techniques, les échanges avec votre plateforme et les corrections effectuées ; ne supposez pas qu'un changement de date entraîne mécaniquement une amende.
 
 ## 50 € par facture, plafond à 15 000 € : le plombier, l'électricien et l'entreprise de rénovation
 
-Le barème vient de l'article 123 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, résumé par Service-Public Entreprendre. Trois amendes distinctes coexistent, et une première infraction régularisée spontanément ou dans les 30 jours suivant la demande de l'administration n'est pas sanctionnée.
+Le barème vient de l'article 123 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, résumé par Service-Public Entreprendre. Trois sanctions distinctes coexistent. La dispense prévue pour une première infraction réparée rapidement concerne certaines amendes, notamment l'émission et l'e-reporting ; elle ne figure pas dans le texte applicable à l'absence de plateforme de réception, qui suit sa procédure de mise en demeure.
 
 | Manquement | Amende | Plafond annuel | Avant la loi de finances 2026 |
 
@@ -1620,9 +1620,9 @@ Prenons un plombier, un électricien et une entreprise de rénovation imaginaire
 
 | Entreprise de rénovation, 60 factures B2B par mois | 720 | 36 000 € | 15 000 € | 10 800 € |
 
-Le plafond de 15 000 € est atteint dès 300 factures dans l'année, soit 25 par mois. Au-delà, le volume ne change plus rien : une petite entreprise de rénovation risque autant qu'un groupe. Pour l'absence de plateforme, si une mise en demeure arrivait en janvier 2027, la suite serait 500 € en avril, 1 000 € en juillet, 1 000 € en octobre et 1 000 € en janvier 2028 : 3 500 € sur douze mois, sans plafond annoncé. Pour l'e-reporting, 12 transmissions manquées coûtent 6 000 € ; à 30, le plafond de 15 000 € est atteint.
+Le plafond de 15 000 € est atteint dès 300 factures dans l'année, soit 25 par mois. Au-delà, le volume ne change plus rien : une petite entreprise de rénovation risque autant qu'un groupe. Pour l'absence de plateforme, une mise en demeure hypothétique en janvier 2027 pourrait conduire, si le manquement persistait et si les conditions légales étaient réunies, à 500 € puis à des sanctions de 1 000 € par période de trois mois ; ce scénario n'est ni une prévision de contrôle ni une sanction automatique. Pour l'e-reporting, 12 transmissions manquées coûtent 6 000 € ; à 30, le plafond de 15 000 € est atteint.
 
-Pour votre cas : amende annuelle = min(nombre de factures B2B de l'année × 50 € ; 15 000 €). Comparez le résultat au prix annuel de l'abonnement que vous propose votre logiciel de facturation ou votre banque : c'est l'écart entre les deux qui doit décider du calendrier, pas la date limite.
+Pour illustrer le plafond légal en cas de manquements constatés : montant théorique = min(nombre de factures B2B concernées × 50 € ; 15 000 €). Ce calcul ne prédit pas une sanction réelle : les conditions, la régularisation et l'appréciation de l'administration comptent. Comparez surtout les offres de plateforme selon vos besoins et commencez la mise en conformité.
 
 ## Moratoire voté le 3 novembre, perdu le 4, refusé au Sénat le 28
 
@@ -1632,9 +1632,9 @@ Deux mois après l'entrée en vigueur de la réception obligatoire, la réforme 
 
 - Amendements identiques I-1729 et I-2894 (Droite républicaine) : plus ciblés, ils dispensaient à partir du 1er janvier 2027 les « non-assujettis » de fait de recevoir leurs factures par une plateforme. LégiFiscal cite d'abord les micro-entrepreneurs et artisans en franchise en base de TVA, qui doivent s'équiper pour recevoir des factures dont ils ne déduisent aucune TVA. Le fournisseur aurait alors transmis lui-même les données de la facture à l'administration.
 
-Le 4 novembre 2026, l'Assemblée a rejeté la première partie du budget par 458 voix contre 0. Tous les amendements adoptés depuis le 13 octobre sont tombés avec elle, ces trois-là compris. Au Sénat, les mêmes demandes sont revenues et ont échoué : en séance le samedi 28 novembre 2026, les sénateurs ont rejeté tous les amendements sur la facturation électronique, qu'ils excluent les factures de moins de 250 € ou 150 €, les entreprises sous 85 000 € ou 150 000 € de chiffre d'affaires, celles en franchise en base de TVA (amendement I-1385 rect.), ou qu'ils instaurent un moratoire pour les TPE-PME (I-2737) (compte rendu analytique du Sénat ; Clubic, 1er décembre). Le Sénat a ensuite adopté le volet recettes du budget par 194 voix contre 119 ; le vote solennel sur l'ensemble est prévu le 9 décembre 2026, puis la commission mixte paritaire. Un report ne pourrait plus venir que d'un amendement du Gouvernement ou de la commission mixte paritaire, ce qu'aucune annonce ne laisse prévoir au 5 décembre.
+Le 4 novembre 2026, l'Assemblée a rejeté la première partie du budget par 458 voix contre 0. Tous les amendements adoptés depuis le 13 octobre sont tombés avec elle, ces trois-là compris. Au Sénat, les mêmes demandes sont revenues et ont échoué : en séance le samedi 28 novembre 2026, les sénateurs ont rejeté tous les amendements sur la facturation électronique, qu'ils excluent les factures de moins de 250 € ou 150 €, les entreprises sous 85 000 € ou 150 000 € de chiffre d'affaires, celles en franchise en base de TVA (amendement I-1385 rect.), ou qu'ils instaurent un moratoire pour les TPE-PME (I-2737) (compte rendu analytique du Sénat ; Clubic, 1er décembre). Le Sénat a ensuite adopté le volet recettes du budget par 194 voix contre 119. Le sort final d'un éventuel changement doit être vérifié dans la loi de finances publiée, et non déduit du seul vote d'un amendement ou d'un calendrier annoncé début décembre.
 
-Pour un artisan, la conséquence de cette séquence est simple : au 5 décembre 2026, rien n'a changé dans la loi. Préparer son entreprise en pariant sur un report revient à miser sur un texte qui n'existe pas encore.
+À la date de vérification du 15 décembre 2026, les règles officielles consultées maintiennent le calendrier de réception et d'émission. Préparer son entreprise en pariant sur un report revient à miser sur un texte qui n'existe pas encore.
 
 ## Micro-entrepreneur en franchise de TVA : êtes-vous vraiment concerné ?
 
@@ -1652,7 +1652,7 @@ Dans les deux cas, la réception s'applique déjà : vos fournisseurs assujettis
 
 Comptez vos factures adressées à des entreprises sur un mois normal. Ce chiffre dit ce qui presse.
 
-- Si vous n'avez encore aucune plateforme : choisissez-en une avant la fin de l'année, même la plus simple. C'est la seule obligation déjà applicable, et la sanction démarre par une mise en demeure qui laisse trois mois, pas davantage.
+- Si vous n'avez encore aucune plateforme : choisissez une plateforme agréée dès maintenant et documentez vos démarches. L'obligation de réception s'applique déjà ; la procédure légale commence par une mise en demeure de trois mois si l'administration constate le manquement.
 
 - Si vous émettez plus de 25 factures B2B par mois : vous atteignez le plafond de 15 000 € en cas d'erreur systématique. Faites un essai d'émission électronique sur quelques factures bien avant septembre 2027, pour repérer ce qui bloque (fiches clients incomplètes, devis convertis à la main).
 
@@ -1664,9 +1664,9 @@ Avant de signer, posez ces six questions à chaque plateforme : prix annuel tout
 
 ## Commission mixte paritaire, contrôles, prix : trois inconnues
 
-Trois points restent ouverts au 5 décembre 2026. D'abord le projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, mais la commission mixte paritaire de décembre pourrait encore modifier le texte, et cet article sera mis à jour si c'est le cas. Ensuite la pratique de l'administration après le 1er janvier 2027 : la loi fixe des montants, pas la fréquence des contrôles. Enfin le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
+Trois points demandent encore une vérification au 15 décembre 2026. D'abord le projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, mais la commission mixte paritaire de décembre pourrait encore modifier le texte, et cet article sera mis à jour si c'est le cas. Ensuite la pratique des contrôles : le guide de la DGFiP décrit une appréciation des difficultés réelles et documentées, sans calendrier de contrôle garanti. Enfin le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
 
-Prochaine date à surveiller : le vote solennel du Sénat le 9 décembre, puis la commission mixte paritaire. D'ici là, la seule démarche qui ne peut pas attendre janvier est le choix d'une plateforme de réception ; l'essai d'émission peut se faire au premier trimestre 2027. Information générale, pas un conseil juridique ou fiscal : votre expert-comptable ou votre chambre de métiers peut confirmer votre cas.
+Suivez la version définitivement adoptée du budget 2027 avant de conclure à un report ou à une exemption. Choisissez une plateforme de réception dès maintenant et préparez l'émission avant septembre 2027. Information générale, pas un conseil juridique ou fiscal : votre expert-comptable ou votre chambre de métiers peut confirmer votre cas.
 
 ---
 
