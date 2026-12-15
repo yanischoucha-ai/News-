@@ -23,6 +23,15 @@ const wr = (p, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursiv
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const prettyUrl = (slug) => slug.replace(/\.html$/, '');
 const catById = (id) => CATS.find((c) => c.id === id) || CATS[0];
+const BUDGET_REVIEW = new Set([
+  '/fr/loi-le-meur-2026-regles-hotes-airbnb-amortissement-lmnp.html',
+  '/fr/augmenter-prix-micro-entreprise-seuil-tva-2026.html',
+  '/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale.html',
+  '/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027.html',
+  '/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.html',
+  '/fr/conciergerie-airbnb-ou-seul-seuil-euros-par-heure-2026.html',
+  '/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026.html',
+]);
 
 // ── Images d'illustration (assets/data/images.json, photos libres de droits créditées) ──
 const IMAGES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/images.json'), 'utf8')); } catch (e) { return {}; } })();
@@ -408,6 +417,11 @@ function processArticle(file, lang) {
   }
   // photo d'illustration + og:image (assets/data/images.json)
   const slug = '/' + lang + '/' + path.basename(file);
+  if (BUDGET_REVIEW.has(slug)) {
+    const note = `<aside class="article-legislative-update"><strong>Point de procédure · 15 décembre 2026</strong><p>Le Sénat a adopté son projet de budget le 9 décembre, puis <a href="https://www.senat.fr/cra/s20261210/s20261210_1.html">la commission mixte paritaire a échoué</a>. Le gouvernement a engagé le 49.3 sur l’ensemble du texte en nouvelle lecture le 14 décembre ; les motions de censure sont annoncées pour le 16. Les mesures du budget évoquées dans cet article restent à vérifier dans le texte définitif avant toute décision. <a href="https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi-de-finances-pour-2027-nouvelle-lecture">Suivre la procédure à l’Assemblée nationale</a>.</p></aside>`;
+    html = setBlock(html, 'BUDGET', note, (h, b) => h.replace(/(<div class="article-summary">[\s\S]*?<\/div>)/, (m) => `${m}\n${b}`));
+    html = html.replace(/"dateModified":"\d{4}-\d{2}-\d{2}"/, '"dateModified":"2026-12-15"');
+  }
   const im = imgOf(slug);
   if (im) {
     const fig = `<figure class="article-hero"><img src="${im.big}"${im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${creditHtml(im, lang)}</figcaption></figure>`;
@@ -416,11 +430,9 @@ function processArticle(file, lang) {
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));
   }
   const pcx = SLUG_CAT[slug];
-  if (pcx) { const tl = EX.toolsFor(lang).find((t) => (t.articles || []).includes(slug)) || ARTICLE_LINKS.suggestedTool(slug, lang, EX.toolsFor(lang)) || EX.toolsFor(lang).find((t) => html.replace(/<!--S:TOOLBOX-->[\s\S]*?<!--\/S:TOOLBOX-->/, '').includes(`href="${EX.toolPath(t, lang)}"`)); // pas d'outil par défaut hors sujet (5 déc. 2026)
-    // Réponse d'action en tête d'article (GEO) : la phrase que les IA et Google peuvent reprendre, avec l'outil qui fait le calcul.
-    if (!tl) html = html.replace(/\s*<!--S:TOOLTOP-->[\s\S]*?<!--\/S:TOOLTOP-->/, '');
-    if (tl) { const sh = (TUI.SHORT && TUI.SHORT[tl.id] && TUI.SHORT[tl.id][lang]) || [tl[lang].title, tl[lang].desc]; const top = `<p class="article-tooltop">${lang === 'fr' ? 'Pour le faire avec vos chiffres' : 'To do it with your own numbers'} : <a href="${EX.toolPath(tl, lang)}">${esc(sh[0])}</a>, ${lang === 'fr' ? 'outil gratuit et sans compte' : 'a free tool, no signup'}. ${esc(sh[1])}</p>`; html = setBlock(html, 'TOOLTOP', top, (h, bb) => h.replace(/(<div class="article-summary">[\s\S]*?<\/div>)/, (m) => `${m}\n${bb}`)); }
-    if (!tl) html = html.replace(/\s*<!--S:TOOLBOX-->[\s\S]*?<!--\/S:TOOLBOX-->/, ''); if (tl) { const box = `<aside class="article-tool"><a href="${EX.toolPath(tl, lang)}">${TUI.icon(tl.id, 'tl-ico')}<span><small>${lang === 'fr' ? 'Outil gratuit · à refaire avec vos chiffres' : 'Free tool · run it with your numbers'}</small><strong>${esc(tl[lang].title)}</strong><span class="tl-go">${lang === 'fr' ? 'Ouvrir l’outil' : 'Open the tool'}</span></span></a></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
+  if (pcx) { const tl = ARTICLE_LINKS.suggestedTool(slug, lang, EX.toolsFor(lang));
+    html = html.replace(/\s*<!--S:TOOLTOP-->[\s\S]*?<!--\/S:TOOLTOP-->/, '');
+    if (!tl) html = html.replace(/\s*<!--S:TOOLBOX-->[\s\S]*?<!--\/S:TOOLBOX-->/, ''); if (tl) { const box = `<aside class="article-tool"><h2>${lang === 'fr' ? 'Outil utile pour ce sujet' : 'Tool for this topic'}</h2><a href="${EX.toolPath(tl, lang)}">${TUI.icon(tl.id, 'tl-ico')}<span><small>${lang === 'fr' ? 'Gratuit · sans compte' : 'Free · no signup'}</small><strong>${esc(tl[lang].title)}</strong><span class="tl-go">${lang === 'fr' ? 'Ouvrir l’outil' : 'Open the tool'}</span></span></a></aside>`; html = setBlock(html, 'TOOLBOX', box, (h, b) => h.replace(/(<section class="article-sources"|<h2[^>]*>(?:Sources|Sources et références)<\/h2>)/, (m) => `${b}\n${m}`)); } }
   if (/<meta name="robots"[^>]*>/.test(html)) html = html.replace(/<meta name="robots" content="index, follow[^"]*">/, `<meta name="robots" content="${ROBOTS}">`);
   else html = html.replace('</head>', `  <meta name="robots" content="${ROBOTS}">\n</head>`);
   if (!html.includes('application/rss+xml')) html = html.replace('</head>', `  ${feedLink(lang)}\n</head>`);
@@ -435,9 +447,9 @@ function processArticle(file, lang) {
     const stop = new Set(['airbnb','saas','short','rental','location','calcul','2026','2027','avec','pour','from','that','votre','their','about','before','after','comment','combien','quelle','quels','which','guide','cette','these','quelle','entre','using','business']);
     const tokens = (a) => new Set(normalize(a.title).filter((w) => !stop.has(w)));
     const subject = tokens(same[at]);
-    const srcTool = EX.toolsFor(lang).find((t) => (t.articles || []).includes(slug)) || ARTICLE_LINKS.suggestedTool(slug, lang, EX.toolsFor(lang));
+    const srcTool = ARTICLE_LINKS.suggestedTool(slug, lang, EX.toolsFor(lang));
     const next = same.filter((a) => a.slug !== slug).map((a) => {
-      const theirTool = EX.toolsFor(lang).find((t) => (t.articles || []).includes(a.slug)) || ARTICLE_LINKS.suggestedTool(a.slug, lang, EX.toolsFor(lang));
+      const theirTool = ARTICLE_LINKS.suggestedTool(a.slug, lang, EX.toolsFor(lang));
       const overlap = [...tokens(a)].filter((w) => subject.has(w)).length;
       return { article: a, score: overlap * 2 + (srcTool && theirTool && srcTool.id === theirTool.id ? 4 : 0) };
     }).sort((a,b) => b.score - a.score || b.article.date.localeCompare(a.article.date)).slice(0,3).map((x) => x.article);
@@ -446,7 +458,7 @@ function processArticle(file, lang) {
   }
   const dm = (html.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/) || [])[1];
   html = html.replace(/<span class="article-updated">[^<]*<\/span>\s*/, '');
-  if (dm) html = html.replace(/(<span class="article-date">[^<]*<\/span>)/, `$1\n          <span class="article-updated">${lang === 'fr' ? 'Mis à jour et vérifié le' : 'Updated and verified'} ${fmt(dm, lang)}</span>`);
+  if (dm) html = html.replace(/(<span class="article-date">[^<]*<\/span>)/, `$1\n          <span class="article-updated">${lang === 'fr' ? 'Mis à jour le' : 'Updated'} ${fmt(dm, lang)}</span>`);
   // Signature et barre de partage (WhatsApp, LinkedIn, e-mail, copie ; partage natif du téléphone via article.js)
   {
     const fr = lang === 'fr'; const url = DOMAIN + prettyUrl(slug);
@@ -654,13 +666,9 @@ function buildTool(t, lang, listed) {
   const c = t[lang]; const urlPath = EX.toolPath(t, lang);
   const alt = t.langs || t.translated === false ? { fr: lang === 'fr' ? urlPath : TOOL_HOME('fr'), en: lang === 'en' ? urlPath : TOOL_HOME('en') } : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') };
   const mine = listed.filter((a) => a.lang === lang);
-  const picked = mine.filter((a) => (t.articles || []).includes(a.slug));
-  const candidates = mine.filter((a) => a.cat === (t.cat || t.id) && !picked.includes(a)).map((a) => ({
-    article:a,
-    relevant: ARTICLE_LINKS.suggestedTool(a.slug, lang, EX.toolsFor(lang))?.id === t.id
-  }));
-  const related = [...picked, ...candidates.sort((a,b) => Number(b.relevant) - Number(a.relevant) || b.article.date.localeCompare(a.article.date)).map(x => x.article)]
-    .slice(0,5).map((a) => ({ url: prettyUrl(a.slug), title: esc(a.title) }));
+  const related = mine.filter((a) => ARTICLE_LINKS.suggestedTool(a.slug, lang, EX.toolsFor(lang))?.id === t.id)
+    .sort((a,b) => b.date.localeCompare(a.date)).slice(0,4)
+    .map((a) => ({ url: prettyUrl(a.slug), title: esc(a.title) }));
   const seo = EX.SEO[t.id][lang];
   const extraLd = [
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: seo.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
