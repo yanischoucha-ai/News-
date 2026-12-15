@@ -47,7 +47,7 @@
     h += '<p>' + eur(pn.total) + ' × ' + nights + ' nuit' + (nights > 1 ? 's' : '') + ' × ' + adults + ' adulte' + (adults > 1 ? 's' : '') + ' = <strong>' + eur(total) + '</strong>' + (n('minors') ? (n('minors') > 1 ? ' (les ' + n('minors') + ' mineurs sont exonérés).' : ' (le mineur est exonéré).') : '.') + ' À indiquer sur une ligne séparée du loyer, sauf si la plateforme la collecte déjà.</p>';
     out.innerHTML = h;
     var rows = ['1', '2', '3', '4', '5'].map(function (c) { var pc = perNight(c === cat ? b : MAX[c]).total, t = r2(pc * nights * adults); return '<tr><th scope="row">' + LAB[c] + '</th><td>' + eur(pc) + '</td><td>' + eur(t) + '</td><td>' + (nc ? (t < total ? '− ' + eur(total - t) : '+ ' + eur(t - total)) : '') + '</td></tr>'; });
-    $('cmp').innerHTML = '<table class="calc-table"><tr><th>Classement</th><th>Par adulte et par nuit</th><th>Pour ce séjour</th><th>' + (nc ? 'Écart avec non classé' : '') + '</th></tr>' + rows.join('') + '</table><p class="calc-small">' + (paris ? 'Tarifs de Paris 2026 (maximums du barème national).' : 'Maximums du barème national 2026 : votre commune peut voter moins.') + ' Mêmes taxes additionnelles que ci-dessus.</p>';
+    $('cmp').innerHTML = '<table class="calc-table"><tr><th>Classement</th><th>Par adulte et par nuit</th><th>Pour ce séjour</th><th>' + (nc ? 'Écart avec non classé' : '') + '</th></tr>' + rows.join('') + '</table><p class="calc-small">' + (paris ? 'Tarifs de Paris 2026 et 2027 annoncés par la Ville, sous réserve de modification législative.' : 'Maximums nationaux 2026 et 2027, et non tarifs votés par votre commune : comparaison indicative seulement.') + ' Mêmes taxes additionnelles que ci-dessus.</p>';
     save();
   }
   function save() { try { var o = {}; IDS.forEach(function (k) { var e = $(k); o[k] = e.type === 'checkbox' ? e.checked : e.value; }); localStorage.setItem(K, JSON.stringify(o)); } catch (e) { } }
@@ -72,5 +72,12 @@
     var u = location.origin + location.pathname + '?' + p; navigator.clipboard.writeText(u).then(function () { $('msg').textContent = 'Lien copié'; }, function () { $('msg').textContent = u; });
   });
   $('print').addEventListener('click', function () { window.print(); });
+  window.MargeTaxeSejour = { snapshot: function () {
+    var nights = n('nights'), adults = n('adults'), minors = n('minors'), base = baseFor($('cat').value);
+    if (!nights || !adults || !base || !Number.isInteger(nights) || !Number.isInteger(adults) || !Number.isInteger(minors)) return null;
+    var per = perNight(base);
+    return { zone: $('zone').value, category: $('cat').value, nights: nights, adults: adults, minors: minors,
+      base: base, additions: r2(per.total - base), perNight: per.total, total: r2(per.total * nights * adults) };
+  } };
   load(); show();
 })();

@@ -1959,7 +1959,7 @@ If that list shows fewer than a handful of posts earning non-branded clicks, the
 URL: https://www.margebrief.com/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale
 Language: fr
 Published: 2026-12-04
-Updated: 2026-12-04
+Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : Le barème national de la taxe de séjour publié pour 2027 est identique à celui de 2026 : l’inflation retenue (0,9 %) est trop faible pour faire bouger des limites arrondies au dixième d’euro. Les hausses viendront des communes qui remontent leurs tarifs, comme Avignon (de 1,60 € à 1,70 € en 3 étoiles), et peut-être d’une surtaxe régionale de 30 % au plus votée par le Sénat le 28 novembre 2026, qui n’est pas encore une loi.
@@ -1996,7 +1996,7 @@ Exemple réel : le conseil municipal d’Avignon a voté le 30 juin 2026 de port
 | 2 étoiles | 1,10 € | 1,10 € | 0 |
 | Non classé | 5 % du coût de la nuitée, plafonné à 3,60 € avant la part départementale | selon le prix |
 Calculs faits avec chaque part arrondie au centime, comme dans les tableaux officiels. Le barème national est figé, mais un meublé 3 étoiles à Avignon facturera quand même 6 % de taxe de séjour en plus en 2027.
-Pour connaître le tarif 2027 de votre commune, utilisez le simulateur officiel de la DGFiP (https://taxesejour.impots.gouv.fr/DTS_WEB/FR/), qui donne aussi les taxes additionnelles applicables. À Paris, les tarifs 2026 sont déjà aux plafonds nationaux (15,93 € au total pour un palace, taxes additionnelles comprises, selon Service-Public (https://www.service-public.gouv.fr/particuliers/actualites/A17929)) ; au 4 décembre, nous n’avons pas trouvé de nouvelle grille parisienne pour 2027.
+Pour connaître le tarif 2027 de votre commune, utilisez le simulateur officiel de la DGFiP (https://taxesejour.impots.gouv.fr/DTS_WEB/FR/), qui donne aussi les taxes additionnelles applicables. À Paris, les tarifs 2026 sont déjà aux plafonds nationaux (15,93 € au total pour un palace, taxes additionnelles comprises, selon Service-Public (https://www.service-public.gouv.fr/particuliers/actualites/A17929)). La Ville de Paris annonce la même grille pour 2027 (https://taxedesejour.paris.fr/), sous réserve de modification législative ultérieure. Pour une réservation directe, déclarez les personnes exonérées et rapprochez chaque mois les montants réellement collectés ; le reversement à Paris se fait ensuite par trimestre selon les modalités de la Ville.
 
 ## La surtaxe régionale de 30 % votée par le Sénat : ce qu’elle ajouterait
 Le 28 novembre 2026, pendant l’examen du projet de loi de finances pour 2027, le Sénat a adopté l’amendement n° I-1799 (https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1799.html) de la sénatrice Anne-Sophie Patru et un amendement identique. Ils permettent aux conseils régionaux « qui le souhaitent » de créer une taxe additionnelle à la taxe de séjour, pour financer les transports régionaux. Le texte prévoyait 50 % au plus ; un sous-amendement de Bernard Delcros, adopté en premier, a ramené ce maximum à 30 %, selon le compte rendu de la séance (https://www.senat.fr/cra/s20261128/s20261128.pdf).
@@ -2012,7 +2012,7 @@ Un séjour de 3 nuits pour 2 adultes et 1 enfant, à 450 € hors taxes pour tou
 - À facturer : 2,75 € × 3 nuits × 2 adultes = 16,50 €. Le mineur est exonéré.
 - Si la région votait une surtaxe à 30 % : 0,75 € de plus par adulte et par nuit, soit 21,00 € pour le séjour.
 Le même séjour dans un meublé classé 3 étoiles coûterait 11,22 € de taxe en 2027 (1,87 € × 6). Plus votre nuitée est chère, plus le classement fait baisser la note : à 900 € les 3 nuits, le non classé atteint le plafond et paie 23,76 €, plus du double du 3 étoiles.
-Refaites ce calcul avec votre commune et vos prix dans notre calculateur de taxe de séjour, qui applique le barème, le plafond, les mineurs et les taxes additionnelles, et simule la surtaxe régionale.
+Refaites ce calcul avec votre commune et vos prix dans notre calculateur de taxe de séjour. Il applique le barème, le plafond, les mineurs et les taxes additionnelles ; il permet aussi de suivre les réservations mois par mois, de séparer la collecte par l’hôte et par la plateforme, puis d’exporter un CSV. Vérifiez toujours les montants réellement prélevés avant votre déclaration.
 
 ## Que faire avant le 1er janvier 2027
 

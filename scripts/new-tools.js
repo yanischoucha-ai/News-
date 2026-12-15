@@ -11,19 +11,19 @@ const src = (list) => `<h2>Sources</h2><ul>${list.map(([u, t]) => `<li><a href="
 // ── Taxe de séjour (France) ──
 function sejour() {
   return `<main class="s-page s-tool pr-tool ts-tool" data-lang="fr">
-${head('sejour', 'fr', 'Calculateur de taxe de séjour 2026 et 2027 : meublé non classé, classé, Airbnb, chambre d’hôtes', 'Combien facturer de taxe de séjour à vos voyageurs ? Choisissez votre commune (Paris est préréglée) et votre hébergement, entrez le séjour : le calculateur applique le barème national, identique en 2026 et en 2027, le pourcentage des meublés non classés avec son plafond, les taxes additionnelles, et l’exonération des mineurs. Il montre aussi ce que vous factureriez si votre meublé était classé. <strong>Gratuit, sans compte, rien n’est envoyé.</strong>')}
+${head('sejour', 'fr', 'Calculateur de taxe de séjour 2026 et 2027 : meublé non classé, classé, Airbnb, chambre d’hôtes', 'Combien facturer de taxe de séjour à vos voyageurs ? Paris est préréglée ; ailleurs, renseignez les tarifs votés par votre commune. Le calculateur applique le pourcentage des meublés non classés avec son plafond, les taxes additionnelles et l’exonération des mineurs. Comparez un classement puis suivez vos réservations mois par mois, avec export CSV. <strong>Gratuit, sans compte, rien n’est envoyé.</strong>')}
 <noscript><p class="pr-warn">Cet outil a besoin de JavaScript.</p></noscript>
 <div class="pr-app">
 <section class="pr-step">
 <h2>1. Votre commune et votre hébergement</h2>
 <div class="pr-grid">
-${sel('ts', 'zone', 'Commune', [['paris', 'Paris (tarifs 2026 préréglés)', 1], ['autre', 'Autre commune (tarifs à vérifier)']])}
+${sel('ts', 'zone', 'Commune', [['paris', 'Paris (tarifs 2026 et 2027 préréglés)', 1], ['autre', 'Autre commune (tarifs à renseigner)']])}
 ${sel('ts', 'cat', 'Hébergement', [['nc', 'Meublé non classé ou en attente de classement', 1], ['1', 'Meublé, hôtel ou résidence 1 étoile'], ['2', 'Meublé, hôtel ou résidence 2 étoiles'], ['3', 'Meublé, hôtel ou résidence 3 étoiles'], ['4', 'Meublé, hôtel ou résidence 4 étoiles'], ['5', 'Meublé, hôtel ou résidence 5 étoiles'], ['p', 'Palace'], ['ch', 'Chambre d’hôtes']])}
 <div class="s-field ts-nc"><label for="ts-rate">Taux voté par la commune pour les non classés</label><span class="tk-in"><input id="ts-rate" type="number" inputmode="decimal" min="1" max="5" step="0.1" value="5"><span class="tk-u" aria-hidden="true">%</span></span><small>Entre 1 % et 5 % selon la commune.</small></div>
 ${num('ts', 'cap', 'Plafond par personne et par nuit (tarif le plus élevé voté par la commune)', '4.90', '€', ' step="0.01"').replace('</div>', '<small>4,90 € à Paris en 2026 (tarif palace), souvent moins ailleurs.</small></div>').replace('class="s-field"', 'class="s-field ts-nc"')}
 ${num('ts', 'tarif', 'Tarif de la commune pour cette catégorie, par personne et par nuit', '1.70', '€', ' step="0.01"').replace('class="s-field"', 'class="s-field ts-cl"')}
 </div>
-<p class="s-form-note ts-other" hidden>Les tarifs affichés sont les maximums du barème national 2026. Remplacez-les par ceux de votre commune, que donne le simulateur officiel <a href="https://taxesejour.impots.gouv.fr/DTS_WEB/FR/" rel="noopener">taxesejour.impots.gouv.fr</a> (tarifs et taxes additionnelles par commune).</p>
+<p class="s-form-note ts-other" hidden>Les tarifs affichés sont des maximums nationaux, pas les tarifs de votre commune. Renseignez la catégorie, le taux, le plafond et les taxes additionnelles après consultation du <a href="https://taxesejour.impots.gouv.fr/FR/" rel="noopener">simulateur officiel par commune</a>. Le tableau de comparaison des classements utilise aussi les maximums nationaux et ne remplace pas la délibération locale.</p>
 <fieldset class="ts-adds"><legend>Taxes additionnelles qui s’ajoutent dans votre commune</legend>
 ${chk('ts', 'dep', 'Taxe additionnelle départementale : + 10 % (instituée par la plupart des départements)', true)}
 ${chk('ts', 'idf', 'Île-de-France : + 15 % (Société des grands projets) et + 200 % (Île-de-France Mobilités)', true)}
@@ -50,6 +50,19 @@ ${acts('ts', [['copy', 'Copier le détail'], ['link', 'Copier un lien avec mes c
 <p>Un meublé classé paie un tarif fixe par personne et par nuit au lieu d’un pourcentage du prix. Pour le même séjour, aux tarifs de la commune choisie :</p>
 <div id="ts-cmp"></div>
 </section>
+<section class="pr-step ts-ledger" aria-labelledby="ts-ledger-title">
+<h2 id="ts-ledger-title">5. Suivre mes réservations</h2>
+<p>Enregistrez le calcul ci-dessus pour préparer votre suivi mensuel. Indiquez si vous collectez la taxe ou si la plateforme s’en charge : les montants calculés restent séparés. Rapprochez-les des montants réellement collectés et des déclarations de votre collectivité. Les réservations sont conservées uniquement dans ce navigateur.</p>
+<div class="pr-grid">
+<div class="s-field"><label for="ts-month">Mois du séjour à déclarer</label><input id="ts-month" type="month" required><small>Si le séjour chevauche deux mois, calculez et ajoutez chaque partie séparément (nuits et prix correspondants).</small></div>
+<div class="s-field"><label for="ts-booking">Repère de réservation</label><input id="ts-booking" maxlength="60" placeholder="Ex. réservation 1042" autocomplete="off"><small>Évitez les noms et données personnelles des voyageurs.</small></div>
+<div class="s-field"><label for="ts-collector">Taxe collectée par</label><select id="ts-collector"><option value="host">Moi, l’hébergeur</option><option value="platform">La plateforme</option></select></div>
+</div>
+<p><label><input id="ts-local-confirm" type="checkbox"> Pour une commune autre que Paris, j’ai vérifié et saisi les tarifs et les taxes additionnelles réellement applicables.</label></p>
+<div class="calc-actions"><button type="button" id="ts-add-booking">Ajouter ce calcul</button><button type="button" id="ts-export-bookings">Exporter en CSV</button></div>
+<p id="ts-ledger-status" role="status" aria-live="polite"></p>
+<div id="ts-ledger-summary"></div><div class="ts-ledger-table" id="ts-ledger-rows"></div>
+</section>
 </div>
 <h2 id="how">Comment la taxe de séjour est calculée</h2>
 <ul>
@@ -67,10 +80,11 @@ ${acts('ts', [['copy', 'Copier le détail'], ['link', 'Copier un lien avec mes c
 <li>Faire classer un meublé de tourisme (de 1 à 5 étoiles, par un organisme accrédité) remplace le pourcentage par un tarif fixe, souvent plus bas pour un logement cher. Le tableau ci-dessus montre l’écart pour votre séjour.</li>
 </ul>
 <h2>Limites</h2>
-<p>La surtaxe régionale de 30 % n’est qu’une simulation : elle a été votée par le Sénat dans le projet de loi de finances pour 2027 mais n’est pas encore une loi, et chaque région devrait ensuite décider de l’appliquer. Le calcul suit le régime « au réel ». Si votre commune applique la taxe de séjour au forfait, c’est vous qui la payez selon la capacité d’accueil, quelle que soit l’occupation : le calcul est différent. Les tarifs préréglés sont ceux de Paris au 1er janvier 2026, déjà aux plafonds nationaux, inchangés en 2027 ; ailleurs, vérifiez les tarifs et les taxes additionnelles de votre commune. Information, pas un conseil fiscal.</p>
-${src([['https://www.collectivites-locales.gouv.fr/files/files/2.%20G%C3%A9rer%20les%20finances%20publiques%20locales/3.%20La%20fiscalit%C3%A9%20locale/Fiscalit%C3%A9%20indirecte%20locale/Taxe%20de%20s%C3%A9jour/TS_TarifsMax2027.pdf', 'Taxe de séjour : barème applicable pour 2027, DGCL (collectivites-locales.gouv.fr)'], ['https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1799.html', 'Amendement n° I-1799 au projet de loi de finances pour 2027 (taxe additionnelle régionale), Sénat, 28 novembre 2026'], ['https://www.service-public.gouv.fr/particuliers/actualites/A17929', 'Évolution en 2026 de la taxe de séjour à Paris, Service-Public (18 décembre 2025)'], ['https://www.justice.fr/fiche/taxe-sejour-touristique-tarifs', 'Taxe de séjour touristique : quels sont les tarifs ? Barème 2026 (mis à jour le 1er janvier 2026)'], ['https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/fiscalite-locale/fiscalite-indirecte-locale/taxe-de-sejour', 'Taxe de séjour, collectivites-locales.gouv.fr (taxes additionnelles de 10 %, 15 %, 200 % et 34 %)'], ['https://www.economie.gouv.fr/entreprises/taxe-de-sejour-quelles-sont-les-obligations-des-hebergeurs', 'Taxe de séjour : les obligations des hébergeurs, economie.gouv.fr (15 janvier 2026)'], ['https://taxesejour.impots.gouv.fr/DTS_WEB/FR/', 'Simulateur officiel des tarifs par commune, DGFiP']])}
-<p class="s-form-note">Outil gratuit, sans inscription. Vos chiffres restent dans votre navigateur. Tarifs vérifiés le 4 décembre 2026.</p>
+<p>La surtaxe régionale de 30 % n’est qu’une simulation : elle a été votée par le Sénat dans le projet de loi de finances pour 2027 mais n’est pas encore une loi, et chaque région devrait ensuite décider de l’appliquer. Le calcul suit le régime « au réel ». Si votre commune applique la taxe de séjour au forfait, c’est vous qui la payez selon la capacité d’accueil, quelle que soit l’occupation : le calcul est différent. Paris annonce les mêmes tarifs en 2027 qu’en 2026, sous réserve d’une modification législative ; ailleurs, vérifiez les délibérations et les taxes additionnelles de votre commune. Le suivi local est une aide à la préparation des déclarations et ne remplace pas le registre ou le télédéclaratif exigé par la collectivité. Information, pas un conseil fiscal.</p>
+${src([['https://www.collectivites-locales.gouv.fr/files/files/2.%20G%C3%A9rer%20les%20finances%20publiques%20locales/3.%20La%20fiscalit%C3%A9%20locale/Fiscalit%C3%A9%20indirecte%20locale/Taxe%20de%20s%C3%A9jour/TS_TarifsMax2027.pdf', 'Taxe de séjour : barème applicable pour 2027, DGCL (collectivites-locales.gouv.fr)'], ['https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1799.html', 'Amendement n° I-1799 au projet de loi de finances pour 2027 (taxe additionnelle régionale), Sénat, 28 novembre 2026'], ['https://taxedesejour.paris.fr/', 'Ville de Paris : tarifs 2027 et déclaration mensuelle'], ['https://www.service-public.gouv.fr/particuliers/actualites/A17929', 'Évolution en 2026 de la taxe de séjour à Paris, Service-Public (18 décembre 2025)'], ['https://www.justice.fr/fiche/taxe-sejour-touristique-tarifs', 'Taxe de séjour touristique : quels sont les tarifs ? Barème 2026 (mis à jour le 1er janvier 2026)'], ['https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/fiscalite-locale/fiscalite-indirecte-locale/taxe-de-sejour', 'Taxe de séjour, collectivites-locales.gouv.fr (taxes additionnelles de 10 %, 15 %, 200 % et 34 %)'], ['https://www.economie.gouv.fr/entreprises/taxe-de-sejour-quelles-sont-les-obligations-des-hebergeurs', 'Taxe de séjour : les obligations des hébergeurs, economie.gouv.fr (15 janvier 2026)'], ['https://taxesejour.impots.gouv.fr/FR/', 'Simulateur officiel des tarifs par commune, DGFiP']])}
+<p class="s-form-note">Outil gratuit, sans inscription. Vos chiffres restent dans votre navigateur. Tarifs nationaux et parisiens vérifiés le 15 décembre 2026.</p>
 <script src="/assets/js/taxe-sejour.js" defer></script>
+<script src="/assets/js/taxe-ledger.js" defer></script>
 </main>`;
 }
 
