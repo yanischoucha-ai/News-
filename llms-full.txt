@@ -1675,12 +1675,12 @@ Prochaine date à surveiller : le vote solennel du Sénat le 9 décembre, puis l
 URL: https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
 Language: en
 Published: 2026-12-05
-Updated: 2026-12-05
+Updated: 2026-12-15
 Publisher: Marge Brief
 
-In short: For payments made in 2026, a business owes Form 1099-NEC only to contractors paid $2,000 or more, due February 1, 2027 because January 31 is a Sunday. Rev. Proc. 2026-35, released November 5, 2026, raises the threshold to $2,100 for 2027 payments. Late or missing forms cost $60 to $340 each, charged separately for the IRS copy and the payee copy.
+In short: For ordinary reportable contractor payments made in 2026, the federal Form 1099-NEC threshold is $2,000 per payee; a form is also required below that amount if federal backup withholding was taken. The filing deadline is February 1, 2027 because January 31 is a Sunday. Rev. Proc. 2026-35 sets the reporting threshold at $2,100 for 2027 payments.
 
-Pay a drywall sub $1,999 in 2026 and you owe the IRS no form for him. Pay him one more dollar and you do, by Monday, February 1, 2027, because January 31 falls on a Sunday. That one-dollar line, set by the One Big Beautiful Bill Act, replaces the $600 trigger most contractors have used for years.
+Pay a drywall sub $1,999 in 2026 for ordinary reportable services and, generally, you do not file a 1099-NEC for that payment. Pay him one more dollar and you do, by Monday, February 1, 2027, because January 31 falls on a Sunday. One exception matters: if you withheld federal income tax under the backup withholding rules, the IRS requires a 1099-NEC regardless of the amount paid. The $2,000 line replaces the old $600 threshold for these payments.
 
 It will not stay put either: on November 5, 2026, the IRS set it at $2,100 for payments made in 2027. Below, a twelve-sub vendor list run under all three rules, then the penalty bill when the forms go out late, and the order in which to work through December.
 
