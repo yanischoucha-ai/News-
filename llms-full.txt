@@ -4,6 +4,220 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# LMNP 2027, le 49.3 applique le plafond aux anciens loueurs
+
+URL: https://www.margebrief.com/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs
+Language: fr
+Published: 2026-12-16
+Updated: 2026-12-16
+Publisher: Marge Brief
+
+Au 16 décembre Dans la version du budget 2027 sur laquelle le gouvernement a engagé le 49.3, l'amortissement d'un meublé non professionnel au réel est limité à 2,5 % et 10 000 € par an et par foyer, ou 1,5 % et 5 000 € pour un meublé de tourisme. Les locations commencées avant 2027 ne sont plus épargnées. Le texte n'est pas encore définitif.
+
+Fin novembre, un propriétaire qui louait déjà en meublé pouvait souffler : le Sénat avait voté une exception pour les locations démarrées au plus tard le 1er octobre 2026. Le 11 décembre, le gouvernement a repris le texte sans elle. Son amendement n° 1834 (https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1834.pdf), retenu dans la liste officielle du 49.3 (https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1141598/file/PLF%202027%20P1%20nvelle%20lect%20liste%20des%20amendements%20retenus.pdf), relève le plafond et l'applique aux anciens comme aux nouveaux.
+
+Les deux motions de censure sur la partie recettes ont été rejetées le 14 décembre, selon MySweetImmo (https://www.mysweetimmo.com/2026/12/12/budget-2027-immobilier-ptz-lmnp-plus-values-49-3/). Deux autres, sur l'ensemble du budget, doivent être examinées ce mercredi 16 décembre. Viendront ensuite la fin de la navette, le Conseil constitutionnel et la promulgation. Rien ne s'applique aujourd'hui.
+
+## Deux plafonds selon le type de meublé
+
+Sont visés les loueurs non professionnels au régime réel. Le plafond porte sur l'amortissement des locaux, et deux limites jouent en même temps : un taux et un montant par foyer fiscal.
+
+| Location | Projet initial | Version 49.3 |
+
+| Meublé classique (longue durée, étudiant hors résidence dédiée, mobilité) | 2,5 %, 7 000 € | 2,5 %, 10 000 € |
+
+| Meublé de tourisme | 1,5 %, 5 000 € | 1,5 %, 5 000 € |
+
+| Les deux dans le même foyer | non précisé dans l'amendement initial | chaque limite, et 10 000 € au total |
+
+Échappent au plafond les logements situés dans des résidences réservées aux étudiants, aux jeunes en formation ou aux plus de 65 ans, dans certains établissements médico-sociaux, et dans les unités de soins de longue durée. La liste exacte figure à l'article 7 du projet de loi de finances (https://www.assemblee-nationale.fr/dyn/docs/PRJLANR5L17B3210.raw). Les loueurs professionnels et le micro-BIC ne sont pas concernés par ce mécanisme.
+
+Selon le gouvernement, les 10 000 € laissent hors du plafond les biens jusqu'à 500 000 €. À 2,5 %, ce montant correspond à 400 000 € de locaux amortissables. L'écart s'explique à notre lecture par le terrain, qui ne s'amortit pas. Regardez donc la valeur des locaux dans votre tableau d'amortissement, pas le prix payé.
+
+## Combien cela coûte sur un bien à 250 000 € de locaux
+
+La formule tient en trois nombres : votre amortissement annuel des locaux aujourd'hui, moins le plus petit des deux plafonds, multiplié par votre taux d'imposition. Pour un loueur dans la tranche à 30 %, avec les prélèvements sociaux (https://www.impots.gouv.fr/particulier/questions/je-donne-un-bien-en-location-dois-je-payer-des-prelevements-sociaux) de 18,6 %, le taux total est de 48,6 %.
+
+Prenons des locaux comptés 250 000 € et un amortissement actuel de 9 000 € par an (hypothèse à remplacer par le vôtre).
+
+| | Meublé classique | Meublé de tourisme |
+
+| Amortissement admis | 6 250 € | 3 750 € |
+
+| Part perdue chaque année | 2 750 € | 5 250 € |
+
+| Impôt et prélèvements en plus, au maximum | 1 336,50 € | 2 551,50 € |
+
+Le surcoût n'atteint ce montant que si vos loyers, après charges, étaient entièrement absorbés par l'amortissement ou restent imposables au même taux. Un foyer qui dégage déjà un bénéfice confortable paiera la totalité. Un foyer très endetté, avec peu de résultat, paiera moins, voire rien la première année.
+
+Avec le même taux de 2,5 %, le plafond en euros ne mord qu'au-delà de 400 000 € de locaux en location classique. En meublé de tourisme, 5 000 € sont atteints dès 333 333 €. En dessous de ces seuils, c'est le taux qui limite.
+
+## Les amortissements mis en réserve ont jusqu'à fin 2036
+
+Beaucoup de loueurs ont accumulé des amortissements qu'ils n'ont pas pu déduire faute de résultat suffisant. Ceux des exercices clos avant le 1er janvier 2027 resteraient utilisables jusqu'au 31 décembre 2036. Ce qui n'aura pas été imputé à cette date sera perdu.
+
+Pour le meublé classique, l'amendement supprime la limite que prévoyait le texte initial : le stock n'est plus bloqué à la moitié du résultat imposable. En meublé de tourisme, cette limite à la moitié demeure.
+
+La nouveauté la plus dure concerne la suite. À partir des exercices clos en 2027, un amortissement non déduit ne se reporte plus. La fraction écartée par le plafond ne reviendra pas l'année suivante.
+
+## Une porte de sortie en 2027, à conditions serrées
+
+L'amendement crée un sursis d'imposition de la plus-value pour certaines ventes d'un meublé non professionnel réalisées en 2027. Il faut réemployer l'intégralité du prix de vente, sous neuf mois, dans un logement relevant du dispositif Relance logement (dit Jeanbrun), que l'exposé du gouvernement réserve au neuf. L'impôt n'est pas effacé : il redevient dû à la revente du nouveau bien, ou dès qu'une condition n'est plus respectée.
+
+Ce montage suppose de passer de la location meublée à la location nue à loyer encadré, avec un prix d'achat du neuf et un nouvel emprunt à chiffrer. Avant d'y penser, comparez son coût complet (frais, droits, nouveau crédit) aux 1 300 à 2 500 € par an de notre exemple.
+
+## Ce que nous ferions avant le 31 décembre
+
+- Demander à votre comptable le montant de vos amortissements de locaux et le stock non déduit à la clôture 2026.
+
+- Refaire votre prévisionnel 2027 avec le plafond qui vous concerne, puis comparer au micro-BIC.
+
+- Ne signer aucune vente, et aucun achat fondé sur l'ancien avantage, avant le texte promulgué.
+
+- Si vous achetez, calculer la rentabilité avec le plafond et sans le report. Notre calcul du rendement net d'un meublé donne la méthode avant impôt.
+
+Deux incertitudes restent. Le texte peut encore bouger jusqu'au vote final, et l'administration n'a publié aucun commentaire, notamment sur la répartition du plafond entre plusieurs biens. Le mobilier n'est pas cité par la règle de plafond, qui vise les locaux ; faites confirmer ce point sur votre tableau. Information, pas un conseil fiscal ; textes lus le 16 décembre 2026.
+
+Prochaine date à surveiller : l'examen des motions de censure ce 16 décembre, puis la publication de la loi de finances au Journal officiel, attendue fin décembre. Le budget retire aussi la surtaxe régionale de 30 % sur la taxe de séjour 2027.
+
+## Sources
+
+- PLF 2027, amendement n° 1834 du Gouvernement (article 7) (https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1834.pdf) — Assemblée nationale, 2026-12-11
+
+- Liste des amendements retenus, 49.3 sur la première partie en nouvelle lecture (https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1141598/file/PLF%202027%20P1%20nvelle%20lect%20liste%20des%20amendements%20retenus.pdf) — Assemblée nationale, 2026-12-11
+
+- Projet de loi de finances pour 2027, article 7 (https://www.assemblee-nationale.fr/dyn/docs/PRJLANR5L17B3210.raw) — Assemblée nationale, 2026-10
+
+- Budget 2027 : ce que le 49.3 change pour les acheteurs et les investisseurs (https://www.mysweetimmo.com/2026/12/12/budget-2027-immobilier-ptz-lmnp-plus-values-49-3/) — MySweetImmo, 2026-12-15
+
+- LMNP au réel : la version 49.3 plafonne l'amortissement, même pour les biens anciens (https://www.toutsurmesfinances.com/actualites/a/lmnp-au-reel-la-version-49-3-du-budget-2027-plafonne-l-amortissement-meme-pour-les-biens-anciens) — ToutSurMesFinances, 2026-12-15
+
+## Trois questions de propriétaires
+
+### Le plafond LMNP s'applique-t-il aux locations commencées avant 2027 ?
+
+Oui, dans la version du 49.3 du 11 décembre 2026 : l'exception votée par le Sénat pour les locations démarrées au plus tard le 1er octobre 2026 n'a pas été reprise. Le texte n'est pas encore promulgué.
+
+### Le micro-BIC est-il touché par ce plafond ?
+
+Le plafond vise l'amortissement, donc le régime réel. Au micro-BIC vous appliquez un abattement forfaitaire et n'amortissez pas.
+
+### Que deviennent les amortissements non déduits avant 2027 ?
+
+Ils resteraient imputables jusqu'au 31 décembre 2036, sans limite particulière en meublé classique et dans la limite de la moitié du résultat imposable en meublé de tourisme.
+
+LMNPBudget 202749.3AmortissementMeublé de tourisme
+
+Citer cet article : Source : « LMNP 2027, le 49.3 applique le plafond aux anciens loueurs », Marge Brief, 16 décembre 2026, https://www.margebrief.com/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs
+
+---
+
+# Do Airbnb hosts need to send a 1099 to their cleaner?
+
+URL: https://www.margebrief.com/en/airbnb-host-1099-nec-cleaner-2000-threshold-2026
+Language: en
+Published: 2026-12-16
+Updated: 2026-12-16
+Publisher: Marge Brief
+
+The short version If your short-term rental is a trade or business and you paid a self-employed cleaner or handyman $2,000 or more in 2026 by cash, check or bank transfer, file Form 1099-NEC by February 1, 2027. Payments by card or through a third-party payment network are left off, and most corporations are exempt.
+
+At $85 a turnover, your cleaner crosses the federal reporting line on the 24th checkout of the year. At $65, it takes the 31st. Hosts who learned the old $600 rule will overfile in January, and hosts who never heard of it may be missing a form.
+
+The new number is $2,000 for payments made in 2026, and it is printed in the IRS 2026 instructions for Schedule E (https://www.irs.gov/instructions/i1040se), the schedule most rental owners use. Line A asks whether you made any payments that would require you to file a 1099. You have to check Yes or No.
+
+## The question before the dollar amount: is your rental a business?
+
+A 1099-NEC is only for payments made in the course of a trade or business. The IRS instructions for Forms 1099-MISC and 1099-NEC (https://www.irs.gov/pub/irs-prior/i1099mec--2026.pdf) say that "personal payments are not reportable," and that you are engaged in a trade or business if you operate for gain or profit.
+
+A short-term rental run to make money, with regular guests and regular turnovers, is hard to describe as a personal expense. Our reading: if that is you, plan on filing. It is harder to argue you run a business when you claim losses or a business deduction, then argue the opposite for your cleaner.
+
+The gray area is the vacation home rented a few weekends to offset costs. The pages we read do not settle that case, so put it to your tax preparer with your rental days and hours.
+
+## Count payments per person, then remove the ones that don't count
+
+Add up everything you paid each worker for services during calendar 2026. Then take out what the rules exclude.
+
+| Who you paid and how | 2026 total | 1099-NEC from you? |
+
+| Cleaner, sole proprietor, by bank transfer: 32 turnovers at $85 | $2,720 | Yes |
+
+| Same cleaner, 22 turnovers at $85 | $1,870 | No |
+
+| Handyman, by check, three jobs | $2,000 | Yes, the line is "at least" |
+
+| Cleaner paid by card or through a third-party payment network | $3,400 | No, that goes on Form 1099-K |
+
+| Cleaning company taxed as a C or S corporation | $6,000 | Generally no |
+
+| Your W-2 employee | any | No, that is payroll |
+
+Mixed payments are counted by method. If you sent $1,500 by check and $900 by card, only the $1,500 is yours to report, which leaves you under the line. An LLC gets no automatic pass: the corporate exemption covers an LLC only if it is taxed as a C or S corporation.
+
+If a property manager pays the cleaner and deducts it from your payout, ask who is filing, in writing. Do not assume.
+
+## The W-9 to ask for this week
+
+You need the worker's legal name, address, tax ID and tax classification. Form W-9 collects all four. A cleaner is far easier to reach in December, while you are still booking turnovers, than in late January.
+
+A message you can send: "I'm closing my 2026 books. Can you send me a completed W-9 by December 31? I may need it for a 1099." If someone will not give a tax ID, backup withholding rules come into play, and a form is then required whatever the amount. Talk to your preparer before the next payment.
+
+To check your totals, match bank records against your turnover list. A checkout-by-checkout cleaning task list (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=airbnb-host-1099-nec-cleaner-2000-threshold-2026&utm_content=cleaning-task-log) helps with the second half: Résidence Manager, a tool we publish, creates a task at each departure and shows when the cleaner has finished it. It does not prepare 1099s or track what you paid.
+
+## A missed form can cost $680 per cleaner
+
+The IRS charges one penalty for the return it did not receive and a separate one for the copy the worker did not get. For forms due in 2027, its penalty table (https://www.irs.gov/payments/information-return-penalties) reads:
+
+| How late | Per return or statement | One cleaner, both missed |
+
+| Up to 30 days | $60 | $120 |
+
+| 31 days late through August 1 | $130 | $260 |
+
+| After August 1 or never | $340 | $680 |
+
+| Intentional disregard | $690 | $1,380 |
+
+The IRS may reduce or remove a penalty for reasonable cause, if you acted responsibly before and after the failure. A W-9 request dated December is the kind of record worth keeping.
+
+## February 1, 2027, and a new line for next year
+
+The due date for the 1099-NEC is January 31. In 2027 that is a Sunday, so it moves to Monday, February 1. You can file free through the IRS IRIS system, and you must file electronically once you have 10 or more information returns. Check your state too, since some want their own copy.
+
+Do not carry $2,000 into next year. On November 5, the IRS set the threshold at $2,100 for payments made in 2027, in Rev. Proc. 2026-35 (https://www.irs.gov/pub/irs-drop/rp-26-35.pdf). If you also hire trades for a side business, our contractor version of the 1099-NEC count runs a twelve-vendor list. The form Airbnb may send you is a different one, covered in our 1099-K test for hosts.
+
+This is general information checked December 16, 2026, not tax advice.
+
+## Sources
+
+- Instructions for Schedule E (Form 1040), 2026 (https://www.irs.gov/instructions/i1040se) — IRS, 2026
+
+- Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026) (https://www.irs.gov/pub/irs-prior/i1099mec--2026.pdf) — IRS, 2026-06
+
+- Information return penalties (https://www.irs.gov/payments/information-return-penalties) — IRS, 2026
+
+- Rev. Proc. 2026-35 (https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) — IRS, 2026-11
+
+## Questions hosts ask in January
+
+### Do I send a 1099 if I pay my Airbnb cleaner through Venmo or PayPal?
+
+Payments made through a third-party payment network are reported on Form 1099-K, not on your 1099-NEC. A personal transfer that the service does not treat as a payment for services may not be covered, so ask your preparer how you sent it.
+
+### Does the $2,000 threshold apply per property or per cleaner?
+
+Per payee. If one cleaner handles three of your listings, add all three together.
+
+### Can I still deduct cleaning I did not report on a 1099?
+
+The 1099 is a reporting duty separate from the deduction. Keep receipts and proof of payment for every amount you deduct, form or no form.
+
+Airbnb1099-NECCleanersShort-term rentalTaxes
+
+Cite this article : Source: “Do Airbnb hosts need to send a 1099 to their cleaner?”, Marge Brief, December 16, 2026, https://www.margebrief.com/en/airbnb-host-1099-nec-cleaner-2000-threshold-2026
+
+---
+
 # Faut-il emprunter pour financer de l'IA quand on est artisan ?
 
 URL: https://www.margebrief.com/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027
@@ -2314,6 +2528,8 @@ Publisher: Marge Brief
 
 En résumé : Le barème national de la taxe de séjour publié pour 2027 est identique à celui de 2026 : l’inflation retenue (0,9 %) est trop faible pour faire bouger des limites arrondies au dixième d’euro. Les hausses viendront des communes qui remontent leurs tarifs, comme Avignon (de 1,60 € à 1,70 € en 3 étoiles), et peut-être d’une surtaxe régionale de 30 % au plus votée par le Sénat le 28 novembre 2026, qui n’est pas encore une loi.
 
+La surtaxe régionale est retiréeMis à jour le 16 décembre 2026. Le gouvernement a supprimé, par son amendement n° 1866 (https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1866.pdf) du 11 décembre, la taxe additionnelle régionale de 30 % au plus votée par le Sénat. Elle ne figure pas dans la version du budget soumise au 49.3, qui n'est pas encore définitive. Les calculs ci-dessous avec surtaxe ne sont plus d'actualité.
+
 Bonne nouvelle pour les hôtes : au 1er janvier 2027, aucun plafond national de la taxe de séjour ne bouge. Le barème 2027 publié par la Direction générale des collectivités locales reprend au centime près celui de 2026, de 0,20 € à 4,90 € par personne et par nuit, et toujours 1 à 5 % du prix de la nuitée pour un meublé non classé.
 Deux choses peuvent pourtant augmenter ce que vous facturez à vos voyageurs l’an prochain : le tarif que votre commune a voté pour 2027, et une surtaxe régionale de 30 % au plus que le Sénat a adoptée le 28 novembre 2026 dans le projet de budget. Voici comment vérifier les deux avant vos réservations de janvier.
 À retenir (vérifié le 4 décembre 2026)
@@ -2648,6 +2864,8 @@ Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : Pour un studio meublé de 30 m², le rendement brut (4,8 à 5,6 %) tombe à 3,2 à 4,0 % net et le cash-flow reste négatif de 267 à 299 € par mois avec 20 % d'apport et 20 ans à 3,54 %. Le calcul se refait avec votre annonce, avant impôt.
+
+Changement sur l'amortissementMis à jour le 16 décembre 2026. La version du budget soumise au 49.3 le 11 décembre abandonne l'exception votée par le Sénat pour les locations en cours et porte le plafond à 10 000 € en meublé classique (5 000 € en meublé de tourisme). Les passages ci-dessous qui mentionnent 7 000 € ou cette exception sont dépassés. Le texte n'est pas définitif : voir plafond LMNP après le 49.3.
 
 À retenir (chiffres lus le 4 décembre 2026)
 
@@ -4706,6 +4924,8 @@ Updated: 2026-12-15
 Publisher: Marge Brief
 
 En résumé : La résidence principale est plafonnée à 120 jours et les amendes vont jusqu'à 20 000 € selon le manquement. Le téléservice national n'est pas ouvert. Le plafond LMNP du budget 2027 n'est pas définitif : le Sénat a voté le 24 novembre une exception pour les locations déjà en cours. Dans notre exemple, ce plafond coûterait environ 1 425 € par an.
+
+Changement sur l'amortissementMis à jour le 16 décembre 2026. La version du budget soumise au 49.3 le 11 décembre abandonne l'exception votée par le Sénat pour les locations en cours et porte le plafond à 10 000 € en meublé classique (5 000 € en meublé de tourisme). Les passages ci-dessous qui mentionnent 7 000 € ou cette exception sont dépassés. Le texte n'est pas définitif : voir plafond LMNP après le 49.3.
 
 Depuis le 20 mai 2026, une résidence principale louée en meublé de tourisme ne peut pas dépasser 120 jours par année civile (90 si la commune le décide), et l'amende pour dépassement atteint 15 000 €. Deux choses annoncées ne s'appliquent pas encore au 25 novembre 2026 : le téléservice national d'enregistrement, et le plafond d'amortissement LMNP du budget 2027, qui n'est pas définitivement voté.
 

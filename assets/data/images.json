@@ -717,5 +717,25 @@
       "fr": "Sac à outils d'artisan rempli d'outils",
       "en": "A contractor's tool bag filled with tools"
     }
+  },
+  "/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs.html": {
+    "photo": "photo-1787826249483-edfeee468445",
+    "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
+    "author": "Athithan Vignakaran",
+    "authorUrl": "https://unsplash.com/@avignakaran",
+    "alt": {
+      "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
+      "en": "A Haussmann-style stone facade with black iron balconies in Paris"
+    }
+  },
+  "/en/airbnb-host-1099-nec-cleaner-2000-threshold-2026.html": {
+    "photo": "photo-1790148574034-1d1756d1fcbf",
+    "page": "https://unsplash.com/photos/zWvy2pp-lUw",
+    "author": "engin akyurt",
+    "authorUrl": "https://unsplash.com/@enginakyurt",
+    "alt": {
+      "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
+      "en": "Two white towels folded into bow shapes on a bed with grey bedding"
+    }
   }
 }
