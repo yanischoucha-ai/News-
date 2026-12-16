@@ -6,12 +6,12 @@ Créé le 5 déc. 2026 après l'audit qualité FR/US. Une échéance qui tombe d
 
 | Date | Qui | Quoi | Source vérifiée | Article |
 |---|---|---|---|---|
-| 15 déc. 2026 | Micro-entrepreneurs (même sans local), loueurs en meublé (LMNP/LMP) | Paiement en ligne de la CFE ; pas d'avis papier, avis dans l'espace professionnel ; majoration en cas de retard ; exonération sous 5 000 € de CA | impots.gouv.fr (calendrier fiscal), economie.gouv.fr, legifiscal.fr | à écrire, au plus tard le 9 déc. |
+| 15 déc. 2026 | Micro-entrepreneurs (même sans local), loueurs en meublé (LMNP/LMP) | Paiement en ligne de la CFE ; pas d'avis papier, avis dans l'espace professionnel ; majoration en cas de retard ; exonération sous 5 000 € de CA | impots.gouv.fr (calendrier fiscal), economie.gouv.fr, legifiscal.fr | publié le 7 déc., réécrit le 16 déc. pour le retard de paiement (/fr/cfe-qui-paie-avant-15-decembre-2026) |
 | 31 déc. 2026 | Micro-entrepreneurs | Seuil de franchise de TVA, facture électronique | — | couvert (augmenter-prix-micro…, facture-electronique…) |
 | 1er janv. 2027 | Hôtes | Taxe de séjour 2027 | — | couvert |
 | 31 janv. 2027 | Artisans | Fin du cuivre | — | couvert |
 | 1er janv. 2027 | Entreprises au régime simplifié de TVA (artisans, loueurs assujettis) | Fin du régime simplifié : CA3 mensuelle ou trimestrielle, fin des acomptes ; première CA3 sur janvier ou le 1er trimestre 2027 | impots.gouv.fr, actualité du 22 sept. 2026 | publié le 11 déc. 2026 (/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.html) |
-| 1er janv. 2027 | Artisans qui facturent des travaux de rénovation énergétique aidés et sous-traités | L'entreprise principale doit être RGE (décret 2026-774 du 12 août 2026) | Légifrance, FFB, CAPEB (à relire) | à écrire avant le 20 déc. |
+| 1er janv. 2027 | Artisans qui facturent des travaux de rénovation énergétique aidés et sous-traités | L'entreprise principale doit être RGE (décret 2026-774 du 12 août 2026) | Légifrance, FFB, CAPEB (à relire) | publié le 11 déc. (/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation) |
 | 1er janv. 2027 (à confirmer) | Artisans en pompes à chaleur, propriétaires | Fin des pompes à chaleur dans MaPrimeRénov' par geste, relais CEE (documents du budget 2027) | à confirmer par décret ou arrêté | attendre le texte |
 | 16 déc. 2026 | Loueurs en meublé | Motions de censure sur l'ensemble du budget 2027 (version 49.3 : plafond 10 000 € / 5 000 €, sans exception pour les anciennes locations) | Assemblée nationale, amendement 1834 | publié le 16 déc. (/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs) |
 | fin déc. 2026 (promulgation) | Loueurs en meublé (LMNP) | Loi de finances 2027 : plafonnement de l'amortissement (article 7) adopté, modifié ou retiré | Légifrance à la publication | mise à jour dès la promulgation |
