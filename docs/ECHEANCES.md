@@ -14,6 +14,7 @@ Créé le 5 déc. 2026 après l'audit qualité FR/US. Une échéance qui tombe d
 | 1er janv. 2027 | Artisans qui facturent des travaux de rénovation énergétique aidés et sous-traités | L'entreprise principale doit être RGE (décret 2026-774 du 12 août 2026) | Légifrance, FFB, CAPEB (à relire) | publié le 11 déc. (/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation) |
 | 1er janv. 2027 (à confirmer) | Artisans en pompes à chaleur, propriétaires | Fin des pompes à chaleur dans MaPrimeRénov' par geste, relais CEE (documents du budget 2027) | à confirmer par décret ou arrêté | attendre le texte |
 | 16 déc. 2026 | Loueurs en meublé | Motions de censure sur l'ensemble du budget 2027 (version 49.3 : plafond 10 000 € / 5 000 €, sans exception pour les anciennes locations) | Assemblée nationale, amendement 1834 | publié le 16 déc. (/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs) |
+| 1er janv. 2027 | Artisans, indépendants (pénalités de retard B2B) | Nouveau taux du 1er semestre (taux BCE + 10 points ; BCE à 2,65 % depuis le 16 sept. 2026, soit 12,65 % si inchangé au 1er janv.) : mettre à jour l'outil impayés et l'article « facture payée à 60 jours » | ecb.europa.eu (communiqué du 10 sept. 2026) ; service-public F23211 à relire | à mettre à jour le 1er janv. |
 | fin déc. 2026 (promulgation) | Loueurs en meublé (LMNP) | Loi de finances 2027 : plafonnement de l'amortissement (article 7) adopté, modifié ou retiré | Légifrance à la publication | mise à jour dès la promulgation |
 
 ## États-Unis
@@ -21,6 +22,7 @@ Créé le 5 déc. 2026 après l'audit qualité FR/US. Une échéance qui tombe d
 | Date | Qui | Quoi | Source vérifiée | Article |
 |---|---|---|---|---|
 | 15 déc. 2026 | Contractors qui textent | Checklist FCC opt-out | — | couvert |
-| 15 janv. 2027 | Contractors, hosts, freelancers (1099) | 4e acompte d'impôt estimé 2026 (Form 1040-ES) ; dispense si déclaration déposée et payée avant la fin janvier | IRS (1040-ES, FAQ estimated tax), Taxpayer Advocate | à écrire, entre le 5 et le 12 janv. |
+| dès maintenant (e-file 1099 avant le 1er févr. 2027) | Contractors qui déposent des 1099 | FIRE retiré : IRIS seul ; code TCC jusqu'à 45 jours | irs.gov/FIRE, irs.gov/pub/irs-pdf/p5718.pdf (lus le 16 déc.) | ajouté à /en/1099-nec-2000-threshold… ; sujet dédié possible |
+| 15 janv. 2027 | Contractors, hosts, freelancers (1099) | 4e acompte d'impôt estimé 2026 (Form 1040-ES) ; dispense si déclaration déposée et payée avant la fin janvier | IRS (1040-ES, FAQ estimated tax), Taxpayer Advocate | publié le 12 déc. (/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math), audité le 16 déc. |
 | 1er févr. 2027 | Contractors | 1099-NEC (seuil 2 000 $) | — | couvert |
 | fin janv. 2027 | Hosts (Airbnb, Vrbo), contractors payés par appli | 1099-K 2026 : 20 000 $ et plus de 200 transactions (paiements par carte : pas de seuil) | IRS à relire le jour même | à écrire, fin janvier |

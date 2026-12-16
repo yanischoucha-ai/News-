@@ -266,7 +266,7 @@ Aucun taux n'est publié. Le tableau suppose 5 % par an à titre d'exemple, à r
 
 La plupart des outils d'IA qu'un artisan peut utiliser tout de suite (assistant qui répond au téléphone, relance de devis, rédaction d'annonces) se paient à l'abonnement. À 100 € par mois, trois ans coûtent 3 600 € répartis sur 36 échéances : emprunter pour cela ajoute des intérêts à une dépense qu'on peut arrêter en un mois si elle ne rapporte rien. Le mieux est de payer sur la trésorerie, de tester un mois et de compter les chantiers récupérés ; le calcul du seuil de rentabilité d'un assistant vocal et celui de la relance automatique des devis se refont avec vos chiffres.
 
-Notre position : en dessous d'environ 3 000 € de dépense, ne pas emprunter ; entre 3 000 et 10 000 €, n'emprunter que si le seuil du tableau est atteignable avec des demandes de devis que l'entreprise perd déjà aujourd'hui ; au-delà de 10 000 €, un prêt garanti peut valoir un dossier, à condition que le projet soit d'un seul tenant (site qui reçoit et trie les demandes de devis, raccord à un logiciel de gestion, formation) et amorti en moins de 24 mois. Ces seuils sont un jugement de la rédaction, pas une règle de l'État. Pour chiffrer le volet site, on peut demander un devis gratuit à une agence de communication digitale (https://alturacom-production.odoo.com?utm_source=margebrief&utm_medium=article&utm_campaign=pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027&utm_content=agence-de-communication-digitale), qui édite aussi ce média.
+Notre position : en dessous d'environ 3 000 € de dépense, ne pas emprunter ; entre 3 000 et 10 000 €, n'emprunter que si le seuil du tableau est atteignable avec des demandes de devis que l'entreprise perd déjà aujourd'hui ; au-delà de 10 000 €, un prêt garanti peut valoir un dossier, à condition que le projet soit d'un seul tenant (site qui reçoit et trie les demandes de devis, raccord à un logiciel de gestion, formation) et amorti en moins de 24 mois. Ces seuils sont un jugement de la rédaction, pas une règle de l'État. Pour chiffrer le volet site web et référencement (https://alturacom-production.odoo.com?utm_source=margebrief&utm_medium=article&utm_campaign=pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027&utm_content=site-web-et-referencement), demandez au moins deux devis détaillés avant de parler à la banque.
 
 Le cas où il ne faut pas emprunter : quand le besoin réel est de la trésorerie. Un prêt présenté comme un projet d'IA mais utilisé pour payer des charges ajoute une mensualité à une activité qui recule, et c'est le profil que la note de conjoncture de la CAPEB décrit pour près d'un tiers des entreprises (30 % de trésoreries qui se dégradent).
 
@@ -307,10 +307,12 @@ Citer cet article : Source : « Faut-il emprunter pour financer de l'IA quand on
 URL: https://www.margebrief.com/en/do-contractors-need-ai-census-construction-under-10-percent-2026
 Language: en
 Published: 2026-12-15
-Updated: 2026-12-15
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-The short version: Census Bureau survey data show AI use below 10% in construction and under 20% for firms with four or fewer employees. Whether it applies to you comes down to missed inquiries, close rate and gross profit per job: at Jobber's $99 add-on, about one missed inquiry a month can already cover the cost.
+The short version: Census Bureau survey data show AI use below 10% in construction and under 20% for firms with four or fewer employees. Whether it applies to you comes down to missed inquiries, close rate and gross profit per job: at Jobber's $99 add-on, a 20% close rate needs about 1.24 missed inquiries a month at $400 gross profit per job, or 0.55 at $900.
+
+Most contractors do not need AI for its own sake. An AI receptionist earns its $99 only if you miss enough inquiries: more than about 1.24 a month if you close one in five and clear $400 gross profit per job, more than 0.55 at $900.
 
 Among businesses with no plans to use AI, the most common reason given is that it does not apply to their operations. That finding comes from the Census Bureau's AI supplement, published in April 2026 and tabulated by the Minneapolis Fed on May 29. For a plumbing, roofing or HVAC owner it is a fair answer until someone does the arithmetic, and the arithmetic is short.
 
@@ -442,13 +444,13 @@ Si l'on suppose le logement proposé les 153 nuits d'avril à août et vendu au 
 
 | Pyrénées | 52 | 65 |
 
-Ces nombres sont arrondis. Si votre prix net est plus bas, le seuil change vite : à 80 € la nuit, il faut 163 nuits, et à 140 €, 93 nuits.
+Ces nombres sont arrondis. Si votre prix par nuit, avant commission, est plus bas, le seuil change vite : à 80 € la nuit, il faut 163 nuits, et à 140 €, 93 nuits.
 
 ## Ce qu'il faut regarder cette semaine
 
 Comparez votre calendrier de janvier à mars aux mêmes dates de l'an dernier, puis calculez votre propre seuil avec le calculateur de rentabilité du site ou la méthode de l'article sur le rendement net d'un meublé. Si votre seuil dépasse ce que votre zone a vendu l'été dernier de plus de 50 nuits, le logement dépend de la basse saison et la question se pose avant l'achat ou le renouvellement du bail, pas après.
 
-Pour vendre des nuits hors été sur plusieurs plateformes sans double réservation, il faut un calendrier commun : c'est le cas d'un agenda partagé entre Airbnb et Booking (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026&utm_content=agenda-commun-airbnb-booking), que propose Résidence Manager, un outil que nous éditons.
+Pour vendre des nuits hors été sur plusieurs plateformes, mieux vaut réunir Airbnb, Booking et le ménage au même endroit (https://www.residencemanager.online/?utm_source=margebrief&utm_medium=article&utm_campaign=nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026&utm_content=reunir-airbnb-booking-menage), pour voir d'un coup d'œil les périodes encore vides.
 
 Ces données sont de l'information, pas un conseil de gestion ou fiscal. Les chiffres d'hiver des plateformes ne figurent dans aucune des pages lues : le prochain relevé de l'observatoire AD'OCC pour l'automne permettra de vérifier le seuil.
 
@@ -459,7 +461,7 @@ Ces données sont de l'information, pas un conseil de gestion ou fiscal. Les chi
 URL: https://www.margebrief.com/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math
 Language: en
 Published: 2026-12-14
-Updated: 2026-12-14
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 In short: AirDNA's 2027 outlook puts U.S. RevPAR up 4.1%, but its own table shows the same home charging about 2.2% more. In the worked example, revenue of $60,000 rises about $1,748, and after costs grow 3.7% the gain is about $72 a month.
@@ -492,7 +494,7 @@ The break-even is a single division: operating costs &times; cost inflation &div
 
 | +2.2% (AirDNA same-listing forecast) | $61,748 | $18,860 | +$860 (+$72 a month) |
 
-| +4.0% (market RevPAR-style gain) | $62,836 | $19,948 | +$1,948 (+$162 a month) |
+| +4.0% (a much stronger rate year) | $62,836 | $19,948 | +$1,948 (+$162 a month) |
 
 Assumptions: $60,000 revenue, $24,000 operating costs, $18,000 fixed mortgage interest, occupancy up 0.7% as forecast. Change the three inputs to yours; the short-term rental profit calculator on this site runs the same logic with fees and taxes.
 
@@ -508,7 +510,7 @@ AirDNA's October review, published November 10 and updated December 11, splits t
 
 The same review reports nights on the books as of November 8: ahead of last year for every month from November through April, including January +9.7% and March +10.1%, but ski markets for December through March down 6.0%. A mountain host should read that last number before any national average.
 
-The squeeze also sits on the financing side. For a typical 2- to 4-bedroom rental, AirDNA reports monthly revenue less interest on an 80% loan of $562 in October, against $953 a year earlier and $1,150 on average in 2019. As a return on a 20% down payment, that is 5.9%, against 10.2% a year ago. The 30-year mortgage rate was 7.18% on November 5. If your loan is adjustable or you plan to refinance in 2027, run the table with a higher interest line, because that line moves more than rates do.
+The squeeze also sits on the financing side. For a typical 2- to 4-bedroom rental, AirDNA's December 10 outlook reports monthly revenue less interest on an 80% loan of $562 in October, against $953 a year earlier and $1,150 on average in 2019. As a return on a 20% down payment, that is 5.9%, against 10.2% a year ago. The outlook cites a 7.18% 30-year mortgage rate on November 5; Freddie Mac's weekly average was 7.23% on December 10 (https://www.freddiemac.com/pmms). If your loan is adjustable or you plan to refinance in 2027, run the table with a higher interest line, because that line moves more than rates do.
 
 ## A 2027 budget that survives a wrong forecast
 
@@ -520,17 +522,17 @@ Before January, check three things. First, what your own 2026 revenue and cost l
 
 ---
 
-# Quel taux d'engagement viser, 6,2 % ou 0,45 % ?
+# Quel taux d'engagement viser sur Instagram, 5,5 % ou 0,45 % ?
 
 URL: https://www.margebrief.com/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026
 Language: fr
 Published: 2026-12-13
-Updated: 2026-12-13
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 L'essentiel Les benchmarks d'engagement de Buffer (médiane, 52 millions de posts) et de Socialinsider (moyenne sur abonnés) ne mesurent pas la même chose : sur Instagram, 5,5 % contre 0,45 %. Le seul repère fiable est la médiane de vos propres posts, calculée avec une formule fixe.
 
-Un fondateur qui prépare ses objectifs 2027 tape « bon taux d'engagement Instagram » et tombe sur 5,5 % chez l'un, 0,45 % chez l'autre. Les deux chiffres sont publiés cette année, par deux éditeurs d'outils de suivi qui analysent des dizaines de millions de posts. Aucun des deux ne ment. Ils ne mesurent simplement pas la même chose, et l'écart de 1 à 12 vient presque entièrement de la formule.
+Un fondateur qui prépare ses objectifs 2027 tape « bon taux d'engagement Instagram » et tombe sur 5,5 % chez l'un, 0,45 % chez l'autre. Les deux chiffres sont publiés cette année, par deux éditeurs d'outils de suivi qui analysent des dizaines de millions de posts. Aucun des deux ne ment. Ils ne mesurent simplement pas la même chose, et l'écart de 1 à 12 tient d'abord à la formule, puis au panel et au type de moyenne.
 
 ## Un même post, trois taux d'engagement
 
@@ -577,7 +579,7 @@ Si vous devez absolument vous situer, ne rapprochez que des chiffres qui partage
 URL: https://www.margebrief.com/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026
 Language: en
 Published: 2026-12-13
-Updated: 2026-12-13
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 The short version LinkedIn says suspected AI comments now get fewer views (over 20% fewer in testing, per a post by its chief product officer relayed on Nov. 15, 2026). There is no public definition of an AI comment and no rollout date. A hand-written reply routine costs about 66 minutes a week at the placeholder volumes used here.
@@ -588,13 +590,15 @@ On November 15, 2026, Social Media Today reported that LinkedIn had updated the 
 
 Two things are on the record. The first is the quote above, relayed by Social Media Today (https://www.socialmediatoday.com/news/linkedin-cracks-down-on-ai-generated-comments/): a test result, measured on comments judged to be slop, not on a profile's overall reach. The second is background from July and August. Fortune reported on July 31 (https://fortune.com/2026/07/31/linkedin-seems-like-ai-slop-button-billions-automated-comments-attempts/) that LinkedIn had added a "Seems like AI slop" button and that Srinivasan described "hundreds of thousands of automated slop comment attempts every day". Fortune's August 25 follow-up (https://www.fortune.com/2026/08/25/1-million-people-clicked-linkedin-ai-slop/) counted more than one million clicks on the button in its first two weeks, and relayed a LinkedIn figure of 40% fewer views on content the platform classified as slop compared with a few weeks earlier.
 
-Now the gaps. LinkedIn has published no definition of an "AI comment"; the detector works on suspicion. Social Media Today says such comments are re-ranked rather than deleted, which is the reporter's reading of the post. The two outlets even disagree on what happened to the "enhance your post" tool: Fortune says it was removed in favor of a proofreading function, Social Media Today says it was relabeled as a proofreader. I could not open Srinivasan's original LinkedIn post, so every LinkedIn quote in this article comes through those pages. Treat the exact wording as unconfirmed until you read the post yourself.
+LinkedIn had already signaled the direction in its own voice. A March 12, 2026 newsroom post (https://news.linkedin.com/2026/ImprovingTheFeed) said it was working to curb comment automation and third-party tools that create fake conversations, and to make engagement pods ineffective.
+
+Now the gaps. LinkedIn has published no definition of an "AI comment"; the detector works on suspicion. Social Media Today says such comments are re-ranked rather than deleted, which is the reporter's reading of the post. The two outlets even disagree on what happened to the "enhance your post" tool: Fortune says it was removed in favor of a proofreading function, Social Media Today says it was relabeled as a proofreader. We could not open Srinivasan's original LinkedIn post, so every LinkedIn quote in this article comes through those pages. Treat the exact wording as unconfirmed until you read the post yourself.
 
 ## Where a founder's routine is exposed
 
 The change targets comments, and a founder's comments do two jobs. They answer readers on the founder's own posts, and they put the founder's name under other people's posts. The second job is where tools that draft a reply for every post in your feed are most tempting, and it is also where a classifier hunting for templated text will look first. A short, generic reply ("Great insight, thanks for sharing!") is the pattern the button was built to catch, whether a person or a script typed it.
 
-There is a fair reading in which nothing changes for you. Srinivasan said in the Fortune piece that using AI "isn't always bad", and LinkedIn kept a proofreading tool. A founder who writes a comment and lets a tool fix the grammar is not the target. A founder who clicks "generate reply" forty times a week is closer to it. No source I read says where a classifier draws the line between those two, and the false-positive rate is unpublished.
+There is a fair reading in which nothing changes for you. Srinivasan said in the Fortune piece that using AI "isn't always bad", and LinkedIn kept a proofreading tool. A founder who writes a comment and lets a tool fix the grammar is not the target. A founder who clicks "generate reply" forty times a week is closer to it. No source we read says where a classifier draws the line between those two, and the false-positive rate is unpublished.
 
 ## Sixty-six minutes a week, with your own numbers swapped in
 
@@ -604,11 +608,11 @@ Here is a budget with assumptions you should replace. Say you publish 3 posts a 
 
 ## Posts that earn a comment worth answering
 
-A founder who cannot think of anything to say usually reaches for a machine at the comment box, because the empty box is the pain. The cure sits upstream: a post that asks a specific question, or states a number someone can disagree with, produces comments you can answer in your own voice in two minutes. If the blocker is deciding what to publish and for whom, a free strategy analysis can set the plan. Maya Pilot, a tool we publish, reads your website and proposes a content strategy in three stages, split roughly 70% attract, 20% engage, 10% convert; its free analysis (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026&utm_content=free-strategy-analysis) takes about two minutes and needs no account. As of this writing its page lists post writing as in the works and publishing as Instagram only, so treat it as a planning aid, not a LinkedIn tool.
+A founder who cannot think of anything to say usually reaches for a machine at the comment box, because the empty box is the pain. The cure sits upstream: a post that asks a specific question, or states a number someone can disagree with, produces comments you can answer in your own voice in two minutes. If the blocker is deciding what to publish and for whom, a free strategy analysis can set the plan. Maya Pilot, a tool we publish, reads your website and proposes a content strategy in three stages, split roughly 70% attract, 20% engage, 10% convert; its free analysis (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026&utm_content=free-strategy-analysis) takes about two minutes and needs no account. When checked on November 30, 2026, its site marked post writing and publishing as not yet fully open, with Instagram first and Facebook to follow, so treat it as a planning aid, not a LinkedIn tool.
 
 ## What nobody has measured yet
 
-No independent study I could find measures the effect of the November change on a small SaaS founder's reach. The >20% figure is LinkedIn's own, from a test, on comments it labeled slop. Pangram, the detection vendor cited by Fortune, says more than 40% of long LinkedIn posts it scanned looked fully AI-generated; that is a vendor's count of its own detector's output. Before you change anything, log your comment impressions and replies for two weeks, then compare against the two weeks after the rollout reaches your account. The rollout date has not been announced.
+No independent study we could find measures the effect of the November change on a small SaaS founder's reach. The >20% figure is LinkedIn's own, from a test, on comments it labeled slop. Pangram, the detection vendor cited by Fortune, flagged 40% of the long-form LinkedIn posts it studied as fully AI-generated; that is a vendor's count of its own detector's output. Before you change anything, log your comment impressions and replies for two weeks, then compare against the two weeks after the rollout reaches your account. The rollout date has not been announced.
 
 ---
 
@@ -617,7 +621,7 @@ No independent study I could find measures the effect of the November change on 
 URL: https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026
 Language: fr
 Published: 2026-12-12
-Updated: 2026-12-12
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 En résumé : Un délai client de 60 jours immobilise en moyenne deux mois de chiffre d'affaires. Avec 72 000 € HT par an, c'est 11 836 € de trésorerie bloquée, contre 5 918 € à 30 jours. Les règles entre professionnels et le calcul des pénalités sont lus sur service-public.fr et economie.gouv.fr (vérifiés le 7 août 2026 et écrits le 23 décembre 2025).
@@ -644,7 +648,7 @@ Si vos charges fixes sont de 2 500 € par mois, cela fait environ 6 000 € sur
 ## Ce que disent les règles : 30, 45 ou 60 jours, et à partir de quand
 Selon service-public.fr (page vérifiée le 7 août 2026), entre professionnels le délai de paiement est, à défaut d'accord, de 30 jours à compter de la réception des marchandises ou de l'exécution de la prestation. Le délai peut aller jusqu'à 60 jours à compter de la date d'émission de la facture, à condition de le prévoir dans les conditions générales de vente ou de le convenir entre les deux professionnels. Le 45 jours fin de mois doit figurer dans le contrat et ne pas constituer un abus envers le fournisseur. La DGCCRF rappelle la même limite de 60 jours nets dans sa fiche « Délais de paiement » (écrite le 23 décembre 2025).
 Le point de départ compte autant que la durée. Service-public donne l'exemple d'une facture émise le 1er août 2026 avec un délai de 45 jours fin de mois : selon la méthode de calcul retenue, l'échéance tombe le 15 octobre ou le 30 septembre. Si votre CGV ne dit pas laquelle s'applique, l'ambiguïté profite au client. Écrivez la méthode dans la CGV ou sur la facture.
-Les pénalités de retard courent sans rappel, à partir du lendemain de la date de paiement indiquée sur la facture. Le taux recommandé est le taux de refinancement de la BCE majoré de 10 points, fixé au 1er janvier pour le premier semestre et au 1er juillet pour le second. Service-public indique 12,40 % pour le second semestre 2026 (refinancement à 2,40 %). Sur une facture de 6 000 € payée avec 30 jours de retard, cela fait 61,15 € de pénalités, plus l'indemnité forfaitaire de recouvrement de 40 €, soit 101,15 €.
+Les pénalités de retard courent sans rappel, à partir du lendemain de la date de paiement indiquée sur la facture. Le taux recommandé est le taux de refinancement de la BCE majoré de 10 points, fixé au 1er janvier pour le premier semestre et au 1er juillet pour le second. Service-public indique 12,40 % pour le second semestre 2026 (refinancement à 2,40 %). Attention au 1er janvier 2027 : la BCE a porté ce taux à 2,65 % (https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.fr.html) le 16 septembre 2026 ; s'il est encore à ce niveau au 1er janvier, le taux du premier semestre 2027 sera de 12,65 %. Sur une facture de 6 000 € payée avec 30 jours de retard, cela fait 61,15 € de pénalités, plus l'indemnité forfaitaire de recouvrement de 40 €, soit 101,15 €.
 Ces règles sont celles entre professionnels. Pour les travaux d'un particulier, elles ne s'appliquent pas de la même façon, et les pages lues ici ne tranchent pas ce cas. Les règles sectorielles listées par service-public (alimentation, transport, etc.) ne visent pas le bâtiment ; vérifiez le contrat ou les CGV de chaque client, notamment les marchés privés de travaux, dont la page de la FFB n'a pas pu être lue pour cet article.
 
 ## Où un acompte change le calcul, et où il ne suffit pas
@@ -662,10 +666,12 @@ La limite de ce calcul : il n'utilise pas vos délais réels. Relevez-les sur vo
 URL: https://www.margebrief.com/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math
 Language: en
 Published: 2026-12-12
-Updated: 2026-12-12
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-In short: For tax year 2026, the last federal estimated payment is due January 15, 2027. The safe harbor is the smaller of 90% of this year's tax or 100% of last year's tax (110% if adjusted gross income was over $150,000), so a bad year lowers the bill. IRS pages read on December 11 and 12, 2026 confirm the dates and rules; federal only, state tax not included.
+In short: For tax year 2026, the last federal estimated payment is due January 15, 2027. The safe harbor is the smaller of 90% of this year's tax or 100% of last year's tax (110% if adjusted gross income was over $150,000), so a bad year lowers the bill. Filing your return and paying in full by February 1, 2027 replaces the January payment. IRS pages and Form 1040-ES read December 11 to 16, 2026; federal only, state tax not included.
+
+The last estimated tax payment for 2026 is due Friday, January 15, 2027. The amount that protects you from the underpayment penalty is generally the smaller of 90% of your 2026 tax or 100% of your 2025 tax (110% above $150,000 of 2025 adjusted gross income), counting what you have already paid.
 
 A sole proprietor who had a good fall can open the January bank statement and find less cash than the profit suggests. The reason is the calendar: the IRS expects tax to be paid as income comes in, and the fourth installment for 2026 lands in the middle of January, right after the slow weeks of the holidays.
 
@@ -677,7 +683,8 @@ The amount you owe at that point is the required annual payment minus what you h
 | $0 | $18,000 | Safe harbor is $18,000 (100% of prior-year tax, lower than 90% of $30,000) |
 | $9,000 | $9,000 | Balance needed to reach the $18,000 safe harbor; any earlier shortfall adds a penalty on the return |
 | $13,500 | $4,500 | Three installments of $4,500 already sent |
-The table is the planning arithmetic, not the IRS form. Your real figures come from Form 1040-ES and your 2025 return.
+The table is the planning arithmetic, not the IRS form. Your real figures come from Form 1040-ES and your 2025 return. Paying in January does not erase a penalty on installments missed in April, June or September: it can apply to each shortfall for the days it stayed unpaid. From January 1, 2027, the IRS underpayment rate for individuals is 8% a year, compounded daily (https://irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027) (announced November 24, 2026).
+There is one way around the January date. Form 1040-ES (https://www.irs.gov/pub/irs-pdf/f1040es.pdf) says the January 15 payment is not required if you file your 2026 return by February 1, 2027 and pay the entire balance due with it. That only removes the fourth installment; it does not fix the earlier ones.
 
 ## The safe harbor: the lower of two numbers
 The IRS FAQ gives the rule in its own words. You avoid the underpayment penalty if you paid at least 90% of the tax shown for the current year, or 100% of the tax shown on your prior year's return, whichever is smaller. If your adjusted gross income for the prior year was above $150,000, the prior-year figure rises to 110%. There is also a floor: if you expect to owe less than $1,000 after withholding and credits, you do not have to make estimated payments at all.
@@ -690,19 +697,19 @@ This rule has a consequence many contractors miss. When your year gets worse, th
 Read the last two rows. Expected tax rising from $30,000 to $45,000 does not raise the safe-harbor payment, because the prior-year figure caps it. The extra tax still arrives in April 2027 with the return, which is where the surprise usually happens. Set aside the rest of the tax in the spring of 2027, not in January.
 
 ## Why the self-employment tax makes the cash gap bigger
-Sole proprietors pay self-employment tax on top of income tax. The IRS states the rate as 15.3%: 12.4% for Social Security and 2.9% for Medicare. For 2026 the first $184,500 of combined wages and net earnings is subject to the Social Security part. Above $200,000 of self-employment and wage income, a 0.9% additional Medicare tax applies for single filers. Self-employment tax is calculated on Schedule SE, and part of it can be deducted when computing adjusted gross income.
-That is why a contractor with a modest-looking income can have an estimated payment that feels too large. The 15.3% applies to net earnings from self-employment, not to gross revenue, so business expenses such as materials and vehicle costs reduce the base. The cash, though, still has to leave the account on the installment date.
+Sole proprietors pay self-employment tax on top of income tax. The IRS states the rate as 15.3%: 12.4% for Social Security and 2.9% for Medicare. For 2026 the first $184,500 of combined wages and net earnings is subject to the Social Security part. A 0.9% additional Medicare tax applies above $200,000 of self-employment and wage income for single filers, $250,000 for married couples filing jointly and $125,000 for married filing separately. Self-employment tax is calculated on Schedule SE, and part of it can be deducted when computing adjusted gross income.
+That is why a contractor with a modest-looking income can have an estimated payment that feels too large. The 15.3% applies to net earnings from self-employment, not to gross revenue, so business expenses such as materials and vehicle costs reduce the base, and the IRS says the tax generally applies to 92.35% (https://www.irs.gov/taxtopics/tc554) of those net earnings. The cash, though, still has to leave the account on the installment date.
 
 ## A practical set-aside: one quarter at a time
 Divide the required annual payment by four and move that amount into a separate account on the first business day of each quarter. For a $18,000 requirement, that is $4,500 per quarter, or $1,500 per month. The IRS lets you pay monthly, so monthly transfers fit the rule as long as the quarterly total is reached. Do the same with your expected 2027 payments once you know the 2026 total.
 The decision is simple in principle and hard in practice: if you have been paying nothing, make the January payment from a separate account opened now, not from the business account that funds materials and payroll. If your expected year is far below last year, the 90% test may let you pay less. Confirm the figures with your tax preparer before you rely on them.
 
-## Five steps in the 34 days before January 15, 2027
-From December 12, the payment is 34 days away. The order of work is fixed: first, pull your year-to-date profit from the bookkeeping software and estimate the full-year figure, adding any large expense you know is coming in December. Second, find the total tax line on your 2025 Form 1040, which is the prior-year number the safe harbor uses. Third, add up the estimated payments and any withholding already made for 2026. Fourth, compare 90% of your estimate with the prior-year figure and take the lower one. Fifth, subtract what you have already paid, move that difference into a separate account, and pay it through IRS Direct Pay or your online account before the date.
+## Five steps before January 15, 2027
+From December 16, the payment is 30 days away. The order of work is fixed: first, pull your year-to-date profit from the bookkeeping software and estimate the full-year figure, adding any large expense you know is coming in December. Second, find the total tax line on your 2025 Form 1040, which is the prior-year number the safe harbor uses. Third, add up the estimated payments and any withholding already made for 2026. Fourth, compare 90% of your estimate with the prior-year figure and take the lower one. Fifth, subtract what you have already paid, move that difference into a separate account, and pay it through IRS Direct Pay or your online account before the date.
 Two checks reduce the risk of a wrong number. Compare your estimate with the same month last year, because a large drop or rise is the most common source of error. And ask the preparer whether the prior-year figure in your records matches the return as filed, since an amended return changes it.
 
 ## Where this math does not apply
-This is federal only. States with income tax have their own estimated payment rules and due dates, and the calculation above does not include them. The example uses a single filer with no credits, no withholding and an adjusted gross income under $150,000. If your income is over $150,000, replace 100% with 110% for the prior-year test. If you have wages from another job with withholding, the withholding counts toward the required payment, because the IRS FAQ subtracts withholding and refundable credits before applying the test. This article is information, not tax advice.
+This is federal only. States with income tax have their own estimated payment rules and due dates, and the calculation above does not include them. The example uses a single filer with no credits, no withholding and an adjusted gross income under $150,000. If your 2025 adjusted gross income was over $150,000 ($75,000 if married filing separately), replace 100% with 110% for the prior-year test, and the prior-year test only works if your 2025 return covered 12 months. If you have wages from another job with withholding, the withholding counts toward the required payment, because the IRS FAQ subtracts withholding and refundable credits before applying the test. This article is information, not tax advice.
 
 ## Sources
 
@@ -712,11 +719,17 @@ This is federal only. States with income tax have their own estimated payment ru
 
 - Self-employment tax (Social Security and Medicare taxes) (https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes) — Internal Revenue Service, 2026-12-12
 
+- 2026 Form 1040-ES, Estimated Tax for Individuals (https://www.irs.gov/pub/irs-pdf/f1040es.pdf) — Internal Revenue Service, read December 16, 2026
+
+- Interest rates increase for the first quarter of 2027 (https://irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027) — Internal Revenue Service, 2026-11-24
+
+- Topic no. 554, Self-employment tax (https://www.irs.gov/taxtopics/tc554) — Internal Revenue Service
+
 ## Frequently asked questions
 
 ### When is the last 2026 estimated tax payment due?
 
-The fourth payment for tax year 2026, covering September 1 through December 31, is due January 15, 2027. If that day is a weekend or legal holiday, the next business day counts as on time, according to the IRS.
+The fourth payment for tax year 2026, covering September 1 through December 31, is due January 15, 2027. If that day is a weekend or legal holiday, the next business day counts as on time, according to the IRS. You can skip the January 15 payment if you file your 2026 return by February 1, 2027 and pay the whole balance with it, per Form 1040-ES.
 
 ### What is the estimated tax safe harbor?
 
@@ -741,7 +754,7 @@ Cite this article : Source: “Estimated Tax Due Jan 15, 2027: Sole Proprietor C
 URL: https://www.margebrief.com/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes
 Language: fr
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 En résumé : Si vous déposez aujourd'hui une CA12 annuelle avec deux acomptes, la DGFiP vous fait passer seule au régime réel normal le 1er janvier 2027. Vous déclarerez la TVA chaque trimestre (CA3) tant que votre chiffre d'affaires reste sous 1 000 000 €, et les acomptes de juillet et décembre 2027 ne sont plus dus pour un exercice civil.
@@ -759,7 +772,7 @@ La direction générale des Finances publiques réalise elle-même la bascule, �
 - Acompte de juillet 2027 : aucun pour un exercice civil. Si votre exercice se clôture entre juillet et novembre 2027, il reste dû quand la TVA de l'exercice précédent dépasse 1 000 €.
 - Acompte de décembre 2027 : aucun, quelle que soit la nature de l'exercice.
 - Exercice décalé : la première CA3 porte sur le premier mois ou trimestre suivant la clôture du dernier exercice au régime simplifié.
-L'acompte de décembre 2026 relève encore de l'ancien régime : d'après la fiche de Legifiscal, les acomptes sont de 55 % en juillet et 40 % en décembre de la TVA de l'exercice précédent. Vérifiez le montant et la date dans votre espace professionnel avant de payer.
+L'acompte de décembre 2026 relève encore de l'ancien régime : les acomptes sont de 55 % en juillet et 40 % en décembre de la TVA de l'exercice précédent (Service-Public (https://entreprendre.service-public.gouv.fr/vosdroits/F23566)). Celui de décembre 2026 se paie donc ce mois-ci : vérifiez le montant et la date limite dans votre espace professionnel. Selon la même fiche, vous en êtes dispensé si vous avez payé moins de 1 000 € de TVA l'an dernier, et vous pouvez demander à le modifier si votre estimation s'en écarte de plus de 10 %.
 
 ## Ce que ça fait à votre trésorerie : un exemple à refaire
 Hypothèse fictive : une entreprise dont la TVA nette due a été de 6 000 € en 2025 et de 6 400 € en 2026, avec un exercice civil. En 2026, elle a payé 3 300 € en juillet (55 % de 6 000 €) et 2 400 € en décembre (40 %), soit 5 700 €. Le solde de 2026, 6 400 € moins 5 700 €, soit 700 €, part avec la CA12 avant le 4 mai 2027.
@@ -777,7 +790,7 @@ En cas de dépassement de 1 000 000 € (année précédente) ou de 1 100 000 �
 - Notez que, d'après la même page, les entreprises sortant du RSI devront transmettre leurs données de transaction et de paiement à partir du 1er septembre 2027 (e-reporting). Cette obligation fait l'objet d'un autre article quand les textes d'application seront stabilisés.
 
 ## Ce qui reste à vérifier chez vous
-Les seuils de chiffre d'affaires d'entrée au régime simplifié figurent dans deux tableaux différents sur la fiche Legifiscal consultée, avec la mention « 2025 et 2026 » : les limites hautes (840 000 € pour la vente, 254 000 € pour les services) sont identiques, les limites basses diffèrent. Cet article ne les utilise pas. La page de la DGFiP ne précise pas non plus l'article du Code général des impôts modifié : consultez le texte de la loi de finances pour 2025 sur Légifrance si votre comptable en a besoin. Informations vérifiées le 11 décembre 2026, à titre d'information et non comme conseil fiscal.
+Les dates de dépôt des CA3 dépendent de votre dossier : relevez-les dans votre espace professionnel dès que la bascule y apparaît. La page de la DGFiP ne précise pas non plus l'article du Code général des impôts modifié : consultez le texte de la loi de finances pour 2025 sur Légifrance si votre comptable en a besoin. Informations vérifiées le 16 décembre 2026, à titre d'information et non comme conseil fiscal.
 
 ## Sources
 
@@ -786,6 +799,8 @@ Les seuils de chiffre d'affaires d'entrée au régime simplifié figurent dans d
 - Régime simplifié de TVA : acomptes, seuils et fin en 2027 (https://www.legifiscal.fr/reperes-fiscaux/regime-reel-simplifie-tva.html) — Legifiscal, 2024-02
 
 - Loi de finances pour 2025 : réforme du régime simplifié de TVA à compter de 2027 (https://www.legifiscal.fr/actualites-fiscales/4052-loi-finances-2025-reforme-regime-simplifie-tva-compter-2027.html) — Legifiscal, 2025-03
+
+- Déclarer et payer la TVA (https://entreprendre.service-public.gouv.fr/vosdroits/F23566) — Service-Public Entreprendre
 
 ## Questions fréquentes
 
@@ -816,10 +831,10 @@ Citer cet article : Source : « Fin du régime simplifié de TVA au 1er janvier 
 URL: https://www.margebrief.com/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026
 Language: fr
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-En résumé : Un assistant vocal facturé 99 € par mois couvre son coût avec 1 à 2 appels récupérés pour des chantiers de plusieurs centaines d'euros, mais 6 pour un dépannage à 120 €. Aucune mesure française publique du taux d'appels manqués n'existe : comptez les vôtres deux semaines.
+En résumé : Un assistant vocal à 119 € par mois sans engagement annuel (99 € avec) couvre son coût avec 1 à 3 appels récupérés par mois pour des chantiers de plusieurs centaines d'euros, mais 6 à 7 pour un dépannage à 120 €. Aucune mesure française publique du taux d'appels manqués n'existe : comptez les vôtres deux semaines.
 
 Sur 123 entreprises qui affichent « ouvert 24h/24 » sur Google Maps et qui ont un site, 121 n'offrent aucun moyen écrit d'obtenir une réponse immédiate. Le chiffre vient d'un relevé publié par le Journal du Net le 27 novembre 2026, et il décrit bien la situation d'un artisan sur un chantier : le téléphone sonne pendant que les mains sont occupées, et le client suivant dans la liste Google appelle dans la minute.
 
@@ -833,33 +848,33 @@ Côté adoption, la Direction générale des entreprises (DGE) écrit, dans un d
 
 ## Ce que coûte un assistant vocal, d'après les pages qu'on peut lire
 
-La plupart des pages commerciales ne donnent aucun prix. La page « artisans » de Fonio et le guide d'achat d'Aircall renvoient vers une démo ou une page de tarifs. Un seul prix est lisible dans les pages consultées le 11 décembre 2026 : le guide TPE/PME de Fonio (daté du 26 mars 2026, copie du 9 décembre) annonce des forfaits à partir de 99 € par mois pour 1 000 minutes, puis des packs de 100 minutes à 15 €, sans engagement et avec 30 jours satisfait ou remboursé. La page ne précise ni hors taxe ni toutes taxes comprises, et c'est l'éditeur qui parle de son produit.
+Deux éditeurs affichent leurs prix sur leur page tarifs, lue le 15 décembre 2026. Chez Fonio (https://www.fonio.ai/fr/tarifs), le forfait téléphonique Solo coûte 119 € par mois au mensuel, ou 99 € par mois avec l'engagement annuel, hors TVA, pour 1 000 minutes, un numéro et un appel à la fois ; les packs de 100 minutes supplémentaires sont à 15 €, avec 30 jours satisfait ou remboursé. Chez Aircall (https://aircall.io/fr/prix/), l'agent vocal seul démarre à 84 € par mois, l'usage est facturé 0,25 € la minute et le forfait de 1 000 minutes est affiché à 210 € ; la page annonce jusqu'à trois mois offerts à saisir avant le 31 décembre.
 
-Avec ces chiffres, 1 000 minutes couvrent environ 333 appels de 3 minutes par mois, soit plus que ce que reçoivent la plupart des petites équipes. Le prix de la minute au-delà du forfait (0,15 €) n'est pas le sujet : le sujet est de savoir si le forfait de base de 99 € est rentabilisé par quelques chantiers récupérés. Aircall, de son côté, indique un modèle « abonnement ou à l'usage » et une offre de trois mois offerts sur ses forfaits d'agents vocaux jusqu'au 31 décembre, sans montant affiché.
+Chez Fonio, 1 000 minutes couvrent environ 333 appels de 3 minutes par mois, soit plus que ce que reçoivent la plupart des petites équipes. Le sujet est donc de savoir si l'abonnement, 119 € sans engagement annuel, est rentabilisé par quelques chantiers récupérés.
 
 ## Le calcul du seuil, à refaire avec vos chiffres
 
-Un assistant à 99 € par mois se rentabilise quand il récupère assez d'appels pour payer sa propre facture. La formule :
+Un assistant se rentabilise quand il récupère assez d'appels pour payer sa propre facture. La formule :
 
 Appels à récupérer par mois = coût mensuel ÷ (panier moyen × marge × taux de transformation)
 
-Le panier moyen est le montant moyen d'un chantier ou d'une intervention, la marge est la part qui reste après matériaux et sous-traitance, et le taux de transformation est la part des appels rattrapés qui finissent en chantier signé. Trois cas d'école, calculés avec 99 € par mois :
+Le panier moyen est le montant moyen d'un chantier ou d'une intervention, la marge est la part qui reste après matériaux et sous-traitance, et le taux de transformation est la part des appels rattrapés qui finissent en chantier signé. Trois cas d'école, calculés avec les deux prix de Fonio :
 
-| Profil (hypothèses) | Gain par appel récupéré | Appels à récupérer par mois |
+| Profil (hypothèses) | Gain par appel récupéré | Appels à récupérer à 99 € (engagement annuel) | Appels à récupérer à 119 € (au mois) |
 
-| Chantiers de 450 €, marge 40 %, transformation 30 % | 54 € | 1,83, soit 2 appels |
+| Chantiers de 450 €, marge 40 %, transformation 30 % | 54 € | 1,83, soit 2 appels | 2,20, soit 3 appels |
 
-| Chantiers de 1 800 €, marge 30 %, transformation 20 % | 108 € | 0,92, soit 1 appel |
+| Chantiers de 1 800 €, marge 30 %, transformation 20 % | 108 € | 0,92, soit 1 appel | 1,10, soit 2 appels |
 
-| Dépannages de 120 €, marge 50 %, transformation 30 % | 18 € | 5,5, soit 6 appels |
+| Dépannages de 120 €, marge 50 %, transformation 30 % | 18 € | 5,5, soit 6 appels | 6,6, soit 7 appels |
 
-Ces profils sont des exemples de calcul, pas des moyennes du secteur. La lecture utile est la dernière colonne : pour un artisan de chantiers à plusieurs centaines d'euros, 1 ou 2 appels récupérés par mois suffisent, alors que pour un dépannage à 120 € il en faut 6. Si votre téléphone vous fait perdre moins que ce nombre sur un mois, le plus simple est de ne pas payer.
+Ces profils sont des exemples de calcul, pas des moyennes du secteur. La lecture utile est la dernière colonne : pour un artisan de chantiers à plusieurs centaines d'euros, 1 à 3 appels récupérés par mois suffisent, alors que pour un dépannage à 120 € il en faut 6 ou 7. Si votre téléphone vous fait perdre moins que ce nombre sur un mois, le plus simple est de ne pas payer.
 
 Pour connaître votre nombre réel, comptez pendant deux semaines les appels en absence dans l'historique de votre téléphone, rappelez chaque numéro et notez combien deviennent un devis. Multipliez ensuite par deux pour passer au mois. Dix minutes de comptage valent mieux que n'importe quelle statistique de fournisseur.
 
 ## Quand l'assistant ne vaut pas son prix
 
-Trois cas reviennent dans les sources. Le premier : l'urgence. Une fuite ou une panne de chauffage ne se règle pas par une prise de rendez-vous automatique, et la page artisans de Fonio parle de prévenir un service d'astreinte ou un artisan disponible, ce qui suppose que quelqu'un décroche vraiment de l'autre côté. Le deuxième : le devis à distance. Le JDN recommande que l'IA s'en tienne à ce que l'artisan a écrit et ne chiffre jamais une intervention qu'elle n'a pas vue. Le troisième : la transparence. Le même article recommande que l'assistant se présente comme une IA, ce que nous n'avons pas pu vérifier dans le droit européen à la date de rédaction.
+Trois cas reviennent dans les sources. Le premier : l'urgence. Une fuite ou une panne de chauffage ne se règle pas par une prise de rendez-vous automatique, et la page artisans de Fonio parle de prévenir un service d'astreinte ou un artisan disponible, ce qui suppose que quelqu'un décroche vraiment de l'autre côté. Le deuxième : le devis à distance. Le JDN recommande que l'IA s'en tienne à ce que l'artisan a écrit et ne chiffre jamais une intervention qu'elle n'a pas vue. Le troisième : la transparence. Le même article recommande que l'assistant se présente comme une IA. C'est aussi une obligation européenne : depuis le 2 août 2026, l'article 50 du règlement sur l'IA impose aux fournisseurs de concevoir ces systèmes pour que les personnes sachent qu'elles parlent à une IA (Commission européenne (https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act)). Vérifiez que l'annonce est bien faite au début de l'appel.
 
 La DGE le formule ainsi : l'objectif n'est pas de remplacer la relation humaine, qui reste au cœur de l'activité artisanale, et les projets les plus efficaces démarrent à petite échelle. Un test d'un mois sur un seul numéro, avec transfert vers le portable pour les urgences, respecte cette règle et limite la dépense au prix d'un mois sans engagement.
 
@@ -869,7 +884,7 @@ Le JDN note qu'un client prévenu préfère une réponse honnête au silence. Ce
 
 Bonjour, c'est [prénom] de [entreprise]. Je suis sur un chantier et je ne peux pas décrocher. Pour un devis, envoyez-moi la commune, une photo et le problème par SMS, je vous rappelle ce soir avant 19 h. Pour une urgence (fuite, panne totale), répondez URGENT.
 
-Si votre site n'a qu'un formulaire, le relevé du JDN suggère de lui faire demander la commune, la nature du problème, l'urgence, une photo et le téléphone, et d'afficher ses tarifs de déplacement. Les outils de devis courants le permettent, et une agence comme AlturaCom, qui édite aussi ce média, peut refaire un formulaire de demande de devis (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026&utm_content=formulaire-demande-de-devis) si le vôtre est trop pauvre. Ce n'est pas nécessaire pour appliquer le reste de l'article.
+Si votre site n'a qu'un formulaire, le relevé du JDN suggère de lui faire demander la commune, la nature du problème, l'urgence, une photo et le téléphone, et d'afficher ses tarifs de déplacement. Les outils de devis courants le permettent, et la refonte d'un formulaire de demande de devis (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026&utm_content=formulaire-demande-de-devis) peut aussi être confiée à un prestataire web si le vôtre est trop pauvre. Ce n'est pas nécessaire pour appliquer le reste de l'article.
 
 ## Ce qui bouge avant la fin décembre
 
@@ -877,9 +892,9 @@ Deux éléments datés. Le relevé du JDN, daté du 4 novembre et publié le 27,
 
 ## Notre avis et ses conditions
 
-Si vous manquez au moins deux appels par mois sur des chantiers de plusieurs centaines d'euros, testez un assistant sur un seul numéro pendant un mois, sans engagement, avec transfert des urgences. Si vous manquez moins d'un appel par mois, ou si vos interventions sont des dépannages à faible panier, restez sur le SMS d'attente gratuit. Si vous ne savez pas combien vous en manquez, comptez d'abord : c'est le seul chiffre qui décide.
+Si vous manquez au moins trois appels par mois sur des chantiers de plusieurs centaines d'euros, testez un assistant sur un seul numéro pendant un mois, sans engagement annuel, avec transfert des urgences. Si vous en manquez moins de deux, ou si vos interventions sont des dépannages à faible panier, restez sur le SMS d'attente gratuit. Si vous ne savez pas combien vous en manquez, comptez d'abord : c'est le seul chiffre qui décide.
 
-Ce qui reste incertain : le prix de 99 € vient d'une page éditeur datée de mars 2026 et sans mention hors taxe ou toutes taxes comprises, les pages tarifs de Fonio et d'Aircall n'ont pas été lues, et aucune étude française ne mesure le gain réel d'un assistant vocal sur le chiffre d'affaires d'un artisan. Information générale, pas un conseil d'achat.
+Ce qui reste incertain : les prix sont ceux affichés par les éditeurs eux-mêmes et peuvent changer, la page d'Aircall lue ne précise pas ici la taxe applicable, et aucune étude française ne mesure le gain réel d'un assistant vocal sur le chiffre d'affaires d'un artisan. Information générale, pas un conseil d'achat.
 
 ---
 
@@ -888,7 +903,7 @@ Ce qui reste incertain : le prix de 99 € vient d'une page éditeur datée de m
 URL: https://www.margebrief.com/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026
 Language: en
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 In short: Jobber's AI Receptionist add-on costs $99 a month for 100 conversations and $0.79 for each extra, and is included in Plus. At $160 gross profit per job it pays for itself with 1.5 to 2.5 recovered calls a month, and Jobber's own conditions on forwarding, escalation and recording shape the real cost.
@@ -899,7 +914,7 @@ Jobber's help article on its AI Receptionist, updated December 10, 2026, says th
 
 As the help article describes it, a phone call counts when the Receptionist actively engages with the caller, and spam or calls with no real interaction are tagged and not counted. A text conversation starts when the Receptionist first replies and stays open for up to 24 hours. At the limit, an administrator chooses between continuing with overage charges or pausing the Receptionist, and while it is paused it cannot book appointments or take other actions. The overage shows up as "Receptionist Additional Usage" on the next monthly renewal invoice.
 
-One caution on sourcing: when we read the help article, only part of it came through as verbatim text and the billing sections came through as an extracted summary. The $99, 100-conversation and $0.79 figures are consistent with Jobber's other published material we found, but check them on your own billing page before you commit. We could not read Jobber's pricing page, so we do not quote plan prices for Core, Connect, Grow or Plus here.
+The add-on sits on top of your plan. Jobber's pricing page (https://getjobber.com/pricing/), as read on December 16, 2026, showed Core at $49 a month ($29 a month billed annually), Connect at $139 ($99) and Grow at $199 ($149), with Plus from $399 a month billed annually. A Core subscriber paying monthly would therefore spend $148 with the Receptionist. Team size and promotions can change the figure you are quoted. Jobber also emails account admins at 75% and 100% of the 100 conversations, which gives you a warning before the overage starts.
 
 ## The cost per conversation falls as you get busier
 
@@ -939,7 +954,7 @@ Two or three calls a month that you would otherwise have lost pay for it in the 
 
 ## What the price sheet leaves out
 
-Several conditions sit outside the $99. The Receptionist needs a paid Jobber plan and a dedicated phone number; you route your existing line to it with call forwarding, either after hours or after a set number of rings, and Jobber suggests Google Voice users change extra settings. Transfers to a human only work if you set up an escalation policy, and the escalation contact's number must differ from the business number. The default answering delay is 10 seconds. Neither page we read states which languages it handles.
+Several conditions sit outside the $99. The Receptionist needs a paid Jobber plan and a dedicated phone number; you route your existing line to it with call forwarding, either after hours or after a set number of rings, and Jobber suggests Google Voice users change extra settings. Transfers to a human only work if you set up an escalation policy, and the escalation contact's number must differ from the business number. If you turn on the answering delay, your line rings for 10 seconds, about two rings, before the Receptionist picks up. Neither page we read states which languages it handles.
 
 Recording is the other one. Jobber says it encourages you to tell callers that AI is answering or that calls may be recorded, but that this is not required, and it tells you to check local and state rules on recording calls. That is a decision for you, not the software, and our earlier article on AI answering for contractors covers the consent rules for AI voices. Texts add their own duty: if the Receptionist replies by text, the FCC's November 25 opt-out rules apply to you, as we explain in the piece on text opt-outs for contractors.
 
@@ -957,7 +972,7 @@ Aloware, a phone software vendor, reports that 35.8% of 40,166 inbound calls acr
 
 If you already pay for Jobber and your log shows at least three lost calls a month on jobs worth $150 or more in gross profit, turn on the add-on for one billing cycle, set the escalation policy for emergencies, and review the conversation log weekly. If your volume sits under 40 conversations a month or your average job is small, a missed-call text from your own phone costs nothing and the add-on will not pay. If you are on Plus, the Receptionist is already included, so the break-even question disappears and the only cost is setup time.
 
-What could change this: Jobber's pricing page, which we could not read, might show different plan prices or a different add-on structure than the help article, and we found no independent study measuring how many extra jobs an AI receptionist books. This is general information, not purchasing advice.
+What could change this: Jobber can change its prices or the conversation allowance at any time, and we found no independent study measuring how many extra jobs an AI receptionist books. This is general information, not purchasing advice.
 
 ---
 
@@ -966,10 +981,10 @@ What could change this: Jobber's pricing page, which we could not read, might sh
 URL: https://www.margebrief.com/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026
 Language: fr
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-En résumé : Oui : une copropriété peut interdire les meublés de tourisme à la majorité des deux tiers des voix, si son règlement interdit déjà toute activité commerciale dans les lots d'habitation. La résidence principale reste hors du champ. Le Conseil constitutionnel a jugé le dispositif conforme le 19 mars 2026 (décision 2025-1186 QPC).
+En résumé : Oui : une copropriété peut interdire les meublés de tourisme à la majorité des copropriétaires représentant au moins deux tiers des voix, si son règlement interdit déjà toute activité commerciale dans les lots d'habitation. La résidence principale reste hors du champ. Le Conseil constitutionnel a jugé le dispositif conforme le 19 mars 2026 (décision 2025-1186 QPC).
 
 ## Pourquoi la clause d'habitation bourgeoise décide de tout
 
@@ -995,13 +1010,13 @@ Le Conseil précise aussi que l'interdiction « doit être justifiée, sous le c
 
 ## Combien de voix pour interdire, et que se passe-t-il si on les rate ?
 
-La loi Le Meur a ajouté un alinéa d) à l'article 26 : la modification du règlement qui interdit de louer en meublé de tourisme les lots autres que la résidence principale se décide à la majorité des deux tiers des voix. Pour une copropriété de 10 000 tantièmes, cela fait 6 667 voix (10 000 × 2/3 = 6 666,67, arrondi au-dessus). Certains commentateurs ajoutent la majorité des copropriétaires : relire l'alinéa 1 de l'article 26 sur Légifrance avant de rédiger la résolution.
+La loi Le Meur a ajouté un alinéa d) à l'article 26 (https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050623612) : la modification du règlement qui interdit de louer en meublé de tourisme les lots autres que la résidence principale se décide à la majorité des membres du syndicat représentant au moins les deux tiers des voix. Il faut donc les deux : plus de la moitié de tous les copropriétaires, et au moins deux tiers des voix. Dans une copropriété de 20 copropriétaires et 10 000 tantièmes, cela fait au moins 11 copropriétaires totalisant au moins 6 667 voix (10 000 × 2/3 = 6 666,67, arrondi au-dessus).
 
-Si le premier vote échoue, l'article 26-1 prévoit un second vote à une majorité allégée, à condition que la moitié des copropriétaires, représentant au moins un tiers des voix, aient voté pour. L'avocat Xavier Demeuzoy, dans Village de la justice (27 octobre 2025), juge cette condition « aisément remplie » et parle de majorité simple ; un lecteur, en commentaire, parle de majorité absolue. Les sources que nous avons lues ne tranchent pas : le texte de l'article 26-1 fait foi.
+Si le premier vote échoue, l'article 26-1 (https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000039313602) prévoit un second vote immédiat, à condition que le projet ait recueilli l'approbation d'au moins la moitié des copropriétaires présents, représentés ou ayant voté par correspondance, représentant au moins un tiers des voix de tous les copropriétaires. Ce second vote se fait à la majorité des voix de tous les copropriétaires (article 25). Le commentaire officiel de la décision (https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/decisions/20251186qpc/20251186qpc_ccc.pdf) confirme que cette passerelle joue pour l'interdiction des meublés de tourisme.
 
 | Situation du règlement | Majorité nécessaire | Source |
 
-| Clause interdisant toute activité commerciale dans les lots d'habitation | Deux tiers des voix, second vote possible (art. 26-1) | Décision 2025-1186 QPC ; Village de la justice |
+| Clause interdisant toute activité commerciale dans les lots d'habitation | Majorité des copropriétaires représentant deux tiers des voix, second vote possible (art. 26-1) | Loi de 1965, art. 26 et 26-1 ; commentaire de la décision 2025-1186 QPC |
 
 | Pas de clause | Unanimité | Que Choisir, 24 mars 2026 |
 
@@ -1021,7 +1036,7 @@ Selon Village de la justice, l'article 42 de la loi de 1965 ouvre deux mois à c
 
 La résidence principale n'est pas concernée : sa location reste plafonnée à 120 jours par an, et une commune peut descendre à 90 jours depuis le 1er janvier 2025 (Que Choisir, BailFacile). Autre point à garder en tête pour 2027 : le plafonnement de l'amortissement des loueurs en meublé examiné au Parlement est traité dans notre analyse de la loi Le Meur.
 
-Ce qu'on ne sait pas encore : la décision ne dit rien du sort des copropriétés qui auraient voté une interdiction avant mars 2026 sans clause d'habitation bourgeoise, et nous n'avons pas pu lire la décision du Conseil dans son commentaire officiel, annoncé pour mai. À suivre devant les tribunaux judiciaires. Informations lues le 11 décembre 2026, à titre d'information et sans valeur de conseil juridique.
+Ce qu'on ne sait pas encore : ni la décision ni les passages de son commentaire officiel que nous avons lus ne tranchent le sort d'une interdiction votée dans une copropriété sans clause d'habitation bourgeoise. Informations relues le 16 décembre 2026, à titre d'information et sans valeur de conseil juridique.
 
 ## Avant d'acheter un studio pour le louer aux touristes
 
@@ -1033,6 +1048,12 @@ Demander au vendeur ou au notaire les trois derniers procès-verbaux d'assemblé
 
 - Décision 2025-1186 QPC, communiqué de presse (https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2025-1186-qpc-du-19-mars-2026-communique-de-presse) — Conseil constitutionnel, 2026-03
 
+- Loi n° 65-557 du 10 juillet 1965, article 26 (https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050623612) — Légifrance, 2024-11
+
+- Loi n° 65-557 du 10 juillet 1965, article 26-1 (https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000039313602) — Légifrance, 2020-06
+
+- Commentaire de la décision n° 2025-1186 QPC du 19 mars 2026 (https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/decisions/20251186qpc/20251186qpc_ccc.pdf) — Conseil constitutionnel, 2026
+
 - Locations Airbnb en copropriété : les Sages valident le vote de l'interdiction à la majorité (https://www.quechoisir.org/actualite-locations-airbnb-en-copropriete-les-sages-valident-le-vote-de-l-interdiction-a-la-majorite-n175186/) — Que Choisir, 2026-03
 
 - Votre copropriété veut voter l'interdiction de la courte durée : points à connaître (https://www.village-justice.com/articles/votre-copropriete-veut-voter-interdiction-courte-duree-points-connaitre-pour,54959.html) — Village de la justice, 2025-10
@@ -1041,7 +1062,7 @@ Demander au vendeur ou au notaire les trois derniers procès-verbaux d'assemblé
 
 ### Peut-on interdire Airbnb dans une copropriété ?
 
-Oui, à la majorité des deux tiers des voix, uniquement pour les meublés de tourisme hors résidence principale et si le règlement interdit déjà toute activité commerciale dans les lots d'habitation. Le Conseil constitutionnel a jugé ce dispositif conforme le 19 mars 2026.
+Oui, à la majorité des membres du syndicat représentant au moins les deux tiers des voix (article 26), uniquement pour les meublés de tourisme hors résidence principale et si le règlement interdit déjà toute activité commerciale dans les lots d'habitation. Le Conseil constitutionnel a jugé ce dispositif conforme le 19 mars 2026.
 
 ### Que se passe-t-il si le règlement n'a pas de clause d'habitation bourgeoise ?
 
@@ -1066,24 +1087,26 @@ Citer cet article : Source : « Peut-on interdire Airbnb en copropriété ? Oui,
 URL: https://www.margebrief.com/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026
 Language: en
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-In short: Airbnb collects state lodging tax only on bookings made through its site, and only where it has agreed to. Direct bookings stay with the host. In Texas that is 6% state tax, and in Illinois a mixed host becomes a standard hotel operator who files Form RHM-1.
+In short: Airbnb collects lodging tax only on bookings made through its site, and only the taxes it has agreed to collect. Direct bookings stay with the host. In Texas, Airbnb collects the 6% state tax plus local tax in some cities and counties, and in Illinois a mixed host becomes a standard hotel operator who files Form RHM-1.
 
 ## The gap between "Airbnb collects it" and "you owe nothing"
 
 Airbnb's collection of lodging tax is partial by design. Airbnb's own help page for Oregon says hosts "are responsible for assessing all other tax obligations" beyond what the platform collects, and that Airbnb collects only "in jurisdictions where Airbnb decides to facilitate such collection." A host who treats the platform's checkout line as the whole tax bill can end up with unfiled returns, and the clearest case is any booking that does not come through the platform.
 
-## Texas: Airbnb handles state tax on Airbnb stays, nothing else
+## Texas: the state tax is handled on Airbnb stays, local tax depends on the city
 
-The Texas Comptroller's Airbnb FAQ is the clearest government statement of the split. Airbnb collects and remits the 6% state hotel occupancy tax on stays booked on its site, hosts cannot opt out, and hosts should not report those receipts on Form 12-100. Bookings made any other way stay with the host: the host must still collect and remit state tax, and local hotel occupancy tax may apply to both kinds of stay. Airbnb treats rentals of 29 days or fewer as taxable.
+The Texas Comptroller's Hotel Occupancy Tax FAQ (https://comptroller.texas.gov/taxes/hotel/faq.php) sets out the split. A short-term rental platform that has agreed with owners to collect the 6% state hotel occupancy tax must collect and remit it, and an owner who rents only through such a platform does not remit state tax on those stays. An owner who rents through their own website, or through a platform that has not agreed to collect, must collect and remit it. A short-term rental here means 29 days or less.
 
-Two small details cost real money. A host who moves everything to Airbnb can close the state account, but one who leaves it open and files nothing faces a $50 non-filer penalty per the Comptroller. And the 1% timely-filing discount is available on non-Airbnb rentals but not on Airbnb rentals.
+Local tax is where hosts get it wrong. Airbnb's Texas tax page (https://www.airbnb.com/help/article/2331) says it also collects local hotel tax in a list of cities and counties, including Austin (11%), Houston (7%), San Antonio (9%) and El Paso (9%). It also says hosts are responsible for every tax Airbnb does not collect. If your city or county is not on that list, contact them about local tax on your Airbnb stays too.
+
+Two details cost real money. The Comptroller assesses a $50 penalty on each hotel tax report filed after the due date (https://comptroller.texas.gov/taxes/hotel), with monthly reports due on the 20th of the following month; late payments add 5% (1 to 30 days) or 10% (over 30 days). And the 1% discount for filing and paying on time applies to direct or non-collecting-platform rentals you report yourself, not to stays where the platform collects.
 
 Worked example, with assumptions written out: a host rents 40 nights directly at $200 a night. Receipts are 40 × $200 = $8,000. State tax at 6% is $480. The timely-filing discount on direct bookings is 1% of the tax, $4.80, so the host remits $475.20. City or county tax comes on top at a rate you must look up locally; it is not in this example because the rate depends on the jurisdiction.
 
-The Comptroller page is a stored copy with no visible date; its content reflects the program that started May 1, 2017. Check it before filing.
+Texas pages checked December 16, 2026. Airbnb's city list changes, so read it again before filing.
 
 ## Illinois: platforms and "re-renters" pulled in since July 1, 2026
 
@@ -1091,7 +1114,7 @@ The Illinois Department of Revenue's bulletin FY 2026-33 (June 2026) describes c
 
 For the host, the bulletin's most useful sentence is about mixed booking. Operators using a qualifying facilitator are not required to register for this tax. But operators that rent "through a hotel marketplace facilitator but also directly without the use of a hotel marketplace facilitator are considered standard hotel operators and are required to register with IDOR and file Form RHM-1." So a single direct booking changes the host's status. The Department's Publication 106 lists short-term rental hosts among those who "are, or may be" subject to registration, reporting and payment.
 
-Both Illinois pages are stored copies read on December 10 to 11, 2026. Neither gives a tax rate in the text we read: the bulletin says rates apply "based on where the hotel is located," and Publication 106 sends readers to the state's rate database. Publication 106 also says the Department collects no local hotel taxes other than the Chicago-area taxes it lists, so other local taxes are paid to the local authority.
+Neither Illinois page gives a tax rate: the bulletin says rates apply "based on where the hotel is located," and Publication 106 sends readers to the state's rate database. Publication 106 also says the Department collects no local hotel taxes other than the Chicago-area taxes it lists, so other local taxes are paid to the local authority.
 
 ## Which other states already require platforms to collect?
 
@@ -1099,7 +1122,7 @@ Avalara's MyLodgeTax blog (November 4, 2025) counts more than 30 states whose ta
 
 | Booking channel | Who collects state lodging tax | What the host still files |
 
-| Airbnb, Texas | Airbnb (6% state) | Local tax check; nothing on state Form 12-100 for those receipts |
+| Airbnb, Texas | Airbnb (6% state, plus local tax in listed cities and counties) | No state tax on those stays; local tax where Airbnb does not collect it |
 
 | Direct booking, Texas | Host | State return, local return, 1% timely discount allowed |
 
@@ -1111,13 +1134,17 @@ Avalara's MyLodgeTax blog (November 4, 2025) counts more than 30 states whose ta
 
 List every channel that took a booking in 2026: platform, your own site, repeat guests who paid by Venmo or check. For each state and city you operate in, open the state revenue department's lodging tax page and the city or county page, and write down who collects. Then reconcile the platform's tax report against your own booking records. If one booking bypassed the platform, you are probably the collector for it.
 
-The same exercise feeds your income-tax records: the short-term rental income on Schedule C or E is reported gross, and lodging tax collected is a pass-through, not income. Use the site's short-term rental profit calculator to see how pass-through taxes sit outside your margin. This is information, not tax or legal advice; sources read December 10 to 11, 2026.
+The same exercise feeds your income-tax records: keep lodging tax you collect separate from your rental income, and ask your tax preparer how to report it on Schedule C or E. Use the site's short-term rental profit calculator to see how pass-through taxes sit outside your margin. This is information, not tax or legal advice; sources checked December 16, 2026.
 
-What is not settled here: state rules change often, we read two state government pages, and neither of them lists tax rates. The 60-day change that matters most for hosts is Illinois' July 1 start; we found no newer change from a government source.
+What is not settled here: state rules change often, this covers Texas and Illinois only, and local rates and lists can change during the year.
 
 ## Sources
 
-- Airbnb FAQ, Hotel Occupancy Tax (https://comptroller.texas.gov/taxes/hotel/airbnb-faq.php) — Texas Comptroller of Public Accounts, 2026
+- Hotel Occupancy Tax FAQs (https://comptroller.texas.gov/taxes/hotel/faq.php) — Texas Comptroller of Public Accounts, 2026
+
+- Hotel Occupancy Tax (rate, due dates, penalties) (https://comptroller.texas.gov/taxes/hotel) — Texas Comptroller of Public Accounts, 2026
+
+- Occupancy tax collection and remittance by Airbnb in Texas (https://www.airbnb.com/help/article/2331) — Airbnb Help Center, 2026
 
 - FY 2026-33, Hotel Operators' Occupation Tax Changes, Effective July 1, 2026 (https://tax.illinois.gov/research/publications/bulletins/fy-2026-33.html) — Illinois Department of Revenue, 2026-06
 
@@ -1131,19 +1158,19 @@ What is not settled here: state rules change often, we read two state government
 
 ### Does Airbnb collect and pay occupancy tax for me?
 
-Only where it has agreed to facilitate collection, and only on bookings made through Airbnb. In Texas it collects the 6% state hotel occupancy tax on its bookings; hosts remain responsible for local taxes and for any direct booking.
+Only where it has agreed to facilitate collection, and only on bookings made through Airbnb. In Texas it collects the 6% state hotel occupancy tax on its bookings, plus local hotel tax in some cities and counties such as Austin, Houston and San Antonio; hosts remain responsible for any local tax it does not collect and for any direct booking.
 
 ### Do I owe lodging tax on a direct booking?
 
-Usually yes. The Texas Comptroller says non-Airbnb rentals remain the host's responsibility to collect and remit, and Illinois treats a host who also books directly as a standard hotel operator who files Form RHM-1.
+Usually yes. The Texas Comptroller says owners who rent through their own website or a non-collecting platform must collect and remit the state tax, and Illinois treats a host who also books directly as a standard hotel operator who files Form RHM-1.
 
 ### What changed in Illinois on July 1, 2026?
 
 Illinois removed the 200-transaction threshold for re-renters and added hosting platforms to the hotel marketplace facilitator definition, with a $100,000 gross receipts test (bulletin FY 2026-33, June 2026).
 
-### What is the penalty for not filing in Texas?
+### What is the penalty for filing late in Texas?
 
-The Comptroller says a host who keeps the state account open without filing zero-receipt reports faces a $50 non-filer penalty. Other penalties and interest can apply to unpaid tax.
+The Texas Comptroller assesses a $50 penalty on each hotel occupancy tax report filed after the due date. Late payments add 5% (1 to 30 days late) or 10% (over 30 days), and interest starts 61 days after the due date.
 
 lodging taxoccupancy taxAirbnbTexasIllinoisdirect bookings
 
@@ -1156,7 +1183,7 @@ Cite this article : Source: “Does Airbnb collect lodging tax for you? Not all 
 URL: https://www.margebrief.com/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027
 Language: fr
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 En résumé : Le téléservice national pour obtenir ou renouveler le numéro d'enregistrement d'un meublé de tourisme est annoncé pour le premier trimestre 2027, et non plus pour fin 2026 (DGE, 26 novembre 2026). D'ici là, les procédures communales existantes s'appliquent, les anciens numéros restent utilisables et ne seront invalidés qu'après une période transitoire.
@@ -1171,7 +1198,7 @@ Pour un hôte, la conséquence immédiate est simple : rien ne se fait en ligne 
 
 Selon la DGE, les procédures d'enregistrement déjà mises en place par les communes continuent de s'appliquer, et dans les autres communes « les obligations déclaratives existantes demeurent inchangées ». Service-public.gouv.fr précise que l'enregistrement est aujourd'hui obligatoire seulement dans certaines communes, et qu'il le deviendra partout à la mise en service du téléservice.
 
-Deux sites juridiques (CPIM, cabinet Kohen Avocats) écrivent qu'« aucune commune n'échappe » à l'enregistrement depuis le 20 mai 2026. Ni service-public.gouv.fr ni la DGE ne mentionnent cette date, et les deux pages officielles décrivent le contraire. Nous retenons la version officielle ; en cas de doute, un appel à la mairie ou la page de sa commune tranche pour le logement concerné.
+La loi fixait pourtant une échéance : l'article L. 324-1-1 du code du tourisme (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623378/2026-05-20), dans sa version en vigueur depuis le 20 mai 2026, prévoit la déclaration auprès d'un téléservice national, et Service-public.gouv.fr annonçait début 2025 une déclaration de tous les meublés au plus tard le 20 mai 2026 (https://www.service-public.gouv.fr/particuliers/actualites/A17883). Des sites juridiques (CPIM, cabinet Kohen Avocats) en concluent qu'aucune commune n'y échappe depuis cette date. Le téléservice n'étant pas ouvert, la DGE indique toutefois que dans les communes sans procédure les obligations existantes restent inchangées. Nous suivons cette consigne officielle ; en cas de doute, un appel à la mairie tranche pour le logement concerné.
 
 | Question | Réponse au 11 décembre 2026 | Source |
 
@@ -1181,7 +1208,7 @@ Deux sites juridiques (CPIM, cabinet Kohen Avocats) écrivent qu'« aucune commu
 
 | Faut-il un numéro dans une commune sans procédure ? | Les plateformes ne peuvent pas l'exiger avant le téléservice | DGE |
 
-| Que deviennent les anciens numéros ? | Valides pendant une période transitoire (durée non précisée), puis invalidés | DGE ; service-public.gouv.fr |
+| Que deviennent les anciens numéros ? | Valides pendant une période transitoire de plusieurs mois (durée exacte non précisée), puis invalidés | DGE ; service-public.gouv.fr |
 
 ## Qui doit s'enregistrer, et qui n'est pas concerné
 
@@ -1189,9 +1216,9 @@ La DGE vise les loueurs de meublés de tourisme : villas, appartements ou studio
 
 C'est ce qui explique que le numéro de l'annonce vous soit parfois demandé par une plateforme alors que votre voisin d'une autre commune n'en a pas besoin : la règle suit la commune du logement, pas le profil du loueur.
 
-## 10 000 € ou 20 000 € : ce qui est confirmé, ce qui ne l'est pas
+## Amendes : 10 000 €, 20 000 €, et ce qui s'y ajoute
 
-La DGE indique deux sanctions prononcées par la commune : jusqu'à 10 000 € en l'absence de déclaration, jusqu'à 20 000 € pour une fausse déclaration ou un faux numéro. D'autres pages citent 15 000 € pour un dépassement du nombre de nuitées et 100 000 € pour un changement d'usage irrégulier (article L. 651-2 du code de la construction). Ces deux montants ne figurent que sur des sites de cabinets et de conseil, et nous n'avons pas pu lire les articles de loi : ils sont à vérifier sur Légifrance avant de s'en servir.
+La DGE indique deux sanctions prononcées par la commune : jusqu'à 10 000 € en l'absence de déclaration, jusqu'à 20 000 € pour une fausse déclaration ou un faux numéro. Deux autres sanctions concernent d'autres manquements : jusqu'à 15 000 € d'amende civile pour un dépassement du plafond de nuitées d'une résidence principale (service-public.gouv.fr (https://www.service-public.gouv.fr/particuliers/actualites/A17883)) et jusqu'à 100 000 € par local pour un changement d'usage irrégulier, article L. 651-2 du code de la construction (ANIL (https://www.anil.org/aj-renforcer-outils-regulation-meubles-tourisme/)).
 
 Exemple de calcul d'exposition, sur hypothèses : un loueur non déclaré dans une commune qui exige le numéro risque jusqu'à 10 000 €. Si son studio rapporte 7 800 € bruts par an (650 € × 12), l'amende maximale représente 128 % d'une année de loyer (10 000 ÷ 7 800). Même en retenant un taux de contrôle faible, la déclaration coûte moins cher que le risque.
 
@@ -1219,6 +1246,12 @@ Limites : la DGE ne donne ni date précise d'ouverture ni durée de la période 
 
 - Mettre son logement en location : les règles évoluent en 2026 (https://www.service-public.gouv.fr/particuliers/actualites/A18880?lang=fr) — service-public.gouv.fr, 2026-07
 
+- Code du tourisme, article L. 324-1-1 (version en vigueur au 20 mai 2026) (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623378/2026-05-20) — Légifrance, 2026-05
+
+- Locations touristiques : de nouvelles règles en 2025 ? (https://www.service-public.gouv.fr/particuliers/actualites/A17883) — service-public.gouv.fr, 2025-01
+
+- Renforcer les outils de régulation des meublés de tourisme (https://www.anil.org/aj-renforcer-outils-regulation-meubles-tourisme/) — ANIL, 2024
+
 - Numéro d'enregistrement meublé de tourisme : règles 2026 (https://www.cpim.fr/numero-enregistrement-meuble-tourisme-2026/) — CPIM, 2026-07
 
 - Numéro d'enregistrement d'un meublé de tourisme en 2026 : téléservice national et recours (https://kohenavocats.fr/2026/09/02/numero-enregistrement-meuble-tourisme-2026-teleservice-national-recours/) — Kohen Avocats, 2026-09
@@ -1231,7 +1264,7 @@ La DGE, dans sa mise à jour du 26 novembre 2026, le prévoit pour le premier tr
 
 ### Mon ancien numéro d'enregistrement reste-t-il valable ?
 
-Oui, pendant une période transitoire dont la durée n'est pas précisée. Ensuite, tous les anciens numéros deviendront invalides auprès des intermédiaires, selon la DGE.
+Oui, pendant une période transitoire de plusieurs mois dont la durée exacte n'est pas précisée. Ensuite, tous les anciens numéros deviendront invalides auprès des intermédiaires, selon la DGE.
 
 ### Peut-on s'inscrire à l'API meublés en tant que loueur ?
 
@@ -1252,10 +1285,10 @@ Citer cet article : Source : « Numéro d'enregistrement meublé de tourisme : p
 URL: https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026
 Language: en
 Published: 2026-12-11
-Updated: 2026-12-15
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-In short: A third-party payment network generally must issue a federal 1099-K when gross payments exceed $20,000 and transactions exceed 200. Card processors have no federal minimum, states can set lower thresholds, and a platform may send a form below the federal threshold. Report rental income even without a form; the right tax schedule depends on the rental activity.
+In short: For 2026, Airbnb sends a federal 1099-K when gross payments exceed $20,000 and transactions exceed 200, and it lists lower limits for nine places, including Illinois, Massachusetts, New Jersey and Virginia. Card processors have no federal minimum. Report rental income even without a form; the right tax schedule depends on the rental activity.
 
 ## The test the IRS states: more than $20,000 and more than 200 transactions
 
@@ -1287,7 +1320,7 @@ The IRS says rental income "may be reported on Schedule E or Schedule C." It giv
 
 ## Does Airbnb or Vrbo send the form?
 
-We could not verify Airbnb's or Vrbo's own issuance rules for every payment arrangement. Check each platform's tax documents and identify who actually processed the payment. The IRS distinguishes direct payment card processing, which has no federal minimum, from third-party network payments, which use the $20,000 and 200-transaction federal test. If a form arrives with the wrong amount, ask the issuer for a corrected form and keep your records; the IRS cannot correct the issuer's form for you.
+Airbnb does publish its rule. Its help center page on US tax forms (https://www.airbnb.ca/help/article/414) says that for tax year 2026 it applies the federal test of more than $20,000 and more than 200 transactions, adding together accounts that share a tax ID. It also lists places with separate, lower thresholds: Arkansas, the District of Columbia, Illinois, Maryland, Massachusetts, Montana, New Jersey, Vermont and Virginia, and says the list can change. A host who meets a state threshold but not the federal one receives the form for that state. We did not verify Vrbo's rules. The IRS distinguishes direct payment card processing, which has no federal minimum, from third-party network payments, which use the $20,000 and 200-transaction federal test. If a form arrives with the wrong amount, ask the issuer for a corrected form and keep your records; the IRS cannot correct the issuer's form for you.
 
 ## Personal items and forms that should not exist
 
@@ -1303,9 +1336,9 @@ Example, with invented figures: a host collects $26,000 through a payment app ac
 
 ## What to do before the forms arrive
 
-The IRS says payment companies must furnish recipient copies by January 31 of the following year. January 31, 2027 falls on a Sunday; check the current IRS instructions and your account for the applicable 2027 date. Export your 2026 payouts from each platform and from direct payments, total the gross by channel, and compare with your booking calendar. If a form is wrong, these records help you request a correction. Use the short-term rental profit calculator to see how fees and refunds change net income.
+The IRS says payment companies must furnish recipient copies by January 31 of the following year. January 31, 2027 falls on a Sunday, and the IRS says a due date on a weekend moves to the next business day, so the 2026 copies are due by Monday, February 1, 2027 (IRS Publication 1099 (https://www.irs.gov/publications/p1099)). Export your 2026 payouts from each platform and from direct payments, total the gross by channel, and compare with your booking calendar. If a form is wrong, these records help you request a correction. Use the short-term rental profit calculator to see how fees and refunds change net income.
 
-Open points: state thresholds and each platform's actual form issuance can differ. This article was checked against IRS guidance on December 15, 2026; it is general information, not individual tax advice.
+Open points: state thresholds and each platform's actual form issuance can differ. This article was checked against IRS guidance and Airbnb's help page on December 16, 2026; it is general information, not individual tax advice.
 
 ## Sources
 
@@ -1322,6 +1355,10 @@ Open points: state thresholds and each platform's actual form issuance can diffe
 - About Form 1099-K (https://www.irs.gov/forms-pubs/about-form-1099-k) — Internal Revenue Service, 2026-11
 
 - IRS issues FAQs on Form 1099-K threshold under the One, Big, Beautiful Bill (IR-2025-107) (https://www.irs.gov/newsroom/irs-issues-faqs-on-form-1099-k-threshold-under-the-one-big-beautiful-bill-dollar-limit-reverts-to-20000) — Internal Revenue Service, 2025-10
+
+- US tax forms (Form 1099-K) (https://www.airbnb.ca/help/article/414) — Airbnb Help Center
+
+- Publication 1099 (2026) (https://www.irs.gov/publications/p1099) — Internal Revenue Service
 
 - Form 1099-K for vacation rental hosts: 2026 rules explained (https://www.houfy.com/blog/form-1099-k-for-vacation-rental-hosts-2026-rules-explained) — Houfy, 2026-11
 
@@ -1354,7 +1391,7 @@ Cite this article : Source: “Will Airbnb hosts get a 1099-K for 2026? The $20,
 URL: https://www.margebrief.com/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation
 Language: fr
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 En résumé : À partir du 1er janvier 2027, l'entreprise principale qui facture des travaux de rénovation énergétique aidés et sous-traités doit elle-même détenir un signe de qualité (RGE ou certification dédiée). Un artisan qui vend des chantiers que d'autres posent doit choisir : se qualifier, devenir sous-traitant, ou abandonner ce segment. Le calcul d'amortissement figure plus bas.
@@ -1363,7 +1400,7 @@ En résumé : À partir du 1er janvier 2027, l'entreprise principale qui facture
 
 Un artisan sans qualification RGE signe en novembre une isolation des combles à 18 000 € HT. Il sous-traite la pose à une entreprise qualifiée, ce qui est permis aujourd'hui. La facture, elle, partira en janvier. Si le client compte sur une aide pour la payer, c'est la date de cette facture qui risque de poser problème, et non celle du devis.
 
-La règle vient de l'article 26 de la loi du 30 juin 2025 contre les fraudes aux aides publiques. Depuis le 1er janvier 2026, la sous-traitance de travaux aidés est limitée à deux rangs. À partir du 1er janvier 2027, l'entreprise principale, celle qui facture le client, doit elle-même détenir un signe de qualité, en plus de ses sous-traitants. Le BOFiP du 22 juillet 2026 le dit pour l'éco-PTZ et annonçait alors un décret d'application. Ce décret existe : c'est le décret n° 2026-774 du 12 août 2026, publié au Journal officiel du 14 août (source : lecture du cabinet Victoris, qui cite aussi l'arrêté du 30 septembre 2026).
+La règle vient de l'article 26 de la loi du 30 juin 2025 contre les fraudes aux aides publiques. Depuis le 1er janvier 2026, la sous-traitance de travaux aidés est limitée à deux rangs. À partir du 1er janvier 2027, l'entreprise principale, celle qui facture le client, doit elle-même détenir un signe de qualité, en plus de ses sous-traitants. Le BOFiP du 22 juillet 2026 le dit pour l'éco-PTZ et annonçait alors un décret d'application. Ce décret existe : c'est le décret n° 2026-774 du 12 août 2026, publié au Journal officiel du 14 août (source : lecture du cabinet Victoris, qui cite aussi l'arrêté du 30 septembre 2026). Un second texte vient de s'ajouter : le décret n° 2026-1132 du 7 décembre 2026 (https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202225), publié le 8 décembre. D'après la lecture qu'en donne le même cabinet (https://www.victorisavocat.com/blog/decret-2026-1132-rge-sous-traitance-entreprise-principale-signe-qualite), il précise que l'entreprise qui facture peut remplir l'obligation avec une qualification RGE, un autre signe prévu pour certaines catégories de travaux ou le signe propre aux entreprises qui font poser en sous-traitance, et il ne prévoit aucune disposition transitoire.
 
 ## Qui est visé, et pour quelles aides
 
@@ -1381,7 +1418,7 @@ Sur la liste de ces aides, les sources divergent, et il faut le dire. Selon le c
 
 ## La certification de l'annexe III : ce qu'on en sait
 
-D'après le cabinet Victoris, elle vaut quatre ans, exige au moins deux références par établissement et par catégorie de travaux, et donne lieu à un contrôle sur site au plus tard dans les 24 mois. La FFB indique qu'elle s'adresse aux entreprises qui ne peuvent pas obtenir le RGE classique. Aucune des cinq pages lues ne chiffre son coût ni son délai d'instruction : il faut les demander à l'organisme de certification avant de décider. C'est la première chose à faire cette semaine, parce qu'un dossier déposé le 28 décembre ne sera pas instruit le 1er janvier.
+D'après le cabinet Victoris, elle vaut quatre ans, exige au moins deux références par établissement et par catégorie de travaux, et donne lieu à un contrôle sur site au plus tard dans les 24 mois. La FFB indique qu'elle s'adresse aux entreprises qui ne peuvent pas obtenir le RGE classique. Aucune des pages lues ne chiffre son coût ni son délai d'instruction : il faut les demander à l'organisme de certification avant de décider. C'est la première chose à faire cette semaine, parce qu'un dossier déposé le 28 décembre ne sera pas instruit le 1er janvier.
 
 ## Le calcul : combien de chantiers pour amortir une qualification
 
@@ -1401,7 +1438,7 @@ Si vous vendez plus de deux chantiers aidés par an, l'arbitrage penche vers la 
 
 ## Ce que risque celui qui facture quand même
 
-Le premier risque est pour votre client : l'aide peut être refusée ou récupérée. Le second est pour vous. Selon le cabinet Victoris, qui cite la loi, la sanction de l'Anah peut atteindre dix fois la prime par dossier ou 4 % du chiffre d'affaires hors taxes pour une personne morale (6 % en cas de réitération), avec cinq ans de refus de nouvelles demandes. Pour les certificats d'économies d'énergie, le plafond monte à 10 % du chiffre d'affaires. Sur 300 000 € de chiffre d'affaires, 4 % font 12 000 €. Le texte ne prévoit pas de sanction propre au dépassement des deux rangs de sous-traitance, ce qui ne veut pas dire que le dossier passera.
+Le premier risque est pour votre client : l'aide peut être refusée ou récupérée. Le second est pour vous. Aucune amende n'est propre à cette nouvelle obligation ; ce sont les sanctions générales des aides qui peuvent jouer. Selon le cabinet Victoris, qui cite la loi, la sanction de l'Anah peut atteindre dix fois la prime par dossier ou 4 % du chiffre d'affaires hors taxes pour une personne morale (6 % en cas de réitération), avec cinq ans de refus de nouvelles demandes. Pour les certificats d'économies d'énergie, le plafond monte à 10 % du chiffre d'affaires. Sur 300 000 € de chiffre d'affaires, 4 % font 12 000 €. Le texte ne prévoit pas de sanction propre au dépassement des deux rangs de sous-traitance, ce qui ne veut pas dire que le dossier passera.
 
 ## Devis en cours et date du 1er mars 2027
 
@@ -1425,11 +1462,13 @@ Listez vos chantiers aidés signés et non facturés. Pour chacun, notez l'aide 
 
 - Bâtiment : label RGE (https://www.economie.gouv.fr/entreprises/batiment-label-rge) — economie.gouv.fr, 2026-12
 
+- Décret n° 2026-1132 du 7 décembre 2026 (signe de qualité en cas de sous-traitance) (https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202225) — Légifrance, 2026-12-08
+
 ## Questions fréquentes
 
 ### Dois-je être RGE en 2027 si je sous-traite la pose de travaux aidés ?
 
-Oui, si c'est votre entreprise qui facture le client : à partir du 1er janvier 2027, l'entreprise principale doit détenir un signe de qualité, en plus de ses sous-traitants (FFB, BOFiP). Une certification dédiée à la vente et à la pose en sous-traitance existe depuis l'arrêté du 30 septembre 2026.
+Oui, si c'est votre entreprise qui facture le client : à partir du 1er janvier 2027, l'entreprise principale doit détenir un signe de qualité, en plus de ses sous-traitants (FFB, BOFiP). Une certification dédiée à la vente et à la pose en sous-traitance existe depuis l'arrêté du 30 septembre 2026, et le décret n° 2026-1132 du 7 décembre 2026 précise les signes acceptés.
 
 ### Combien de rangs de sous-traitance sont permis pour des travaux aidés ?
 
@@ -1454,14 +1493,16 @@ Citer cet article : Source : « Sous-traiter des travaux aidés en 2027, faut-il
 URL: https://www.margebrief.com/en/angi-leads-cost-per-job-close-rate-break-even-2026
 Language: en
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 In short: Angi does not publish a lead price, so the number that matters is your own: the most you can pay for a lead equals your close rate times the gross profit on a typical job. On a $1,500 gross-profit job, an $85 lead needs a 5.7% close rate to break even. Count your last 30 leads before you renew.
 
 ## Angi does not publish a lead price, so you have to reverse it
 
-Angi has no public price list for leads. Every source that tries to quote one says the same thing: the fee depends on the task, the homeowner's location and demand. Housecall Pro's guide, updated Aug. 18, 2026, collects contractor-reported figures of $15 to $85 per lead, about $300 a year for a membership and $300 or more a month for ads, and labels all of them estimates. A marketing agency that competes with shared leads reports contractors paying "tens of dollars to around $300" for a single lead. Both sell something that touches Angi, so treat the ranges as soft.
+Angi has no public price list for leads, and contractor-reported figures run from $15 to $85 each. A lead pays off when your close rate is at least the lead price divided by your gross profit per job.
+
+Every source that tries to quote a price says the fee depends on the task, the homeowner's location and demand. Housecall Pro's guide, updated Aug. 18, 2026, collects contractor-reported figures of $15 to $85 per lead, about $300 a year for a membership and $300 or more a month for ads, and labels all of them estimates. A marketing agency that competes with shared leads reports contractors paying "tens of dollars to around $300" for a single lead. Both sell something that touches Angi, so treat the ranges as soft.
 
 The better move is to stop asking what a lead costs and ask what a lead is worth. That number is yours, and it takes one line of arithmetic.
 
@@ -1493,7 +1534,7 @@ Now run a full year. Forty leads at $85 is $3,400. Add the $287.99 membership an
 
 ## Why the close rate on a shared lead is lower than you think
 
-Angi's help pages, as reported by involve.me, say a request goes to no more than five pros and that the fee is charged when the lead is created, not when you win the job. Three of the most recent reviews on Trustpilot make the same complaint in different words. One reviewer wrote that all of the leads "had been reached out to by at least 7 different contractors." Another counted 39 leads and only 3 real people. A third wrote that about 90% of the leads were non-responsive.
+Angi's help pages, as reported by involve.me, say a request goes to no more than five pros and that the fee is charged when the lead is created, not when you win the job. Reviews posted on Trustpilot in 2026 complain of crowding and dead leads. One reviewer, in June, wrote that all of the leads "had been reached out to by at least 7 different contractors" and counted 39 leads with only 3 real people. Another, in October, wrote that 90% of the leads were non-responsive.
 
 These are single-reviewer claims on a site that does not verify them, and Angi replies to most of them. The overall Trustpilot score for Angi Leads was 1.9 out of 5 across 37,261 reviews when the page was captured on Nov. 1, 2026. Read that as a pattern worth testing, not a verdict. The test is your own spreadsheet.
 
@@ -1501,29 +1542,33 @@ One more data point from the industry side: involve.me reports Angi's third-quar
 
 ## Credits, cancellation, and what the FTC already said
 
-If you do keep buying, use the credit window. As reported by involve.me from Angi's help center, you can claim a credit for a bad lead within 45 days, you are expected to call the homeowner within 24 hours, credits expire after six months, and annual subscriptions get none. A habit of calling every lead inside 24 hours and logging the result is what makes a credit claim winnable.
+If you do keep buying, use the credit window. As reported by involve.me from Angi's help center, you can claim a credit for a bad lead within 45 days, you are expected to call the homeowner within 24 hours, credits expire after six months, and annual subscriptions get none. The reasons that count are wrong contact details, a job outside your area or your services, a duplicate within 45 days, or a charge while paused. A homeowner who never picks up or hires someone else does not qualify. A habit of calling every lead inside 24 hours and logging the result is what makes a credit claim winnable.
 
 On cancellation, reviewers report early-termination fees of $1,000 in one case and a charge of $417 after cancelling in another. Those are two reviews, not Angi policy. Read your own agreement before the renewal date and put that date on your calendar.
 
-The FTC's HomeAdvisor order (Jan. 23, 2023, a 4-0 Commission vote) alleged since at least mid-2014 false or unsupported claims about the quality and source of leads and about how often they turn into jobs. It proposed up to $7.2 million in redress, up to $30 for each contractor hurt by the lead-quality claims. The release is a proposed consent order; we did not verify the final order. It is useful here for a narrower reason: it tells you which claims a sales rep cannot back up, namely a promised conversion rate.
+In January 2023 the FTC announced a proposed HomeAdvisor order over allegedly false or unsupported claims, since at least mid-2014, about the quality and source of leads and about how often they turn into jobs, with up to $7.2 million in redress. The Commission approved the final order in April 2023 (https://www.ftc.gov/legal-library/browse/cases-proceedings/1923106-homeadvisor-matter), and in November 2023 it sent more than $3 million in refunds (https://www.ftc.gov/news-events/news/press-releases/2023/11/ftc-returns-more-3-million-businesses-paid-homeadvisor-memberships-announces-claims-process) to businesses that had paid for memberships. It is useful here for a narrower reason: it tells you which claims a sales rep cannot back up, namely a promised conversion rate.
 
 ## Decide this month, then build the channel you own
 
 A rule that fits most small shops: keep a paid lead source only while its cost per signed job stays under what you would pay to win that job another way. Cost per signed job is total spend divided by signed jobs. With the example above, $3,687.99 over 3 jobs is $1,229 per job, under the $1,500 of gross profit but not by much once your time counts. With 2 jobs it is $1,844 per job, over the line. With 5 jobs it falls to $738.
 
-- Under about 5% close rate at $85 a lead, pause the account at renewal and keep the money for one test of another channel.
+- Under about 6% close rate at $85 a lead (the break-even once the fee is included, at 40 leads a year), pause the account at renewal and keep the money for one test of another channel.
 
-- Between 5% and 12%, keep it, but call within 24 hours and file every credit claim.
+- Between 6% and 12%, keep it, but call within 24 hours and file every credit claim.
 
 - Above 12%, it works for you. Cap the monthly budget in writing, because Angi describes the monthly budget as a target that can be exceeded.
 
-The money you pull out can go into a channel where the lead is yours alone: a Google Business Profile with real reviews, a service-area page that loads on a phone, short videos of finished jobs. If you want a team to build that, we edit AlturaCom, a digital communication agency (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=angi-leads-cost-per-job-close-rate-break-even-2026&utm_content=digital-agency) that builds websites and handles SEO and video, with a free quote; the site is currently in French. Whether you use it or not, the arithmetic above decides the question.
+The money you pull out can go into a channel where the lead is yours alone: a Google Business Profile with real reviews, a service-area page that loads on a phone, short videos of finished jobs. For help you can use Google's review policy (https://support.google.com/contributionpolicy/answer/7400114?hl=en) to set up review requests yourself, a local freelancer, or a web, SEO and video agency (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=angi-leads-cost-per-job-close-rate-break-even-2026&utm_content=digital-agency) such as AlturaCom, which publishes this outlet and whose site is currently in French.
 
-This is business information, not financial or legal advice. Prices and terms were taken from third-party pages dated between Aug. and Dec. 2026 and from the FTC release; Angi's own pricing page could not be read, so check your agreement.
+This is business information, not financial or legal advice. Prices and terms were taken from third-party pages dated between Aug. and Dec. 2026 and from FTC pages; Angi's own pricing page could not be read, so check your agreement.
 
 ## Sources
 
 - FTC Order Requires HomeAdvisor to Pay Up To $7.2 Million and Stop Deceptively Marketing Its Leads (https://www.ftc.gov/news-events/news/press-releases/2023/01/ftc-order-requires-homeadvisor-pay-72-million-stop-deceptively-marketing-its-leads-home-improvement) — Federal Trade Commission, 2023-01-23
+
+- HomeAdvisor, In the Matter of (final order) (https://www.ftc.gov/legal-library/browse/cases-proceedings/1923106-homeadvisor-matter) — Federal Trade Commission, 2023
+
+- FTC Returns More than $3 Million to Businesses that Paid for HomeAdvisor Memberships (https://www.ftc.gov/news-events/news/press-releases/2023/11/ftc-returns-more-3-million-businesses-paid-homeadvisor-memberships-announces-claims-process) — Federal Trade Commission, 2023-11-28
 
 - Angi Leads reviews (homeadvisorpros.com) (https://ca.trustpilot.com/review/homeadvisorpros.com) — Trustpilot, 2026-11-01
 
@@ -1545,11 +1590,11 @@ Close rate must be at least the lead price divided by gross profit per job. At $
 
 ### Can I get a refund for a bad Angi lead?
 
-As reported by involve.me from Angi's help center, you can claim a credit within 45 days, you should call the homeowner within 24 hours, credits expire after six months, and annual subscriptions get none. Check your own agreement.
+As reported by involve.me from Angi's help center, you can claim a credit within 45 days, you should call the homeowner within 24 hours, credits expire after six months, and annual subscriptions get none. A lead that simply never answers does not qualify. Check your own agreement.
 
 ### What did the FTC say about HomeAdvisor's leads?
 
-In a proposed 2023 order the FTC alleged false or unsupported claims since at least mid-2014 about lead quality and about how often leads turn into jobs, with up to $7.2 million in redress. We did not verify the final order.
+The FTC alleged false or unsupported claims since at least mid-2014 about lead quality and about how often leads turn into jobs. Its final order, approved in April 2023, provided for up to $7.2 million in redress, and it sent more than $3 million in refunds in November 2023.
 
 Angilead costscontractorsbreak-even
 
@@ -1562,7 +1607,7 @@ Cite this article : Source: “What an Angi lead costs per job, and the close ra
 URL: https://www.margebrief.com/fr/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026
 Language: fr
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 En résumé : Bienvenue, mot de passe et alertes de compte sont des messages de service. Dès qu'un e-mail d'essai pousse un plan payant, la CNIL le range en prospection : pour une adresse professionnelle et une offre liée au métier, l'information et l'opposition simple suffisent ; dans les autres cas, prévoyez un accord explicite. Les sanctions simplifiées de 2026 vont jusqu'à 20 000 €.
@@ -1605,11 +1650,13 @@ Prenons un essai de 14 jours avec sept envois. Le classement ci-dessous est notr
 
 Quatre envois sur sept demandent donc une base légale de prospection. Avec 500 essais par mois, cela fait 2 000 e-mails mensuels (500 × 4) qui doivent respecter les règles de prospection. Refaites le calcul avec votre volume : nombre d'essais par mois, multiplié par le nombre d'e-mails qui poussent un achat.
 
+Reste le pixel qui signale les ouvertures, présent dans beaucoup d'outils d'envoi. La CNIL a publié le 14 avril 2026 une recommandation sur les pixels de suivi dans les courriels (https://cnil.fr/fr/recommandation-pixel-suivi-courriels) : mesurer la délivrabilité d'un message lié à un service demandé (bienvenue, mot de passe, alerte de compte) peut se passer de consentement, sous des conditions strictes. Sa foire aux questions (https://cnil.fr/fr/faq-recommandation-pixels-courriers-electroniques) précise qu'il faut un accord pour relever par exemple l'heure d'ouverture, ou pour suivre un e-mail de prospection envoyé au titre des produits similaires. Une relance déclenchée par « a ouvert l'e-mail de J7 » est donc à vérifier avec votre outil.
+
 ## Adresse professionnelle ou particulier : ce qui change pour un SaaS B2B
 
 Pour un logiciel vendu à des entreprises, la fiche prévoit un régime plus souple : le consentement n'est « pas systématiquement requis » si la prospection est en lien avec l'activité professionnelle de la personne contactée, si elle est informée de l'origine de ses données et de la finalité, et si elle peut s'opposer simplement. Un outil de gestion de projet proposé à une cheffe de projet inscrite avec son adresse d'entreprise coche les trois cases, à condition d'avoir dit au moment de l'inscription que l'adresse servirait à des offres.
 
-La fiche ne détaille pas le cas d'une adresse personnelle utilisée pour tester un outil professionnel, ni celui d'un essai ouvert à des particuliers. Par prudence, une case à cocher non pré-cochée pour ces profils coûte moins qu'un litige. La recommandation selon les cas : si votre cible est B2B et que l'inscription demande une adresse professionnelle, informez, mettez le lien de désinscription dans chaque e-mail de prospection et tenez une liste d'opposition. Si votre essai est ouvert à tous, ou si vous ne contrôlez pas le type d'adresse, demandez un accord explicite avant les e-mails de J7, J14 et J21.
+La fiche ne détaille pas le cas d'une adresse personnelle utilisée pour tester un outil professionnel, ni celui d'un essai ouvert à des particuliers. Par prudence, une case à cocher non pré-cochée pour ces profils coûte moins qu'un litige. La recommandation selon les cas : si votre cible est B2B et que l'inscription demande une adresse professionnelle, informez, mettez le lien de désinscription dans chaque e-mail de prospection et tenez une liste d'opposition. Si votre essai est ouvert à tous, ou si vous ne contrôlez pas le type d'adresse, demandez un accord explicite avant les e-mails de J7, J12, J14 et J21.
 
 ## Combien coûte une erreur : 20 000 € au plus, 7 968 € en moyenne
 
@@ -1662,10 +1709,10 @@ Citer cet article : Source : « Quels e-mails envoyer pendant l'essai gratuit d'
 URL: https://www.margebrief.com/en/g2-paid-plan-worth-it-small-saas-reviews-2026
 Language: en
 Published: 2026-12-11
-Updated: 2026-12-11
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-In short: G2 sells the Starter plan at $299 a month ($2,999 the first year), and its own 2026 survey says review sites (38%) just edged out AI chatbots (37%) as the top shortlist source, a gap inside the margin of error. At a $1,800 contract and 80% margin the plan must bring three customers to break even; the free plan is enough until you have about 20 reviews.
+In short: G2 sells the Starter plan at $299 a month or $2,999 a year as a first-year rate (its own guide says renewal typically goes to $599 a month), and its own 2026 survey says review sites (38%) just edged out AI chatbots (37%) as the top shortlist source, a gap inside the margin of error. At a $1,800 contract and 80% margin the plan must bring three customers to break even in year one and five at the renewal price; the free plan is enough until you have about 20 reviews.
 
 G2 sells software vendors a $299-a-month plan at the same moment its own research says review sites have become the top source shaping buyer shortlists. A vendor with ten employees and no marketing budget has to decide whether that is a signal or a sales pitch. The free plan may be enough for most of them.
 
@@ -1675,7 +1722,7 @@ G2's 2026 buyer behavior report, "The Evaluation Maze," was published on July 22
 
 The headline: review sites (38%) became the top source shaping which vendors make a buyer's shortlist, ahead of AI chatbots (37%) for the first time. With about 1,000 respondents, the margin of error on a single percentage is roughly 3 points if the sample was random (1.96 × the square root of 0.25 ÷ 1,000), a condition G2 does not document. A one-point gap is therefore a tie. The finding that matters more is the other one: 82% of buyers said they had sourced software recommendations from an AI chatbot in the previous 24 months, and half of them said AI helped most when narrowing and comparing options.
 
-For a small vendor the practical reading is that buyers meet your reviews and your product page before they meet your sales page, whether they find you through a review site or through a chatbot. G2 adds in a separate analysis that a 10% increase in reviews correlates with a 2% increase in AI citations, from a study by Kevin Indig of 30,000 citations. That is a correlation, published by the company that sells the reviews.
+For a small vendor the practical reading is that buyers meet your reviews and your product page before they meet your sales page, whether they find you through a review site or through a chatbot. A study published on G2's site (https://learn.g2.com/do-more-g2-reviews-mean-more-ai-visibility) by researcher Kevin Indig on October 23, 2025 found that software categories with 10% more reviews had 2% more AI citations (about 30,000 citations across 500 G2 categories). Review counts explained less than 2% of the variation, and the author calls the relationship suggestive, not causal.
 
 ## Four marketplaces, one budget: the November 10 announcement
 
@@ -1689,31 +1736,33 @@ The announcement says nothing about prices, about whether existing Capterra or G
 
 | Free | $0 | Claimed profile, basic review collection without gift cards, three admins, a "Users Love Us" badge after 20 reviews averaging 4.0. No profile analytics, no incentive campaigns. |
 
-| Starter | $299 a month, or $2,999 for the first year | Only for new G2 customers with 1 to 100 employees and fewer than 7 profiles. A $100 gift card credit on annual plans. |
+| Starter | $299 a month, or $2,999 a year (first-year rate) | Only for new G2 customers with 1 to 100 employees and fewer than 7 profiles. A $100 gift card credit on annual plans. |
 
 | Professional, Enterprise | Contact sales | $500 and $1,000 gift card credits. Buyer Intent is an add-on sold only on top of these two. |
 
-Paying monthly for a year costs $3,588 (12 × $299), so the annual price saves $589. The guide gives no price for Buyer Intent, for pay-per-click, or for paid promotions. Software Advice's vendor FAQ says a free listing can be requested if the product is a good fit, and that it "never" displays your prices publicly.
+Paying monthly for a year costs $3,588 (12 × $299), so the annual price saves $589. Budget the renewal too: G2's Starter guide (https://sell.g2.com/quick-start-guides/showcase-brand/get-started-with-g2-starter) calls the entry price a promotional first-year rate and says it typically rises to $599 a month, or $6,000 a year, in the second year. The guide gives no price for Buyer Intent, for pay-per-click, or for paid promotions. Software Advice's vendor FAQ says a free listing can be requested if the product is a good fit, and that it "never" displays your prices publicly.
 
 ## The break-even: three customers, or the plan was a donation
 
-Take a product with a $1,800 annual contract value and an 80% gross margin, both example numbers to replace with yours. Each new customer brings $1,440 of gross profit in year one. The Starter annual plan costs $2,999, so it has to produce 2.08 customers, which means three, before counting the hours spent collecting reviews. Divide the plan price by your annual gross profit per customer and round up.
+Take a product with a $1,800 annual contract value and an 80% gross margin, both example numbers to replace with yours. Each new customer brings $1,440 of gross profit in year one. The Starter annual plan costs $2,999, so it has to produce 2.08 customers, which means three, before counting the hours spent collecting reviews. Divide the plan price by your annual gross profit per customer and round up. At a $6,000 renewal, the same example needs 4.17 customers, so five (assuming each one brings the same $1,440 that year).
 
 The free plan has no profile analytics, so you cannot see what the profile brings. Two measures fill the gap: add a "how did you hear about us" field at signup with G2 as an option, and tag every link you control with UTM parameters. Without one of them, a paid plan renewing in year two is an act of faith.
 
-## Gift cards: the rules are not the same on every page
+## Gift cards: $100 per review, and no strings on the rating
 
-Software Advice's community guidelines, last updated May 4, 2026, allow "nominal" incentives, offered equally to every eligible participant regardless of the rating, and not contingent on a positive review. G2's community guidelines say G2 limits the value of an incentive to $100, while its price guide shows credits of $500 and $1,000 on higher plans. The pages do not say whether the credit is a campaign budget or a per-review value, so ask G2 in writing before building a campaign around the larger numbers. As an illustration of the Starter credit, $100 funds four $25 cards.
+G2's community guidelines (https://legal.g2.com/community-guidelines) cap any review incentive at $100, whether it is cash, a gift card, swag or a credit, and it cannot depend on what the review says. Capterra's and Software Advice's guideline pages now lead to the same G2 rules, tied to the unified review flow that started November 4, 2026. The $500 and $1,000 gift card credits on higher plans do not lift that per-review cap. As an illustration, the $100 Starter credit funds four $25 cards.
+
+Federal law applies on top of the site rules. The FTC's Consumer Reviews and Testimonials Rule, in effect since October 21, 2024, bars incentives conditioned on a positive or negative sentiment (https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers), even implicitly, and requires officers' and managers' reviews of their own company's product to disclose the relationship. Courts can impose civil penalties for knowing violations.
 
 ## What to do this month, by situation
 
 - Fewer than 20 reviews and no category rivals above 100 reviews: stay on the free plan, claim the profile, and ask your 20 most active customers directly, with no incentive. The 20-review badge is the one concrete milestone G2 publishes.
 
-- Competitors with hundreds of reviews and a buyer who evaluates for months: the Starter plan is a test worth three customers. Run it on the monthly price for a quarter ($897) before the $2,999 annual commitment, and stop if the signup field shows no G2 mentions.
+- Competitors with hundreds of reviews and a buyer who evaluates for months: the Starter plan is a test worth three customers. Run it on the monthly price for a quarter ($897) before the $2,999 annual commitment, price the second year before you sign, and stop if the signup field shows no G2 mentions.
 
 - A security review is your sales bottleneck: G2's report finds IT security review is the biggest source of delay (39% of buyers, 50% in enterprise), so a public security page may return more than a review plan.
 
-Prices and policies above were read on December 11, 2026 and change often; G2 states that the Starter price applies to the first year only.
+Prices and policies above were read on December 11 and December 16, 2026, and change often; G2 states that the Starter price applies to the first year only.
 
 ## Sources
 
@@ -1723,15 +1772,21 @@ Prices and policies above were read on December 11, 2026 and change often; G2 st
 
 - G2 Brings Four Leading Software Marketplaces Together To Help Brands Win the Answer in the Agentic Era (press release, Nov. 10, 2026) (https://www.webull.com/news/15900073194287104) — G2 via Webull, 2026-11-10
 
-- Software Advice vendor listing FAQ and community guidelines (https://www.softwareadvice.com/vendor-listing-faq/) — Software Advice, 2026-05
+- Software Advice vendor listing FAQ (https://www.softwareadvice.com/vendor-listing-faq/) — Software Advice, 2026-05
 
-- Why Your Deals Are Being Shaped Before Your Reps Enter the Room (https://learn.g2.com/how-ai-is-shaping-deals-in-2026) — G2, 2026-07-16
+- Do More G2 Reviews Mean More AI Visibility? (Kevin Indig) (https://learn.g2.com/do-more-g2-reviews-mean-more-ai-visibility) — G2, 2025-10-23
+
+- Get started with G2 Starter (https://sell.g2.com/quick-start-guides/showcase-brand/get-started-with-g2-starter) — G2
+
+- G2 Community Guidelines (https://legal.g2.com/community-guidelines) — G2
+
+- The Consumer Reviews and Testimonials Rule: Questions and Answers (https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) — Federal Trade Commission
 
 ## Frequently asked questions
 
 ### How much does a G2 plan cost for a small software company?
 
-G2's February 2026 price guide lists Free at $0 and Starter at $299 a month or $2,999 for the first year, for new customers with 1 to 100 employees and fewer than 7 profiles. Professional and Enterprise are quoted by sales.
+G2's February 2026 price guide lists Free at $0 and Starter at $299 a month or $2,999 a year as a first-year rate, for new customers with 1 to 100 employees and fewer than 7 profiles. G2's Starter guide says the price typically rises to $599 a month, or $6,000 a year, in the second year. Professional and Enterprise are quoted by sales.
 
 ### Can I collect reviews on G2 for free?
 
@@ -1739,11 +1794,11 @@ Yes. The Free plan includes a claimed profile and basic review collection withou
 
 ### Do reviews influence AI chatbot recommendations of software?
 
-G2 reports that a 10% increase in reviews correlates with a 2% increase in AI citations, based on a Kevin Indig analysis of 30,000 citations. It is a correlation published by a company that sells review services.
+A Kevin Indig study of about 30,000 citations, published on G2's site in October 2025, found that categories with 10% more reviews had 2% more AI citations. Review counts explained less than 2% of the variation, so it does not show that reviews cause citations.
 
 ### Is it allowed to offer gift cards for software reviews?
 
-Software Advice allows nominal incentives offered equally to all participants regardless of rating and not contingent on a positive review. G2's guidelines cap incentives at $100, while its price guide lists larger credits, so confirm with G2 before a campaign.
+Yes, within limits. G2's guidelines, which Capterra and Software Advice now point to, cap an incentive at $100 per review and forbid tying it to the rating. The FTC's review rule also bars incentives conditioned on positive or negative sentiment.
 
 G2software reviewsSaaS marketingreview sitespricing
 
@@ -1756,28 +1811,28 @@ Cite this article : Source: “Is a Paid G2 Plan Worth It for a Small SaaS in 20
 URL: https://www.margebrief.com/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026
 Language: en
 Published: 2026-12-07
-Updated: 2026-12-07
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-In short: Occupancy tells you how often a listing is booked, not what it earns. In AirDNA's 2026 US data, rates have risen faster than bookings, and a listing booked half as often at a higher nightly rate can out-earn one at 68%. Rank listings by net revenue per available night, after the platform fee and cleaning.
+In short: Occupancy tells you how often a listing is booked, not what it earns. In AirDNA's US data for January to October 2026, rates rose 3.9% while nights stayed rose 1.7%, and a listing booked half as often at a higher nightly rate can out-earn one at 68%. Rank listings by net revenue per available night, after the platform fee and cleaning.
 
 ## Why occupancy looks like the right number
 Occupancy is the share of available nights a listing sells. It sits on every dashboard, and it moves the way hosts want when a month goes well. What it leaves out is the price of each night. A listing booked 68% of the time at $200 a night and a listing booked half as often at $300 a night are different businesses, and occupancy alone will always rank the first one higher.
 That ranking is wrong for the money. The question a host needs answered is how much each available night earns after fees and costs, and that is a different number from the one most dashboards put first.
 
 ## What the 2026 US data shows about rates and bookings
-AirDNA's review of July 2026 puts average US occupancy at 68.4%, up 0.3% from July 2025. The average daily rate in the same month reached $317.55, up 6.9%, and revenue per available rental (RevPAR) rose 7.2% to $217.17. Almost all of the gain came from price. Bookings barely moved.
-The annual picture is flatter. AirDNA's midyear outlook, published July 8, 2026, forecasts average occupancy of 57.4% for 2026 and 57.5% for 2027. Its pre-COVID average was 57%. The same update cut its 2026 forecast for available listings to 2.7% growth, down from 4.6% at the start of the year. A slower rise in supply makes it easier for rates to climb while occupancy holds still. July is also a peak month, so the 68.4% figure should not be read as the year's average.
+AirDNA's October 2026 review (https://www.airdna.co/blog/u.s.-review-october-2026) puts US occupancy at 55.4%, up 1.1 points from October 2025, with an average daily rate of $239 (+3.1%) and revenue per available rental (RevPAR) of $132 (+5.2%). In July, the summer peak, occupancy was 68.4% at a $317.55 daily rate, up 0.3% and 6.9% on a year earlier. That is why a single month's occupancy should not be read as the year's average.
+AirDNA's 2027 outlook (https://www.airdna.co/outlook-report), published December 10, 2026, estimates US occupancy at 57.3% for 2026 and forecasts 57.7% for 2027. It sees RevPAR up 4.1% in 2027 and available listings up 1.1%. For January through October 2026, average daily rate rose 3.9% while demand (nights stayed) rose 1.7%, so price has done more of the work than bookings.
 Market figures vary sharply. In July 2026, AirDNA reports average daily rate in the Jersey City and Newark market up 33.4% year on year, while listings in New Orleans fell 11.8%. A national average hides that spread, so compare a listing with its own market, not with the country.
 
-## Airbnb's fee change moves the ranking
-Airbnb's resource page says it combined the guest service fee and the host fee into a single host-paid fee of 15.5%, effective October 13, 2026, for hosts who use property or channel management software. The page says the rate is based on Airbnb's global average and does not name US rates. Its own example shows the effect: a $100 price nets $84.50 for a host who keeps the same price. Brazil and Mexico keep a 16% fee.
-Check your own payout statement to see which fee applies to your listing, because the page does not state how it applies to every US account. Whatever the rate, the fee is taken from the price, so the more a listing earns per night, the more of its gross it keeps. A lower-rate listing loses proportionally less per night, which is one reason occupancy can mislead.
+## What Airbnb's single fee takes from each night
+Airbnb's help center (https://www.airbnb.com/support/article/1857) says most home hosts now pay a single 15.5% host service fee (16% for listings in Brazil and Mexico). For hosts who use property or channel management software, Airbnb's resource page dates the switch to October 13, 2026, and its own example shows the effect: a host who keeps a $100 price nets $84.50.
+Check your own payout statement to confirm the fee on your listing. A percentage fee takes the same share of every booking; it is the fixed cost of each clean that can change which listing comes out ahead. If guests pay you a cleaning fee, count only the part of the clean that it does not cover.
 
 ## A worksheet that ranks listings by net revenue per available night
 The measure that ranks listings is net revenue per available night: occupancy times the nightly rate, times one minus the fee, minus the cleaning cost per stay, all divided by the nights the listing is available. The inputs below are illustrative, not market averages. Replace them with your own bookings.
 
-| Listing | Occupancy | Nightly rate | Net per occupied night after 15.5% fee |
+| Listing | Occupancy | Nightly rate | Net per available night after 15.5% fee, before cleaning |
 | A | 68% | $200 | $114.92 (on $136 gross) |
 | B | 50% | $300 | $126.75 (on $150 gross) |
 Add a $90 cleaning cost per stay and an average stay of three nights. Listing A books about 83 stays a year and nets roughly $34,500 after cleaning, or $94.52 per available night. Listing B books about 61 stays and nets roughly $40,789, or $111.75 per available night. The lower-occupancy listing earns about $17 more per available night under these inputs.
@@ -1797,7 +1852,7 @@ Under these inputs the higher-rate listing ranks first at every stay length, but
 - Average nights per booking, because stay length drives the cleaning cost.
 - Net revenue per available night, compared with the same month last year and with the market average for the listing's size and area.
 Occupancy still has a job. It tells you whether demand exists at your price. When occupancy falls after a rate rise, the fall is the signal to read: the rate has moved past what your market accepts, and the net figure will show it before the occupancy does.
-Some limits apply. AirDNA's figures are estimates built from its own listing data, not audited payouts, and the midyear forecast may be revised. The worked example uses round inputs. Use your payout statements and your own booking calendar for the decision.
+Some limits apply. AirDNA's figures are estimates built from its own listing data, not audited payouts, and its forecast may be revised. The worked example uses round inputs. Use your payout statements and your own booking calendar for the decision.
 
 ---
 
@@ -1957,10 +2012,10 @@ Les moyennes de pages d'entreprise ne disent rien de votre audience française n
 URL: https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026
 Language: en
 Published: 2026-12-06
-Updated: 2026-12-06
+Updated: 2026-12-16
 Publisher: Marge Brief
 
-In short: A founder posting about her own company usually needs no extra line if ownership is obvious. Employees who repost or praise the product should say they work there, in the post itself. The FTC's penalty ceiling stays at $53,088 per violation in 2026, but the practical risk is state-law class actions and competitor complaints.
+In short: A founder posting about her own company usually needs no extra line if ownership is obvious. Employees who repost or praise the product should say they work there, in the post itself. The FTC's penalty ceiling stays at $53,088 per violation in 2026, and a 2024 FTC rule on testimonials can expose knowing violations by insiders to it. For a small team, the likelier trouble is a state-law class action or a competitor complaint.
 
 In June 2026 a consumer sued Gymshark in federal court in Manhattan, alleging the brand encouraged hundreds of fitness influencers to skip the disclosures the FTC expects, and the lawsuits filed against Celsius, Shein and Beach Bunny in 2025 are still alive. None of these defendants sells software. Still, the guidance they are accused of ignoring covers a SaaS founder who tells LinkedIn that a tool is great, and it covers the employees who repost her.
 
@@ -1978,11 +2033,13 @@ The hashtag habit does not help. The agency says consumers will probably not und
 
 ## Litigation is growing while the penalty ceiling stays frozen
 
-Three developments matter for a founder's calendar. First, litigation. Morgan Lewis counts more putative class actions filed in the first half of 2026 against brands over influencer disclosures, all brought under state consumer protection law because the FTC Act gives consumers no private right of action. The theory that buyers paid a premium because they thought posts were organic has not yet been accepted or rejected by a court.
+Three developments matter for a founder's calendar. First, litigation. Morgan Lewis reports that even more putative class actions were filed in the first half of 2026 against brands over influencer disclosures, all brought under state consumer protection law because the FTC Act gives consumers no private right of action. The theory that buyers paid a premium because they thought posts were organic has not yet been accepted or rejected by a court.
 
 Second, the FTC's penalty ceiling did not move. A Federal Register notice published September 15, 2026 says the agency will keep applying its 2025 civil penalty levels throughout 2026, because the government shutdown prevented the October 2025 inflation data from being produced. The 2025 level was $53,088 per violation for Sections 5(l), 5(m)(1)(A) and 5(m)(1)(B) of the FTC Act, per the FTC's February 2025 release.
 
 Third, a caution on that number. The FTC states that the Guides are not regulations. When advertisers ignore them, the agency "may decide to investigate" and sue. A penalty of that size generally attaches to violations of rules and of practices the agency has already put on notice (our reading of Sections 5(m)(1)(A) and (B); ask counsel), not to a missing hashtag on its own. The realistic exposure for a ten-person SaaS is a complaint from a competitor, a state-law class action or an FTC letter, and the cost of answering any of them.
+
+One rule speaks directly to insiders. The FTC's Consumer Reviews and Testimonials Rule (https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm) (16 CFR Part 465), in force since October 21, 2024, bars officers and managers from writing a testimonial about their company's product without a clear disclosure, unless the relationship is already clear to the audience (section 465.5(a)). It also reaches a business that spreads testimonials from employees without that disclosure when it knew or should have known of the relationship (section 465.5(b)). The FTC says courts may impose civil penalties for knowing violations (https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers), and the rule gives consumers no private right to sue. A testimonial here is a promotional message readers are likely to take as someone's own experience with the product. A founder writing "I use it every day" under a stranger's post, with no role mentioned, is the case to fix first (our reading; ask counsel).
 
 ## Seven posts a SaaS team actually writes, and what each one needs
 
@@ -2026,6 +2083,10 @@ An hour a month is enough: search your company name on LinkedIn, open posts by e
 
 - FTC Publishes Inflation-Adjusted Civil Penalty Amounts for 2025 (https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-publishes-inflation-adjusted-civil-penalty-amounts-2025) — Federal Trade Commission, 2025-02-11
 
+- Trade Regulation Rule on the Use of Consumer Reviews and Testimonials (16 CFR Part 465) (https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm) — Federal Register, 2024-08-22
+
+- The Consumer Reviews and Testimonials Rule: Questions and Answers (https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) — Federal Trade Commission
+
 ## Frequently asked questions
 
 ### Does a SaaS founder have to disclose that she owns the product she posts about?
@@ -2042,7 +2103,7 @@ Probably not by itself. The FTC says consumers will likely not understand "#empl
 
 ### Can the FTC fine a company for an employee post without a disclosure?
 
-The Guides are not regulations, so the agency can investigate and sue, and a $53,088 per-violation ceiling applies to rule violations and practices already put on notice. A company is expected to run a program to remind employees, and it is responsible for monitoring if it encouraged the posts.
+It can in some cases. The Endorsement Guides are not regulations, but the FTC's Consumer Reviews and Testimonials Rule, in force since October 21, 2024, covers insider testimonials without disclosure, and courts may impose civil penalties (up to $53,088 per violation in 2026) for knowing violations. A company is expected to remind employees of its policy and to monitor posts it encouraged.
 
 FTCLinkedInendorsement guidesSaaSdisclosureemployee advocacy
 
@@ -2060,7 +2121,7 @@ Publisher: Marge Brief
 
 En résumé : La réception des factures électroniques s'applique depuis le 1er septembre 2026 ; l'émission et l'e-reporting concernent les PME et micro-entreprises à partir du 1er septembre 2027. La DGFiP précise que les sanctions de démarrage ne sont pas automatiques en cas de difficulté réelle, documentée et corrigée. Les montants légaux restent applicables aux manquements constatés.
 
-La réception des factures électroniques est déjà obligatoire depuis le 1er septembre 2026. Il faut donc choisir une plateforme agréée et conserver la trace des démarches de mise en conformité. Le guide pratique publié par la DGFiP précise qu'une difficulté réelle, documentée et suivie d'actions correctives ne donne pas lieu à une sanction immédiate et automatique pendant le démarrage. Il ne suspend pas l'obligation ni ne garantit une exemption à toute entreprise non équipée.
+Au 1er janvier 2027, aucune nouvelle amende ne se déclenche automatiquement pour un artisan : la réception des factures électroniques est déjà obligatoire depuis le 1er septembre 2026. Sans plateforme agréée, la loi prévoit une mise en demeure de trois mois avant une amende de 500 €. Il faut donc choisir une plateforme agréée et conserver la trace des démarches de mise en conformité. Le guide pratique publié par la DGFiP précise qu'une difficulté réelle, documentée et suivie d'actions correctives ne donne pas lieu à une sanction immédiate et automatique pendant le démarrage. Il ne suspend pas l'obligation ni ne garantit une exemption à toute entreprise non équipée.
 
 Les débats du budget 2027 ont envisagé des exceptions, mais les amendements cités ci-dessous ne suffisent pas à modifier le droit en vigueur. Voici le calendrier et les sanctions prévues, à distinguer de leur application au cas par cas.
 
@@ -2136,9 +2197,9 @@ Comptez vos factures adressées à des entreprises sur un mois normal. Ce chiffr
 
 Avant de signer, posez ces six questions à chaque plateforme : prix annuel tout compris ; nombre de factures inclus ; réception, émission et e-reporting couverts ou non ; reprise de vos clients et de vos devis existants ; export de vos factures si vous changez d'opérateur ; présence dans la liste officielle des plateformes immatriculées. Si un client tarde à payer une facture déjà émise, notre outil de relance et de calcul des pénalités de retard donne les montants légaux à réclamer.
 
-## Commission mixte paritaire, contrôles, prix : trois inconnues
+## Budget, contrôles, prix : trois inconnues
 
-Trois points demandent encore une vérification au 15 décembre 2026. D'abord le projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, mais la commission mixte paritaire de décembre pourrait encore modifier le texte, et cet article sera mis à jour si c'est le cas. Ensuite la pratique des contrôles : le guide de la DGFiP décrit une appréciation des difficultés réelles et documentées, sans calendrier de contrôle garanti. Enfin le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
+Trois points demandent encore une vérification au 16 décembre 2026. D'abord le projet de loi de finances pour 2027 : le Sénat a rejeté le 28 novembre toute dispense ou tout report, la commission mixte paritaire a ensuite échoué et la nouvelle lecture se déroule sous 49.3 : seul le texte définitivement publié fera foi, et cet article sera mis à jour s'il change la règle. Ensuite la pratique des contrôles : le guide de la DGFiP décrit une appréciation des difficultés réelles et documentées, sans calendrier de contrôle garanti. Enfin le prix des plateformes, très variable et non comparé ici faute de grille publique fiable.
 
 Suivez la version définitivement adoptée du budget 2027 avant de conclure à un report ou à une exemption. Choisissez une plateforme de réception dès maintenant et préparez l'émission avant septembre 2027. Information générale, pas un conseil juridique ou fiscal : votre expert-comptable ou votre chambre de métiers peut confirmer votre cas.
 
@@ -2195,7 +2256,7 @@ Citer cet article : Source : « Facture électronique artisan : obligations et s
 URL: https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
 Language: en
 Published: 2026-12-05
-Updated: 2026-12-15
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 In short: For ordinary reportable contractor payments made in 2026, the federal Form 1099-NEC threshold is $2,000 per payee; a form is also required below that amount if federal backup withholding was taken. The filing deadline is February 1, 2027 because January 31 is a Sunday. Rev. Proc. 2026-35 sets the reporting threshold at $2,100 for 2027 payments.
@@ -2272,7 +2333,7 @@ Subs answer W-9 requests before the holidays far more readily than in late Janua
 
 - Remove corporations using box 3 of the W-9. Keep attorneys in regardless of entity type.
 
-- Count your total information returns. At 10 or more, file electronically. IRIS, the IRS's own portal, lets you e-file most information returns at no cost.
+- Count your total information returns. At 10 or more, file electronically. For 2026 returns, the only IRS e-file system is IRIS (https://www.irs.gov/FIRE): the old FIRE system is retired. IRIS has a free portal, but you need a Transmitter Control Code (TCC) first, and IRS Publication 5718 (https://www.irs.gov/pub/irs-pdf/p5718.pdf) says to allow up to 45 calendar days. Counted from December 16, that reaches January 30, so apply now or line up an authorized e-file provider, which files under its own code.
 
 - Send copy B and file with the IRS by Monday, February 1, 2027. Form 1099-MISC, if you have rents or other income to report, follows later dates (paper by March 1, 2027, since February 28 is a Sunday; electronic by March 31).
 
@@ -2299,6 +2360,10 @@ This is general information, not legal or tax advice; a CPA or enrolled agent ca
 - Information return penalties (https://www.irs.gov/payments/information-return-penalties) — Internal Revenue Service, 2026-12
 
 - What the New 1099 Reporting Rules Mean (https://www.cpapracticeadvisor.com/2026/09/01/what-the-new-1099-reporting-rules-mean/189451/) — CPA Practice Advisor, 2026-09
+
+- FIRE system retirement (https://www.irs.gov/FIRE) — Internal Revenue Service, read December 16, 2026
+
+- Publication 5718, IRIS electronic filing (Rev. November 2026) (https://www.irs.gov/pub/irs-pdf/p5718.pdf) — Internal Revenue Service, 2026
 
 ## Frequently asked questions
 
@@ -2593,7 +2658,7 @@ Le montant final de la surtaxe régionale, son existence même et sa date dépen
 URL: https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026
 Language: fr
 Published: 2026-12-03
-Updated: 2026-12-03
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 En résumé : Un artisan noté 4,4 sur 38 avis doit recevoir 19 avis à 5 étoiles pour atteindre une moyenne de 4,6, soit environ six mois à trois avis par mois. Depuis fin septembre 2026, Google réserve la lecture de tous les avis aux comptes connectés et interdit prix, promotions et numéros non vérifiés sur la fiche. Un faux avis reste un délit puni jusqu'à 300 000 € d'amende.
@@ -2624,9 +2689,9 @@ Google n'a publié aucune annonce. Les changements ont été repérés dans sa d
 
 | Changement | Date repérée | Ce que vous faites cette semaine |
 
-| Un numéro non vérifié dans un post Google peut faire supprimer le post | 25 sept. 2026 | Retirer de vos posts tout numéro différent de celui de la fiche (portable perso, numéro de suivi d'appels) ; utiliser le bouton « Appeler » |
+| Un numéro non vérifié dans un post Google peut faire supprimer le post | 25 sept. 2026 | Ne pas écrire de numéro dans le texte du post (les consignes publiées ne concordent pas sur le numéro vérifié) ; utiliser le bouton « Appeler » |
 
-| Lire tous les avis et les trier exige un compte Google connecté | 30 sept. 2026 | Répondre aux avis visibles dans l'aperçu, surtout un avis négatif ancien resté sans réponse |
+| Lire tous les avis et les trier exige un compte Google connecté (restriction déjà observée en février 2026 (https://siecledigital.fr/2026/02/19/google-maps-reserve-les-avis-et-les-photos-aux-utilisateurs-connectes/)) | 30 sept. 2026 | Répondre aux avis visibles dans l'aperçu, surtout un avis négatif ancien resté sans réponse |
 
 | Description de fiche : plus de prix, de promotion datée ni d'« appelez-nous » ; posts : plus d'e-mail, de téléphone ni de lien vers les réseaux | 6 oct. 2026 | Réécrire la description : métier, zone d'intervention, spécialités, certifications |
 
@@ -2650,7 +2715,7 @@ La note Google est une moyenne simple. Le calcul se refait avec vos chiffres : n
 
 Hypothèses (exemple, à remplacer par vos chiffres) : 12 chantiers par mois, et un client sur quatre qui laisse effectivement un avis quand on le lui demande, soit 3 avis par mois. Si la moitié de vos clients répondent, les délais sont divisés par deux. Calculs faits par script.
 
-Attention à l'arrondi : Google affiche la note avec une seule décimale et ne publie pas la moyenne exacte. Si l'affichage arrondit au dixième le plus proche, « 4,6 » peut apparaître dès 13 avis à 5 étoiles (moyenne de 4,55), « 4,5 » dès 5 et « 4,7 » dès 28. Comme votre « 4,4 » de départ est lui-même un arrondi, visez les chiffres du tableau : ce sont eux qui mettent la note à l'abri d'un prochain avis moyen.
+Attention à l'arrondi : Google affiche la note avec une seule décimale et ne publie pas la moyenne exacte. Si l'affichage arrondit au dixième le plus proche, « 4,6 » peut apparaître dès 13 avis à 5 étoiles (moyenne de 4,55), « 4,5 » dès 4 et « 4,7 » dès 28. Comme votre « 4,4 » de départ est lui-même un arrondi, visez les chiffres du tableau : ce sont eux qui mettent la note à l'abri d'un prochain avis moyen.
 
 Deux conclusions en sortent. D'abord, un seul avis à 1 étoile fait tomber la note de 4,4 à 4,31 sur 39 avis et coûte deux mois de collecte : répondre vite au client mécontent, avant qu'il écrive, rapporte plus que n'importe quelle campagne. Ensuite, au-delà de 4,6, chaque dixième coûte très cher. L'étude Geolid relève que la régularité compte davantage que le volume : mieux vaut 10 avis par mois en continu que 100 d'un coup puis plus rien pendant six mois. Pour un artisan, trois avis par mois tous les mois battent une relance massive une fois par an.
 
@@ -4154,14 +4219,14 @@ La décision à prendre tient en deux cas. Si vous publiez moins de trois fois p
 URL: https://www.margebrief.com/en/best-time-to-post-linkedin-b2b-saas-test-2026
 Language: en
 Published: 2026-11-29
-Updated: 2026-12-04
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 In short: No weekday hour is recommended by more than two of four major benchmarks. National US sellers can test 1 to 4 p.m. ET against 6 to 8 p.m. ET; at an assumed spread of 0.8 (taken from a made-up example), confirming a 50% lift takes 62 posts per slot, or 36 at 80% confidence.
 
-There is no dependable best time for a B2B SaaS: as of November 29, 2026, no weekday hour appears in more than two of the four benchmarks compared here (Buffer, Sprout Social, Hootsuite and Metricool). Start between 1 and 4 p.m. or between 6 and 8 p.m. Eastern depending on which dataset you trust, and move only if your own posts show a wide gap, because confirming a 50% lift at an assumed spread of 0.8 takes 62 posts per time slot.
+There is no dependable best time for a B2B SaaS: as of December 16, 2026, no weekday hour appears in more than two of the four benchmarks compared here (Buffer, Sprout Social, Hootsuite and Metricool). Start between 1 and 4 p.m. or between 6 and 8 p.m. Eastern depending on which dataset you trust, and move only if your own posts show a wide gap, because confirming a 50% lift at an assumed spread of 0.8 takes 62 posts per time slot.
 
-Key facts (sources read November 29, 2026)
+Key facts (sources read November 29 and December 16, 2026)
 
 - Buffer's September 9, 2026 analysis of 4.8 million LinkedIn posts ranks Wednesday at 4 p.m. local time first, then Friday at 3 p.m. and 4 p.m.
 
@@ -4181,7 +4246,7 @@ It depends on whose chart you open. All four publishers sell social media softwa
 
 | Sprout Social (https://sproutsocial.com/insights/best-times-to-post-on-linkedin/) | Nearly 2 billion engagements, six networks, late Nov. 2025 to late Feb. 2026 | Software and tech: Tue. and Wed., 10 a.m. to 4 p.m. | Sprout customers; sample is not LinkedIn alone |
 
-| Hootsuite (https://blog.hootsuite.com/best-time-to-post-on-linkedin/) | Over 1 million posts across networks, 118 countries; charts captioned Q4 2024 | Tech: Monday 11 a.m. | Data more than 12 months old; page disagrees with itself |
+| Hootsuite (https://blog.hootsuite.com/best-time-to-post-on-linkedin/) | Over 1 million posts across networks, 118 countries; period not stated | Tech: Monday 11 a.m. | Undated data; page disagrees with itself |
 
 | Metricool (https://metricool.com/best-time-to-post-on-linkedin/) | 2026 study: 673,658 posts, 63,108 accounts; page updated July 3, 2026 | Working hours, mostly 9 a.m. to noon | Thin detail on timing method; no software category |
 
@@ -4189,7 +4254,7 @@ We lined the windows up hour by hour, Monday through Friday, using Sprout's soft
 
 ## Why does one study give several different times?
 
-Hootsuite's LinkedIn page, in the version updated October 14, 2026, lists 8 to 9 a.m. on Tuesdays and Wednesdays in its key takeaways. A few lines down, the same page says 4 to 6 a.m. on those days. Its daily breakdown then gives 6 to 8 a.m. for Tuesday and 9 a.m. for Wednesday. For Eastern time specifically, it lists 5 a.m. Tuesday, 6 a.m. and 5 p.m. Thursday, and 8 a.m. and 6 p.m. Friday.
+Hootsuite's LinkedIn page, in the version last modified December 14, 2026, gives 4 to 6 a.m. on Tuesdays and Wednesdays in its key takeaways. Its daily breakdown then says 6 to 8 a.m. for Tuesday and 9 a.m. for Wednesday, with Monday at 11 a.m., Thursday at 2 p.m. and Friday at 8 p.m. For Eastern time specifically, it lists 5 a.m. Tuesday, 6 a.m. and 5 p.m. Thursday, and 8 a.m. and 6 p.m. Friday.
 
 Sprout has a milder version of the problem: its software summary says Tuesday and Wednesday from 10 a.m. to 4 p.m., while its table ends Tuesday at 2 p.m.
 
@@ -4263,7 +4328,7 @@ Date | Publish time (ET) | Slot drawn (A/B) | Format | Topic | Impressions at da
 
 Set the rule before the first post. At 36 posts per slot, filter the day-7 impressions by slot and compare =GEOMEAN() of the two sets. At s = 0.8, switch only if one slot beats the other by 27% or more. That rule catches a true 50% lift about four times in five and still fires about one time in five between identical slots. For 95% confidence, wait for 62 per slot and require a 33% gap. If neither clears the bar, keep the more convenient time and stop testing.
 
-Buffer ranks timing, with frequency, behind content, so give the drafting more attention than the clock. Maya Pilot (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=best-time-to-post-linkedin-b2b-saas-test-2026&utm_content=maya-pilot-drafts), a tool we publish, offers a free content strategy analysis of a SaaS website, with no card or account; its site (in French when checked on November 30, 2026) targets Instagram and Facebook rather than LinkedIn, and marks post creation and publishing as not yet fully open.
+Buffer ranks timing, with frequency, behind content, so give the drafting more attention than the clock. Maya Pilot (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=best-time-to-post-linkedin-b2b-saas-test-2026&utm_content=maya-pilot-drafts), a tool we publish, offers a free content strategy analysis of a SaaS website, with no card or account; its site targets Instagram and Facebook rather than LinkedIn, and marked post creation and publishing as not yet fully open when checked on November 30, 2026.
 
 ## Does LinkedIn's Network feed test change the answer?
 
@@ -5026,12 +5091,12 @@ Elle ne couvre ni la location meublée professionnelle, ni les sociétés à l'i
 URL: https://www.margebrief.com/en/us-short-term-rental-rules-4-checks-before-you-buy-2026
 Language: en
 Published: 2026-11-25
-Updated: 2026-11-30
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 In short: At the November 25 average mortgage rate of 7.21%, our example property loses about $174 a month as a long-term rental. A 5-4 Oklahoma ruling shows covenant wording can end nightly stays. Check the fallback, the covenant, pending votes and tax changes before you make an offer.
 
-Before buying a US short-term rental, check four things: whether it survives as a long-term rental, what the HOA covenant says, what your city is about to vote on, and what new lodging taxes do to your nightly rate. The first test got harder: the average 30-year mortgage rate was 7.21% on November 25, 2026 (7.28% a week earlier), against 6.23% a year earlier.
+Before buying a US short-term rental, check four things: whether it survives as a long-term rental, what the HOA covenant says, what your city is about to vote on, and what new lodging taxes do to your nightly rate. The first test got harder: the average 30-year mortgage rate was 7.21% on November 25, 2026 (7.28% a week earlier), against 6.23% a year earlier. It was 7.23% on December 10 (https://www.freddiemac.com/pmms), which widens the example gap below from about $174 to about $177 a month.
 
 Key takeaways
 
@@ -5075,7 +5140,7 @@ A permit that exists today tells you little about next quarter. November alone p
 
 | Place | What happened | What a buyer should do |
 
-| Corpus Christi, Texas | After a first-reading approval on November 10 of a ban in single-family zones, the council tabled it on November 17, aiming for December 15 | Do not close on that zoning assumption before the vote |
+| Corpus Christi, Texas | After a first-reading approval on November 10 of a ban in single-family zones, the council tabled it on November 17, aiming for December 15 (we found no reported outcome as of December 16) | Do not close on that zoning assumption before the vote |
 
 | Orange Beach, Alabama | Council passed, 5-0, rules requiring the responsible renter's name and age, a direct contact, an acknowledgment of the maximum occupancy limit | Add these items to your booking flow |
 
@@ -5124,7 +5189,7 @@ Send this to the clerk before your contingency deadline: "I am considering buyin
 
 ## When should you walk away?
 
-Walk away, or reprice, when the long-term fallback loses more than you can fund for your chosen number of months, when the covenant wording is unclear and nobody will confirm it before closing, or when a pending vote could end the use you are paying for. These checks matter less for a cash buyer who is content with long-term rent, or for an owner-occupied room rental governed by different local rules, though both should still read the covenant. They do not cover federal income tax, financing eligibility or insurance. If you already own and want to grow, test the workload next with why hosts stall at three listings, or browse the host articles. This is information checked on November 25, 2026, not legal, tax or investment advice.
+Walk away, or reprice, when the long-term fallback loses more than you can fund for your chosen number of months, when the covenant wording is unclear and nobody will confirm it before closing, or when a pending vote could end the use you are paying for. These checks matter less for a cash buyer who is content with long-term rent, or for an owner-occupied room rental governed by different local rules, though both should still read the covenant. They do not cover federal income tax, financing eligibility or insurance. If you already own and want to grow, test the workload next with why hosts stall at three listings, or browse the host articles. This is information checked on November 25, 2026, with the mortgage rate and Corpus Christi status rechecked on December 16, not legal, tax or investment advice.
 
 ---
 
@@ -5952,7 +6017,7 @@ Cite this article : Source: “Sole Proprietor vs. LLC vs. S-Corp: The Salary Sh
 
 ---
 
-# Meublé de tourisme classé F : la pompe à chaleur se rembourse en 3 à 10 ans, mais sans MaPrimeRénov'
+# Meublé de tourisme classé F : la pompe à chaleur se rembourse en 6 à 10 ans sans aide
 
 URL: https://www.margebrief.com/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027
 Language: fr
@@ -5960,17 +6025,17 @@ Published: 2026-11-20
 Updated: 2026-12-15
 Publisher: Marge Brief
 
-En résumé : Pour un meublé de tourisme au gaz, une pompe à chaleur air/eau se rembourse en 3 à 10 ans selon les primes CEE obtenues et le prix du gaz. MaPrimeRénov' exige une location en résidence principale et le gouvernement annonce sa fin pour ces équipements au 1er janvier 2027.
+En résumé : Pour un meublé de tourisme au gaz qui n'est pas votre résidence principale, comptez 6 à 10 ans pour rembourser une pompe à chaleur air/eau sans aide, selon le prix du gaz. MaPrimeRénov' pour ce seul geste n'est plus ouverte aux nouveaux dossiers depuis le 9 décembre 2026, et la prime CEE « coup de pouce » est réservée à la résidence principale.
 
-Pour un meublé de tourisme chauffé au gaz, une pompe à chaleur air/eau se rembourse en 3 à 10 ans environ, selon les aides obtenues et le prix du gaz : sans aide, 9,6 ans au prix du gaz de l'exemple d'avril 2026, 6,4 ans au prix repère publié par la CRE pour décembre 2026. L'électricité est comptée au tarif réglementé en vigueur depuis le 1er août 2026. Le piège : MaPrimeRénov' ne finance un bailleur que pour une location en résidence principale, et le gouvernement a annoncé le 15 octobre 2026 vouloir arrêter cette aide pour les pompes à chaleur air/eau au 1er janvier 2027. Pour un hôte Airbnb, la vraie question n'est donc pas « quelle prime ? » mais « quelle prime, et pour quel type de location ? ».
+Pour un meublé de tourisme chauffé au gaz qui n'est pas votre résidence principale, une pompe à chaleur air/eau se rembourse sans aide en 9,6 ans au prix du gaz de l'exemple d'avril 2026, et en 6,4 ans au prix repère publié par la CRE pour décembre 2026. L'électricité est comptée au tarif réglementé en vigueur depuis le 1er août 2026. Le piège : depuis décembre 2026, MaPrimeRénov' ne prend plus de nouveau dossier pour ce seul geste (https://www.toutsurmesfinances.com/actualites/a/maprimerenov-le-guichet-des-aides-par-geste-a-ferme-les-primes-cee-prennent-le-relais), et la prime CEE renforcée qui la remplace exige, pour une pompe à chaleur air/eau, des travaux dans la résidence principale (https://www.service-public.gouv.fr/particuliers/vosdroits/F34421). Pour un hôte Airbnb, la vraie question n'est donc pas « quelle prime ? » mais « quelle prime, et pour quel type de location ? ».
 
-À retenir (vérifié le 4 décembre 2026)
+À retenir (vérifié le 16 décembre 2026)
 
 - Selon Service-Public.fr, les logements classés G ne peuvent plus être loués en meublé de tourisme (soumis à changement d'usage) depuis le 1er janvier 2025, les F à partir du 1er janvier 2028, et seuls les A à D à partir du 1er janvier 2034.
 
-- Le calcul avec un devis de 11 802 € donne un retour sur investissement de 9,6 ans sans aucune aide, 4 ans avec 6 880 € de primes CEE, 0,8 an avec 10 800 € d'aides cumulées, un montage réservé à une résidence principale et donc fermé à un meublé de tourisme en courte durée selon notre lecture.
+- Le calcul avec un devis de 11 802 € donne un retour sur investissement de 9,6 ans sans aucune aide. Avec les primes CEE « coup de pouce » réservées à la résidence principale (simulations Effy de 4 586 € à 9 600 €), il irait de 5,9 à 1,8 ans.
 
-- Au prix repère CRE de décembre 2026 (0,16896 € TTC le kWh de gaz pour le chauffage, 360,79 € d'abonnement, prix indicatif), le même calcul donne 6,4 ans sans aide, 4,1 ans avec 4 200 € et 2,7 ans avec 6 880 €.
+- Au prix repère CRE de décembre 2026 (0,16896 € TTC le kWh de gaz pour le chauffage, 360,79 € d'abonnement, prix indicatif), le même calcul donne 6,4 ans sans aide, 3,9 ans avec 4 586 € et 1,2 an avec 9 600 € (résidence principale).
 
 - Le 1er janvier 2027, le facteur de conversion de l'électricité du DPE passe de 1,9 à 1,7 selon Service-Public.fr : certains logements chauffés à l'électricité gagneront une classe sans travaux.
 
@@ -5980,25 +6045,29 @@ La loi du 19 novembre 2024 sur les meublés de tourisme a fixé un calendrier DP
 
 Deux nuances décident de votre cas. D'abord, le périmètre : le texte parle de logements nouvellement proposés et soumis à changement d'usage, et la mairie reste l'interlocuteur pour savoir si votre bien entre dans le champ. Ensuite, l'étiquette n'est pas qu'une question de kilowattheures : selon le ministère de la Transition écologique, un logement doit atteindre un seuil de performance sur deux critères, la consommation d'énergie primaire et les émissions de gaz à effet de serre. Pour un chauffage au gaz ou au fioul, regardez donc les deux étiquettes.
 
-## Trois dates à retenir avant le 1er janvier 2027
+## Les dates à retenir avant et au 1er janvier 2027
 
 | Date | Ce qui change | Source |
 
 | 1er septembre 2026 | MaPrimeRénov' « rénovation d'ampleur » refusée si un chauffage au gaz est conservé dans une maison individuelle ; en « parcours par geste », fin des aides pour les pompes à chaleur dédiées à l'eau chaude, la ventilation et l'isolation (décret n° 2026-822 du 25 août 2026) | Service-Public.fr, A18332 |
 
-| 15 octobre 2026 | Annonce gouvernementale : fin du financement MaPrimeRénov' des pompes à chaleur air/eau et géothermiques au 1er janvier 2027, seule la prime CEE subsisterait | Bercy, dossier de presse ; détails : Selectra |
+| 15 octobre 2026 | Annonce gouvernementale : fin du financement MaPrimeRénov' des pompes à chaleur air/eau et géothermiques au 1er janvier 2027, seule la prime CEE subsisterait | Bercy, dossier de presse |
+
+| 9 décembre 2026 | Fermeture du guichet MaPrimeRénov' « par geste » aux nouveaux dossiers ; les demandes déposées avant restent instruites, selon l'Anah | ToutSurMesFinances |
+
+| 11 décembre 2026 | Nouvelles bonifications CEE pour les pompes à chaleur air/eau et eau/eau (arrêté du 8 décembre, JO du 10 décembre) | Banque des Territoires (Localtis) |
 
 | 1er janvier 2027 | Facteur de conversion de l'électricité du DPE : 1,7 au lieu de 1,9 (arrêté du 19 août 2026) | Service-Public.fr, A18446 |
 
-Le deuxième point reste une intention, pas une règle. Selon Selectra (articles des 18 octobre et 10 novembre 2026), l'aide moyenne annoncée pour une pompe à chaleur air/eau financée par les seules primes CEE irait de 4 200 € à 11 500 € selon les revenus du foyer, mais aucun décret ni arrêté n'était publié au 9 novembre. L'Assemblée nationale a rejeté la première partie du budget 2027 le 4 novembre (458 voix contre sur 460 votants), et le Sénat a adopté le 1er décembre, avec des modifications, les crédits de la mission « Cohésion des territoires », qui portent la dotation de l'Anah ; le vote du Sénat sur l'ensemble du budget est prévu le 9 décembre. Ce vote fixe une enveloppe, pas la règle. Nos recherches du 20 novembre puis du 4 décembre n'ont pas retrouvé de texte officiel publié : tant qu'aucun décret ne paraît, les règles actuelles s'appliquent.
+L'annonce du 15 octobre s'est concrétisée plus tôt que prévu. L'arrêté du 8 décembre 2026 (https://www.banquedesterritoires.fr/certificats-deconomies-denergie-un-arrete-organise-la-bascule-pour-les-pompes-chaleur) renforce la prime CEE pour les opérations engagées à compter du 11 décembre. Un dossier MaPrimeRénov' déposé pour la même pompe à chaleur exclut cette bonification, sauf refus de l'Anah ou retrait de la demande. Au 10 décembre, selon le cabinet Kohen Avocats (https://kohenavocats.fr/2026/12/10/maprimerenov-par-geste-fin-des-aides-9-decembre-2026-dossier-en-cours-instruction-devis-signe/), le décret qui encadre MaPrimeRénov' n'avait pas encore été modifié pour supprimer ce geste : la fermeture du guichet précède le texte.
 
-Le troisième point est une bonne nouvelle discrète. Si votre logement chauffe à l'électricité, appliquez le rapport 1,7 ÷ 1,9 = 0,895 à la part électrique de votre consommation en énergie primaire : une valeur de 340 kWh/m²/an entièrement électrique tombe à environ 304. Service-Public.fr précise que les DPE déjà réalisés restent valables 10 ans et qu'une mise à jour gratuite, sans nouvelle visite, sera possible sur l'Observatoire DPE-Audit de l'ADEME si la classe s'améliore. Avant de signer un devis de chauffage électrique, attendez janvier.
+La dernière date est une bonne nouvelle discrète. Si votre logement chauffe à l'électricité, appliquez le rapport 1,7 ÷ 1,9 = 0,895 à la part électrique de votre consommation en énergie primaire : une valeur de 340 kWh/m²/an entièrement électrique tombe à environ 304. Service-Public.fr précise que les DPE déjà réalisés restent valables 10 ans et qu'une mise à jour gratuite, sans nouvelle visite, sera possible sur l'Observatoire DPE-Audit de l'ADEME si la classe s'améliore. Avant de signer un devis de chauffage électrique, attendez janvier.
 
 ## MaPrimeRénov' pour un Airbnb : pourquoi la porte est presque fermée
 
-La fiche Service-Public.fr « MaPrimeRénov' » (consultée le 20 novembre 2026) liste, pour le propriétaire bailleur en métropole, des conditions strictes : louer le logement en tant que résidence principale (occupé au moins 8 mois par an), le garder loué au minimum 6 ans, et informer le locataire des travaux. Un meublé de tourisme est défini à l'article L. 324-1-1 du Code du tourisme comme loué à une clientèle de passage qui n'y élit pas domicile. Notre lecture : un Airbnb en courte durée ne coche pas la case résidence principale, donc la prime pour pompe à chaleur air/eau (5 000 € pour les revenus très modestes, 4 000 € pour les modestes, 3 000 € pour les intermédiaires, selon la grille de la même page) ne vous concerne pas. Confirmez avec un conseiller France Rénov' au 0 808 800 700 avant de renoncer.
+La fiche Service-Public.fr « MaPrimeRénov' » (consultée le 20 novembre 2026) exige, pour le propriétaire bailleur en métropole, de louer le logement en tant que résidence principale (occupé au moins 8 mois par an), de le garder loué au minimum 6 ans et d'informer le locataire des travaux. Un meublé de tourisme est défini à l'article L. 324-1-1 du Code du tourisme comme loué à une clientèle de passage qui n'y élit pas domicile : notre lecture est qu'un Airbnb en courte durée ne coche pas la case résidence principale. Depuis le 9 décembre 2026, la question ne se pose plus pour une pompe à chaleur seule : le guichet « par geste » n'accepte plus de nouveaux dossiers, et MaPrimeRénov' reste réservée aux rénovations d'ampleur. Confirmez avec un conseiller France Rénov' au 0 808 800 700.
 
-Même logique pour la pompe à chaleur en leasing applicable aux opérations engagées depuis le 17 novembre 2026 : selon Ma Maison et Nous, elle vise les propriétaires de maisons occupées en résidence principale, aux revenus modestes ou très modestes. Reste la prime CEE : ses conditions dépendent de l'offre du signataire, donc demandez par écrit si un meublé de tourisme est éligible.
+Même logique pour la pompe à chaleur en leasing applicable aux opérations engagées depuis le 17 novembre 2026 : selon Ma Maison et Nous, elle vise les propriétaires de maisons occupées en résidence principale, aux revenus modestes ou très modestes. Reste la prime CEE : la bonification « coup de pouce » d'une pompe à chaleur air/eau exige la résidence principale (https://www.service-public.gouv.fr/particuliers/vosdroits/F34421) (fiche vérifiée le 11 décembre 2026). Pour un autre logement, demandez par écrit au signataire si une prime CEE sans bonification est possible et pour quel montant : nous n'en avons trouvé aucun chiffrage officiel.
 
 ## Le calcul à refaire avec vos factures : combien d'années pour rembourser ?
 
@@ -6010,11 +6079,9 @@ Les hypothèses viennent de l'exemple chiffré de Quelle Énergie (une maison de
 
 | Aucune aide | 11 802 € | 9,6 ans | 6,4 ans |
 
-| CEE seule, 4 200 € (bas de la fourchette annoncée) | 7 602 € | 6,2 ans | 4,1 ans |
+| Coup de pouce CEE 4 586 € (résidence principale, revenus supérieurs, simulation Effy (https://www.moneyvox.fr/votre-argent/actualites/111686/changement-de-chauffage-voici-les-nouveaux-montants-aides-pour-installer-une-pompe-a-chaleur-air-eau)) | 7 216 € | 5,9 ans | 3,9 ans |
 
-| CEE seule, 6 880 € (offre maximale d'un vendeur, ménage très modeste) | 4 922 € | 4,0 ans | 2,7 ans |
-
-| MaPrimeRénov' 3 920 € + CEE 6 880 € (résidence principale) | 1 002 € | 0,8 an | 0,5 an |
+| Coup de pouce CEE 9 600 € (résidence principale, ménage très modeste, simulation Effy) | 2 202 € | 1,8 an | 1,2 an |
 
 Le prix du gaz change fortement la réponse. La CRE publie pour décembre 2026 un prix repère chauffage de 0,16896 € TTC le kWh et 360,79 € d'abonnement (zone GRDF, page mise à jour le 9 novembre 2026) : la facture de l'exemple passe à 2 895 € et l'économie à 1 848 € par an. Ce repère est indicatif et variable d'un mois à l'autre ; votre contrat peut s'en écarter, surtout à prix fixe.
 
@@ -6022,15 +6089,15 @@ Testez la sensibilité, au prix du gaz d'avril : avec un SCOP de 2,5, l'économi
 
 ## Un cas public : 1 002 € de reste à payer, et trois zones d'ombre
 
-Quelle Énergie, un site qui promeut la prime Effy, détaille une famille de 5 personnes en Seine-et-Marne : travaux de 11 802 €, MaPrimeRénov' de 3 920 €, prime Effy (CEE) de 6 880 €, soit 10 800 € d'aides et 1 002 € à payer, pour une économie projetée de 1 270 € par an. Trois réserves. La page émane d'un vendeur de travaux, et l'économie est présentée comme une « projection non contractuelle ». La prime MaPrimeRénov' de 3 920 € ne correspond à aucun des montants de la grille Service-Public.fr (5 000, 4 000, 3 000 €), sans explication sur la page. Enfin, ce foyer est propriétaire occupant : il ne ressemble pas à un hôte en courte durée.
+Quelle Énergie, un site qui promeut la prime Effy, détaille une famille de 5 personnes en Seine-et-Marne : travaux de 11 802 €, MaPrimeRénov' de 3 920 €, prime Effy (CEE) de 6 880 €, soit 10 800 € d'aides et 1 002 € à payer, pour une économie projetée de 1 270 € par an. Trois réserves. La page émane d'un vendeur de travaux, et l'économie est présentée comme une « projection non contractuelle ». La prime MaPrimeRénov' de 3 920 € ne correspond à aucun des montants de la grille Service-Public.fr (5 000, 4 000, 3 000 €), sans explication sur la page. Ce foyer est propriétaire occupant : il ne ressemble pas à un hôte en courte durée. Et ce montage n'est plus reproductible pour un nouveau dossier depuis la fermeture du guichet MaPrimeRénov' par geste le 9 décembre 2026.
 
 ## Ce qu'il faut faire cette semaine selon votre classe DPE
 
-Si votre meublé est classé F ou G, chauffé au gaz ou au fioul, et que vous le gardez plus de sept ans en location touristique : demandez deux devis auprès d'installateurs RGE et exigez trois lignes distinctes, le prix de l'installation, l'aide CEE déduite et le solde. Sans MaPrimeRénov', comptez environ 3 à 10 ans de retour à SCOP 3 (de 3 à 11,5 ans si le SCOP tombe à 2,5). Pour un F, la contrainte de calendrier est nette : il reste 13 mois avant l'échéance du 1er janvier 2028, alors que les devis, l'accord de l'aide et les travaux prennent des semaines.
+Si votre meublé est classé F ou G, chauffé au gaz ou au fioul, et que vous le gardez plus de sept ans en location touristique : demandez deux devis auprès d'installateurs RGE et exigez trois lignes distinctes, le prix de l'installation, l'aide CEE déduite (souvent nulle ou réduite hors résidence principale) et le solde. Sans aide, comptez environ 6 à 10 ans de retour à SCOP 3 (11,5 ans au prix du gaz d'avril si le SCOP tombe à 2,5). Pour un F, la contrainte de calendrier est nette : il reste un peu plus de 12 mois avant l'échéance du 1er janvier 2028, alors que les devis, l'accord de l'aide et les travaux prennent des semaines.
 
 Si vous êtes classé E et chauffé à l'électricité : ne signez rien avant janvier, le recalcul du DPE peut vous faire gagner une classe gratuitement. Si vous êtes en D ou mieux, la réglementation ne vous impose rien avant 2034 : décidez uniquement sur le calcul ci-dessus.
 
-Si vous envisagez de passer en location longue durée en résidence principale : MaPrimeRénov' redevient envisageable, mais déposer avant le 1er janvier 2027 ne garantit rien : au 18 octobre, selon Selectra, aucun texte ne fixait le sort des dossiers en cours si la fin annoncée est confirmée.
+Si vous envisagez de passer en location longue durée en résidence principale du locataire : la prime CEE « coup de pouce » redevient à étudier, et MaPrimeRénov' seulement dans le cadre d'une rénovation d'ampleur (logement classé E, F ou G, gain d'au moins deux classes).
 
 Modèle de message à envoyer à l'installateur : « Bonjour, mon logement (100 m², DPE classé F, chauffage gaz) est un meublé de tourisme. Merci de détailler dans votre devis : le prix HT et TTC, la prime CEE déduite, le solde, le SCOP retenu et la consommation électrique estimée. Une prime CEE est-elle applicable à un meublé de tourisme ? Merci de répondre par écrit. »
 
@@ -6038,7 +6105,7 @@ Dernier réflexe, gratuit : selon l'ADEME (relayée par fournisseurs-electricite
 
 ## Ce qui reste incertain d'ici fin décembre
 
-Trois points peuvent changer la réponse. Le décret : tant qu'il n'est pas publié, la date du 1er janvier 2027 reste une annonce. Le vote du budget : le Sénat a adopté les crédits de l'Anah le 1er décembre, mais le texte n'est pas définitif ; le vote sur l'ensemble est prévu le 9 décembre, avant la suite de la navette parlementaire. Le périmètre de l'obligation DPE : la page de Service-Public.fr sur les meublés de tourisme date de janvier 2025 et renvoie à l'autorisation de changement d'usage, donc à la règle de votre commune. Cet article est de l'information, pas un conseil juridique, fiscal ou financier ; vérifiez auprès de votre mairie et de France Rénov'.
+Trois points peuvent changer la réponse. Les primes CEE : leur montant est fixé librement par les fournisseurs d'énergie et délégataires, comparez plusieurs offres. Le budget 2027 et le décret MaPrimeRénov' : ni l'un ni l'autre n'était définitif lors de cette mise à jour. Le périmètre de l'obligation DPE : la page de Service-Public.fr sur les meublés de tourisme date de janvier 2025 et renvoie à l'autorisation de changement d'usage, donc à la règle de votre commune. Cet article est de l'information, pas un conseil juridique, fiscal ou financier ; vérifiez auprès de votre mairie et de France Rénov'.
 
 ## Sources
 
@@ -6056,9 +6123,15 @@ Trois points peuvent changer la réponse. Le décret : tant qu'il n'est pas publ
 
 - Électrifions la France ! Présentation de la deuxième phase du plan d'électrification (dossier de presse) (https://presse.economie.gouv.fr/electrifions-la-france-presentation-de-la-deuxieme-phase-du-plan-delectrification/) — Ministère de l'Économie, presse.economie.gouv.fr, 2026-10-15
 
-- Pompe à chaleur : MaPrimeRénov' doit s'arrêter le 1er janvier 2027 (https://selectra.info/energie/actualites/marche/maprimerenov-pompe-a-chaleur-fin-1er-janvier-2027) — Selectra, 2026-10-18
+- Prime « Coup de pouce Chauffage » (F34421) (https://www.service-public.gouv.fr/particuliers/vosdroits/F34421) — Service-Public.fr (DILA), 2026-12-11
 
-- Le vote sur MaPrimeRénov' n'a pas eu lieu : la date du Sénat (https://selectra.info/energie/actualites/marche/pompe-a-chaleur-aide-2027-senat-1er-decembre) — Selectra, 2026-11-10
+- Certificats d'économies d'énergie : un arrêté organise la bascule pour les pompes à chaleur (https://www.banquedesterritoires.fr/certificats-deconomies-denergie-un-arrete-organise-la-bascule-pour-les-pompes-chaleur) — Banque des Territoires, 2026-12-11
+
+- MaPrimeRénov' : le guichet des aides par geste a fermé, les primes CEE prennent le relais (https://www.toutsurmesfinances.com/actualites/a/maprimerenov-le-guichet-des-aides-par-geste-a-ferme-les-primes-cee-prennent-le-relais) — ToutSurMesFinances, 2026-12
+
+- Nouveaux montants des aides pour une pompe à chaleur air-eau (simulations Effy et Hello Watt) (https://www.moneyvox.fr/votre-argent/actualites/111686/changement-de-chauffage-voici-les-nouveaux-montants-aides-pour-installer-une-pompe-a-chaleur-air-eau) — MoneyVox, 2026-12-13
+
+- MaPrimeRénov' par geste : fin des aides, dossiers en cours (https://kohenavocats.fr/2026/12/10/maprimerenov-par-geste-fin-des-aides-9-decembre-2026-dossier-en-cours-instruction-devis-signe/) — Kohen Avocats, 2026-12-10
 
 - Prix pompe à chaleur air-eau : à quel devis s'attendre en 2026 ? (https://www.quelleenergie.fr/prix-travaux/pompe-a-chaleur/pac-air-eau) — Quelle Énergie (Effy), 2026
 
@@ -6076,19 +6149,19 @@ Selon Service-Public.fr, les logements classés G ne sont plus autorisés à la 
 
 ### Un hôte Airbnb peut-il toucher MaPrimeRénov' pour une pompe à chaleur ?
 
-La fiche Service-Public.fr exige, pour un propriétaire bailleur, une location en résidence principale occupée au moins 8 mois par an et maintenue 6 ans. Un meublé de tourisme loue à une clientèle de passage, donc il ne remplit pas ces conditions en l'état. Confirmez avec France Rénov' au 0 808 800 700.
+Plus pour un nouveau dossier portant sur ce seul équipement : le guichet MaPrimeRénov' par geste a fermé le 9 décembre 2026. La prime CEE « coup de pouce » exige, pour une pompe à chaleur air/eau, des travaux dans la résidence principale (Service-Public.fr, F34421) : un meublé de tourisme qui n'est pas votre résidence principale n'y entre pas. Confirmez avec France Rénov' au 0 808 800 700.
 
 ### En combien de temps une pompe à chaleur air/eau se rembourse-t-elle quand on remplace une chaudière gaz ?
 
-Avec un devis de 11 802 € et une économie de 1 227 € par an (SCOP 3, électricité à 0,2001 €/kWh), le retour est de 9,6 ans sans aide, 6,2 ans avec 4 200 € de CEE et 4 ans avec 6 880 €. Au prix repère CRE de décembre 2026, il tombe à 6,4 ans sans aide et 2,7 ans avec 6 880 €.
+Avec un devis de 11 802 € et une économie de 1 227 € par an (SCOP 3, électricité à 0,2001 €/kWh), le retour est de 9,6 ans sans aide, et de 6,4 ans au prix repère CRE de décembre 2026. En résidence principale, une prime CEE de 4 586 € à 9 600 € (simulations Effy) le ramènerait entre 5,9 et 1,8 ans au prix du gaz d'avril.
 
 ### La fin de MaPrimeRénov' pour les pompes à chaleur est-elle officielle ?
 
-Le gouvernement l'a annoncée le 15 octobre 2026 pour le 1er janvier 2027, avec la seule prime CEE ensuite. Selon Selectra, aucun décret ni arrêté n'était publié au 9 novembre et le budget 2027 est encore en discussion : c'est une intention, pas encore une règle.
+Le guichet des aides par geste a fermé le 9 décembre 2026, selon l'Anah, et l'arrêté du 8 décembre 2026 renforce la prime CEE à compter du 11 décembre. Au 10 décembre, selon le cabinet Kohen Avocats, le décret encadrant MaPrimeRénov' n'avait pas encore été modifié pour supprimer ce geste.
 
 DPEpompe à chaleurmeublé de tourismeMaPrimeRénov'CEErénovation énergétique
 
-Citer cet article : Source : « Meublé de tourisme classé F : la pompe à chaleur se rembourse en 3 à 10 ans, mais sans MaPrimeRénov' », Marge Brief, 20 novembre 2026, https://www.margebrief.com/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027
+Citer cet article : Source : « Meublé de tourisme classé F : la pompe à chaleur se rembourse en 6 à 10 ans sans aide », Marge Brief, 20 novembre 2026, https://www.margebrief.com/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027
 
 ---
 
@@ -6373,7 +6446,7 @@ Citer cet article : Source : « Devis : répondre dans l'heure sans y passer 2 h
 URL: https://www.margebrief.com/en/contractor-google-reviews-2026-rating-math-policy
 Language: en
 Published: 2026-11-19
-Updated: 2026-11-30
+Updated: 2026-12-16
 Publisher: Marge Brief
 
 In short: Consumers filter on rating and recency before they call: 47% skip businesses under 20 reviews and 74% only care about the last three months (BrightLocal, 1,002 US adults, Feb. 2026). A 4.3 profile with 40 reviews needs 16 five-star reviews to reach 4.5. Google bars incentives, staff quotas and requests for specific content, and Business Profile changes were reported between Sept. 23 and Oct. 6, 2026.
@@ -6390,7 +6463,7 @@ Key points (checked Nov. 19, 2026)
 
 ## What do homeowners actually do with your Google reviews before they call?
 
-They filter on rating and recency before they read a word. BrightLocal's Local Consumer Review Survey 2026 (https://www.brightlocal.com/research/local-consumer-review-survey/) (published Feb. 11, 2026; a panel of 1,002 US adults surveyed through SurveyMonkey) found that 31% of consumers will only use a business rated 4.5 stars or higher, 47% won't use one with fewer than 20 reviews, 74% only care about reviews written in the last three months, and 32% look for reviews from the last two weeks, up from 20% the year before.
+They filter on rating and recency before they read a word. BrightLocal's Local Consumer Review Survey 2026 (https://www.brightlocal.com/learn/local-consumer-review-survey/) (published Feb. 11, 2026; a panel of 1,002 US adults surveyed through SurveyMonkey) found that 31% of consumers will only use a business rated 4.5 stars or higher, 47% won't use one with fewer than 20 reviews, 74% only care about reviews written in the last three months, and 32% look for reviews from the last two weeks, up from 20% the year before.
 
 Two cautions. This is a general local-business survey, not a contractor study, and BrightLocal sells local SEO software, so it has an interest in reviews mattering. And a stated preference is not a measured booking rate.
 
@@ -6414,17 +6487,17 @@ Two things follow. First, the response rate is the lever you control, and we sug
 
 ## What can you say when you ask a customer for a review?
 
-You can ask for an honest review, with a direct link, without offering anything and without telling them what to write. Google's Maps and Business Profile content policy (https://support.google.com/business/answer/7400114) (read Nov. 18, 2026) bars merchants from offering incentives "such as payment, discounts, free goods and/or services" for reviews, from discouraging negative reviews or selectively soliciting positive ones, and from requiring or pressuring customers to review while on the premises. It also says merchants should not "request that specific content be included," and gives two examples: asking staff to solicit a certain number of reviews, and asking for reviews that identify a staff member.
+You can ask for an honest review, with a direct link, without offering anything and without telling them what to write. Google's Maps and Business Profile content policy (https://support.google.com/contributionpolicy/answer/7400114?hl=en) (read Dec. 16, 2026) bars merchants from offering incentives "such as payment, discounts, free goods and/or services" for reviews, from discouraging negative reviews or selectively soliciting positive ones, and from requiring or pressuring customers to review while on the premises. It also says merchants should not "request that specific content be included," and gives two examples: asking staff to solicit a certain number of reviews, and asking for reviews that identify a staff member.
 
-That last line hits a common contractor habit. Asking customers to "mention Mike" or giving technicians a review quota is against the written policy. The text does not name a per-review bonus for technicians; we read it as the same kind of pressure and would drop it. SearchLab Digital, a local-search agency, reported on March 31, 2026 (https://searchlabdigital.com/blog/google-review-guidelines-2026-update/) that it had seen reviews disappear in the wild for these reasons; that is an observation from one agency, not a Google statement.
+That last line hits a common contractor habit. Asking customers to "mention Mike" or giving technicians a review quota is against the written policy. The text does not name a per-review bonus for technicians; we read it as the same kind of pressure and would drop it. SearchLab Digital, a local-search agency, reported on March 31, 2026 (https://searchlabdigital.com/blog/google-review-guidelines-2026-update/) that it had seen reviews disappear in the wild for these reasons; that is an observation from one agency, not a Google statement. The two staff clauses date from April 2026 (https://ppc.land/google-tightens-maps-review-policy-staff-names-and-quotas-now-banned/). In June, the trade site PPC Land also reported that Maps was asking users whether a business had offered a reward (https://ppc.land/google-maps-is-now-asking-users-if-businesses-paid-for-their-reviews/) for reviews, and that reviews were deleted after a yes.
 
 The federal rule is different and narrower. The FTC's Consumer Reviews and Testimonials Rule Q&A (https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) says the rule does not prohibit giving incentives for reviews, as long as there is no express or implied requirement that the review express a particular sentiment, and that failing to disclose incentives could still violate the FTC Act. So a discount for a review can be lawful under that rule and still get your reviews removed by Google. Follow the stricter of the two: no incentives.
 
 A message you can copy: "Thanks for choosing us for the [job]. If you have two minutes, an honest review helps other homeowners find us: [link]. Whatever you write is fine, including if something fell short." Send it by text, the same day.
 
-## What changed on Google Business Profile in the last 60 days?
+## Google Business Profile changes from late September and early October 2026
 
-Three things, with different levels of evidence. According to MarketPros.AI's roundup of Oct. 6, 2026 (https://marketpros.ai/google-business-profile-changes-october-2026/), which cites Search Engine Roundtable and Google help pages: it was reported on Sept. 23 that Google's help page stated that owners have four days to accept or reject a suggested edit before Google may publish it; on Sept. 30 a report described a Maps prompt asking users to sign in to read all reviews, sort them and see all photos (with no explanation from Google, and the scope and regions unknown); and an Oct. 6 report described a content policy update so that listings may not contain time-limited promotions, prices or calls to action, while posts may not contain email addresses, phone numbers, social links or unrelated links.
+Three things, with different levels of evidence. According to MarketPros.AI's roundup of Oct. 6, 2026 (https://marketpros.ai/google-business-profile-changes-october-2026/), which cites Search Engine Roundtable and Google help pages: on Sept. 23 it was reported that owners now have four days to accept or reject a suggested edit, which Google's own help page (https://support.google.com/business/answer/3480441?hl=en) confirms (if you do not answer, Google may publish the edit when public information such as your website supports it); on Sept. 30 a report described a Maps prompt asking users to sign in to read all reviews, sort them and see all photos (with no explanation from Google, and the scope and regions unknown); and an Oct. 6 report described a content policy update so that listings may not contain time-limited promotions, prices or calls to action, while posts may not contain email addresses, phone numbers, social links or unrelated links.
 
 What to do this week, in order. Log in and clear any pending suggested edits. Send Business Profile notifications to an inbox someone reads within a day or two. Remove "Call now for 20% off" from your business description and any phone number from the text of your posts; the phone number belongs in the contact field. Then make sure your website shows the same hours, address and services as the profile, because the roundup notes that Google may publish an edit when public information such as your site supports it.
 
@@ -6434,7 +6507,7 @@ The sign-in change cuts both ways and is still unexplained, so watch it rather t
 
 Because you control it, and it does not depend on a visitor's sign-in or on a Google removal. The same BrightLocal survey found ChatGPT and other generative AI tools used for local business recommendations by 45% of respondents, up from 6% the year before.
 
-A project page with the job, the before-and-after photos, the city, the price range and a customer quote the customer agreed to publish is proof that stays put. Three starting points for the reference material: Google's content policy linked above for what you may ask, the BrightLocal survey for the consumer side, and, for the website and content work itself, a digital communication agency for websites, content and SEO (https://alturacom-production.odoo.com). That agency, AlturaCom, publishes this outlet, and its site is currently in French; we make no claim about services in the United States.
+A project page with the job, the before-and-after photos, the city, the price range and a customer quote the customer agreed to publish is proof that stays put. Three starting points for the reference material: Google's content policy linked above for what you may ask, the BrightLocal survey for the consumer side, and, for the website and content work itself, a digital communication agency for websites, content and SEO (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=contractor-google-reviews-2026-rating-math-policy). That agency, AlturaCom, publishes this outlet, and its site is currently in French; we make no claim about services in the United States.
 
 ## Should you chase more reviews or fix the profile first?
 
@@ -6446,15 +6519,21 @@ The limit of this analysis: every consumer figure here is stated preference from
 
 ## Sources
 
-- Local Consumer Review Survey 2026 (https://www.brightlocal.com/research/local-consumer-review-survey/) — BrightLocal, 2026-02-11
+- Local Consumer Review Survey 2026 (https://www.brightlocal.com/learn/local-consumer-review-survey/) — BrightLocal, 2026-02-11
 
-- Prohibited & restricted content (Maps and Business Profile) (https://support.google.com/business/answer/7400114) — Google Business Profile Help, 2026-11
+- Prohibited & restricted content (Maps and Business Profile) (https://support.google.com/contributionpolicy/answer/7400114?hl=en) — Google Business Profile Help, 2026-11
 
 - The Consumer Reviews and Testimonials Rule: Questions and Answers (https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) — Federal Trade Commission, 2026-11
 
 - Google Business Profile Changes: 4-Day Edits, Review Sign-In, New Rules (https://marketpros.ai/google-business-profile-changes-october-2026/) — MarketPros.AI (agency; cites Search Engine Roundtable), 2026-10-06
 
 - Google Review Guidelines 2026 Update (https://searchlabdigital.com/blog/google-review-guidelines-2026-update/) — SearchLab Digital (agency), 2026-03-31
+
+- Understand Google updates on your Business Profile (https://support.google.com/business/answer/3480441?hl=en) — Google Business Profile Help, read December 16, 2026
+
+- Google tightens Maps review policy: staff names and quotas now banned (https://ppc.land/google-tightens-maps-review-policy-staff-names-and-quotas-now-banned/) — PPC Land, 2026-04-17
+
+- Google Maps is now asking users if businesses paid for their reviews (https://ppc.land/google-maps-is-now-asking-users-if-businesses-paid-for-their-reviews/) — PPC Land, 2026-06-05
 
 ## Frequently asked questions
 

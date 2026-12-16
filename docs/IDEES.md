@@ -19,6 +19,12 @@ Anciens sujets planifiés, retirés du planning le 30 nov. 2026. Attention (audi
 - Angi leads: is it worth it? The cost per signed job
 - Short-term rental tax guide for US hosts (1099-K, Schedule E vs C)
 
+## Priorités datées (audit du 16 déc. 2026)
+- [fr, avant le 31 déc.] MaPrimeRénov' par geste fermée le 9 déc. : devis signé ou dossier déposé, que faire (artisans et propriétaires ; relire le décret/arrêté sur Légifrance).
+- [en, avant le 31 déc.] IRIS TCC : comment e-filer ses 1099 après le retrait de FIRE (jusqu'à 45 jours de délai).
+- [fr, 1er janv.] Mettre à jour le taux de pénalités de retard (outil impayés, article 60 jours).
+- Requêtes vues sans page (volume non mesuré) : [fr] acompte TVA de décembre à moduler ; CEE pompe à chaleur résidence secondaire ; pixel de suivi e-mail CNIL. [en] repricing après les frais hôte 15,5 % ; taxe hôtelière Airbnb Austin/Houston/San Antonio ; seuils 1099-K par État ; Angi remboursement/résiliation ; « G2 vs Capterra ».
+
 ## Requêtes réelles sans page dédiée (Search Console, 18 nov. – 3 déc. 2026, fournie le 5 déc.)
 Impressions sur la période entre parenthèses ; aucune n'a encore de clic. À reprendre seulement si la recherche revient.
 - [fr] Marché et pourcentage d'une conciergerie Airbnb, gestion locative Airbnb (« marché conciergerie airbnb » 4, « gestion locative airbnb » 3, « pourcentage conciergerie airbnb » 1) : l'article « Conciergerie Airbnb à 20 % » couvre le pourcentage mais n'est pas sorti sur ces requêtes ; piste : outil ou section « commission de conciergerie : ce qu'il reste au propriétaire ».

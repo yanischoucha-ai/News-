@@ -11,7 +11,7 @@ const CFG = {
       { t: 'Fiscalité (estimation)', f: [
         { n: 'classe', label: 'Classement du meublé de tourisme', sel: [['0', 'Non classé'], ['1', 'Classé (étoiles)']], val: '0', hint: 'Détermine le plafond et l’abattement du micro-BIC' },
         { n: 'tmi', label: 'Votre tranche marginale d’imposition (%)', sel: [['0', '0 %'], ['11', '11 %'], ['30', '30 %'], ['41', '41 %'], ['45', '45 %']], val: '30' },
-        num('ps', 'Prélèvements sociaux sur le résultat (%)', 17.2, 'Taux à vérifier sur Service-Public.fr selon votre situation : il a pu évoluer en 2026'),
+        num('ps', 'Prélèvements sociaux sur le résultat (%)', 18.6, '18,6 % pour un loueur en meublé non professionnel depuis la hausse de la CSG de 2026 (17,2 % auparavant) : vérifiez votre situation'),
         num('bshare', 'Part du prix amortissable : bâti hors terrain (%)', 80, 'Au réel, le bâti est amorti ; le terrain ne l’est pas'),
         num('yb', 'Durée d’amortissement du bâti (années)', 30, 'Simplification : un seul composant'),
         num('furn', 'Valeur du mobilier et équipements (€)', 8000),
@@ -113,7 +113,7 @@ ${c.groups.map((g, i) => i < 2 ? `<fieldset><legend>${g.t}</legend>${g.f.map(fie
 <h2>${fr ? 'Limites' : 'Limits'}</h2>
 <p>${limits}</p>
 ${links}
-<p class="s-form-note">${fr ? 'Outil gratuit, sans inscription. Les valeurs saisies restent dans votre navigateur ; le lien copié contient vos chiffres dans l’adresse, ne le partagez qu’à qui vous voulez. Publié le 2026-11-21, mis à jour le 2026-11-23.' : 'Free tool, no signup. Your inputs stay in your browser; the copied link contains your numbers in the address, so share it only with people you choose. Published 2026-11-21, updated 2026-11-23.'}</p>
+<p class="s-form-note">${fr ? 'Outil gratuit, sans inscription. Les valeurs saisies restent dans votre navigateur ; le lien copié contient vos chiffres dans l’adresse, ne le partagez qu’à qui vous voulez. Publié le 2026-11-21, mis à jour le 2026-12-16.' : 'Free tool, no signup. Your inputs stay in your browser; the copied link contains your numbers in the address, so share it only with people you choose. Published 2026-11-21, updated 2026-12-16.'}</p>
 <script>window.CALC_T=${JSON.stringify({ lang, cur: c.cur, t: { ...t, verdictBest: undefined, beTxt: undefined } })};</script>
 <script src="/assets/js/calc-lcd.js" defer></script>
 </main>`;

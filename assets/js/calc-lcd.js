@@ -33,7 +33,8 @@
     var noi = rev - platform - cleaning - util - fixed;
     var L = loanCalc(p), debt = 12 * L.pay, cf = noi - debt;
     var r0 = rev - platform - cleaning - util - fixed - L.interest;
-    var amortMax = p.price * p.bshare / 100 / (p.yb || 1) + p.furn / (p.yf || 1);
+    /* le prix de revient inclut le mobilier : on le retire du bâti pour ne pas l'amortir deux fois */
+    var amortMax = Math.max(p.price - p.furn, 0) * p.bshare / 100 / (p.yb || 1) + p.furn / (p.yf || 1);
     var o = { nights: nights, stays: stays, rev: rev, platform: platform, cleaning: cleaning, util: util, fixed: fixed, noi: noi, debt: debt, interest: L.interest, cf: cf, r0: r0, amort: amortMax };
     var rate = fr ? (p.tmi + p.ps) / 100 : (p.fed + p.state) / 100;
     if (fr) {

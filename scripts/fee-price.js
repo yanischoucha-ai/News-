@@ -24,6 +24,7 @@ ${num('night', 'Payout you want per night', '150')}
 ${num('clean', 'Payout you want for cleaning (per stay)', '90')}
 ${num('stay', 'Average nights per stay', '3', 'nights', ' step="0.1"')}
 ${num('nights', 'Nights booked per year', '180', 'nights', ' step="1"')}
+${num('list', 'Optional: a nightly price you already list, to see what you keep', '150')}
 </div>
 <details class="tk-fold"><summary>I was on Airbnb’s old split fee: show the price change</summary>
 <div class="pr-grid">${num('old', 'Nightly price you listed on the split fee', '150')}${num('oldfee', 'Your old Airbnb host fee', '3', '%', ' step="0.1"')}</div>
@@ -99,6 +100,7 @@ ${num('night', 'Versement voulu par nuit', '90', '€')}
 ${num('clean', 'Versement voulu pour le ménage (par séjour)', '50', '€')}
 ${num('stay', 'Nombre moyen de nuits par séjour', '3', 'nuits', ' step="0.1"')}
 ${num('nights', 'Nuits réservées par an', '150', 'nuits', ' step="1"')}
+${num('list', 'Facultatif : un prix par nuit déjà affiché, pour voir ce que vous gardez', '90', '€')}
 </div>
 <details class="tk-fold"><summary>J’étais aux frais partagés d’Airbnb : voir la hausse de prix nécessaire</summary>
 <div class="pr-grid">${num('old', 'Prix par nuit affiché avec les frais partagés', '90', '€')}${num('oldfee', 'Vos anciens frais hôte Airbnb', '3', '%', ' step="0.1"')}</div>
