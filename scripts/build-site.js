@@ -418,9 +418,9 @@ function processArticle(file, lang) {
   // photo d'illustration + og:image (assets/data/images.json)
   const slug = '/' + lang + '/' + path.basename(file);
   if (BUDGET_REVIEW.has(slug)) {
-    const note = `<aside class="article-legislative-update"><strong>Point de procédure · 15 décembre 2026</strong><p>Le Sénat a adopté son projet de budget le 9 décembre, puis <a href="https://www.senat.fr/cra/s20261210/s20261210_1.html">la commission mixte paritaire a échoué</a>. Le gouvernement a engagé le 49.3 sur l’ensemble du texte en nouvelle lecture le 14 décembre ; les motions de censure sont annoncées pour le 16. Les mesures du budget évoquées dans cet article restent à vérifier dans le texte définitif avant toute décision. <a href="https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-2-motions-de-censure-apres-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-seconde-partie-et-l-ensemble-du-projet-de-loi-de-finances-pour-2027-nouvelle-lecture">Suivre la procédure à l’Assemblée nationale</a>.</p></aside>`;
+    const note = `<aside class="article-legislative-update"><strong>Point de procédure · 17 décembre 2026</strong><p>Le 16 décembre, les <a href="https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-446924">motions de censure sur le budget 2027 ont été rejetées</a>, puis le gouvernement a <a href="https://www.ouest-france.fr/elections/presidentielle/direct-sebastien-lecornu-active-les-deux-derniers-49-3-pour-faire-adopter-les-budgets-2027-216683b4-b696-4ce9-a63a-5e3e639aa2a6">engagé le 49.3 en lecture définitive</a>. L’adoption définitive est attendue le vendredi 18 décembre si les nouvelles motions échouent, avant un éventuel passage au Conseil constitutionnel et la promulgation. Les mesures du budget évoquées dans cet article restent à vérifier dans la loi publiée au Journal officiel.</p></aside>`;
     html = setBlock(html, 'BUDGET', note, (h, b) => h.replace(/(<div class="article-summary">[\s\S]*?<\/div>)/, (m) => `${m}\n${b}`));
-    html = html.replace(/"dateModified":"\d{4}-\d{2}-\d{2}"/, '"dateModified":"2026-12-15"');
+    html = html.replace(/"dateModified":"\d{4}-\d{2}-\d{2}"/, '"dateModified":"2026-12-17"');
   }
   const im = imgOf(slug);
   if (im) {
