@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Local Services Ads are moving to Google Ads: what to do](https://www.margebrief.com/en/local-services-ads-moving-to-google-ads-contractor-checklist-2026): Google is moving Local Services Ads into Google Ads. Save your reports, check the daily budget and set a cost-per-lead ceiling before your date.
 - [Do Airbnb hosts need to send a 1099 to their cleaner?](https://www.margebrief.com/en/airbnb-host-1099-nec-cleaner-2000-threshold-2026): Run your rental for profit and pay a cleaner $2,000 or more by check or bank transfer in 2026? A 1099-NEC is likely due Feb. 1, 2027. Card payments don't count.
 - [Under 10% of construction firms use AI. Does yours need to?](https://www.margebrief.com/en/do-contractors-need-ai-census-construction-under-10-percent-2026): Census data put AI use in construction under 10%. A three-number test and Jobber's $99-per-100-conversations price show when an AI add-on pays for a contractor.
 - [Will your Airbnb earn 4.1% more in 2027?](https://www.margebrief.com/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math): AirDNA forecasts U.S. RevPAR +4.1% for 2027, but the same home gains about 2.9%. Worked net math: $72 a month after 3.7% cost inflation.
@@ -47,6 +48,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Devis 2027 : comment réviser vos prix quand les matériaux montent](https://www.margebrief.com/fr/devis-2027-clause-revision-prix-artisan-index-bt01): Matériaux du BT01 en hausse de 4,6 % selon la FFB : quelle clause mettre sur un devis d'artisan, quel index choisir et ce que coûte un prix figé.
 - [LMNP 2027, le 49.3 applique le plafond aux anciens loueurs](https://www.margebrief.com/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs): LMNP 2027 : le texte du 49.3 plafonne l'amortissement à 10 000 € (5 000 € en meublé de tourisme), même pour les locations déjà en cours. Calcul et exemples.
 - [Faut-il emprunter pour financer de l'IA quand on est artisan ?](https://www.margebrief.com/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027): Prêt garanti « Osez l'IA » : 130 M€ de prêts de 2 à 5 ans dès 2027. Mensualités à 5 % et seuil de chantiers à récupérer pour un artisan du bâtiment.
 - [Quelles nuitées espérer hors été avec un meublé de tourisme ?](https://www.margebrief.com/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026): INSEE : 60 % des nuitées d'Occitanie en juillet-août, 60 % hors été en Pays de la Loire. Le seuil en nuitées vendues, calculé zone par zone.
