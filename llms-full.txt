@@ -4,6 +4,186 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Mesure d'audience d'un SaaS sans bandeau cookies : ce que la CNIL exempte vraiment
+
+URL: https://www.margebrief.com/fr/mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026
+Language: fr
+Published: 2026-12-18
+Updated: 2026-12-18
+Publisher: Marge Brief
+
+L'essentiel La CNIL dispense de consentement une mesure d'audience limitée à l'éditeur et anonyme, sans recoupement ni suivi inter-sites. Le Conseil de l'UE a arrêté son mandat sur le Digital Omnibus le 21 octobre 2026, mais le Parlement n'a pas voté : rien ne change cette semaine. Avec un bandeau accepté par 55 % des visiteurs, un coût réel de 10 € par inscription s'affiche à 18,2 €.
+
+## Ce que l'exemption de la CNIL autorise, et ce qu'elle n'autorise pas
+
+Un outil de mesure d'audience peut se passer du consentement des visiteurs si le traceur sert uniquement à mesurer l'audience du site, pour le compte de l'éditeur, et produit des statistiques anonymes. Cette règle figure sur la page « solutions pour les outils de mesure d'audience » de la CNIL (https://www.cnil.fr/fr/cookies-solutions-pour-la-mesure-daudience), affichée au 4 juillet 2025 et relue le 18 décembre 2026, sans mise à jour visible depuis.
+
+La page exclut deux usages : recouper les données avec d'autres traitements, et suivre un internaute d'un site à l'autre avec un identifiant commun. Elle recommande, sans l'imposer, une durée de vie du traceur de treize mois au plus, non prolongée à chaque visite, et une conservation des données de vingt-cinq mois au maximum. Elle ne donne aucune liste d'outils exemptés : c'est un outil d'auto-évaluation destiné aux fournisseurs qui sert de référence.
+
+Deux conséquences pour un éditeur de SaaS. D'abord, un fournisseur ne peut pas se dire « certifié » ni « validé par la CNIL » ; si une page de vente le laisse entendre, c'est une promesse commerciale, pas un label. Ensuite, la dispense ne couvre que la mesure d'audience. Le jour où vous ajoutez un pixel publicitaire, un chat qui dépose un cookie ou un outil qui relie la visite à une fiche du CRM, le bandeau revient pour ces traceurs-là.
+
+## Ce qui bouge à Bruxelles : un mandat du Conseil daté du 21 octobre 2026
+
+Le Conseil de l'UE a arrêté son mandat de négociation sur le « Digital Omnibus » le 21 octobre 2026, selon PPC Land (https://ppc.land/eu-council-agrees-4-month-cookie-re-ask-wait-for-digital-omnibus-talks/), qui résume un texte de 179 pages que nous n'avons pas lu directement. D'après ce résumé, les articles 88a et 88b proposés par la Commission sont supprimés et les règles sur les traceurs restent dans l'article 5(3) de la directive ePrivacy, réécrit. Une mesure d'audience de première partie, « anonymous aggregated information about the usage of an online service », serait dispensée de consentement, à condition que les données ne servent pas à autre chose, ne soient pas partagées et ne soient pas combinées avec des données de tiers.
+
+Le texte de la Commission, publié le 19 novembre 2025, était plus étroit : Osborne Clarke (https://osborneclarke.com/insights/digital-omnibus-reshapes-eu-cookie-rules-leaves-banner-fatigue-largely-intact) y lit une exemption limitée aux statistiques agrégées produites par le fournisseur pour son propre service, ce qui laisse les outils transversaux hors champ. Rien de tout cela n'est du droit applicable. Selon PPC Land, le Parlement européen n'avait pas encore adopté sa position fin octobre et les négociations à trois ne commencent qu'après son vote ; nous n'avons trouvé aucune source confirmant un vote depuis. Si le texte passe, la transposition prendrait environ 24 mois. Cette semaine, la page de la CNIL reste la seule règle à suivre.
+
+## Ce que coûte un bandeau : le calcul à refaire avec vos chiffres
+
+Le coût d'un outil soumis au consentement ne se lit pas sur sa facture, mais dans les visites que vous ne voyez pas. Exemple à remplacer par vos données : un SaaS reçoit 15 000 visites par mois, dont 300 aboutissent à une inscription (2 %), et dépense 3 000 € par mois en acquisition. Le coût réel d'une inscription est de 3 000 / 300 = 10 €.
+
+Supposons maintenant que 55 % des visiteurs acceptent le bandeau (hypothèse de travail, pas une statistique : mesurez le vôtre en comparant les visites comptées par un outil exempté à celles de votre outil soumis au consentement). L'outil ne voit que 8 250 visites et 165 inscriptions. Le taux de conversion reste à 2 %, ce qui rassure à tort, mais le coût par inscription calculé sur ce que vous voyez monte à 3 000 / 165 = 18,2 €, soit 82 % de trop. Toute décision de budget prise sur ce chiffre sera fausse dans le même sens.
+
+La formule : taux de consentement = visiteurs mesurés avec bandeau / visites totales comptées sans consentement. Si l'écart dépasse 20 points, une mesure exemptée vaut le détour, ne serait-ce que pour le tableau de bord du budget. Ce seuil est un repère de la rédaction, pas une norme.
+
+## Matomo et Plausible : ce que disent les pages de prix, et ce qu'elles ne disent pas
+
+Sur la page de prix de Plausible (https://plausible.io/#pricing) lue le 18 décembre, le palier de 10 000 pages vues par mois coûte 9 $ (Starter, un site), 14 $ (Growth, jusqu'à 3 sites et 3 membres) ou 19 $ (Business), avec un essai de 30 jours sans carte bancaire. Les prix sont affichés en dollars dans la version lue ; nous n'avons pas relevé de tarif en euros. Les tarifs des paliers supérieurs, eux, se lisent dans le curseur de la page, que nous n'avons pas pu lire. La documentation des plans (https://plausible.io/docs/subscription-plans), mise à jour le 16 décembre 2026, ajoute que la facturation annuelle fait économiser deux mois et que deux mois consécutifs au-dessus du palier déclenchent une demande de changement de plan.
+
+Matomo Cloud (https://matomo.org/pricing/) démarre à 50 000 hits par mois pour 26 USD par mois hors taxes (260 USD par an, soit environ 21,70 USD par mois) sur la page lue. Nous comptons ici une page vue ou un événement pour un hit, hypothèse à vérifier dans la documentation de l'outil. Notre exemple fait 15 000 visites × 3 pages = 45 000 pages vues, plus 1 500 événements (clics sur le bouton d'inscription, par exemple) : 46 500 hits, juste sous le palier. Trois mois de Matomo Cloud coûtent donc 78 USD. À 10 000 pages vues, Plausible Business coûterait 19 $ par mois, mais notre exemple en compte plus de quatre fois plus : son prix dépend du palier supérieur, à lire sur le curseur de leur page avant de comparer.
+
+Un point à connaître avant de comparer : les nouvelles offres de plugins premium de Matomo, annoncées en août 2026 (à partir de 275 € par mois pour 4 utilisateurs, selon un fil du forum Matomo (https://forum.matomo.org/t/the-new-business-bundle-at-1-450-month-pricing-smes-out-of-privacy/65543)), concernent l'installation sur vos propres serveurs et non l'offre Cloud, d'après l'auteur du fil. La page de prix elle-même affiche aussi des montants en dollars US sur la version lue.
+
+## Mettre en place sans perdre le bénéfice de l'exemption
+
+Trois réglages font la différence, tous tirés de la page de la CNIL. Limiter le traceur à treize mois sans prolongation automatique. Conserver les données au plus vingt-cinq mois. Ne rattacher aucune donnée de visite à un autre fichier : pas de transmission de l'identifiant du visiteur au CRM, pas de partage avec un tiers. Si vous avez besoin de relier une inscription à son origine, passez par des paramètres de campagne dans l'adresse (utm_source, utm_campaign) lus au moment de l'inscription, plutôt que par un identifiant déposé sur le navigateur.
+
+Ces paramètres servent aussi à distinguer vos publications sociales. Pour faire le point sur ce qu'on publie avant de le mesurer, une analyse gratuite de stratégie réseaux sociaux (https://mayapilot.com/?utm_source=margebrief&utm_medium=article&utm_campaign=mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026&utm_content=analyse-gratuite-strategie-reseaux-sociaux) existe pour les éditeurs de SaaS.
+
+## Notre recommandation, avec ses conditions
+
+Si votre site sert surtout à acquérir des inscriptions et que vous n'avez ni publicité en ligne ni outil marketing déposant des traceurs, prenez un outil configuré pour l'exemption (Matomo Cloud en réglage CNIL, ou Plausible), et gardez le bandeau pour le reste. Si vous faites de la publicité payante ou du reciblage, le bandeau reste obligatoire pour ces traceurs et l'outil exempté devient un complément qui sert à mesurer le trafic que le bandeau vous cache. Si votre trafic dépasse 50 000 hits par mois, refaites le calcul du palier avant de signer : le prix suit le volume.
+
+Ce qui reste incertain : la rédaction du texte européen final, la date de vote du Parlement et la manière dont la CNIL adaptera sa page. Le mandat du Conseil est à surveiller dans les semaines qui viennent ; nous mettrons cet article à jour si le Parlement adopte sa position. Cet article donne de l'information et non un conseil juridique : pour une configuration précise, faites valider votre réglage par votre délégué à la protection des données.
+
+## Sources
+
+- Cookies : solutions pour les outils de mesure d'audience (https://www.cnil.fr/fr/cookies-solutions-pour-la-mesure-daudience) — CNIL, 2025-07
+
+- EU Council agrees 4-month cookie re-ask, wait for Digital Omnibus talks (https://ppc.land/eu-council-agrees-4-month-cookie-re-ask-wait-for-digital-omnibus-talks/) — PPC Land, 2026-10
+
+- Digital Omnibus reshapes EU cookie rules, leaves banner fatigue largely intact (https://osborneclarke.com/insights/digital-omnibus-reshapes-eu-cookie-rules-leaves-banner-fatigue-largely-intact) — Osborne Clarke, 2025-12
+
+- Plausible Analytics : tarifs (https://plausible.io/#pricing) — Plausible, 2026-12
+
+- Subscription plans (https://plausible.io/docs/subscription-plans) — Plausible, 2026-12
+
+- Compare Pricing Plans (https://matomo.org/pricing/) — Matomo, 2026-12
+
+## Questions fréquentes
+
+### Faut-il un bandeau cookies pour Matomo ou Plausible ?
+
+Pas pour la mesure d'audience seule, si l'outil est réglé pour respecter les conditions de la CNIL : finalité limitée à l'audience du site, données anonymes, aucun recoupement, aucun suivi d'un site à l'autre. Le bandeau reste nécessaire pour tout autre traceur, comme un pixel publicitaire.
+
+### Un outil peut-il se dire « validé par la CNIL » ?
+
+Non. La CNIL précise qu'un fournisseur qui se déclare conforme ne peut pas se dire certifié ni validé par elle, et fournit une phrase type à utiliser à la place.
+
+### Combien de temps conserver les données de mesure d'audience ?
+
+La CNIL recommande une durée de vie du traceur de treize mois au plus, sans prolongation automatique à chaque visite, et une conservation des informations de vingt-cinq mois au maximum, avec un réexamen périodique.
+
+### Le Digital Omnibus supprime-t-il les bandeaux cookies ?
+
+Pas à ce stade. Le Conseil a arrêté son mandat le 21 octobre 2026, le Parlement n'a pas adopté sa position, et l'analyse d'Osborne Clarke sur la proposition initiale conclut que la fin des bandeaux n'est pas en vue.
+
+mesure d'audienceCNILMatomoPlausibleSaaScookies
+
+Citer cet article : Source : « Mesure d'audience d'un SaaS sans bandeau cookies : ce que la CNIL exempte vraiment », Marge Brief, 18 décembre 2026, https://www.margebrief.com/fr/mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026
+
+---
+
+# ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4
+
+URL: https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026
+Language: en
+Published: 2026-12-18
+Updated: 2026-12-18
+Publisher: Marge Brief
+
+The short version GA4 has had a native AI Assistant channel since May 2026, but it only counts visits that carry a recognized referrer. Orbit Media (97 B2B sites) finds ChatGPT visitors convert at 2.1% against 0.5% for Google, on 0.5% of traffic; Leadfeeder (1,200 accounts, Oct. 28, 2026) finds fewer ideal-customer matches from AI. At 0.5% of sessions, a 4.2x rate yields about 2% of leads.
+
+## What GA4's AI Assistant channel counts, and what it leaves in Direct
+
+Google Analytics 4 added a native "AI Assistant" channel to its default channel group in May 2026, and Search Engine Journal's July tutorial (https://searchenginejournal.com/ga4s-ai-assistant-channel-undercounts-your-ai-traffic-how-to-build-one-that-doesnt/580133) dates it to May 13 and says it reached most properties by early June. The news pieces from Search Engine Journal (https://www.searchenginejournal.com/google-analytics-adds-ai-assistant-as-default-channel-group/574974/) and Search Engine Roundtable (https://www.seroundtable.com/google-analytics-ai-assistant-traffic-41327.html) on May 14 name ChatGPT, Gemini and Claude as examples. Google has not published the full list, and the July tutorial reports a different one (ChatGPT, Gemini, DeepSeek, Copilot and Grok, Perplexity still under Referral) without citing where it got it. Treat the list as unstable.
+
+The mechanism matters more than the list. GA4 sets the medium to "ai-assistant" only when the referrer matches a recognized assistant. Visits without a referrer, such as links opened from mobile apps, in-app browsers or copied and pasted, still land in Direct. Google's AI Overviews and AI Mode clicks stay in Organic Search. So the channel is a floor, not a count, and the tutorial describes the same chatgpt.com source falling into three channels (ai-assistant, referral and not set) depending on the medium GA4 records.
+
+## Three studies, three different questions
+
+Headlines say AI traffic "converts 3x better." Reading the methods shows the studies do not measure the same thing.
+
+Orbit Media's study (https://www.orbitmedia.com/blog/conversion-rates-ai-search/) (published July 22, 2026, updated August 18) used 97 B2B lead-generation sites in GA4, about 28.9 million sessions between July 1, 2025 and June 30, 2026, with at least 100 AI sessions per site. AI sources were 0.5% of traffic. High-intent key events (contact form, demo, booking, call click) ran 1.91 per 100 AI sessions, and ChatGPT converted 2.1% of visitors into leads against 0.5% for Google Search. The authors classified key events by hand, call that step the most judgment-dependent, and list their explanations as untested hypotheses. Orbit is a web agency that sells conversion work.
+
+Leadfeeder's study (https://www.leadfeeder.com/resources/studies/ai-referrals-in-b2b/) (October 28, 2026, the newest of the three) does not measure conversion at all. It looked at the 1,200 largest accounts that had defined an ideal customer profile, 33.8 million identified company visits, and asked what share of visiting companies matched that profile. AI referrals were 1.8% of AI plus organic-search visits, flat over a year. The ideal-customer match was 15.8% for AI against 20.4% for organic search, and visits per company were 2.68 for AI against 3.78 for organic. The authors call the rates strong for that population and directional for B2B overall, and the main comparison covers a single four-week window in July and August.
+
+Microsoft Clarity's study (https://clarity.microsoft.com/blog/ai-traffic-converts-at-3x-the-rate-of-other-channels-study/) covers 1,277 publisher and news domains, one month of conversion data, and no visible publication date. Sign-up click-through ran 1.66% for LLM referrals against 0.15% for search, and subscription 1.34% against 0.55%. Those are publishers, not SaaS sites, and the definition of the events is not published. Of the three, only Orbit is a B2B lead benchmark, and its own authors write that one GA4 account is an anecdote.
+
+## The arithmetic: a 4x conversion rate on 0.5% of traffic
+
+Take Orbit's ratio (2.1% against 0.5%, so 4.2 times) and ask what share of your leads AI can supply at different traffic shares. The formula is share of leads = s × 4.2 / (s × 4.2 + (1 − s)), where s is the AI share of sessions.
+
+| AI share of sessions (s) | Share of leads at a 4.2x ratio |
+
+| 0.5% (Orbit's average) | 2.07% |
+
+| 1.0% | 4.07% |
+
+| 1.8% (Leadfeeder's share of AI plus organic search) | 7.15% |
+
+Worked example, with numbers to replace by yours: a SaaS site with 20,000 sessions a month, 60% of them organic. At 0.5% that is 100 AI sessions and about 2 leads at 2.1%, against 60 leads from 12,000 organic sessions at 0.5%. The channel is real and small. For a sales-led product, Leadfeeder's lower ideal-customer match (15.8% against 20.4%) suggests those 2 leads may be worth less than 2 organic ones.
+
+## Build the channel in GA4 in about 30 minutes
+
+The tutorial's steps: in Admin, open Data display, then Channel groups, and create a new group. Add a channel named "AI" with the condition "Source matches regex" and a pattern listing assistant domains. Put the AI channel above Referral and Organic so it catches sessions first, save, and use the group as the primary dimension in your acquisition reports. The rule applies retroactively, which recovers older sessions sitting in Referral. Avoid bare tokens such as "gpt", which create false positives, review the pattern every quarter, and note that custom channel groups need editor access and that the tutorial's author cites a limit of two custom groups per property.
+
+A starting pattern to adapt, which we have not tested in a live property: chatgpt\.com, chat\.openai\.com, perplexity, gemini\.google\.com, copilot\.microsoft\.com, claude\.ai. Add UTM parameters to links you control, such as a link you place in a partner's newsletter or a docs page, since those survive stripped referrers.
+
+## What to do with this, and when to change course
+
+If AI sessions are under 1% of your total and produce fewer than about 30 key events a month, track the channel and change nothing else: at 1% of sessions a 4.2x rate supplies about 4% of leads (table above), and one rewritten page can swing the number. If AI passes 1.8% of sessions, or its key events per session beat organic by more than 2x for three months running, test one change, such as making comparison and pricing pages easy to quote. These thresholds are our rule of thumb, not figures from the studies.
+
+What stays uncertain: Google can change the channel's source list without notice, none of the three studies measures revenue, and referrer-based counts miss Direct. The next check is the quarterly review of your regex, since the list keeps moving. This is analysis of published studies, not a guarantee of results for your site.
+
+## Sources
+
+- GA4's AI Assistant channel undercounts your AI traffic: how to build one that doesn't (https://searchenginejournal.com/ga4s-ai-assistant-channel-undercounts-your-ai-traffic-how-to-build-one-that-doesnt/580133) — Search Engine Journal, 2026-07
+
+- Google Analytics adds AI Assistant as default channel group (https://www.searchenginejournal.com/google-analytics-adds-ai-assistant-as-default-channel-group/574974/) — Search Engine Journal, 2026-05
+
+- Google Analytics AI Assistant traffic: tracks ChatGPT, Gemini and Claude (https://www.seroundtable.com/google-analytics-ai-assistant-traffic-41327.html) — Search Engine Roundtable, 2026-05
+
+- AI Traffic Conversion Rates: New Research from 97 B2B Websites and 29M visits (https://www.orbitmedia.com/blog/conversion-rates-ai-search/) — Orbit Media Studios, 2026-07
+
+- AI Referrals in B2B: Traffic, ICP Fit and Return Visits (https://www.leadfeeder.com/resources/studies/ai-referrals-in-b2b/) — Leadfeeder, 2026-10
+
+- AI Traffic Converts at 3x the Rate of Other Channels (Study) (https://clarity.microsoft.com/blog/ai-traffic-converts-at-3x-the-rate-of-other-channels-study/) — Microsoft Clarity, 2026
+
+## Frequently asked questions
+
+### Does GA4 track ChatGPT traffic automatically?
+
+Since May 2026 GA4 puts sessions with a recognized assistant referrer in an AI Assistant channel. Visits without a referrer, such as mobile app links or pasted URLs, still land in Direct, and AI Overviews and AI Mode clicks stay in Organic Search.
+
+### Does AI traffic really convert 3x better than Google?
+
+In Orbit Media's 97-site B2B study, ChatGPT visitors converted into leads at 2.1% against 0.5% for Google Search. Leadfeeder found AI referrals match an ideal customer profile less often (15.8% against 20.4%), so the answer depends on the metric and the sample.
+
+### How much of my traffic is AI referral traffic?
+
+Orbit Media measured 0.5% of sessions across its sample, and Leadfeeder measured 1.8% of AI plus organic-search visits, flat over a year. Your own share is the number to check in a custom GA4 channel.
+
+### Can I fix undercounting in GA4 after the fact?
+
+A custom channel group with a source regex applies retroactively, so older sessions classified as Referral are recovered. It cannot recover visits that arrived without a referrer.
+
+GA4AI referral trafficChatGPTSaaSanalytics
+
+Cite this article : Source: “ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4”, Marge Brief, December 18, 2026, https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026
+
+---
+
 # Devis 2027 : comment réviser vos prix quand les matériaux montent
 
 URL: https://www.margebrief.com/fr/devis-2027-clause-revision-prix-artisan-index-bt01

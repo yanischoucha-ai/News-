@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatGPT Traffic to a SaaS Site — Marge Brief</title>
+  <meta name="description" content="GA4's AI Assistant channel undercounts. Orbit, Leadfeeder and Clarity measure different things. A 4.2x conversion rate on 0.5% of traffic is 2% of leads.">
+  <link rel="canonical" href="https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026">
+  <meta property="og:site_name" content="Marge Brief">
+  <meta property="og:title" content="ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4">
+  <meta property="og:description" content="GA4's AI Assistant channel undercounts. Orbit, Leadfeeder and Clarity measure different things. A 4.2x conversion rate on 0.5% of traffic is 2% of leads.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026">
+  <meta name="copyright" content="© 2026 Marge Brief">
+  <link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026">
+  <link rel="stylesheet" href="/assets/css/blog.css?v=522a5c34">
+  <link rel="stylesheet" href="/assets/css/site.css?v=6e1b1cc5">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4","description":"GA4's AI Assistant channel undercounts. Orbit, Leadfeeder and Clarity measure different things. A 4.2x conversion rate on 0.5% of traffic is 2% of leads.","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/en/about"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com","logo":{"@type":"ImageObject","url":"https://www.margebrief.com/favicon.svg"}},"inLanguage":"en","mainEntityOfPage":"https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026","citation":[{"@type":"CreativeWork","url":"https://searchenginejournal.com/ga4s-ai-assistant-channel-undercounts-your-ai-traffic-how-to-build-one-that-doesnt/580133","name":"GA4's AI Assistant channel undercounts your AI traffic: how to build one that doesn't"},{"@type":"CreativeWork","url":"https://www.searchenginejournal.com/google-analytics-adds-ai-assistant-as-default-channel-group/574974/","name":"Google Analytics adds AI Assistant as default channel group"},{"@type":"CreativeWork","url":"https://www.seroundtable.com/google-analytics-ai-assistant-traffic-41327.html","name":"Google Analytics AI Assistant traffic: tracks ChatGPT, Gemini and Claude"},{"@type":"CreativeWork","url":"https://www.orbitmedia.com/blog/conversion-rates-ai-search/","name":"AI Traffic Conversion Rates: New Research from 97 B2B Websites and 29M visits"},{"@type":"CreativeWork","url":"https://www.leadfeeder.com/resources/studies/ai-referrals-in-b2b/","name":"AI Referrals in B2B: Traffic, ICP Fit and Return Visits"},{"@type":"CreativeWork","url":"https://clarity.microsoft.com/blog/ai-traffic-converts-at-3x-the-rate-of-other-channels-study/","name":"AI Traffic Converts at 3x the Rate of Other Channels (Study)"}],"copyrightHolder":{"@type":"Organization","name":"Marge Brief"},"copyrightYear":2026,"speakable":{"@type":"SpeakableSpecification","cssSelector":[".article-summary","h1",".article-body h2"]},"image":["https://www.margebrief.com/assets/img/articles/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026.jpg"],"wordCount":1338,"isAccessibleForFree":true,"articleSection":"SaaS marketing & growth"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does GA4 track ChatGPT traffic automatically?","acceptedAnswer":{"@type":"Answer","text":"Since May 2026 GA4 puts sessions with a recognized assistant referrer in an AI Assistant channel. Visits without a referrer, such as mobile app links or pasted URLs, still land in Direct, and AI Overviews and AI Mode clicks stay in Organic Search."}},{"@type":"Question","name":"Does AI traffic really convert 3x better than Google?","acceptedAnswer":{"@type":"Answer","text":"In Orbit Media's 97-site B2B study, ChatGPT visitors converted into leads at 2.1% against 0.5% for Google Search. Leadfeeder found AI referrals match an ideal customer profile less often (15.8% against 20.4%), so the answer depends on the metric and the sample."}},{"@type":"Question","name":"How much of my traffic is AI referral traffic?","acceptedAnswer":{"@type":"Answer","text":"Orbit Media measured 0.5% of sessions across its sample, and Leadfeeder measured 1.8% of AI plus organic-search visits, flat over a year. Your own share is the number to check in a custom GA4 channel."}},{"@type":"Question","name":"Can I fix undercounting in GA4 after the fact?","acceptedAnswer":{"@type":"Answer","text":"A custom channel group with a source regex applies retroactively, so older sessions classified as Referral are recovered. It cannot recover visits that arrived without a referrer."}}]}</script>
+
+  <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/journal.css?v=e4c9105a">
+  <!--S:OGIMG-->
+<meta property="og:image" content="https://www.margebrief.com/assets/img/articles/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="A computer screen showing an analytics dashboard with a bar chart">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.margebrief.com/assets/img/articles/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026.jpg">
+<!--/S:OGIMG-->
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="alternate" type="application/rss+xml" title="Marge Brief (EN)" href="/en/feed.xml">
+  <!--S:CRUMBS-->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Marge Brief","item":"https://www.margebrief.com/en"},{"@type":"ListItem","position":2,"name":"SaaS marketing & growth","item":"https://www.margebrief.com/en/category/saas"},{"@type":"ListItem","position":3,"name":"ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4","item":"https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026"}]}</script>
+<!--/S:CRUMBS-->
+</head>
+<body>
+
+  <!--S:HEAD-->
+<a class="skip-link" href="#contenu">Skip to content</a>
+<header class="mh">
+  <div class="mh-bar">
+    <a class="mh-logo" href="/en">Marge Brief<i>.</i></a>
+    <p class="mh-tag">The daily brief to grow your business</p>
+    <div class="mh-tools">
+      <a class="mh-write mh-tools-link" href="/en/tools"><span class="mh-new">New</span>Free tools</a>
+      <a class="mh-write" href="/en/write-for-us">Write for us</a>
+      <span class="mh-lang"><a href="/fr">FR</a><a href="/en" aria-current="true">EN</a></span>
+      <span class="mh-sub mh-soon" role="status">Newsletter · soon</span>
+      <button class="mh-burger" type="button" aria-expanded="false" aria-controls="mh-menu" aria-label="Menu"><span class="mh-burger-ico" aria-hidden="true"></span><span class="mh-burger-txt">Menu</span></button>
+    </div>
+  </div>
+  <nav class="mh-nav" id="mh-menu" aria-label="Browse by topic">
+    <div class="mh-nav-in">
+      <a class="mh-nav-home" href="/en">Latest articles</a>
+      <a href="/en/category/hotes">Hosts &amp; short-term rentals</a><a href="/en/category/artisans">Contractors &amp; small service businesses</a><a href="/en/category/saas">SaaS marketing &amp; growth</a>
+      <div class="mh-nav-extra"><a class="mh-nav-tools" href="/en/tools"><span class="mh-new">New</span>Free tools</a><a href="/en/search">Search</a><a href="/en/upcoming-deadlines">Deadlines</a><a href="/en/write-for-us">Write for us</a><span class="mh-soon">Newsletter · soon</span></div>
+    </div>
+  </nav>
+</header>
+<!--/S:HEAD-->
+
+  <main id="contenu" class="article-container">
+    <article>
+      <header class="article-header">
+        <div class="article-meta">
+          <span class="article-tag">SaaS marketing &amp; growth</span>
+          <span class="article-by"><span>By the Marge Brief newsroom</span> · <a href="/en/editorial-method">our method</a></span>
+          <span class="article-date">December 18, 2026</span>
+          <span class="article-updated">Updated Dec 18, 2026</span>
+          <span id="read-time">4 min read</span>
+        </div>
+        <h1>ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4</h1>
+        <p class="article-subtitle">Sample sizes, biases and a lead-share formula for AI referrals, plus the custom channel that recovers what GA4 leaves in Referral and Direct.</p>
+        <div class="article-actions"><span class="sh-l">Share</span><button type="button" id="sh-native" class="sh" hidden>Share…</button><a class="sh" href="https://wa.me/?text=ChatGPT%20Traffic%20to%20a%20SaaS%20Site%3A%20What%20Three%20Studies%20Measure%2C%20and%20How%20to%20Count%20It%20in%20GA4%20https%3A%2F%2Fwww.margebrief.com%2Fen%2Fchatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026" target="_blank" rel="noopener">WhatsApp</a><a class="sh sh-x" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.margebrief.com%2Fen%2Fchatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026" target="_blank" rel="noopener">LinkedIn</a><a class="sh sh-x" href="mailto:?subject=ChatGPT%20Traffic%20to%20a%20SaaS%20Site%3A%20What%20Three%20Studies%20Measure%2C%20and%20How%20to%20Count%20It%20in%20GA4&amp;body=https%3A%2F%2Fwww.margebrief.com%2Fen%2Fchatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026">Email</a><button type="button" id="share-btn" class="sh" data-ok="Link copied">Copy link</button></div>
+      </header>
+      <!--S:IMG-->
+<figure class="article-hero"><img src="/assets/img/articles/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026.jpg" srcset="/assets/img/articles/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026-sm.jpg 720w, /assets/img/articles/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026.jpg 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="A computer screen showing an analytics dashboard with a bar chart" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>Photo: <a href="https://unsplash.com/@1981digital" rel="noopener">1981 Digital</a> / <a href="https://unsplash.com/photos/a-computer-screen-with-a-bar-chart-on-it-yqaskj8lQBE" rel="noopener">Unsplash</a></figcaption></figure>
+<!--/S:IMG-->
+
+      <div class="article-summary"><strong>The short version</strong> GA4 has had a native AI Assistant channel since May 2026, but it only counts visits that carry a recognized referrer. Orbit Media (97 B2B sites) finds ChatGPT visitors convert at 2.1% against 0.5% for Google, on 0.5% of traffic; Leadfeeder (1,200 accounts, Oct. 28, 2026) finds fewer ideal-customer matches from AI. At 0.5% of sessions, a 4.2x rate yields about 2% of leads.</div>
+
+      <div class="article-body">
+<h2 id="what-ga4-counts">What GA4's AI Assistant channel counts, and what it leaves in Direct</h2>
+<p>Google Analytics 4 added a native "AI Assistant" channel to its default channel group in May 2026, and <a href="https://searchenginejournal.com/ga4s-ai-assistant-channel-undercounts-your-ai-traffic-how-to-build-one-that-doesnt/580133">Search Engine Journal's July tutorial</a> dates it to May 13 and says it reached most properties by early June. The news pieces from <a href="https://www.searchenginejournal.com/google-analytics-adds-ai-assistant-as-default-channel-group/574974/">Search Engine Journal</a> and <a href="https://www.seroundtable.com/google-analytics-ai-assistant-traffic-41327.html">Search Engine Roundtable</a> on May 14 name ChatGPT, Gemini and Claude as examples. Google has not published the full list, and the July tutorial reports a different one (ChatGPT, Gemini, DeepSeek, Copilot and Grok, Perplexity still under Referral) without citing where it got it. Treat the list as unstable.</p>
+<p>The mechanism matters more than the list. GA4 sets the medium to "ai-assistant" only when the referrer matches a recognized assistant. Visits without a referrer, such as links opened from mobile apps, in-app browsers or copied and pasted, still land in Direct. Google's AI Overviews and AI Mode clicks stay in Organic Search. So the channel is a floor, not a count, and the tutorial describes the same chatgpt.com source falling into three channels (ai-assistant, referral and not set) depending on the medium GA4 records.</p>
+
+<h2 id="three-studies">Three studies, three different questions</h2>
+<p>Headlines say AI traffic "converts 3x better." Reading the methods shows the studies do not measure the same thing.</p>
+<p><a href="https://www.orbitmedia.com/blog/conversion-rates-ai-search/">Orbit Media's study</a> (published July 22, 2026, updated August 18) used 97 B2B lead-generation sites in GA4, about 28.9 million sessions between July 1, 2025 and June 30, 2026, with at least 100 AI sessions per site. AI sources were 0.5% of traffic. High-intent key events (contact form, demo, booking, call click) ran 1.91 per 100 AI sessions, and ChatGPT converted 2.1% of visitors into leads against 0.5% for Google Search. The authors classified key events by hand, call that step the most judgment-dependent, and list their explanations as untested hypotheses. Orbit is a web agency that sells conversion work.</p>
+<p><a href="https://www.leadfeeder.com/resources/studies/ai-referrals-in-b2b/">Leadfeeder's study</a> (October 28, 2026, the newest of the three) does not measure conversion at all. It looked at the 1,200 largest accounts that had defined an ideal customer profile, 33.8 million identified company visits, and asked what share of visiting companies matched that profile. AI referrals were 1.8% of AI plus organic-search visits, flat over a year. The ideal-customer match was 15.8% for AI against 20.4% for organic search, and visits per company were 2.68 for AI against 3.78 for organic. The authors call the rates strong for that population and directional for B2B overall, and the main comparison covers a single four-week window in July and August.</p>
+<p><a href="https://clarity.microsoft.com/blog/ai-traffic-converts-at-3x-the-rate-of-other-channels-study/">Microsoft Clarity's study</a> covers 1,277 publisher and news domains, one month of conversion data, and no visible publication date. Sign-up click-through ran 1.66% for LLM referrals against 0.15% for search, and subscription 1.34% against 0.55%. Those are publishers, not SaaS sites, and the definition of the events is not published. Of the three, only Orbit is a B2B lead benchmark, and its own authors write that one GA4 account is an anecdote.</p>
+
+<h2 id="the-math">The arithmetic: a 4x conversion rate on 0.5% of traffic</h2>
+<p>Take Orbit's ratio (2.1% against 0.5%, so 4.2 times) and ask what share of your leads AI can supply at different traffic shares. The formula is share of leads = s × 4.2 / (s × 4.2 + (1 − s)), where s is the AI share of sessions.</p>
+<table>
+<thead><tr><th>AI share of sessions (s)</th><th>Share of leads at a 4.2x ratio</th></tr></thead>
+<tbody>
+<tr><td>0.5% (Orbit's average)</td><td>2.07%</td></tr>
+<tr><td>1.0%</td><td>4.07%</td></tr>
+<tr><td>1.8% (Leadfeeder's share of AI plus organic search)</td><td>7.15%</td></tr>
+</tbody>
+</table>
+<p>Worked example, with numbers to replace by yours: a SaaS site with 20,000 sessions a month, 60% of them organic. At 0.5% that is 100 AI sessions and about 2 leads at 2.1%, against 60 leads from 12,000 organic sessions at 0.5%. The channel is real and small. For a sales-led product, Leadfeeder's lower ideal-customer match (15.8% against 20.4%) suggests those 2 leads may be worth less than 2 organic ones.</p>
+
+<h2 id="build-the-channel">Build the channel in GA4 in about 30 minutes</h2>
+<p>The tutorial's steps: in Admin, open Data display, then Channel groups, and create a new group. Add a channel named "AI" with the condition "Source matches regex" and a pattern listing assistant domains. Put the AI channel above Referral and Organic so it catches sessions first, save, and use the group as the primary dimension in your acquisition reports. The rule applies retroactively, which recovers older sessions sitting in Referral. Avoid bare tokens such as "gpt", which create false positives, review the pattern every quarter, and note that custom channel groups need editor access and that the tutorial's author cites a limit of two custom groups per property.</p>
+<p>A starting pattern to adapt, which we have not tested in a live property: chatgpt\.com, chat\.openai\.com, perplexity, gemini\.google\.com, copilot\.microsoft\.com, claude\.ai. Add UTM parameters to links you control, such as a link you place in a partner's newsletter or a docs page, since those survive stripped referrers.</p>
+
+<h2 id="decision">What to do with this, and when to change course</h2>
+<p>If AI sessions are under 1% of your total and produce fewer than about 30 key events a month, track the channel and change nothing else: at 1% of sessions a 4.2x rate supplies about 4% of leads (table above), and one rewritten page can swing the number. If AI passes 1.8% of sessions, or its key events per session beat organic by more than 2x for three months running, test one change, such as making comparison and pricing pages easy to quote. These thresholds are our rule of thumb, not figures from the studies.</p>
+<p>What stays uncertain: Google can change the channel's source list without notice, none of the three studies measures revenue, and referrer-based counts miss Direct. The next check is the quarterly review of your regex, since the list keeps moving. This is analysis of published studies, not a guarantee of results for your site.</p>
+
+
+        <h2 id="sources">Sources</h2>
+        <ol class="article-sources">
+          <li><a href="https://searchenginejournal.com/ga4s-ai-assistant-channel-undercounts-your-ai-traffic-how-to-build-one-that-doesnt/580133" target="_blank" rel="noopener">GA4's AI Assistant channel undercounts your AI traffic: how to build one that doesn't</a> — Search Engine Journal, 2026-07</li>
+          <li><a href="https://www.searchenginejournal.com/google-analytics-adds-ai-assistant-as-default-channel-group/574974/" target="_blank" rel="noopener">Google Analytics adds AI Assistant as default channel group</a> — Search Engine Journal, 2026-05</li>
+          <li><a href="https://www.seroundtable.com/google-analytics-ai-assistant-traffic-41327.html" target="_blank" rel="noopener">Google Analytics AI Assistant traffic: tracks ChatGPT, Gemini and Claude</a> — Search Engine Roundtable, 2026-05</li>
+          <li><a href="https://www.orbitmedia.com/blog/conversion-rates-ai-search/" target="_blank" rel="noopener">AI Traffic Conversion Rates: New Research from 97 B2B Websites and 29M visits</a> — Orbit Media Studios, 2026-07</li>
+          <li><a href="https://www.leadfeeder.com/resources/studies/ai-referrals-in-b2b/" target="_blank" rel="noopener">AI Referrals in B2B: Traffic, ICP Fit and Return Visits</a> — Leadfeeder, 2026-10</li>
+          <li><a href="https://clarity.microsoft.com/blog/ai-traffic-converts-at-3x-the-rate-of-other-channels-study/" target="_blank" rel="noopener">AI Traffic Converts at 3x the Rate of Other Channels (Study)</a> — Microsoft Clarity, 2026</li>
+        </ol>
+
+        <h2 id="faq">Frequently asked questions</h2>
+        <h3>Does GA4 track ChatGPT traffic automatically?</h3>
+        <p>Since May 2026 GA4 puts sessions with a recognized assistant referrer in an AI Assistant channel. Visits without a referrer, such as mobile app links or pasted URLs, still land in Direct, and AI Overviews and AI Mode clicks stay in Organic Search.</p>
+        <h3>Does AI traffic really convert 3x better than Google?</h3>
+        <p>In Orbit Media's 97-site B2B study, ChatGPT visitors converted into leads at 2.1% against 0.5% for Google Search. Leadfeeder found AI referrals match an ideal customer profile less often (15.8% against 20.4%), so the answer depends on the metric and the sample.</p>
+        <h3>How much of my traffic is AI referral traffic?</h3>
+        <p>Orbit Media measured 0.5% of sessions across its sample, and Leadfeeder measured 1.8% of AI plus organic-search visits, flat over a year. Your own share is the number to check in a custom GA4 channel.</p>
+        <h3>Can I fix undercounting in GA4 after the fact?</h3>
+        <p>A custom channel group with a source regex applies retroactively, so older sessions classified as Referral are recovered. It cannot recover visits that arrived without a referrer.</p>
+      </div>
+
+      <footer class="article-footer">
+        <div class="article-tags"><span>GA4</span><span>AI referral traffic</span><span>ChatGPT</span><span>SaaS</span><span>analytics</span></div>
+        <p class="article-cite" style="font:.8rem/1.6 system-ui,sans-serif;color:#666;margin-bottom:1.25rem"><strong>Cite this article :</strong> Source: “ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4”, Marge Brief, December 18, 2026, https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026</p>
+        <!--S:RELATED-->
+<aside class="article-related"><strong>Read next</strong><ul><li><a href="/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026"><img src="/assets/img/articles/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026-sm.jpg" alt="" width="160" height="90" loading="lazy" decoding="async"><span>What LinkedIn's AI Comment Crackdown Means for SaaS Founders</span></a></li><li><a href="/en/g2-paid-plan-worth-it-small-saas-reviews-2026"><img src="/assets/img/articles/g2-paid-plan-worth-it-small-saas-reviews-2026-sm.jpg" alt="" width="160" height="90" loading="lazy" decoding="async"><span><b class="ar-q">Is a paid G2 plan worth it for a small SaaS?</b><small class="ar-t">Is a Paid G2 Plan Worth It for a Small SaaS in 2026?</small></span></a></li><li><a href="/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026"><img src="/assets/img/articles/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026-sm.jpg" alt="" width="160" height="90" loading="lazy" decoding="async"><span>Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers</span></a></li></ul></aside>
+<!--/S:RELATED-->
+        <div class="article-nav-links"><a href="/en" class="back-link">← All articles</a></div>
+      </footer>
+    </article>
+  <!--S:NEWSLETTER-->
+<section class="s-newsletter" id="newsletter"><div class="s-newsletter-inner">
+<h2>The SaaS marketing &amp; growth newsletter</h2>
+<p class="s-lead">The best articles and tools of this pillar, by email, nothing else.</p>
+<p class="s-soon"><span class="s-pill" role="status">Weekly letter · soon</span></p>
+
+</div></section>
+<!--/S:NEWSLETTER-->
+</main>
+<!--S:FOOTER-->
+<footer class="site-footer">
+<div class="sf-inner">
+<div class="sf-brand"><a class="sf-logo" href="/">Marge Brief</a><p>One article in English and one in French every day, for people running a real business.</p></div>
+<div class="sf-col"><p class="sf-h">Topics</p><a href="/en/category/hotes">Hosts &amp; short-term rentals</a><a href="/en/category/artisans">Contractors &amp; small service businesses</a><a href="/en/category/saas">SaaS marketing &amp; growth</a></div>
+<div class="sf-col"><p class="sf-h">The publication</p><a href="/en">Latest articles</a><a href="/en/upcoming-deadlines">Upcoming deadlines</a><a href="/en/write-for-us">Write for us</a><a href="/en/community">Community voices</a><a href="/en/editorial-method">How we work</a><a href="/en/content-reuse">Quoting and reusing our articles</a><a href="/en/about">About</a><a href="/en/how-we-make-money">How we make money</a><a href="/en/contact">Contact</a><a href="/en/legal-notice">Legal notice</a><a href="/en/search">Search</a><a href="/fr">Français</a></div>
+</div>
+<div class="sf-legal">Marge Brief is published by <a href="https://alturacom-production.odoo.com" rel="noopener">AlturaCom</a>. © 2026 Marge Brief. All rights reserved. Reproduction is prohibited without written permission. Short quotations are allowed provided you credit Marge Brief and link to the source article. <a href="/en/content-reuse">Quoting and reuse terms</a>.</div>
+</footer>
+<!--/S:FOOTER-->
+
+  <script src="/assets/js/article.js?v=4e418765"></script>
+  <script src="/assets/js/site.js?v=306234da" defer></script>
+</body>
+</html>

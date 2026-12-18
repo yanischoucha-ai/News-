@@ -757,5 +757,25 @@
       "fr": "Un technicien entretient une unité extérieure de climatisation",
       "en": "A technician servicing an outdoor air conditioning unit"
     }
+  },
+  "/fr/mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026.html": {
+    "photo": "photo-1599658880436-c61792e70672",
+    "page": "https://unsplash.com/photos/person-using-macbook-pro-on-black-table-eveI7MOcSmw",
+    "author": "Myriam Jessier",
+    "authorUrl": "https://unsplash.com/@mjessier",
+    "alt": {
+      "fr": "Une personne consulte un rapport Google Analytics sur un MacBook Pro",
+      "en": "A person reviewing an analytics overview report on a MacBook Pro"
+    }
+  },
+  "/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026.html": {
+    "photo": "photo-1686061592689-312bbfb5c055",
+    "page": "https://unsplash.com/photos/a-computer-screen-with-a-bar-chart-on-it-yqaskj8lQBE",
+    "author": "1981 Digital",
+    "authorUrl": "https://unsplash.com/@1981digital",
+    "alt": {
+      "fr": "Un écran d'ordinateur affichant un tableau de bord d'analyse avec un graphique en barres",
+      "en": "A computer screen showing an analytics dashboard with a bar chart"
+    }
   }
 }
