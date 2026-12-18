@@ -6,10 +6,11 @@
   var KEY = 'mb-impayes-v1';
   var F = ['type', 'client', 'address', 'ref', 'amount', 'inv', 'due', 'rate', 'md', 'kind', 'by'];
   var BIZ = ['company', 'siret', 'caddr', 'contact', 'signer', 'iban'];
-  /* Taux par semestre (Entreprendre Service-Public F23211, arrêté du 26 juin 2026). 2027-S1 : provisoire (BCE à 2,65 % au 1er déc. 2026). */
-  var PEN = { '2025-2': 12.15, '2026-1': 12.15, '2026-2': 12.40, '2027-1': 12.65 };
+  /* Taux par semestre (Entreprendre Service-Public F23211, arrêté du 26 juin 2026). 2027-S1 pénalités : BCE 2,90 % en vigueur au 1er janv. 2027 (décision du 17 déc. 2026, effet le 23 déc.) + 10 points.
+     Taux légal 2027-S1 : provisoire (reprend le 2e semestre 2026) jusqu'à l'arrêté de fin décembre. */
+  var PEN = { '2025-2': 12.15, '2026-1': 12.15, '2026-2': 12.40, '2027-1': 12.90 };
   var LEG = { '2026-1': 2.62, '2026-2': 2.75, '2027-1': 2.75 };
-  var PROV = { '2027-1': true };
+  var PROV = { pen: {}, leg: { '2027-1': true } };
   var uid = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
   var S = D.get(KEY); if (!S || !S.inv) S = { v: 1, biz: {}, inv: [], cur: null };
   function blank() { return { id: uid(), type: 'pro', kind: 'r1', letter: '' }; }
@@ -28,13 +29,13 @@
   function yearDays(d) { var y = d.getFullYear(); return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0 ? 366 : 365; }
 
   /* Intérêts simples jour par jour, du lendemain de « from » jusqu'à aujourd'hui inclus. */
-  function accrue(amount, from, table, fixed) {
+  function accrue(amount, from, table, fixed, prov) {
     var out = { total: 0, days: 0, missing: 0, prov: false, parts: {} }; if (!from || !(amount > 0)) return out;
     var d = addD(from, 1), end = today();
     while (d <= end) {
       var k = sem(d), r = fixed != null ? fixed : table[k];
       if (r == null) out.missing++;
-      else { out.total += amount * r / 100 / yearDays(d); out.parts[k] = r; if (fixed == null && PROV[k]) out.prov = true; }
+      else { out.total += amount * r / 100 / yearDays(d); out.parts[k] = r; if (fixed == null && prov && prov[k]) out.prov = true; }
       out.days++; d = addD(d, 1);
     }
     out.total = Math.round(out.total * 100) / 100; return out;
@@ -43,12 +44,12 @@
     var amt = D.num(j.amount), due = pd(j.due), md = pd(j.md), late = due ? Math.round((today() - due) / 864e5) : 0, c = { amt: amt, late: late, due: due };
     if (j.type === 'pro') {
       var fixed = j.rate !== undefined && j.rate !== '' ? D.num(j.rate) : null;
-      c.pen = late > 0 ? accrue(amt, due, PEN, fixed) : accrue(0);
+      c.pen = late > 0 ? accrue(amt, due, PEN, fixed, PROV.pen) : accrue(0);
       c.ind = late > 0 ? 40 : 0; c.total = Math.round((amt + c.pen.total + c.ind) * 100) / 100; c.fixed = fixed;
       if (fixed != null && fixed < 8.25) c.low = true;
       c.presc = due ? addY(due, 5) : null;
     } else {
-      c.int = md ? accrue(amt, md, LEG, null) : accrue(0);
+      c.int = md ? accrue(amt, md, LEG, null, PROV.leg) : accrue(0);
       c.total = Math.round((amt + c.int.total) * 100) / 100; c.presc = due ? addY(due, 2) : null;
     }
     if (due) {
@@ -77,7 +78,7 @@
     h += '<div class="sh-score">' + box.map(function (b) { return '<div><span>' + b[0] + '</span><strong>' + b[1] + '</strong>' + (b[2] ? '<small>' + b[2] + '</small>' : '') + '</div>'; }).join('') + '</div>';
     if (c.low) h += '<p class="pr-warn">Attention : un taux contractuel ne peut pas être inférieur à 3 fois le taux de l’intérêt légal, soit 8,25 % au 2e semestre 2026.</p>';
     var a = c.pen || c.int; if (a && a.missing) h += '<p class="pr-warn">' + a.missing + ' jours sont antérieurs aux taux intégrés : ' + (j.type === 'pro' ? 'saisissez votre taux pour les compter.' : 'les intérêts ne sont comptés qu’à partir de 2026.') + '</p>';
-    if (a && a.prov) h += '<p class="s-form-note">Les jours de 2027 utilisent un taux provisoire : le taux du 1er semestre 2027 dépend de la décision de la BCE du 17 décembre 2026.</p>';
+    if (a && a.prov) h += '<p class="s-form-note">Les jours de 2027 utilisent un taux légal provisoire (celui du 2e semestre 2026), en attendant l’arrêté qui fixe le taux du 1er semestre 2027.</p>';
     var t = today();
     h += '<div class="sh-logwrap"><table class="sh-log"><thead><tr><th>Quand</th><th>Étape</th><th></th></tr></thead><tbody>' + c.steps.map(function (s) {
       var past = s.d < t; return '<tr class="' + (past ? 'gp-past' : (Math.round((s.d - t) / 864e5) <= 7 ? 'gp-soon' : '')) + '"><td>' + fmt(s.d) + '</td><td>' + (s.key ? '<strong>' + s.t + '</strong>' : s.t) + '</td><td>' + (s.l ? '<button type="button" class="pr-link" data-l="' + s.l + '">Préparer la lettre</button>' : '') + '</td></tr>';
