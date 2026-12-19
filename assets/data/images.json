@@ -777,5 +777,25 @@
       "fr": "Un écran d'ordinateur affichant un tableau de bord d'analyse avec un graphique en barres",
       "en": "A computer screen showing an analytics dashboard with a bar chart"
     }
+  },
+  "/fr/artisan-micro-entreprise-net-apres-frais-cotisations-impot-2027.html": {
+    "photo": "photo-1753955900090-d252808f350d",
+    "page": "https://unsplash.com/photos/bills-and-calculator-sit-on-a-desk-hBhouoXClKw",
+    "author": "Giorgio Tomassetti",
+    "authorUrl": "https://unsplash.com/@gtomassetti",
+    "alt": {
+      "fr": "Factures et calculatrice posées sur un bureau",
+      "en": "Bills and calculator on a desk"
+    }
+  },
+  "/en/contractor-price-increase-break-even-customer-loss-2026.html": {
+    "photo": "photo-1742112125567-3e8967bad60f",
+    "page": "https://unsplash.com/photos/construction-workers-review-plans-at-a-job-site-IvEYfb-3B70",
+    "author": "RONNAKORN TRIRAGANON",
+    "authorUrl": "https://unsplash.com/@ront73",
+    "alt": {
+      "fr": "Ouvriers du bâtiment qui relisent des plans sur un chantier",
+      "en": "Construction workers reviewing plans at a job site"
+    }
   }
 }

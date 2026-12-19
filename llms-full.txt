@@ -4,6 +4,208 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Que reste-t-il à un artisan en micro après ses frais ?
+
+URL: https://www.margebrief.com/fr/artisan-micro-entreprise-net-apres-frais-cotisations-impot-2027
+Language: fr
+Published: 2026-12-19
+Updated: 2026-12-19
+Publisher: Marge Brief
+
+Pour les pressés En micro-entreprise de services artisanaux, l'Urssaf prélève 21,2 % du chiffre d'affaires et le fisc taxe 50 % de ce chiffre, quels que soient vos frais. À 50 000 € de CA, il reste 27 926 € avec 20 % de frais et 7 926 € avec 60 %. Le barème 2027 relevé de 2,2 % ne change presque rien à ce résultat.
+
+Un plombier en micro-entreprise facture 50 000 € dans l'année et en dépense 20 000 en fournitures, essence et assurance. Son bénéfice réel est de 30 000 €. L'Urssaf lui réclame pourtant 10 600 € de cotisations et le fisc raisonne comme s'il avait gagné 25 000 €. Il lui reste 17 926 €, soit 36 % de son chiffre d'affaires. Avec 60 % de frais au lieu de 40 %, il ne lui reste que 7 926 €.
+
+## Deux règles qui ignorent vos frais
+
+Pour une prestation de services artisanale (BIC), le montant des cotisations sociales est égal à 21,2 % du chiffre d'affaires, selon la fiche Service-Public sur les cotisations du micro-entrepreneur (vérifiée le 1er janvier 2026, lue le 19 décembre 2026). Le taux ne dépend pas de ce que vous avez dépensé : 100 € facturés coûtent 21,20 € de cotisations, que le chantier vous ait laissé 80 € ou 10 €.
+
+L'impôt suit la même logique. Service-Public (régime fiscal de la micro-entreprise, vérifié le 13 mai 2026) fixe l'abattement forfaitaire à 50 % du chiffre d'affaires pour une prestation de services en BIC, et donne l'exemple d'un CA de 65 000 € ramené à un bénéfice imposable de 32 500 €. Vos factures d'achat ne servent à rien dans ce calcul, sauf à vous faire descendre sous ou monter au-dessus de cette moitié.
+
+Le même régime plafonne le chiffre d'affaires à 83 600 € pour les services (page lue le 19 décembre 2026, plafond applicable aux revenus 2026). Au-delà, la fiche sur le dépassement des seuils précise qu'il faut l'avoir dépassé deux années consécutives pour basculer, au 1er janvier suivant, dans le régime des travailleurs indépendants classiques.
+
+## Neuf artisans, trois niveaux de chiffre d'affaires, trois niveaux de frais
+
+Hypothèses : célibataire, une part, aucun autre revenu, barème en vigueur applicable aux revenus 2025 (0 % jusqu'à 11 600 €, 11 % jusqu'à 29 579 €, 30 % jusqu'à 84 577 €, source Service-Public vérifiée le 12 novembre 2026), cotisations de 21,2 %, abattement de 50 %. L'impôt est calculé avant décote, et sans versement libératoire, CFE, taxes consulaires ni TVA. Le « reste » est le chiffre d'affaires, moins les frais, moins les cotisations, moins l'impôt.
+
+| CA | Frais | Bénéfice réel | Cotisations | Impôt | Il vous reste | Prélevé sur le bénéfice réel |
+
+| 30 000 € | 20 % | 24 000 € | 6 360 € | 374 € | 17 266 € | 28,1 % |
+
+| 30 000 € | 40 % | 18 000 € | 6 360 € | 374 € | 11 266 € | 37,4 % |
+
+| 30 000 € | 60 % | 12 000 € | 6 360 € | 374 € | 5 266 € | 56,1 % |
+
+| 50 000 € | 20 % | 40 000 € | 10 600 € | 1 474 € | 27 926 € | 30,2 % |
+
+| 50 000 € | 40 % | 30 000 € | 10 600 € | 1 474 € | 17 926 € | 40,2 % |
+
+| 50 000 € | 60 % | 20 000 € | 10 600 € | 1 474 € | 7 926 € | 60,4 % |
+
+| 80 000 € | 20 % | 64 000 € | 16 960 € | 5 104 € | 41 936 € | 34,5 % |
+
+| 80 000 € | 40 % | 48 000 € | 16 960 € | 5 104 € | 25 936 € | 46,0 % |
+
+| 80 000 € | 60 % | 32 000 € | 16 960 € | 5 104 € | 9 936 € | 68,9 % |
+
+La dernière colonne est celle que le compte de résultat d'un artisan ne montre jamais. À 20 % de frais, la micro prélève de 28 % à 35 % du bénéfice réel. À 60 % de frais, elle en prélève de 56 % à 69 %, parce que les cotisations restent calculées sur 21,2 % du chiffre d'affaires alors que le bénéfice a fondu. Ces calculs sont refaisables avec vos propres chiffres : cotisations = CA × 0,212 ; base imposable = CA × 0,5 ; reste = CA − frais − cotisations − impôt.
+
+## Le point de bascule de l'impôt est à 50 % de frais
+
+Quand vos frais réels sont inférieurs à 50 % du chiffre d'affaires, l'abattement forfaitaire vous avantage : le fisc vous attribue des charges que vous n'avez pas eues. Au-dessus de 50 %, c'est l'inverse, il vous impose sur un bénéfice supérieur à celui que vous avez réellement gagné. Dans la ligne à 50 000 € et 60 % de frais, le fisc taxe 25 000 € alors que vous n'avez gagné que 20 000 €.
+
+Les cotisations ont leur propre bascule, qui ne dépend d'aucun seuil : elles pèsent 21,2 % du CA, donc 21,2 / (1 − taux de frais) du bénéfice réel. À 40 % de frais cela fait 35,3 % du bénéfice, à 60 % cela fait 53 %. Un artisan qui achète beaucoup de matériaux (chauffagiste, couvreur, électricien qui fournit le matériel) dépasse vite les 50 %. Un artisan qui vend surtout son temps (dépannage, petite maintenance) reste souvent bien en dessous, et la micro lui convient mieux. Pour comparer avec une société, le calcul par part de frais figure dans notre article micro-entreprise ou SASU.
+
+## Barème 2027 : 2,2 % de plus, ce que ça change à 50 000 €
+
+Ce que les sites spécialisés rapportent du budget 2027 : le texte engagé avec le 49.3 relève les tranches de l'impôt sur le revenu de 2,2 %, de sorte que la tranche à 11 % commencerait à 11 855 € au lieu de 11 600 € et celle à 30 % à 30 230 € au lieu de 29 579 € (LégiFiscal, 14 décembre 2026). MoneyVox écrit le 18 décembre que les députés ont entériné les budgets de l'État et de la Sécurité sociale pour 2027. Aucune des pages lues ne mentionne la promulgation ni une décision du Conseil constitutionnel, et LégiFiscal précise que les montants ne seront définitifs qu'à la publication de la loi au Journal officiel.
+
+Appliqué à nos cas, le gain est minime : à 50 000 € de CA, l'impôt passe de 1 474 € à 1 446 € (28 € de moins) ; à 80 000 € il passe de 5 104 € à 4 952 € (152 € de moins). Les cotisations de 21,2 % ne bougent pas, et c'est elles qui pèsent. Prochaine date à surveiller : la promulgation de la loi de finances au Journal officiel, dont la date n'est pas connue à ce jour.
+
+## Ce que vous pouvez faire cette semaine
+
+Divisez vos frais de 2026 (achats de matériaux, carburant, assurance, outillage, sous-traitance) par votre chiffre d'affaires de 2026. Sous 30 %, la micro est probablement le bon régime et rien ne presse. Entre 30 et 50 %, comparez avec un régime au réel avant de dépasser les 83 600 € de plafond. Au-dessus de 50 % pendant deux années de suite, un régime au réel mérite un vrai chiffrage avec un expert-comptable. Pour des prix qui tiennent compte de ce prélèvement, voir le calcul du tarif horaire avant d'augmenter.
+
+Ce calcul ne couvre ni le versement libératoire, ni la CFE, ni les taxes consulaires (CMA), ni la TVA, ni une réduction pour début d'activité (ACRE), ni un foyer avec d'autres revenus ou plusieurs parts. Il s'agit d'information, pas de conseil juridique ou fiscal ; chiffres lus sur Service-Public le 19 décembre 2026.
+
+## Sources
+
+- Cotisations et contributions sociales du micro-entrepreneur (F36232, vérifiée le 1er janvier 2026) (https://entreprendre.service-public.gouv.fr/vosdroits/F36232) — Service Public Entreprendre / DILA, 2026-01
+
+- Régime fiscal de la micro-entreprise (F23267, vérifié le 13 mai 2026) (https://entreprendre.service-public.gouv.fr/vosdroits/F23267) — Service Public Entreprendre / DILA, 2026-05
+
+- Quel est le barème de l'impôt sur le revenu ? (F1419, vérifié le 12 novembre 2026) (https://www.service-public.gouv.fr/particuliers/vosdroits/F1419) — Service Public / DILA, 2026-11
+
+- Conséquences d'un dépassement des seuils de chiffre d'affaires (F32353, vérifié le 21 février 2026) (https://entreprendre.service-public.gouv.fr/vosdroits/F32353) — Service Public Entreprendre / DILA, 2026-02
+
+- PLF 2027 : barème de l'impôt sur le revenu revalorisé de 2,2 % (texte 49.3) (https://www.legifiscal.fr/actualites-fiscales/4783-plf-2027-bareme-impot-revenu-revalorise-22-texte-493.html) — LégiFiscal, 2026-12
+
+- Impôts, retraite, PTZ, donations : tout ce que change finalement le budget 2027 (https://www.moneyvox.fr/impot/actualites/111729/impots-retraite-ptz-donations-tout-ce-que-change-finalement-le-budget-2027-suite-au-493) — MoneyVox, 2026-12
+
+## Frais, abattement, plafond : les questions qu'on pose
+
+### Peut-on déduire ses frais en micro-entreprise ?
+
+Non. Les frais réels ne se déduisent pas : le fisc applique un abattement forfaitaire de 50 % du chiffre d'affaires pour une prestation de services en BIC (Service-Public, vérifié le 13 mai 2026), et les cotisations de 21,2 % se calculent sur le chiffre d'affaires.
+
+### Quel taux de cotisations pour un artisan en micro-entreprise ?
+
+21,2 % du chiffre d'affaires pour une prestation de services en BIC, selon Service-Public (fiche vérifiée le 1er janvier 2026). Les pages spécialisées lues indiquent des taux identiques en 2027, sans confirmation sur une source officielle à ce jour.
+
+### À partir de quel taux de frais la micro-entreprise devient-elle défavorable ?
+
+Côté impôt, au-dessus de 50 % de frais, puisque l'abattement forfaitaire est de 50 %. Côté cotisations, le poids sur le bénéfice réel augmente avec les frais : 21,2 % du CA représentent 35,3 % du bénéfice à 40 % de frais et 53 % à 60 %.
+
+### Que se passe-t-il si je dépasse 83 600 € de chiffre d'affaires ?
+
+Le plafond de 83 600 € s'applique aux services. Selon Service-Public, il faut le dépasser deux années consécutives pour passer, au 1er janvier suivant, au régime des travailleurs indépendants classiques avec des cotisations calculées au réel.
+
+micro-entrepriseartisancotisationsimpôt sur le revenuabattement
+
+Citer cet article : Source : « Que reste-t-il à un artisan en micro après ses frais ? », Marge Brief, 19 décembre 2026, https://www.margebrief.com/fr/artisan-micro-entreprise-net-apres-frais-cotisations-impot-2027
+
+---
+
+# How Many Customers Can You Lose After a Price Increase?
+
+URL: https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026
+Language: en
+Published: 2026-12-19
+Updated: 2026-12-19
+Publisher: Marge Brief
+
+The short version A price increase p breaks even until you lose p divided by (margin + p) of your jobs. After materials rose 11.5%, a contractor at a 31% margin can lose 24.4% of customers at +10% and 39.2% at +20% before profit falls. If you close 40% of estimates, the floor after +10% is a 30.2% close rate.
+
+In 2004, HVAC consultant Tom Morton wrote in Contracting Business that for every 1% you raise prices, you can lose 2% of your customers and still come out ahead on profit. The rule is a decent shortcut and a poor guide: it only holds when your gross margin plus the price increase adds up to 50. A contractor at a 31% margin who raises prices 10% can lose 24.4% of customers before profit drops, not 20%, and one who raises 5% can lose only 14%.
+
+## Why this week: inputs are up 11.5%, and your quote is the only thing that hasn't moved
+
+On December 15, 2026, the Associated General Contractors of America (AGC) reported that construction input prices jumped 11.5% from November 2025 to November 2026, based on Bureau of Labor Statistics producer price data released the same day. AGC lists steel mill products up 38.9%, copper and brass mill shapes up 18.7%, aluminum mill shapes up 16.2%, and diesel up 78.0% over twelve months, although diesel fell 9.2% from October. For comparison, AGC puts consumer prices at +3.7% and the overall producer price index at +5.7%. The AGC index covers new nonresidential construction inputs, so your own supplier invoices are the number to use, but the direction is the same one you are seeing at the counter.
+
+An earlier reading from Associated Builders and Contractors, published by Construction Dive on September 11, 2026, had inputs up 8.9% over twelve months through August, with copper wire up 27.2%. The two figures cover different months and different indexes, so they should not be stacked. For a contractor, the point is simpler: costs rose about three times as fast as consumer prices, and a price list that has not moved is a pay cut.
+
+## The formula: price increase divided by margin plus price increase
+
+Take margin m as the share of the old price left after materials and direct labor, and the price increase p as a share of the old price. Profit before the raise is m per dollar of old price on V jobs. After the raise it is (m + p) on V' jobs. Profit is unchanged when V'/V = m / (m + p), so the most jobs you can lose is p / (m + p). Morton's ratio, 100 / (GP% + PI%), is the same thing written the other way around. The grid below is computed with that formula.
+
+| Price increase | Margin 25% | Margin 35% | Margin 45% |
+
+| 5% | 16.7% | 12.5% | 10.0% |
+
+| 10% | 28.6% | 22.2% | 18.2% |
+
+| 15% | 37.5% | 30.0% | 25.0% |
+
+| 20% | 44.4% | 36.4% | 30.8% |
+
+Read it across: the thinner your margin, the more customers a raise can cost you, which is the reverse of what most owners fear. A 20% increase at a 25% margin breaks even at 44.4% of jobs lost. The danger is a small raise at a thick margin, where there is little room to lose anyone.
+
+## A $10,000 job after the cost jump
+
+Suppose a typical job sells for $10,000, with $3,500 in materials and $3,000 in direct labor. The margin is $3,500, or 35%. If materials rise 11.5%, as AGC measured for inputs overall, materials cost $3,902.50 and the margin falls to $3,097.50, or 31.0%. A 4.0% price increase ($402.50) merely restores the old margin. Anything above that is real new profit, and the room for lost customers is measured against the new, thinner margin:
+
+| Price increase | New price | Margin per job | Most jobs you can lose |
+
+| 4% | $10,400 | $3,497.50 | 11.4% |
+
+| 8% | $10,800 | $3,897.50 | 20.5% |
+
+| 10% | $11,000 | $4,097.50 | 24.4% |
+
+| 15% | $11,500 | $4,597.50 | 32.6% |
+
+| 20% | $12,000 | $5,097.50 | 39.2% |
+
+The same table has a translation for your sales process. If you close 40% of estimates today and raise 10%, profit holds as long as your close rate stays at or above 30.2% (40% times 1 minus 0.244). Track that number weekly after the change, using estimates sent in the same weeks, not the calendar of jobs already booked.
+
+## The customers you were not sad to lose
+
+The break-even above treats every lost job as an average job. They never are. Take a hypothetical shop with 100 jobs a year, 80 at the $3,097.50 margin and 20 discounted jobs that earn $1,000 each. Contribution before overhead is $267,800. Raise prices 10% and lose all 20 discounted jobs plus 10% of the good ones (8 jobs): contribution becomes $295,020, which is $27,220 higher on 28 fewer jobs. At a 20% raise, the same losses give $367,020, or $99,220 more. The good jobs can fall by 18.3% at +10%, or 34.3% at +20%, before the shop earns less than it does today. These are illustrative numbers, not a measurement of what happens to real shops.
+
+That is also the limit of the model. It treats direct labor as a cost that disappears when a job does. If you pay a crew by the week and the lost jobs leave them idle, the freed capacity must be sold again before the math works. Morton's claim that "almost everyone could raise their prices 10% and not lose 20% of their customers" is an opinion from a 2004 trade-magazine column, not a measurement, and none of the three trade pieces we read for this article gives a measured rate of customers lost after a raise. A 2014 Journal of Light Construction profile reports a gutter company that took its price from about $4 a foot to $10 over five years without publishing a loss figure. ServiceTitan's June 2024 webinar recap says a price increase is indicated when costs go up, again without loss data.
+
+## If the phone goes quiet after a raise
+
+The fix for an empty calendar is more estimate requests at the new price, not a return to the old one. The cheapest sources are the ones you already control: your Google Business Profile, reviews from your last ten customers, and a page on your website for each service you want more of. If you want help with a site and local visibility, web design and local visibility for small service businesses (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=contractor-price-increase-break-even-customer-loss-2026&utm_content=web-design-local-visibility) is what AlturaCom, the company that publishes this site, sells. Whether you hire anyone or not, the sequence is the same: send new quotes at the new price, record close rates for six weeks, and compare them with the break-even line from your own margin.
+
+Two companion pieces cover adjacent ground: markup versus margin on a job explains why a 25% markup is a 20% margin, and the hourly rate that holds margin builds the rate from overhead up. The margin that matters here is the one after materials and direct labor on your own last twenty jobs. Next data point to watch: the Bureau of Labor Statistics publishes producer prices monthly, and AGC publishes its read the same day; if diesel keeps falling, the case for a second raise in spring gets weaker.
+
+## Sources
+
+- Construction input costs rise 11.5% from November 2025 to November 2026 despite declines in October for diesel fuel (https://www.agc.org/news/2026/12/15/construction-input-costs-rise-115-november-2025-november-2026-despite-declines-october-diesel-fuel) — Associated General Contractors of America (analysis of BLS producer price data), 2026-12
+
+- Construction input prices: August 2026 producer price index analysis (https://www.constructiondive.com/news/cost-spikes-construction-materials-producer-price-index/830165/) — Construction Dive (Associated Builders and Contractors analysis), 2026-09
+
+- Should You Raise Your Prices? Great question! (https://www.contractingbusiness.com/archive/should-you-raise-your-prices-great-question) — Contracting Business (Tom Morton), 2004-09
+
+- Back 2 Basics: Increase Prices, Protect Margins (https://servicetitan.com/blog/webinar-recap-increase-prices-protect-margins) — ServiceTitan, 2024-06
+
+- Will You Price Yourself Out of the Market? (https://www.jlconline.com/business/sales-marketing/will-you-price-yourself-out-of-the-market_o/) — Journal of Light Construction (Jim Cory), 2014-07
+
+## Raising prices: what contractors ask
+
+### How many customers can a contractor lose after a 10% price increase?
+
+At a 31% margin after materials and direct labor, 24.4% of jobs; at 25% it is 28.6% and at 45% it is 18.2%. The formula is the price increase divided by margin plus price increase, and it assumes lost jobs free up crew time you can resell.
+
+### Is the rule that a 1% raise can lose 2% of customers true?
+
+Only when margin plus the price increase equals 50 percentage points. Tom Morton's 2004 Contracting Business column gives the formula 100 / (GP% + PI%); at 35% margin and a 10% raise the ratio is 2.2, not 2.
+
+### How much should I raise prices when materials are up 11.5%?
+
+On a job where materials are 35% of the price, an 11.5% rise in materials costs 4.0% of the price, so a 4% increase only restores the old margin. Anything above 4% adds profit; use your own materials share, not this example.
+
+### Which number should I track after raising prices?
+
+Your close rate on estimates sent after the change. If you close 40% today and raise 10% at a 31% margin, profit holds down to a 30.2% close rate; measure it over at least six weeks of new estimates.
+
+contractor pricingprice increasebreak-evenmarginmaterials costs
+
+Cite this article : Source: “How Many Customers Can You Lose After a Price Increase?”, Marge Brief, December 19, 2026, https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026
+
+---
+
 # Mesure d'audience d'un SaaS sans bandeau cookies : ce que la CNIL exempte vraiment
 
 URL: https://www.margebrief.com/fr/mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026
