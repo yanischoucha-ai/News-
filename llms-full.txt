@@ -2985,7 +2985,7 @@ Citer cet article : Source : « Facture électronique artisan : obligations et s
 
 ---
 
-# 1099-NEC Threshold Is Now $2,000 for Contractors, Due Feb. 1
+# 1099-NEC for 2026: $2,000 Threshold, Due Feb. 1, 2027
 
 URL: https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
 Language: en
@@ -3119,7 +3119,7 @@ For returns due in 2027, $60 per form if up to 30 days late, $130 through August
 
 1099-NECcontractorsIRSself-employed2027
 
-Cite this article : Source: “1099-NEC Threshold Is Now $2,000 for Contractors, Due Feb. 1”, Marge Brief, December 5, 2026, https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
+Cite this article : Source: “1099-NEC for 2026: $2,000 Threshold, Due Feb. 1, 2027”, Marge Brief, December 5, 2026, https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
 
 ---
 
@@ -3311,7 +3311,7 @@ If that list shows fewer than a handful of posts earning non-branded clicks, the
 
 ---
 
-# Taxe de séjour 2027 : barème inchangé, surtaxe en vue
+# Taxe de séjour 2027 : barème officiel, surtaxe régionale retirée
 
 URL: https://www.margebrief.com/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale
 Language: fr
@@ -3968,7 +3968,7 @@ Limites de cet article : calendrier et conditions vérifiés le 4 décembre 2026
 
 ---
 
-# FCC Opt-Out Rules Nov. 25: What Contractors Must Fix
+# FCC Text Opt-Out Rule: What Contractors Must Change Now
 
 URL: https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors
 Language: en
@@ -4144,7 +4144,7 @@ Yes, if it only confirms the request and contains no marketing. Within five minu
 
 TCPAtext opt-outcontractorsFCCcompliance
 
-Cite this article : Source: “FCC Opt-Out Rules Nov. 25: What Contractors Must Fix”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors
+Cite this article : Source: “FCC Text Opt-Out Rule: What Contractors Must Change Now”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors
 
 ---
 
@@ -5816,7 +5816,7 @@ Elle ne couvre ni la location meublée professionnelle, ni les sociétés à l'i
 
 ---
 
-# US Short-Term Rental Rules: 4 Checks Before You Buy
+# Buying an Airbnb in the US: 4 Rules to Check Before You Buy
 
 URL: https://www.margebrief.com/en/us-short-term-rental-rules-4-checks-before-you-buy-2026
 Language: en
