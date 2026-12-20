@@ -7,6 +7,14 @@
     <description>One article a day for short-term rental hosts, US contractors and SaaS founders. Sourced data, calculations you can redo.</description>
     <language>en-US</language>
     <item>
+      <title>What X's Dec. 15 Algorithm Update Means for a SaaS Founder</title>
+      <link>https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights</link>
+      <guid isPermaLink="true">https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <description>X changed three ranking weights in its public code on Dec. 15. What the commit shows, the math on a quote versus a tap, and a rule for 30 minutes a week.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights.jpg" medium="image"/>
+    </item>
+    <item>
       <title>How Many Customers Can You Lose After a Price Increase?</title>
       <link>https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026</link>
       <guid isPermaLink="true">https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026</guid>
@@ -157,14 +165,6 @@
       <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
       <description>At a 7.21% rate a $600,000 vacation rental needs $66,163 in bookings to break even, 1.4x AirDNA's October average. Break-even math for $350K, $600K and $900K.</description>
       <media:content url="https://www.margebrief.com/assets/img/articles/short-term-rental-break-even-7-percent-mortgage-350k-600k-900k-2026.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>FCC Opt-Out Rules Nov. 25: What Contractors Must Fix</title>
-      <link>https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors</link>
-      <guid isPermaLink="true">https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
-      <description>The FCC's new text and robocall opt-out rule took effect Nov. 25, 2026. What contractors must change: STOP words, 10-day deadline, templates and exposure.</description>
-      <media:content url="https://www.margebrief.com/assets/img/articles/fcc-text-opt-out-rules-november-25-2026-contractors.jpg" medium="image"/>
     </item>
   </channel>
 </rss>

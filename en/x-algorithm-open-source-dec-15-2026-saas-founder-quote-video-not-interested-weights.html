@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What X's Dec. 15 Algorithm Update Means for a SaaS Founder — Marge Brief</title>
+  <meta name="description" content="X changed three ranking weights in its public code on Dec. 15. What the commit shows, the math on a quote versus a tap, and a rule for 30 minutes a week.">
+  <link rel="canonical" href="https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights">
+  <meta property="og:site_name" content="Marge Brief">
+  <meta property="og:title" content="What X's Dec. 15 Algorithm Update Means for a SaaS Founder">
+  <meta property="og:description" content="X changed three ranking weights in its public code on Dec. 15. What the commit shows, the math on a quote versus a tap, and a rule for 30 minutes a week.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights">
+  <meta name="copyright" content="© 2026 Marge Brief">
+  <link rel="alternate" hreflang="en" href="https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights">
+  <link rel="stylesheet" href="/assets/css/blog.css?v=522a5c34">
+  <link rel="stylesheet" href="/assets/css/site.css?v=6e1b1cc5">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What X's Dec. 15 Algorithm Update Means for a SaaS Founder","description":"X changed three ranking weights in its public code on Dec. 15. What the commit shows, the math on a quote versus a tap, and a rule for 30 minutes a week.","datePublished":"2026-12-20","dateModified":"2026-12-20","author":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com/en/about"},"publisher":{"@type":"Organization","name":"Marge Brief","url":"https://www.margebrief.com","logo":{"@type":"ImageObject","url":"https://www.margebrief.com/favicon.svg"}},"inLanguage":"en","mainEntityOfPage":"https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights","citation":[{"@type":"CreativeWork","url":"https://github.com/xai-org/x-algorithm/commit/613091db","name":"Commit 613091d, xai-org/x-algorithm (Dec. 15, 2026)"},{"@type":"CreativeWork","url":"https://github.com/xai-org/x-algorithm","name":"X For You Feed Algorithm (README)"},{"@type":"CreativeWork","url":"https://buffer.com/resources/state-of-social-media-engagement-2026/","name":"The State of Social Media Engagement in 2026"},{"@type":"CreativeWork","url":"https://keywordseverywhere.com/news/social-algorithm-updates/x-algorithm-open-source/","name":"X (Twitter) Open-Source Algorithm Changelog"}],"copyrightHolder":{"@type":"Organization","name":"Marge Brief"},"copyrightYear":2026,"speakable":{"@type":"SpeakableSpecification","cssSelector":[".article-summary","h1",".article-body h2"]},"image":["https://www.margebrief.com/assets/img/articles/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights.jpg"],"wordCount":1250,"isAccessibleForFree":true,"articleSection":"SaaS marketing & growth"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does one report cancel hundreds of likes on X?","acceptedAnswer":{"@type":"Answer","text":"No. X's README says weights multiply the predicted probability of an action, which depends heavily on the viewer's own behavior, not the raw count of likes or reports."}},{"@type":"Question","name":"Does X publish its entire For You algorithm?","acceptedAnswer":{"@type":"Answer","text":"No. The README says some files are withheld, including the LLM prompts used in Grox and some Botmaker rules, and that experiments appear in the repository only when they run on a notable share of traffic, around 10% or more."}},{"@type":"Question","name":"Do I need Premium for a SaaS account on X?","acceptedAnswer":{"@type":"Answer","text":"Buffer's 2026 data reports that after January 2025 engagement for Premium and regular accounts split sharply, with a median of 0% for non-Premium accounts in the latest months. That is observational data, so test your own account and check the current price on X's site."}}]}</script>
+
+  <link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/journal.css?v=e4c9105a">
+  <!--S:OGIMG-->
+<meta property="og:image" content="https://www.margebrief.com/assets/img/articles/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="A smartphone on a tripod showing a social media feed next to a tablet">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.margebrief.com/assets/img/articles/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights.jpg">
+<!--/S:OGIMG-->
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="alternate" type="application/rss+xml" title="Marge Brief (EN)" href="/en/feed.xml">
+  <!--S:CRUMBS-->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Marge Brief","item":"https://www.margebrief.com/en"},{"@type":"ListItem","position":2,"name":"SaaS marketing & growth","item":"https://www.margebrief.com/en/category/saas"},{"@type":"ListItem","position":3,"name":"What X's Dec. 15 Algorithm Update Means for a SaaS Founder","item":"https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights"}]}</script>
+<!--/S:CRUMBS-->
+</head>
+<body>
+
+  <!--S:HEAD-->
+<a class="skip-link" href="#contenu">Skip to content</a>
+<header class="mh">
+  <div class="mh-bar">
+    <a class="mh-logo" href="/en">Marge Brief<i>.</i></a>
+    <p class="mh-tag">The daily brief to grow your business</p>
+    <div class="mh-tools">
+      <a class="mh-write mh-tools-link" href="/en/tools"><span class="mh-new">New</span>Free tools</a>
+      <a class="mh-write" href="/en/write-for-us">Write for us</a>
+      <span class="mh-lang"><a href="/fr">FR</a><a href="/en" aria-current="true">EN</a></span>
+      <span class="mh-sub mh-soon" role="status">Newsletter · soon</span>
+      <button class="mh-burger" type="button" aria-expanded="false" aria-controls="mh-menu" aria-label="Menu"><span class="mh-burger-ico" aria-hidden="true"></span><span class="mh-burger-txt">Menu</span></button>
+    </div>
+  </div>
+  <nav class="mh-nav" id="mh-menu" aria-label="Browse by topic">
+    <div class="mh-nav-in">
+      <a class="mh-nav-home" href="/en">Latest articles</a>
+      <a href="/en/category/hotes">Hosts &amp; short-term rentals</a><a href="/en/category/artisans">Contractors &amp; small service businesses</a><a href="/en/category/saas">SaaS marketing &amp; growth</a>
+      <div class="mh-nav-extra"><a class="mh-nav-tools" href="/en/tools"><span class="mh-new">New</span>Free tools</a><a href="/en/search">Search</a><a href="/en/upcoming-deadlines">Deadlines</a><a href="/en/write-for-us">Write for us</a><span class="mh-soon">Newsletter · soon</span></div>
+    </div>
+  </nav>
+</header>
+<!--/S:HEAD-->
+
+  <main id="contenu" class="article-container">
+    <article>
+      <header class="article-header">
+        <div class="article-meta">
+          <span class="article-tag">SaaS marketing &amp; growth</span>
+          <span class="article-by"><span>By the Marge Brief newsroom</span> · <a href="/en/editorial-method">our method</a></span>
+          <span class="article-date">December 20, 2026</span>
+          <span class="article-updated">Updated Dec 20, 2026</span>
+          <span id="read-time">4 min read</span>
+        </div>
+        <h1>What X's Dec. 15 Algorithm Update Means for a SaaS Founder</h1>
+        <p class="article-subtitle">Quote weight up to 7.0, 'not interested' down to -61.8, a video weight set to 25.0, and what a founder can do with numbers that keep moving.</p>
+        <div class="article-actions"><span class="sh-l">Share</span><button type="button" id="sh-native" class="sh" hidden>Share…</button><a class="sh" href="https://wa.me/?text=What%20X's%20Dec.%2015%20Algorithm%20Update%20Means%20for%20a%20SaaS%20Founder%20https%3A%2F%2Fwww.margebrief.com%2Fen%2Fx-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights" target="_blank" rel="noopener">WhatsApp</a><a class="sh sh-x" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.margebrief.com%2Fen%2Fx-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights" target="_blank" rel="noopener">LinkedIn</a><a class="sh sh-x" href="mailto:?subject=What%20X's%20Dec.%2015%20Algorithm%20Update%20Means%20for%20a%20SaaS%20Founder&amp;body=https%3A%2F%2Fwww.margebrief.com%2Fen%2Fx-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights">Email</a><button type="button" id="share-btn" class="sh" data-ok="Link copied">Copy link</button></div>
+      </header>
+      <!--S:IMG-->
+<figure class="article-hero"><img src="/assets/img/articles/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights.jpg" srcset="/assets/img/articles/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights-sm.jpg 720w, /assets/img/articles/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights.jpg 1600w" sizes="(max-width: 900px) 100vw, 760px" alt="A smartphone on a tripod showing a social media feed next to a tablet" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>Photo: <a href="https://unsplash.com/@detailvideo" rel="noopener">Detail .co</a> / <a href="https://unsplash.com/photos/smartphone-on-tripod-shows-social-media-next-to-a-tablet-dpSS99j9QKw" rel="noopener">Unsplash</a></figcaption></figure>
+<!--/S:IMG-->
+
+      <div class="article-summary"><strong>The short version</strong> X's public ranking code changed on December 15, 2026, and its README warns that the weights scale predicted behavior, not raw counts. For a SaaS founder with 30 minutes a week, the supported move is replies, quotes and one short video aimed at buyers, after checking that buyers are on X at all.</div>
+
+      <div class="article-body">
+<p>On December 15, 2026, X pushed commit 613091d to its public ranking repository. Three numbers moved: the weight on quote posts went from 5.0 to 7.0, the weight on negative "not interested" feedback went from -55.72 to -61.8, and a video weight was set to 25.0. By the time you read this the file has probably changed again, because the repository's own mirror timestamp advanced from December 10 to December 14 inside that one commit. A SaaS founder cannot steer by numbers that move every few days. What stays useful is the structure around them.</p>
+
+<h2 id="what-the-repo-publishes">What the repository publishes, and what its authors warn about</h2>
+<p>The <a href="https://github.com/xai-org/x-algorithm" rel="noopener">README of xai-org/x-algorithm</a> describes the code that decides which posts appear in the For You feed. A transformer model predicts the probability of each action a viewer might take: favorite, reply, repost, quote, share, click, dwell, follow, and the negative ones (not interested, mute, block, report). The final score is the sum of each weight times its predicted probability, then adjusted for author diversity, an out-of-network discount and a boost for authors with few impressions. The age filter drops posts older than 48 hours.</p>
+<p>The README also corrects the most common misreading. Weights multiply the predicted probability of an action, not the raw count of likes or reports, so a report weighted hundreds of times higher than a like does not mean "one report cancels hundreds of likes." The probability is "substantially driven by your own behavior," meaning the viewer's. X also says it does not publish everything: the prompts used by its Grox system and some Botmaker rules are withheld, and experiments appear only once they run on a notable share of traffic, around 10% or more.</p>
+
+<h2 id="three-weights">Three weights that changed on December 15</h2>
+<table>
+<thead><tr><th>Parameter (home-mixer param.rs)</th><th>Before</th><th>After</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>QuoteWeight</td><td>5.0</td><td>7.0</td><td>Commit diff</td></tr>
+<tr><td>NotInterestedWeight</td><td>-55.72</td><td>-61.8</td><td>Commit diff</td></tr>
+<tr><td>PostVideoWeight</td><td>0.0 (changelog)</td><td>25.0</td><td>Commit diff for 25.0; previous value from a third-party changelog</td></tr>
+</tbody>
+</table>
+<p>Two cautions before reading anything into the table. The README says these values sit in two places: the vm-ranker service, which does the main scoring, and home-mixer, which holds a local fallback scorer. The diff we read shows home-mixer, so the vm-ranker values may differ. And the commit does not say which behavior PostVideoWeight measures; the README lists video open, video quality view and continuation seconds as separate signals, so "video gets 25" is a guess, not a finding.</p>
+
+<h2 id="the-math">The arithmetic founders can run: one quote versus one "not interested"</h2>
+<p>Take the two weights that are clearly labeled. A quote earns 7.0 times the predicted chance that a viewer quotes you; "not interested" costs 61.8 times the predicted chance that the viewer taps it. Set them equal: 7.0 x p(quote) = 61.8 x p(not interested). The break-even is p(not interested) = 0.113 x p(quote). If a post is predicted to draw a quote from 1 viewer in 100, a predicted "not interested" rate above about 1 in 880 erases that gain. The probabilities here are invented to show the ratio; X publishes neither the real ones nor a founder's own. The ratio is the point: one unit of predicted "not interested" cancels about nine units of predicted quote.</p>
+<p>The same commit also adds, as we read the diff, a training option that keeps a user's "not interested" history in the model's input sequence, switched on in one added config line. That points the same way: X's model is built to remember what people reject.</p>
+
+<h2 id="what-buffer-adds">What Buffer's 2026 data says about whether the effort pays</h2>
+<p>Buffer's <a href="https://buffer.com/resources/state-of-social-media-engagement-2026/" rel="noopener">State of Social Media Engagement 2026</a> covers more than 52 million posts across 10 platforms, with data through December 3, 2025. For X it reports a median engagement rate rising from about 2.0% to 2.8% between 2024 and 2025, and its data lead cautions that this likely reflects changes in the user base or in how the metric is defined, not better performance. More relevant for a founder: after January 2025, engagement for Premium and regular accounts split sharply, and the median for non-Premium accounts fell to 0% in the most recent months of the study. Replies are associated with +8% engagement on X, a figure Buffer says the data "doesn't fully rule out" as noise. All of it is observational and limited to accounts that post at least 10 times a year.</p>
+
+<h2 id="decision">A decision rule for a founder with 30 minutes a week</h2>
+<p>Our read: do not build a posting schedule around X's weights; build a small audit around your buyers. Start with a count. Open your last 20 closed-won customers and note how many have an active X account and follow people in your category. If the answer is a handful, skip X and keep the time for a channel where your buyers already read; our data on <a href="/en/saas-founder-linkedin-posting-frequency-timing-data-2026">LinkedIn posting frequency for SaaS founders</a> covers the alternative.</p>
+<p>If the count is high, spend the 30 minutes like this: 20 on replies and quote posts in conversations your buyers join, 10 on one short native video per week. Skip posts aimed at everyone. A broad post invites the "not interested" tap that costs the most in the table above, and it is the wrong audience for your product anyway. Check the result once a month in your analytics with a dedicated UTM on the profile link, and check your Premium status first: if Buffer's split holds, a free account is a test you may lose for reasons unrelated to your writing. Look up the current Premium price on X's own page before you decide, since we did not verify it.</p>
+<p>One limit remains. The repository shows what the code can do, and the README says the production system also runs experiments and unpublished rules. Treat the weights as a map of what X's engineers care about, not as a guarantee of reach. Checked December 20, 2026 against the commit and README pages.</p>
+
+
+        <h2 id="sources">Sources</h2>
+        <ol class="article-sources">
+          <li><a href="https://github.com/xai-org/x-algorithm/commit/613091db" target="_blank" rel="noopener">Commit 613091d, xai-org/x-algorithm (Dec. 15, 2026)</a> — GitHub / X.AI Corp., 2026-12-15</li>
+          <li><a href="https://github.com/xai-org/x-algorithm" target="_blank" rel="noopener">X For You Feed Algorithm (README)</a> — GitHub / X.AI Corp., 2026-12</li>
+          <li><a href="https://buffer.com/resources/state-of-social-media-engagement-2026/" target="_blank" rel="noopener">The State of Social Media Engagement in 2026</a> — Buffer, 2026-03-05</li>
+          <li><a href="https://keywordseverywhere.com/news/social-algorithm-updates/x-algorithm-open-source/" target="_blank" rel="noopener">X (Twitter) Open-Source Algorithm Changelog</a> — Keywords Everywhere, 2026-12-19</li>
+        </ol>
+
+        <h2 id="faq">Reading X's published weights without overreading them</h2>
+        <h3>Does one report cancel hundreds of likes on X?</h3>
+        <p>No. X's README says weights multiply the predicted probability of an action, which depends heavily on the viewer's own behavior, not the raw count of likes or reports.</p>
+        <h3>Does X publish its entire For You algorithm?</h3>
+        <p>No. The README says some files are withheld, including the LLM prompts used in Grox and some Botmaker rules, and that experiments appear in the repository only when they run on a notable share of traffic, around 10% or more.</p>
+        <h3>Do I need Premium for a SaaS account on X?</h3>
+        <p>Buffer's 2026 data reports that after January 2025 engagement for Premium and regular accounts split sharply, with a median of 0% for non-Premium accounts in the latest months. That is observational data, so test your own account and check the current price on X's site.</p>
+      </div>
+
+      <footer class="article-footer">
+        <div class="article-tags"><span>X</span><span>algorithm</span><span>SaaS founders</span><span>social media</span><span>open source</span></div>
+        <p class="article-cite" style="font:.8rem/1.6 system-ui,sans-serif;color:#666;margin-bottom:1.25rem"><strong>Cite this article :</strong> Source: “What X's Dec. 15 Algorithm Update Means for a SaaS Founder”, Marge Brief, December 20, 2026, https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights</p>
+        <!--S:RELATED-->
+<aside class="article-related"><strong>Read next</strong><ul><li><a href="/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026"><img src="/assets/img/articles/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026-sm.jpg" alt="" width="160" height="90" loading="lazy" decoding="async"><span>What LinkedIn's AI Comment Crackdown Means for SaaS Founders</span></a></li><li><a href="/en/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026"><img src="/assets/img/articles/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026-sm.jpg" alt="" width="160" height="90" loading="lazy" decoding="async"><span><b class="ar-q">Who should run social media for a small SaaS?</b><small class="ar-t">SaaS Social Media: Founder, Freelancer or AI Tool?</small></span></a></li><li><a href="/en/saas-founder-linkedin-posting-frequency-timing-data-2026"><img src="/assets/img/articles/saas-founder-linkedin-posting-frequency-timing-data-2026-sm.jpg" alt="" width="160" height="90" loading="lazy" decoding="async"><span><b class="ar-q">How often should a SaaS founder post on LinkedIn?</b><small class="ar-t">SaaS Founder LinkedIn Posting Frequency: What the Data Says</small></span></a></li></ul></aside>
+<!--/S:RELATED-->
+        <div class="article-nav-links"><a href="/en" class="back-link">← All articles</a></div>
+      </footer>
+    </article>
+  <!--S:NEWSLETTER-->
+<section class="s-newsletter" id="newsletter"><div class="s-newsletter-inner">
+<h2>The SaaS marketing &amp; growth newsletter</h2>
+<p class="s-lead">The best articles and tools of this pillar, by email, nothing else.</p>
+<p class="s-soon"><span class="s-pill" role="status">Weekly letter · soon</span></p>
+
+</div></section>
+<!--/S:NEWSLETTER-->
+</main>
+<!--S:FOOTER-->
+<footer class="site-footer">
+<div class="sf-inner">
+<div class="sf-brand"><a class="sf-logo" href="/">Marge Brief</a><p>One article in English and one in French every day, for people running a real business.</p></div>
+<div class="sf-col"><p class="sf-h">Topics</p><a href="/en/category/hotes">Hosts &amp; short-term rentals</a><a href="/en/category/artisans">Contractors &amp; small service businesses</a><a href="/en/category/saas">SaaS marketing &amp; growth</a></div>
+<div class="sf-col"><p class="sf-h">The publication</p><a href="/en">Latest articles</a><a href="/en/upcoming-deadlines">Upcoming deadlines</a><a href="/en/write-for-us">Write for us</a><a href="/en/community">Community voices</a><a href="/en/editorial-method">How we work</a><a href="/en/content-reuse">Quoting and reusing our articles</a><a href="/en/about">About</a><a href="/en/how-we-make-money">How we make money</a><a href="/en/contact">Contact</a><a href="/en/legal-notice">Legal notice</a><a href="/en/search">Search</a><a href="/fr">Français</a></div>
+</div>
+<div class="sf-legal">Marge Brief is published by <a href="https://alturacom-production.odoo.com" rel="noopener">AlturaCom</a>. © 2026 Marge Brief. All rights reserved. Reproduction is prohibited without written permission. Short quotations are allowed provided you credit Marge Brief and link to the source article. <a href="/en/content-reuse">Quoting and reuse terms</a>.</div>
+</footer>
+<!--/S:FOOTER-->
+
+  <script src="/assets/js/article.js?v=4e418765"></script>
+  <script src="/assets/js/site.js?v=306234da" defer></script>
+</body>
+</html>

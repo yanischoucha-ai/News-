@@ -4,6 +4,166 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Faut-il poster sur Threads quand on édite un SaaS B2B ?
+
+URL: https://www.margebrief.com/fr/threads-saas-b2b-france-algorithme-meta-7-decembre-2026
+Language: fr
+Published: 2026-12-20
+Updated: 2026-12-20
+Publisher: Marge Brief
+
+Notre lecture Le 7 décembre 2026, Meta a expliqué comment Threads choisit les posts à recommander, sans donner un seul poids chiffré. Pour un éditeur de SaaS B2B en France, un essai de six semaines à 20 minutes par semaine se justifie, à condition de fixer le seuil de visites avant de commencer et de s'arrêter s'il n'est pas atteint.
+
+Un post publié sur Threads peut s'afficher dans le fil d'une personne qui ne vous suit pas, ni personne de votre réseau. Meta l'écrit dans la page qu'il a mise en ligne le 7 décembre 2026, « Learn How to Make Your Posts Go Further on Threads » : les réponses sont des posts à part entière et peuvent être recommandées à des gens qui ne suivent ni l'auteur du post d'origine, ni vous. Pour un éditeur de SaaS qui cherche des lecteurs hors de son carnet d'adresses, c'est la phrase qui compte. Le reste du texte est plus mince qu'il n'y paraît.
+
+## Sept signaux cités, aucun poids chiffré
+
+Selon la page de Meta (https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/), chaque fil part de « milliers de posts possibles », dont les gens n'en voient qu'« quelques dizaines en moyenne » à l'ouverture de l'application. Meta commence par deviner qui pourrait s'intéresser au post (comptes suivis, sujets, posts proches de ceux déjà consultés, communautés), puis prédit la réaction de cette personne : aimer, répondre, enregistrer, partager, vous suivre, passer du temps dessus, ou le faire défiler. Le système prédit aussi ce que la personne préférerait ne pas voir : si Meta s'attend à ce qu'elle passe, masque le post ou coupe le son de votre compte, il a moins de chances de s'afficher.
+
+Deux phrases méritent d'être citées telles quelles. « How your post performs early impacts whether it's recommended more widely » : les premières réactions décident de la suite. Et plus loin : Meta ne peut « promettre » à aucun post un nombre de personnes atteintes.
+
+Ce que la page ne contient pas pèse autant. Aucun poids chiffré par signal, rien sur les liens externes, rien sur la fréquence de publication ni sur l'heure, rien sur la taille du compte, rien sur le B2B. Les trois conseils de Meta (donner son point de vue, répondre en apportant quelque chose, viser un public précis plutôt que tout le monde) sont de l'ordre de la consigne éditoriale, pas de la règle de classement.
+
+## 3,15 millions de comptes en France, mais où sont vos acheteurs ?
+
+Pour la France, nous n'avons trouvé qu'une estimation publique : NapoleonCat compte 3 152 700 utilisateurs de Threads en France en novembre 2026, soit 4,7 % de la population, avec 30 % de 25-34 ans (946 600 personnes), 19,9 % de 35-44 ans et 12,5 % de 18-24 ans. C'est une estimation d'un éditeur d'outils de statistiques, pas une mesure d'audience indépendante, et elle ne dit rien de la profession des comptes : le nombre de dirigeants, de responsables produit ou de fondateurs de SaaS dans ces 3,15 millions est non mesuré.
+
+La tranche 25-44 ans représente donc la moitié des comptes, ce qui ressemble à l'âge de beaucoup d'acheteurs et de prescripteurs de logiciels. Cela reste une ressemblance, pas une preuve que vos clients y sont.
+
+## Ce que les données de Buffer mesurent, et ce qu'elles laissent de côté
+
+Deux études de Buffer sont citées partout. La première, publiée le 24 février 2026, porte sur 128 000 posts Threads : les comptes qui répondent aux commentaires reçus sous leurs posts ont un engagement supérieur de 42 % à leur propre moyenne. Le même calcul donne +30 % sur LinkedIn, +21 % sur Instagram, +9 % sur Facebook, +8 % sur X et +5 % sur Bluesky. Buffer écrit lui-même qu'il s'agit d'une corrélation et non d'une causalité garantie, et l'étude ne mesure pas les réponses laissées sous les posts des autres, celles que Meta dit pouvoir recommander hors réseau.
+
+La seconde, du 10 mars 2025, porte sur 1,7 million de posts de 56 000 utilisateurs et compte les interactions brutes : en février 2025, le post médian recevait 5 interactions sur Threads, 4 sur X et 3 sur Bluesky, pour une moyenne de 58 sur Threads. Les comptes étudiés sont des utilisateurs de Buffer, les données ont presque deux ans et il ne s'agit pas d'un taux d'engagement : on ne peut pas les comparer aux benchmarks de notre article sur les taux d'engagement.
+
+Aucune de ces deux études ne sépare les comptes B2B, ni les comptes français. Si quelqu'un vous donne un « taux d'engagement Threads pour un SaaS français », demandez-lui l'échantillon.
+
+## Un test de six semaines pour décider avec vos chiffres
+
+Notre lecture : Threads mérite un essai borné, pas une réorganisation de votre calendrier. Le coût est du temps (le compte est gratuit), et l'incertitude porte sur l'audience, pas sur la mécanique. Voici un cadre refaisable.
+
+- Budget : 20 minutes par semaine, soit 120 minutes sur six semaines. Par exemple deux posts de 4 minutes chacun et 12 minutes de réponses sous des posts de votre domaine.
+
+- Un lien suivi : un seul lien dans la bio, avec un paramètre utm propre à Threads, pour que les visites apparaissent à part dans votre outil de mesure. Sans lui, le test ne prouve rien.
+
+- Le seuil, fixé avant de commencer : nombre de visites nécessaires = essais ou démos visés ÷ taux de conversion visite vers essai de votre site. Avec 3 essais visés et 2 % de conversion, il faut 150 visites sur six semaines, soit 25 par semaine. Prenez votre taux dans votre outil de mesure ; si vous ne l'avez pas, ce test vous le donnera trop tard.
+
+- La règle de sortie : sous la moitié du seuil à la semaine 6, vous arrêtez. Au-dessus, vous passez à 40 minutes par semaine, pas plus.
+
+Dans ce plan, les réponses pèsent plus que les posts, puisque Meta dit les recommander hors réseau. Choisissez des conversations où un acheteur de votre logiciel poserait la question, et répondez avec un détail utile ou une expérience, comme Meta le demande. Évitez un lien dans chaque réponse : Meta ne dit rien des liens, donc rien n'établit qu'ils soient neutres pour la diffusion.
+
+## Ce qui reste hors de portée
+
+Meta décrit des prédictions, pas des règles : un post qui déplaît tôt à ses premiers lecteurs peut s'arrêter net, et vous ne verrez pas pourquoi. Personne ne publie d'étude sur Threads en B2B français à notre connaissance, et les chiffres de Buffer viennent de ses clients, donc de comptes déjà actifs. Si votre canal principal est déjà LinkedIn, le comparatif utile n'est pas Threads contre LinkedIn en général, mais vos 20 minutes sur Threads contre vos 20 minutes sur ce que vous faites déjà ; nos chiffres sur la fréquence de publication aident à cette comparaison. Vérifié le 20 décembre 2026 sur les pages citées.
+
+## Sources
+
+- Learn How to Make Your Posts Go Further on Threads (https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/) — Meta Newsroom, 2026-12-07
+
+- Threads users in France (novembre 2026) (https://napoleoncat.com/stats/threads-users-in-france/) — NapoleonCat, 2026-11
+
+- Replying to Your Threads Comments Can Boost Engagement by 42% (https://buffer.com/resources/threads-comments-engagement/) — Buffer, 2026-02-24
+
+- We Analyzed 1.7M Posts from X, Threads, and Bluesky (https://buffer.com/resources/x-threads-bluesky-data/) — Buffer, 2025-03-10
+
+## Trois questions sur la diffusion des posts Threads
+
+### Threads classe-t-il les posts par ordre chronologique ?
+
+Non. Meta écrit qu'il n'existe pas de liste unique de posts que tout le monde voit : chaque fil est construit pour la personne qui le lit, d'après ses réglages et ses préférences (page Meta du 7 décembre 2026).
+
+### Avoir beaucoup d'abonnés garantit-il d'être vu ?
+
+Meta dit seulement qu'un post peut apparaître dans le fil des abonnés et dans celui de personnes qui ne suivent pas le compte, selon la prédiction de leur réaction. Elle précise ne pouvoir promettre à aucun post un nombre précis de personnes atteintes.
+
+### Comment les lecteurs peuvent-ils limiter ce qu'ils voient de mon compte ?
+
+Par « Pas intéressé » sur un post, par Dear Algo et Your Algo (plus ou moins d'un sujet) et par Hidden Words, qui filtre des mots, des phrases ou des emojis. Meta indique que ces réglages peuvent réduire ce qu'une personne voit d'un compte.
+
+ThreadsSaaS B2BalgorithmeMetaréseaux sociaux
+
+Citer cet article : Source : « Faut-il poster sur Threads quand on édite un SaaS B2B ? », Marge Brief, 20 décembre 2026, https://www.margebrief.com/fr/threads-saas-b2b-france-algorithme-meta-7-decembre-2026
+
+---
+
+# What X's Dec. 15 Algorithm Update Means for a SaaS Founder
+
+URL: https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights
+Language: en
+Published: 2026-12-20
+Updated: 2026-12-20
+Publisher: Marge Brief
+
+The short version X's public ranking code changed on December 15, 2026, and its README warns that the weights scale predicted behavior, not raw counts. For a SaaS founder with 30 minutes a week, the supported move is replies, quotes and one short video aimed at buyers, after checking that buyers are on X at all.
+
+On December 15, 2026, X pushed commit 613091d to its public ranking repository. Three numbers moved: the weight on quote posts went from 5.0 to 7.0, the weight on negative "not interested" feedback went from -55.72 to -61.8, and a video weight was set to 25.0. By the time you read this the file has probably changed again, because the repository's own mirror timestamp advanced from December 10 to December 14 inside that one commit. A SaaS founder cannot steer by numbers that move every few days. What stays useful is the structure around them.
+
+## What the repository publishes, and what its authors warn about
+
+The README of xai-org/x-algorithm (https://github.com/xai-org/x-algorithm) describes the code that decides which posts appear in the For You feed. A transformer model predicts the probability of each action a viewer might take: favorite, reply, repost, quote, share, click, dwell, follow, and the negative ones (not interested, mute, block, report). The final score is the sum of each weight times its predicted probability, then adjusted for author diversity, an out-of-network discount and a boost for authors with few impressions. The age filter drops posts older than 48 hours.
+
+The README also corrects the most common misreading. Weights multiply the predicted probability of an action, not the raw count of likes or reports, so a report weighted hundreds of times higher than a like does not mean "one report cancels hundreds of likes." The probability is "substantially driven by your own behavior," meaning the viewer's. X also says it does not publish everything: the prompts used by its Grox system and some Botmaker rules are withheld, and experiments appear only once they run on a notable share of traffic, around 10% or more.
+
+## Three weights that changed on December 15
+
+| Parameter (home-mixer param.rs) | Before | After | Source |
+
+| QuoteWeight | 5.0 | 7.0 | Commit diff |
+
+| NotInterestedWeight | -55.72 | -61.8 | Commit diff |
+
+| PostVideoWeight | 0.0 (changelog) | 25.0 | Commit diff for 25.0; previous value from a third-party changelog |
+
+Two cautions before reading anything into the table. The README says these values sit in two places: the vm-ranker service, which does the main scoring, and home-mixer, which holds a local fallback scorer. The diff we read shows home-mixer, so the vm-ranker values may differ. And the commit does not say which behavior PostVideoWeight measures; the README lists video open, video quality view and continuation seconds as separate signals, so "video gets 25" is a guess, not a finding.
+
+## The arithmetic founders can run: one quote versus one "not interested"
+
+Take the two weights that are clearly labeled. A quote earns 7.0 times the predicted chance that a viewer quotes you; "not interested" costs 61.8 times the predicted chance that the viewer taps it. Set them equal: 7.0 x p(quote) = 61.8 x p(not interested). The break-even is p(not interested) = 0.113 x p(quote). If a post is predicted to draw a quote from 1 viewer in 100, a predicted "not interested" rate above about 1 in 880 erases that gain. The probabilities here are invented to show the ratio; X publishes neither the real ones nor a founder's own. The ratio is the point: one unit of predicted "not interested" cancels about nine units of predicted quote.
+
+The same commit also adds, as we read the diff, a training option that keeps a user's "not interested" history in the model's input sequence, switched on in one added config line. That points the same way: X's model is built to remember what people reject.
+
+## What Buffer's 2026 data says about whether the effort pays
+
+Buffer's State of Social Media Engagement 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) covers more than 52 million posts across 10 platforms, with data through December 3, 2025. For X it reports a median engagement rate rising from about 2.0% to 2.8% between 2024 and 2025, and its data lead cautions that this likely reflects changes in the user base or in how the metric is defined, not better performance. More relevant for a founder: after January 2025, engagement for Premium and regular accounts split sharply, and the median for non-Premium accounts fell to 0% in the most recent months of the study. Replies are associated with +8% engagement on X, a figure Buffer says the data "doesn't fully rule out" as noise. All of it is observational and limited to accounts that post at least 10 times a year.
+
+## A decision rule for a founder with 30 minutes a week
+
+Our read: do not build a posting schedule around X's weights; build a small audit around your buyers. Start with a count. Open your last 20 closed-won customers and note how many have an active X account and follow people in your category. If the answer is a handful, skip X and keep the time for a channel where your buyers already read; our data on LinkedIn posting frequency for SaaS founders covers the alternative.
+
+If the count is high, spend the 30 minutes like this: 20 on replies and quote posts in conversations your buyers join, 10 on one short native video per week. Skip posts aimed at everyone. A broad post invites the "not interested" tap that costs the most in the table above, and it is the wrong audience for your product anyway. Check the result once a month in your analytics with a dedicated UTM on the profile link, and check your Premium status first: if Buffer's split holds, a free account is a test you may lose for reasons unrelated to your writing. Look up the current Premium price on X's own page before you decide, since we did not verify it.
+
+One limit remains. The repository shows what the code can do, and the README says the production system also runs experiments and unpublished rules. Treat the weights as a map of what X's engineers care about, not as a guarantee of reach. Checked December 20, 2026 against the commit and README pages.
+
+## Sources
+
+- Commit 613091d, xai-org/x-algorithm (Dec. 15, 2026) (https://github.com/xai-org/x-algorithm/commit/613091db) — GitHub / X.AI Corp., 2026-12-15
+
+- X For You Feed Algorithm (README) (https://github.com/xai-org/x-algorithm) — GitHub / X.AI Corp., 2026-12
+
+- The State of Social Media Engagement in 2026 (https://buffer.com/resources/state-of-social-media-engagement-2026/) — Buffer, 2026-03-05
+
+- X (Twitter) Open-Source Algorithm Changelog (https://keywordseverywhere.com/news/social-algorithm-updates/x-algorithm-open-source/) — Keywords Everywhere, 2026-12-19
+
+## Reading X's published weights without overreading them
+
+### Does one report cancel hundreds of likes on X?
+
+No. X's README says weights multiply the predicted probability of an action, which depends heavily on the viewer's own behavior, not the raw count of likes or reports.
+
+### Does X publish its entire For You algorithm?
+
+No. The README says some files are withheld, including the LLM prompts used in Grox and some Botmaker rules, and that experiments appear in the repository only when they run on a notable share of traffic, around 10% or more.
+
+### Do I need Premium for a SaaS account on X?
+
+Buffer's 2026 data reports that after January 2025 engagement for Premium and regular accounts split sharply, with a median of 0% for non-Premium accounts in the latest months. That is observational data, so test your own account and check the current price on X's site.
+
+XalgorithmSaaS founderssocial mediaopen source
+
+Cite this article : Source: “What X's Dec. 15 Algorithm Update Means for a SaaS Founder”, Marge Brief, December 20, 2026, https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights
+
+---
+
 # Que reste-t-il à un artisan en micro après ses frais ?
 
 URL: https://www.margebrief.com/fr/artisan-micro-entreprise-net-apres-frais-cotisations-impot-2027
