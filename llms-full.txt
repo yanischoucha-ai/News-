@@ -4,6 +4,206 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Location au ski : janvier réservé à 35 % entre particuliers
+
+URL: https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier
+Language: fr
+Published: 2026-12-21
+Updated: 2026-12-21
+Publisher: Marge Brief
+
+Pour les hôtes pressés En station, les locations entre particuliers sont réservées à 35 % pour la période du 4 janvier au 6 février 2027, contre 60 % pour les meublés d'agence (synthèse ANMSM et Atout France de décembre 2026). En février, la semaine du 13 au 20 tombe de 76 % à 61 %, tandis que les semaines qui l'encadrent au début et à la fin progressent.
+
+La saison se présente bien, a annoncé le 16 décembre l'Association nationale des maires des stations de montagne (https://www.anmsm.fr/sites/default/files/2026-12/CP%20ANMSM%20OSM%20Pre%CC%81visions%20vacances%20de%20Noel%202026-2027%20VF.pdf) avec Atout France : 51,4 % de réservations, en hausse de 2,5 % sur un an. Si vous louez votre studio vous-même, cette moyenne ne vous décrit pas. Le détail publié avec le communiqué sépare les hébergements, et la location de particulier à particulier y ferme la marche pour janvier.
+
+## Entre le 4 janvier et le 6 février, deux nuits sur trois restent libres
+
+La synthèse de l'Observatoire national des stations de montagne (https://www.anmsm.fr/sites/default/files/2026-12/Synth%C3%A8se%20OSM%20-%20vague%202%20-%20saison%202026-2027.pdf) donne 35 % de réservations pour les locations « particuliers à particuliers » sur cette période, contre 34 % l'an dernier à la même époque. Les autres stocks sont loin devant.
+
+| Semaine de janvier | Entre particuliers | Meublés en agence |
+
+| 2 au 9 janvier | 35 % | 56 % |
+
+| 9 au 16 janvier | 28 % | 53 % |
+
+| 16 au 23 janvier | 32 % | 59 % |
+
+| 23 au 30 janvier | 40 % | 68 % |
+
+| 30 janvier au 6 février | 41 % | 65 % |
+
+La semaine du 9 janvier est la plus creuse : 28 %, exactement comme en 2026. Les résidences de tourisme affichent 81 % sur la période, les hôtels et les meublés d'agence 60 %. L'écart ne prouve pas qu'une agence remplirait votre appartement : les biens, les emplacements et les canaux de vente diffèrent. Il montre en revanche que la clientèle de janvier existe et qu'elle réserve ailleurs.
+
+Le massif pèse autant que le mode de location. Tous hébergements confondus, janvier est réservé à 63 % dans les Alpes du Nord, 39 % dans les Alpes du Sud et 24 % dans les Pyrénées.
+
+## La deuxième semaine de février perd 15 points
+
+Pendant les vacances d'hiver, les particuliers montent à 59 %, contre 56 % un an plus tôt. Ce total cache un basculement entre les semaines.
+
+| Semaine | Il y a un an | Hiver 2027 | Zones en vacances |
+
+| 6 au 13 février | 40 % | 49 % | C |
+
+| 13 au 20 février | 76 % | 61 % | C et A |
+
+| 20 au 27 février | 69 % | 68 % | A et B (C jusqu'au 22) |
+
+| 27 février au 6 mars | 40 % | 57 % | B (A jusqu'au 1er) |
+
+Les zones viennent du calendrier officiel (https://www.service-public.gouv.fr/particuliers/actualites/A18563) : la zone C (Paris, Créteil, Versailles, Toulouse, Montpellier) part la première, le 6 février, la zone A le 13, la zone B le 20. Un tarif ou une durée minimale recopiés de la saison dernière, semaine par semaine, risquent donc de tomber à côté. Le 13 au 20 février ne se vend plus tout seul au même niveau, alors que le début et la fin des vacances se sont étoffés.
+
+## Baisser de 20 % en janvier demande quatre nuits de plus sur cinq semaines
+
+Avant de casser un prix, comptez les nuits qu'il faudra gagner. Prenons un exemple à remplacer par vos chiffres : 110 € la nuit, 15,5 % de frais de plateforme et 10 € de coût variable par nuit occupée (électricité, usure). Il vous reste 82,95 € par nuit. À 35 % d'occupation sur les 35 nuits du 2 janvier au 6 février, cela fait un peu plus de 12 nuits.
+
+| Prix affiché | Reste par nuit | Nuits nécessaires pour le même gain |
+
+| 110 € | 82,95 € | 12,3 |
+
+| 99 € (-10 %) | 73,66 € | 13,8 |
+
+| 88 € (-20 %) | 64,36 € | 15,8 |
+
+La formule : nuits actuelles × gain net actuel ÷ gain net au nouveau prix. Avec une baisse de 20 %, il faut passer d'environ 12 à 16 nuits pour ne rien perdre. Notre calculateur de rentabilité permet de refaire le calcul avec vos charges.
+
+Nous ne baisserions pas tout le mois d'un bloc. Commencez par la semaine du 9 janvier, puis celle du 16, et laissez la fin du mois, déjà la mieux réservée, à son prix jusqu'à la mi-janvier. Cette règle vaut moins si votre station est une petite station des Pyrénées ou des Alpes du Sud hors vacances : le prix n'y crée pas forcément la demande.
+
+## Raccourcir les séjours remplit des trous et multiplie les ménages
+
+Hors vacances scolaires, rien n'oblige à vendre la semaine du samedi au samedi. Ouvrir des séjours de trois ou quatre nuits touche des week-ends prolongés et des actifs sans enfants. Chaque départ ajoute pourtant un ménage, un jeu de linge et une remise de clés : fixez la durée minimale au point où le ménage facturé couvre ce qu'il vous coûte.
+
+Pour suivre ces rotations à distance, Résidence Manager (https://www.residencemanager.online?utm_source=margebrief&utm_medium=article&utm_campaign=ski-2027-meubles-particuliers-janvier-fevrier), un outil que nous éditons, crée une tâche à chaque départ et envoie une checklist sur le téléphone de la personne de ménage. La formule Solo est gratuite pour un logement, sans carte bancaire.
+
+## Il reste du Nouvel An, très peu
+
+Pour Noël, la même synthèse donne 75 % aux particuliers, en recul de 4 points. La semaine du 19 au 26 décembre, en cours, est à 60 % contre 66 % un an plus tôt ; celle du 26 décembre au 2 janvier à 91 %. S'il vous reste des nuits cette semaine, c'est le moment d'ajuster la durée minimale pour accepter un séjour plus court. La région Auvergne-Rhône-Alpes observe de son côté (https://pro.auvergnerhonealpes-tourisme.com/conjoncture-hiver-noel-2026/), au 2 décembre, 42,4 % d'occupation prévisionnelle sur toute la saison pour la location entre particuliers, contre 68,4 % pour les résidences.
+
+## Ce que valent ces pourcentages
+
+L'observatoire suit des « lits connectés » dans 90 stations via G2A Consulting, et le communiqué annonce 600 000 lits quand la synthèse en cite 700 000. La date exacte d'arrêt des réservations n'est pas indiquée, et ces taux bougent chaque semaine. Ils comparent des réservations à date, pas une fréquentation réalisée, et ne disent rien de votre commune.
+
+Prochaine date à surveiller : le 6 février, départ en vacances de la zone C (service-public.fr). Comparez d'ici là votre calendrier avec les tableaux ci-dessus à la mi-janvier.
+
+## Sources
+
+- Synthèse OSM, vague 2, saison 2026-2027 (https://www.anmsm.fr/sites/default/files/2026-12/Synth%C3%A8se%20OSM%20-%20vague%202%20-%20saison%202026-2027.pdf) — ANMSM et Atout France, 2026-12
+
+- Communiqué : prévisions des vacances de Noël 2026-2027 (https://www.anmsm.fr/sites/default/files/2026-12/CP%20ANMSM%20OSM%20Pre%CC%81visions%20vacances%20de%20Noel%202026-2027%20VF.pdf) — ANMSM et Atout France, 2026-12-16
+
+- Dates des vacances scolaires 2026-2027 (https://www.service-public.gouv.fr/particuliers/actualites/A18563) — Service-Public.gouv.fr, 2026-07-16
+
+- Conjoncture hiver 2026-2027 #1 (https://pro.auvergnerhonealpes-tourisme.com/conjoncture-hiver-noel-2026/) — Auvergne-Rhône-Alpes Tourisme, 2026-12-09
+
+## Avant de fixer vos tarifs d'hiver
+
+### Les stations sont-elles bien réservées pour l'hiver 2026-2027 ?
+
+Au 16 décembre 2026, l'ANMSM annonce 51,4 % de réservations sur la saison, en hausse de 2,5 %. La semaine de Noël recule à 65 % et celle du Nouvel An reste à 88 %, tous hébergements confondus.
+
+### Quelle semaine de février 2027 est la plus demandée en location entre particuliers ?
+
+Celle du 20 au 27 février, réservée à 68 % selon la synthèse de décembre. La semaine du 13 au 20 suit à 61 %, contre 76 % un an plus tôt.
+
+location au skitaux d'occupationvacances d'hiver 2027meublé de tourisme
+
+Citer cet article : Source : « Location au ski : janvier réservé à 35 % entre particuliers », Marge Brief, 21 décembre 2026, https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier
+
+---
+
+# Can Airbnb hosts require a rental agreement in 2026?
+
+URL: https://www.margebrief.com/en/airbnb-rental-agreement-rules-hosts-2026
+Language: en
+Published: 2026-12-21
+Updated: 2026-12-21
+Publisher: Marge Brief
+
+The short version For reservations booked on or after November 20, 2026, Airbnb hosts generally may not ask guests to sign a separate rental agreement. The exceptions are a contract required by law, a community association or your insurer, one tied to an optional amenity, a stay of 28 nights or more, and Luxe listings (Airbnb Help Center, checked December 21, 2026).
+
+A guest who books your lake house for New Year's can now ignore the PDF you email afterward. If the reservation was made on or after November 20, Airbnb's policy on host-imposed contracts (https://www.airbnb.com/help/article/4169) says home hosts may not ask guests to sign one, outside a short list of cases. Older reservations still fall under the previous policy, which allowed a contract as long as its terms were disclosed before booking.
+
+## Which hosts can still ask for a signature?
+
+Read the list as five doors. Your contract needs to go through one of them, and Airbnb may ask you to prove it.
+
+| Allowed reason | What to have on file |
+
+| Required by law or community association rules | The ordinance, HOA rule or building security requirement |
+
+| Required by your insurance provider | The insurer's requirement in writing |
+
+| Needed for access to an optional amenity, such as a golf cart rental | A contract limited to that amenity |
+
+| Monthly stay of 28 nights or more | A lease-style agreement for that stay |
+
+| Stay at a Luxe listing | Your Luxe terms |
+
+"I've always used one" is not on it, and neither is wanting a damage clause. The insurer line is the one worth a phone call this week: many hosts keep a waiver because an agent once suggested it. Ask whether your policy actually requires a signed agreement. A sample request: "Does our short-term rental policy require each guest to sign a rental agreement? If so, please send me the wording of that requirement."
+
+## Where does an allowed contract go?
+
+On the listing itself, before anyone books. According to Airbnb's instructions for adding a contract (https://www.airbnb.com/help/article/2824), you open the listing editor on desktop, go to Settings, then Contract, choose the reason and upload a PDF. You get one contract per listing.
+
+Three details catch people out. The full document is visible to anyone who views the listing, so strip your address, phone number and bank details. A new or edited contract applies only to reservations booked after the change, which means you cannot add one for a guest who is already confirmed. Airbnb also leaves signature collection to you and does not enforce the terms.
+
+## A signature does not open the door to guest data
+
+The same policy bars hosts from asking for phone numbers, email addresses, ID documents, financial data, background checks or biometrics, except where a law, an association rule or an allowed contract makes it necessary. Even then, you may collect no more than the rule or the signature requires, and you must say what and why in the listing's additional rules before booking. Entry apps and Wi-Fi portals are covered too; our guide to the self check-in rules walks through those setups.
+
+## What protects you when the contract goes away
+
+Rules move to the listing. Occupancy limits, parties, pets and quiet hours belong in your house rules (https://www.airbnb.com/help/article/472), where the guest sees them before paying.
+
+For damage, Airbnb's host damage protection (https://www.airbnb.com/help/article/279) reimburses up to $3 million for certain guest-caused damage the guest does not pay for. Airbnb states it is not insurance, it excludes normal wear and tear, and cash is not covered. The deadline is what matters most: file the request in the Resolution Center within 14 days of the responsible guest's checkout. Your guest then has 24 hours to respond before you can escalate to Airbnb.
+
+A turnover routine that works:
+
+- Photograph each room before arrival and after checkout, with timestamps.
+
+- Get a repair or cleaning estimate the same week.
+
+- Put day 14 after checkout on your calendar as soon as you spot a problem.
+
+- Keep your own short-term rental insurance. Airbnb's program does not replace it.
+
+## What is a suspended listing worth?
+
+Airbnb lists education, warnings, listing suspension or removal, and account removal for repeat offenses. To size the downside, take U.S. averages from AirDNA's November review (https://www.airdna.co/blog/u.s.-review-november-2026): 57.7% occupancy and a $265.23 daily rate year to date. That is about $4,591 in gross booking revenue per 30 nights, or $2,143 for two weeks offline (30 or 14 nights × 0.577 × $265.23). Swap in your own occupancy and rate. These are national averages and gross figures, before fees and costs.
+
+## Keep it, narrow it or drop it
+
+Drop it if it restates house rules or adds fees and penalties. Narrow it if only the kayak, golf cart or hot-tub-style add-on needs a waiver, and check that the amenity is truly optional. Keep it if you can show the law, the HOA rule or the insurer requirement, and upload it to the listing before the next booking.
+
+Monthly stays are their own case. The 28-night exception permits a contract, but a long stay can change your legal position under state or local tenancy and tax rules, so ask a local attorney before building your calendar around it. Direct bookings you take off Airbnb are outside this policy.
+
+One open question: Airbnb's page does not say how it will judge a borderline insurer requirement. It is worth rereading before you upload, since the text has been revised during the rollout. This is information, not legal advice.
+
+## Sources
+
+- Limiting host-imposed contracts and other requirements (https://www.airbnb.com/help/article/4169) — Airbnb Help Center, 2026-11-20
+
+- Add a contract to your home listing (https://www.airbnb.com/help/article/2824) — Airbnb Help Center, 2026-12
+
+- Host damage protection (https://www.airbnb.com/help/article/279) — Airbnb Help Center, 2026-12
+
+- U.S. Review November 2026 (https://www.airdna.co/blog/u.s.-review-november-2026) — AirDNA, 2026-12-11
+
+## Hosts also ask
+
+### Can I ask a guest to sign a waiver for a pool or hot tub?
+
+Only if the waiver fits an exception, for example a requirement from your insurer or access to an optional amenity. A feature that comes with the stay may not count as optional, so get the requirement in writing.
+
+### Does a contract I already had apply to reservations made before November 20?
+
+Reservations booked before November 20, 2026 fall under the previous policy, which allowed a contract whose terms were disclosed before booking.
+
+Airbnb rental agreementhouse rulesAirCoverhost policy
+
+Cite this article : Source: “Can Airbnb hosts require a rental agreement in 2026?”, Marge Brief, December 21, 2026, https://www.margebrief.com/en/airbnb-rental-agreement-rules-hosts-2026
+
+---
+
 # Faut-il poster sur Threads quand on édite un SaaS B2B ?
 
 URL: https://www.margebrief.com/fr/threads-saas-b2b-france-algorithme-meta-7-decembre-2026

@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Can Airbnb hosts require a rental agreement in 2026?](https://www.margebrief.com/en/airbnb-rental-agreement-rules-hosts-2026): Mostly no for Airbnb bookings made since Nov. 20, 2026. Contracts are allowed for law, HOA or insurer rules, optional amenities, 28+ nights and Luxe.
 - [What X's Dec. 15 Algorithm Update Means for a SaaS Founder](https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights): X changed three ranking weights in its public code on Dec. 15. What the commit shows, the math on a quote versus a tap, and a rule for 30 minutes a week.
 - [How Many Customers Can You Lose After a Price Increase?](https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026): At a 31% margin, a 10% raise breaks even until you lose 24.4% of jobs. Formula, a $10,000 job after AGC's 11.5% input jump, and what to track.
 - [ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4](https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026): GA4's AI Assistant channel undercounts. Orbit, Leadfeeder and Clarity measure different things. A 4.2x conversion rate on 0.5% of traffic is 2% of leads.
@@ -51,6 +52,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Location au ski : janvier réservé à 35 % entre particuliers](https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier): Ski 2027 : les meublés loués entre particuliers sont réservés à 35 % en janvier, contre 60 % en agence. Semaine par semaine, où baisser le prix et où le tenir.
 - [Faut-il poster sur Threads quand on édite un SaaS B2B ?](https://www.margebrief.com/fr/threads-saas-b2b-france-algorithme-meta-7-decembre-2026): Meta a détaillé le 7 décembre comment Threads recommande les posts. Ce que dit le texte, 3,15 millions de comptes en France, un test de 6 semaines.
 - [Que reste-t-il à un artisan en micro après ses frais ?](https://www.margebrief.com/fr/artisan-micro-entreprise-net-apres-frais-cotisations-impot-2027): Artisan en micro : 21,2 % de cotisations sur le CA et 50 % d'abattement. À 50 000 € et 60 % de frais, il reste 7 926 €. Calcul pour 9 cas et barème 2027.
 - [Mesure d'audience d'un SaaS sans bandeau cookies : ce que la CNIL exempte vraiment](https://www.margebrief.com/fr/mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026): Ce que la CNIL dispense de consentement, ce que change le mandat du Conseil de l'UE du 21 oct. 2026, et le coût d'un bandeau en inscriptions perdues, chiffré.

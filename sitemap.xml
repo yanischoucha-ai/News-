@@ -4,13 +4,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.margebrief.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/hotes</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/hotes"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/hotes</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/hotes"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/artisans</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/artisans</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/saas</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/saas"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/saas</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/saas"/>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outils</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils"/>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/tools</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils"/>
@@ -464,6 +464,20 @@
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/commission-conciergerie-airbnb-calcul"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/airbnb-property-management-fee-calculator"/>
     <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-concierge-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/reservations-ski-2027-meubles-particuliers-janvier-fevrier.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/airbnb-rental-agreement-rules-hosts-2026</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/airbnb-rental-agreement-rules-hosts-2026.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/threads-saas-b2b-france-algorithme-meta-7-decembre-2026</loc>
