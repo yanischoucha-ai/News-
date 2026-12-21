@@ -75,6 +75,8 @@ Les trois produits sont opérationnels et attendent leurs premiers clients (conf
 
 - **Constat du 30 nov. 2026 (page officielle relue par le manager, prime sur la ligne « Statut » tant que la page n'a pas changé)** : la page affiche « Disponible » pour la lecture du site et la stratégie, « En construction » pour la rédaction des posts et la validation, « Instagram en construction, Facebook bientôt » pour la publication, et « Le paiement en ligne n'est pas encore ouvert ». LinkedIn n'est pas cité. Dans un article : ne présenter au présent que l'analyse de stratégie gratuite ; ne pas parler de rédaction ni de publication disponibles ; ne jamais le citer comme outil LinkedIn. Relire la page avant chaque mention.
 
+- **Constat du 20 déc. 2026 (tâche de 7 h, prime sur les lignes ci-dessus)** : la page affiche « premier post offert, dès 29 € HT », Instagram seulement, sans analyse gratuite ni cible SaaS. Aucune mention produit de Maya Pilot tant que la page et les « Faits autorisés » ne concordent pas (un simple lien de référence reste possible).
+
 ### AlturaCom (AlturaCom) : https://alturacom-production.odoo.com
 - Agence de communication digitale : sites web et e-commerce, contenu et réseaux sociaux de marque, production vidéo, acquisition et SEO. Devis gratuit.
 - Contact : formulaire sur https://alturacom-production.odoo.com/contactus

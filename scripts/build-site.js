@@ -418,9 +418,9 @@ function processArticle(file, lang) {
   // photo d'illustration + og:image (assets/data/images.json)
   const slug = '/' + lang + '/' + path.basename(file);
   if (BUDGET_REVIEW.has(slug)) {
-    const note = `<aside class="article-legislative-update"><strong>Point de procédure · 20 décembre 2026</strong><p>Le budget 2027 a été <a href="https://kohenavocats.com/timbre-fiscal-appel-tribunal-administratif-loi-finances-2027-adoptee-18-decembre-2026/">adopté définitivement le 18 décembre 2026</a> en lecture définitive (article 49, alinéa 3), après le rejet de deux motions de censure. Au 20 décembre, la loi n’est pas promulguée : le Conseil constitutionnel peut encore être saisi. Les mesures évoquées dans cet article restent à vérifier dans la loi publiée au Journal officiel.</p></aside>`;
+    const note = `<aside class="article-legislative-update"><strong>Point de procédure · 21 décembre 2026</strong><p>Le budget 2027 a été <a href="https://kohenavocats.com/timbre-fiscal-appel-tribunal-administratif-loi-finances-2027-adoptee-18-decembre-2026/">adopté définitivement le 18 décembre 2026</a> en lecture définitive (article 49, alinéa 3), après le rejet de deux motions de censure. Au 21 décembre, elle n’est pas promulguée : le Premier ministre <a href="https://fr.euronews.com/2026/12/19/la-france-a-un-budget-pour-2027-le-pari-gagne-de-sebastien-lecornu">a annoncé saisir lui-même le Conseil constitutionnel</a>, et des parlementaires <a href="https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites">annoncent aussi des saisines</a>. La décision précédera la promulgation. Les mesures évoquées dans cet article restent à vérifier dans la loi publiée au Journal officiel.</p></aside>`;
     html = setBlock(html, 'BUDGET', note, (h, b) => h.replace(/(<div class="article-summary">[\s\S]*?<\/div>)/, (m) => `${m}\n${b}`));
-    html = html.replace(/"dateModified":"\d{4}-\d{2}-\d{2}"/, '"dateModified":"2026-12-17"');
+    html = html.replace(/"dateModified":"\d{4}-\d{2}-\d{2}"/, '"dateModified":"2026-12-21"');
   }
   const im = imgOf(slug);
   if (im) {

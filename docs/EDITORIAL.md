@@ -4,6 +4,9 @@ Source unique de vérité pour les 7 tâches planifiées (une par jour de semain
 
 
 
+## Outils de lecture : règle permanente du propriétaire (reportée le 21 déc. 2026 — PRIME sur les sections ci-dessous)
+Recherche web et lecture de pages intégrées de Claude d'abord. Firecrawl seulement pour lire une page précise (`firecrawl_scrape` avec une URL), en dernier recours. Jamais `firecrawl_search`, `firecrawl_agent`, Alexandria ni outil de données payant. Les passages plus bas qui disent « firecrawl_search d'abord » ou « Firecrawl search, agent » ne s'appliquent plus.
+
 ## Autonomie des tâches : jamais d'attente d'autorisation (décision du propriétaire, 13 déc. 2026)
 Le propriétaire a donné l'autorisation permanente d'utiliser tous les outils du projet. Aucune tâche (7 h, manager, veille, audit) n'attend une permission ni ne s'arrête sur un refus.
 **Ordre de recherche, révisé le 13 déc. 2026 (la recherche web gratuite de Claude et les agents de lecture consomment les jetons Claude du propriétaire, plus rares que les crédits Firecrawl) :**
