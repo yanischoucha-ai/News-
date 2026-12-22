@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Housecall Pro After the 50% Promo: What Month 4 Costs and the Jobs That Cover It](https://www.margebrief.com/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026): Housecall Pro's 50% offer lasts 3 months, then Essentials goes from $94.50 to $189. Year-one cost, card fees, CSR AI add-on and the break-even in jobs and hours.
 - [Can Airbnb hosts require a rental agreement in 2026?](https://www.margebrief.com/en/airbnb-rental-agreement-rules-hosts-2026): Mostly no for Airbnb bookings made since Nov. 20, 2026. Contracts are allowed for law, HOA or insurer rules, optional amenities, 28+ nights and Luxe.
 - [What X's Dec. 15 Algorithm Update Means for a SaaS Founder](https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights): X changed three ranking weights in its public code on Dec. 15. What the commit shows, the math on a quote versus a tap, and a rule for 30 minutes a week.
 - [How Many Customers Can You Lose After a Price Increase?](https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026): At a 31% margin, a 10% raise breaks even until you lose 24.4% of jobs. Formula, a $10,000 job after AGC's 11.5% input jump, and what to track.
@@ -52,6 +53,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Devis non signé : l'artisan a-t-il le droit de rappeler le client depuis le 11 août 2026 ?](https://www.margebrief.com/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026): Depuis le 11 août 2026, démarcher par téléphone exige un consentement. Ce que l'artisan peut faire pour relancer un devis, les créneaux, les preuves et les sanctions.
 - [Location au ski : janvier réservé à 35 % entre particuliers](https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier): Ski 2027 : les meublés loués entre particuliers sont réservés à 35 % en janvier, contre 60 % en agence. Semaine par semaine, où baisser le prix et où le tenir.
 - [Faut-il poster sur Threads quand on édite un SaaS B2B ?](https://www.margebrief.com/fr/threads-saas-b2b-france-algorithme-meta-7-decembre-2026): Meta a détaillé le 7 décembre comment Threads recommande les posts. Ce que dit le texte, 3,15 millions de comptes en France, un test de 6 semaines.
 - [Que reste-t-il à un artisan en micro après ses frais ?](https://www.margebrief.com/fr/artisan-micro-entreprise-net-apres-frais-cotisations-impot-2027): Artisan en micro : 21,2 % de cotisations sur le CA et 50 % d'abattement. À 50 000 € et 60 % de frais, il reste 7 926 €. Calcul pour 9 cas et barème 2027.

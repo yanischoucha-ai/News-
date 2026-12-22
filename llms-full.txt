@@ -4,6 +4,188 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Housecall Pro After the 50% Promo: What Month 4 Costs and the Jobs That Cover It
+
+URL: https://www.margebrief.com/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026
+Language: en
+Published: 2026-12-22
+Updated: 2026-12-22
+Publisher: Marge Brief
+
+The short version Housecall Pro's pricing page shows 50% off for 3 months, then Essentials goes from $94.50 to $189 a month, and Max annual billing can cost more than monthly with the promo. Card processing starts at 2.59% and CSR AI, the call-answering add-on, has no published price. At $250 margin per job, Essentials pays for itself with 0.76 extra jobs a month or about 5.4 hours of saved work at $35 an hour.
+
+Housecall Pro's pricing page shows Essentials at $94.50 a month under a "Last chance: 50% off 3 months" banner. The same card shows $189 struck through. In month 4 the bill doubles, and the page we read on December 22, 2026 states no end date for the offer (the page's own modified date is November 11, 2026).
+
+## The bill that doubles in month four
+
+All prices below come from housecallpro.com/pricing (https://www.housecallpro.com/pricing/), in US dollars and excluding sales tax. Basic is $79 a month on monthly billing or $59 billed annually, with 1 user. Essentials is $189 or $149, with 5 users. Max is $329 or $299, with 8 users and "$35/mo per additional user". Capterra (https://www.capterra.com/p/140363/HouseCall-Pro/pricing/) lists the same three monthly figures, and the price tracker PricingSaaS (https://pricingsaas.com/companies/housecallpro) tracked zero price changes from February 26 to its last price capture on June 12. We found no list-price change dated in the last 60 days. What is dated is the promotion: the page was modified November 11, and the offer is on it today.
+
+Year-one arithmetic on monthly billing, if the half price applies to the monthly list price as the struck-through figures suggest:
+
+| Plan | Months 1 to 3 | Month 4 on | 12 months, monthly billing | 12 months, annual billing |
+
+| Basic | $39.50 | $79 | $829.50 | $708 |
+
+| Essentials | $94.50 | $189 | $1,984.50 | $1,788 |
+
+| Max | $164.50 | $329 | $3,454.50 | $3,588 |
+
+Two readings fall out of it. Basic and Essentials are cheaper over the year on annual billing, by $121.50 and $196.50. Max flips: monthly billing with the promo comes out $133.50 below the annual price in year one, even though month 4 onward costs $329 against $299. The page does not say whether the promo stacks with annual billing, so ask.
+
+## Two pages, two numbers for the same promise
+
+The pricing page claims "Save 8+ hours per week". The AI Team page (https://www.housecallpro.com/features/ai-team/) claims "10+" hours saved per week. Both claims sit under a footnote that reads "Data based on average monthly revenue generated through Housecall Pro after the first year of using the platform". That footnote describes revenue, not hours, and neither page gives a sample size or a method. The two pages also disagree on audience size ("200,000+ Pros" against "250K+"). A vendor average across users who stayed a year is a survivor figure. Use it as an upper bound, not a forecast.
+
+## Card fees scale with revenue, the subscription does not
+
+The pricing page says card processing starts "as low as 2.59%" and that "A 1% fee is applied to bank payments". It gives no rate per plan. At the floor rate, every $10,000 of card payments costs $259, and every $10,000 paid by bank transfer costs $100. A shop collecting $20,000 a month by card pays $518 in processing, which is more than twice the Essentials subscription.
+
+That is not an extra cost by itself, since you pay someone to process cards today. The test is the difference: take your current effective rate from last month's processor statement, subtract the quoted rate, and multiply by monthly card volume. If the quote is a rate you cannot see until you sign up, the subscription comparison above is incomplete.
+
+## The add-on with no price
+
+The page lists "AI team members to automate your work" in every plan. The AI Team overview (https://help.housecallpro.com/en/articles/9311875) (dated July 22, 2026) says all members are free "except for CSR AI, which is an optional add-on that provides a 24/7 call answering service". The CSR AI article (https://help.housecallpro.com/en/articles/9740104-csr-ai-overview) (July 9, 2026) gives no monthly fee, no per-call or per-minute rate, no included volume and no overage. It describes setup as a call-forwarding number supplied by Housecall Pro, says that number "should not be used in any marketing or advertising for your business", and lists booking as "(coming soon)", with texts, Spanish and job-inbox integration as future items. The AI Team page adds "CSR AI sold separately".
+
+So the one feature aimed at missed calls is the one without a published price. The break-even is still computable once you have a quote: rescued calls needed per month = add-on price / (close rate x gross margin per job). With a 40% close rate and $250 margin per job (examples, replace with yours), each rescued call is worth $100 in expected margin. A $100 add-on needs 1 rescued call a month, $200 needs 2, $300 needs 3. If you miss fewer calls than that, the add-on loses money.
+
+## How many jobs, or hours, pay for the plan
+
+Two ways to cover a subscription. Extra jobs: monthly price / gross margin per job. At $250 margin, Essentials at $189 needs 0.76 extra jobs a month, Max at $329 needs 1.32, Basic at $79 needs 0.32. Saved time: monthly price / hourly value of your time. At $35 an hour (example), Basic needs 2.3 hours a month saved, Essentials 5.4, Max 9.4. Essentials breaks even at about 1.25 hours a week of billing, scheduling and chasing invoices you stop doing by hand.
+
+The hours test is the honest one for a one-truck shop. If you do not spend 5 hours a month on paperwork that the software removes, Essentials loses to a spreadsheet and your phone. If you run 3 or more techs, the dispatch and invoicing time you save passes that bar fast, and the 5 included users on Essentials matter more than the AI features.
+
+## If all you need is to stop losing the first call
+
+The software bundle is not the only way to answer that. A plain website with a tap-to-call button and a short booking form handles the same first contact for a fixed cost. You can build it yourself, hire a freelancer, or use a digital agency that builds small-business websites (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026&utm_content=small-business-websites). AlturaCom, the agency behind that link, also publishes Marge Brief, and its site is currently in French. It offers a free quote through its contact form.
+
+## Questions to put in writing before the trial ends
+
+- What is the exact date the 50% offer ends, and does a signup during the 14-day free trial start the 3 months at signup or at the first charge?
+
+- Does the offer apply to annual billing, and what is the total I pay in 12 months?
+
+- What is my card rate and my bank-payment rate on my own volume, not "as low as"?
+
+- What does CSR AI cost per month, what call volume is included, and what is charged above it?
+
+- Can I cancel from the billing tab, and is the unused part of a paid annual term refundable? (The pricing page says there are no long-term contracts. The CSR AI article says to cancel that add-on from the billing tab or through support chat or phone.)
+
+Next date to watch: none is published. Until the page shows an end date, count the 3 months from the day you sign up.
+
+## Sources
+
+- Housecall Pro pricing (https://www.housecallpro.com/pricing/) — Housecall Pro (Codefied Inc.), 2026-11 (page modified Nov. 11, read Dec. 22)
+
+- AI Team Overview (https://help.housecallpro.com/en/articles/9311875) — Housecall Pro Help Center, 2026-07-22
+
+- CSR AI Overview (https://help.housecallpro.com/en/articles/9740104-csr-ai-overview) — Housecall Pro Help Center, 2026-07-09
+
+- Housecall Pro pricing and AI Team page (https://www.housecallpro.com/features/ai-team/) — Housecall Pro, 2025-10 (page modified Oct. 8, 2025)
+
+- Housecall Pro pricing (https://www.capterra.com/p/140363/HouseCall-Pro/pricing/) — Capterra, 2026-12
+
+- Housecall Pro Pricing Plans & History (https://pricingsaas.com/companies/housecallpro) — PricingSaaS, 2026-06
+
+## Questions contractors ask about the price
+
+### How much does Housecall Pro cost after the 50% off ends?
+
+On the pricing page read December 22, 2026: Basic $79, Essentials $189 and Max $329 a month on monthly billing, or $59, $149 and $299 billed annually. Max includes 8 users and adds $35 a month per extra user.
+
+### Is Housecall Pro's AI call answering included in the plan?
+
+No. The help center says the AI Team members are free except CSR AI, an optional add-on for 24/7 call answering. No price for it appears on the pricing page, the AI Team page or the CSR AI article.
+
+### What are Housecall Pro's card processing fees?
+
+The pricing page says card processing starts at 2.59% and bank payments carry a 1% fee. It does not give a rate by plan, so request your rate in writing before comparing.
+
+Housecall Procontractor software pricingfield service softwareCSR AIbreak-evensmall business
+
+Cite this article : Source: “Housecall Pro After the 50% Promo: What Month 4 Costs and the Jobs That Cover It”, Marge Brief, December 22, 2026, https://www.margebrief.com/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026
+
+---
+
+# Devis non signé : l'artisan a-t-il le droit de rappeler le client depuis le 11 août 2026 ?
+
+URL: https://www.margebrief.com/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026
+Language: fr
+Published: 2026-12-22
+Updated: 2026-12-22
+Publisher: Marge Brief
+
+Pour les pressés Depuis le 11 août 2026, le démarchage téléphonique d'un consommateur exige son consentement préalable. Un client qui a demandé à être rappelé pour un devis peut l'être sous conditions : 5 jours ouvrables, objet limité, preuve gardée 3 ans, créneaux du lundi au vendredi de 10 h à 13 h et de 14 h à 20 h. Un contrat signé après un appel irrégulier est nul, et la rénovation énergétique est le secteur le plus contrôlé.
+
+Un client a demandé un devis le lundi 21 décembre 2026, vous ne l'avez pas encore chiffré, et vous voulez l'appeler. Depuis le 11 août 2026, cet appel dépend d'un consentement que beaucoup d'artisans n'ont jamais pensé à recueillir. Le contrat signé à la suite d'un démarchage téléphonique irrégulier n'est pas valable, écrit service-public.gouv.fr (https://entreprendre.service-public.gouv.fr/actualites/A19003).
+
+## Ce qui a basculé le 11 août : l'interdit par défaut
+
+La loi du 30 juin 2025 (article 13) a inversé le régime. Avant, on pouvait appeler un particulier tant qu'il ne s'était pas inscrit sur Bloctel. Depuis le 11 août 2026, l'article L. 223-1 du Code de la consommation interdit de démarcher par téléphone un consommateur qui n'a pas exprimé préalablement son consentement. Service-public écrit que Bloctel a cessé d'exister à cette date. Le décret n° 2026-662 du 23 juillet 2026 fixe la manière de recueillir, conserver et retirer ce consentement.
+
+Le consentement doit être libre, spécifique, éclairé et univoque, donné par un acte positif : une case non pré-cochée, selon la CNIL (https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles). L'acceptation de conditions générales ne suffit pas. La demande doit nommer l'appelant, la nature des biens ou services, une durée qui ne dépasse pas un an, la possibilité de retirer l'accord à tout moment et l'accès à la preuve. Cette preuve se conserve au moins trois ans.
+
+## Le client qui a demandé un devis : une exception, avec ses conditions
+
+La CNIL écrit que les appels en réponse à une demande explicite d'information du consommateur restent autorisés « sous conditions strictes » : dans un délai de 5 jours ouvrables, et seulement pour les biens ou services pour lesquels la personne a demandé à être appelée. Un client qui remplit votre formulaire de devis en cochant « rappelez-moi » entre dans ce cadre. Un client qui a seulement laissé son numéro sans le demander, non.
+
+Une réserve de poids : Actu-juridique (https://www.actu-juridique.fr/affaires/droit-economique/reforme-du-demarchage-telephonique-mise-en-pratique-depuis-le-11-aout-2026/) (17 septembre 2026) cite l'article R. 223-4, qui reprend ces conditions (justification de la demande, appel sous cinq jours ouvrables, objet limité, conservation de la preuve trois ans), et précise que ce texte vise le secteur des économies d'énergie et de l'adaptation des logements. Elle évoque une extension possible à d'autres secteurs, sans que ce soit écrit. La CNIL annonce une FAQ commune avec la DGCCRF, « complétée » plus tard, sans date. En attendant, appliquez les conditions les plus strictes à tous vos devis.
+
+Calcul refaisable. Demande reçue le lundi 21 décembre. En comptant du lendemain, hors jour férié du vendredi 25 décembre, les jours ouvrables tombent les 22, 23, 24, 26 et 28 décembre : le cinquième est le lundi 28 décembre, jusqu'à 20 h. Le même décompte avec le 1er janvier férié repousse tout rappel d'une demande du 30 décembre. Nous avons compté ainsi, sans texte qui fixe le point de départ : un rappel dans les 2 jours ouvrés laisse la marge.
+
+## Neuf heures par jour, du lundi au vendredi
+
+La CNIL et service-public fixent les créneaux : du lundi au vendredi, de 10 h à 13 h et de 14 h à 20 h, soit 9 heures par jour et 45 heures par semaine. Rien le samedi, le dimanche ni les jours fériés, sauf si la personne a consenti expressément à être appelée à une date et une heure précises hors créneaux. Pour un artisan qui rappelle à 7 h 30 depuis son camion ou le samedi matin, c'est le premier point à corriger : un client ne peut accepter qu'un rendez-vous téléphonique précis, noté par écrit.
+
+Un client qui vous a déjà appelé et laissé un message vocal vous demande de le rappeler. Aucune des pages lues ne traite le cas de l'appel manqué. Il relève à notre lecture de la demande explicite d'information, avec le même délai de 5 jours ouvrables ; gardez la trace de l'appel entrant et du message.
+
+## Rénovation énergétique : l'appel sortant à un inconnu est totalement interdit
+
+La CNIL le dit sans nuance : le démarchage téléphonique est « totalement interdit » dans la rénovation énergétique, l'adaptation des logements à la perte d'autonomie et pour le compte personnel de formation. Les contrôles pèsent sur ce secteur. Le bilan 2025 de la DGCCRF, rapporté le 17 décembre 2026 par MySweetImmo (https://www.mysweetimmo.com/2026/12/17/renovation-energetique-arnaques-dgccrf-faux-rge-signatures-tablette/) (source de seconde main, la page DGCCRF n'a pas pu être lue), compte plus de 1 000 professionnels contrôlés, 34 % de manquements graves (taux non extrapolable à la profession), 172 injonctions et plus de 70 amendes administratives, principalement pour démarchage téléphonique illicite.
+
+Selon Actu-juridique, qui cite l'article L. 242-16, l'amende peut atteindre 75 000 € pour une personne physique et 375 000 € pour une société, et le contrat conclu à la suite d'un démarchage illicite est frappé de nullité. Prenons un devis de 6 000 € signé après un rappel sans consentement : c'est 6 000 € de chiffre d'affaires que le client peut faire annuler, contre une case à cocher et une ligne de tableur pour l'éviter. Sur 300 devis par an, la preuve à conserver représente 900 lignes sur trois ans.
+
+## Un formulaire de devis qui protège la relance
+
+Ajoutez au formulaire de devis, case décochée par défaut, une phrase de ce type, à adapter : « J'accepte que [nom de l'entreprise] me rappelle au [numéro] au sujet de ma demande de devis pour [nature des travaux], du lundi au vendredi entre 10 h et 13 h ou entre 14 h et 20 h. Je peux retirer mon accord à tout moment. Accord valable un an. » Conservez la date, l'heure, le numéro et le texte exact affiché, pendant trois ans.
+
+- Un contrat en cours (chantier signé, entretien, garantie) autorise les appels qui ont un rapport avec son objet, selon service-public et la CNIL. Une offre sans lien avec ce contrat demande un accord.
+
+- Le retrait du consentement peut se faire oralement : prévoyez une liste d'exclusion que vos équipes consultent avant chaque rappel.
+
+- Pour un professionnel démarché par un autre professionnel (B2B), la CNIL accepte l'intérêt légitime si l'objet est en rapport avec sa profession, avec information et droit d'opposition simple et gratuit.
+
+Ce texte informe et ne remplace pas un avis juridique. Vérifié le 22 décembre 2026 sur service-public.gouv.fr et cnil.fr. Prochaine date à surveiller : la FAQ CNIL et DGCCRF, annoncée sans date.
+
+## Sources
+
+- Appels commerciaux (https://entreprendre.service-public.gouv.fr/actualites/A19003) — Service-public.gouv.fr (DILA), 2026-08-11
+
+- Prospection commerciale par téléphone (hors automate d'appel) : quelles sont les règles ? (https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles) — CNIL, 2026-06
+
+- Réforme du démarchage téléphonique : mise en pratique depuis le 11 août 2026 (https://www.actu-juridique.fr/affaires/droit-economique/reforme-du-demarchage-telephonique-mise-en-pratique-depuis-le-11-aout-2026/) — Actu-juridique, 2026-09-17
+
+- Rénovation énergétique : plus d'un professionnel contrôlé sur trois épinglé pour des manquements graves (https://www.mysweetimmo.com/2026/12/17/renovation-energetique-arnaques-dgccrf-faux-rge-signatures-tablette/) — MySweetImmo (bilan DGCCRF 2025), 2026-12-17
+
+## Les questions que se posent les artisans
+
+### Puis-je rappeler un client qui a laissé un message pour un devis ?
+
+La CNIL autorise les appels en réponse à une demande explicite d'information, sous conditions strictes : sous 5 jours ouvrables et uniquement pour l'objet demandé. Aucune page lue ne cite l'appel manqué ; conservez la trace de l'appel et du message.
+
+### Quels jours et heures puis-je appeler un particulier pour un devis ?
+
+Du lundi au vendredi, de 10 h à 13 h et de 14 h à 20 h, selon la CNIL et service-public. Hors de ces créneaux, un rappel suppose l'accord exprès du client pour une date et une heure précises.
+
+### Combien de temps garder la preuve du consentement ?
+
+Trois ans au moins selon la CNIL. Le consentement lui-même ne dépasse pas un an et peut être retiré à tout moment, y compris oralement selon service-public.
+
+démarchage téléphoniquedevis artisanCNILconsentementrelance de devisartisans
+
+Citer cet article : Source : « Devis non signé : l'artisan a-t-il le droit de rappeler le client depuis le 11 août 2026 ? », Marge Brief, 22 décembre 2026, https://www.margebrief.com/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026
+
+---
+
 # Location au ski : janvier réservé à 35 % entre particuliers
 
 URL: https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier

@@ -7,6 +7,14 @@
     <description>Un article par jour pour les hôtes en location courte durée, les artisans et les éditeurs de SaaS. Données sourcées, calculs refaisables.</description>
     <language>fr-FR</language>
     <item>
+      <title>Devis non signé : l'artisan a-t-il le droit de rappeler le client depuis le 11 août 2026 ?</title>
+      <link>https://www.margebrief.com/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026</link>
+      <guid isPermaLink="true">https://www.margebrief.com/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Depuis le 11 août 2026, démarcher par téléphone exige un consentement. Ce que l'artisan peut faire pour relancer un devis, les créneaux, les preuves et les sanctions.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Location au ski : janvier réservé à 35 % entre particuliers</title>
       <link>https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier</link>
       <guid isPermaLink="true">https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier</guid>
@@ -156,14 +164,6 @@
       <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
       <description>Facture électronique : rien de nouveau au 1er janvier 2027. Sans plateforme agréée, mise en demeure puis 500 € ; 50 € par facture dès sept. 2027.</description>
       <media:content url="https://www.margebrief.com/assets/img/articles/facture-electronique-micro-entreprise-artisan-sanctions-2027.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Trafic non-marque SaaS : mesurer ce que rapporte le contenu</title>
-      <link>https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026</link>
-      <guid isPermaLink="true">https://www.margebrief.com/fr/trafic-non-marque-saas-search-console-roi-contenu-2026</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
-      <description>Retirer les clics de marque change le ROI d'un blog SaaS : de 3,4 à 9,7 mois dans notre exemple. Le filtre est dans l'API Search Console depuis le 16 nov. 2026.</description>
-      <media:content url="https://www.margebrief.com/assets/img/articles/trafic-non-marque-saas-search-console-roi-contenu-2026.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
