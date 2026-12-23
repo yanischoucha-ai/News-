@@ -48,8 +48,8 @@
       out.notes.push('“Completion” means completion of the whole work of improvement; on a remodel where other trades keep working, it can come later than your last day. The tool uses your last day, the safer reading.');
       out.notes.push('If the owner records a notice of completion or cessation, your deadline drops to 60 days after it: enter its date above as soon as you learn of it.');
     } else if (st === 'TX') {
-      var raw = new Date(done.getFullYear(), done.getMonth() + 3, 15); lien = nextBiz(raw);
-      out.steps.push({ d: lien, t: 'File the lien affidavit with the county clerk (15th day of the third month after the month you finished' + (+lien !== +raw ? ', moved past a weekend or holiday' : '') + ')', law: 'Property Code 53.052, 53.003', key: true });
+      var txM = (j.res || j.home) ? 3 : 4, raw = new Date(done.getFullYear(), done.getMonth() + txM, 15); lien = nextBiz(raw);
+      out.steps.push({ d: lien, t: 'File the lien affidavit with the county clerk (15th day of the ' + (txM === 3 ? 'third' : 'fourth') + ' month after the month you finished (' + (txM === 3 ? 'residential' : 'non-residential') + ')' + (+lien !== +raw ? ', moved past a weekend or holiday' : '') + ')', law: 'Property Code 53.052, 53.003', key: true });
       base = rec || lien;
       out.steps.push({ d: addD(base, 5), t: 'Send the owner a copy of the filed affidavit (within 5 days after filing; certified mail or traceable delivery)', law: 'Property Code 53.055' });
       out.steps.push({ d: addM(lien, 12), t: 'File suit to foreclose (first anniversary of the last day to file the affidavit)', law: 'Property Code 53.158' });

@@ -19,6 +19,13 @@ Anciens sujets planifiés, retirés du planning le 30 nov. 2026. Attention (audi
 - Angi leads: is it worth it? The cost per signed job
 - Short-term rental tax guide for US hosts (1099-K, Schedule E vs C)
 
+## Priorités datées (audit du 23 déc. 2026)
+- [fr, dès la décision du Conseil constitutionnel, attendue avant le 31 déc.] Budget 2027 : relire LMNP (plafond 10 000 € / 5 000 €), loi Le Meur, micro/SASU, net artisan, taxe de séjour ; une seule mise à jour groupée.
+- [en, avant le 31 déc.] Placed-in-service 2026 : STR loophole + cost segregation, article du 1er déc. relié à l'affaire Mirch (STR material participation, 23 déc.) ; sujet « last-week checklist » possible.
+- [en] Texas mechanic's lien : délai résidentiel (3e mois) ≠ non résidentiel (4e mois), Property Code 53.052 (outil corrigé le 23 déc.) ; requête « texas lien deadline commercial » sans page dédiée.
+- [fr] Requêtes sans page (volume non mesuré) : « indice BT01 octobre 2026 », « téléservice meublé de tourisme date d'ouverture », « révision de prix devis particulier ».
+- [en] Requêtes sans page : « Rev. Proc. 2026-35 1099 threshold 2027 », « Airbnb host contract waiver after Nov. 20 ».
+
 ## Priorités datées (audit du 16 déc. 2026)
 - [fr, avant le 31 déc.] MaPrimeRénov' par geste fermée le 9 déc. : devis signé ou dossier déposé, que faire (artisans et propriétaires ; relire le décret/arrêté sur Légifrance).
 - [en, avant le 31 déc.] IRIS TCC : comment e-filer ses 1099 après le retrait de FIRE (jusqu'à 45 jours de délai).

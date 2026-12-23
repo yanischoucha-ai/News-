@@ -29,7 +29,7 @@ ${inp('due', 'Date the balance was due', '', 'date')}
 ${inp('done', 'Date you finished (last day of work or materials)', '', 'date')}
 </div>
 <div class="gp-only" data-st="CA AZ TN MA">${inp('noc', 'Date the owner recorded a notice of completion (Massachusetts: of substantial completion), if any', '', 'date')}</div>
-<label class="pr-check gp-only" data-st="OH NJ TN"><input type="checkbox" id="gp-res"> Residential (Ohio: one- or two-family dwelling or condo unit; New Jersey: residential construction contract; Tennessee: residential property)</label>
+<label class="pr-check gp-only" data-st="OH NJ TN TX"><input type="checkbox" id="gp-res"> Residential (Texas: residential construction project, deadline one month shorter; Ohio: one- or two-family dwelling or condo unit; New Jersey: residential construction contract; Tennessee: residential property)</label>
 <label class="pr-check gp-only" data-st="NY"><input type="checkbox" id="gp-single"> New York: the property is a single-family dwelling</label>
 <label class="pr-check gp-only" data-st="TX"><input type="checkbox" id="gp-home"> Texas: the property is the owner’s homestead</label>
 ${inp('rec', 'Date you recorded or filed the lien (leave empty if not yet)', '', 'date')}
@@ -78,7 +78,7 @@ const HELP = `<h2 id="rules">The deadlines the tool applies</h2>
 </ul>
 <h3>Texas</h3>
 <ul>
-<li><strong>File the lien affidavit</strong> on a residential project no later than the 15th day of the third month after the month your work was completed, terminated or abandoned (Property Code 53.052). A deadline on a Saturday, Sunday or legal holiday moves to the next business day (53.003); the tool checks weekends and federal holidays only.</li>
+<li><strong>File the lien affidavit</strong> no later than the 15th day of the <strong>fourth</strong> month after the month your work was completed, terminated or abandoned, or the <strong>third</strong> month on a residential construction project (Property Code 53.052; read at texas.public.law and FindLaw on Dec. 23, 2026, not yet on the official capitol site). A deadline on a Saturday, Sunday or legal holiday moves to the next business day (53.003); the tool checks weekends and federal holidays only.</li>
 <li><strong>Send the owner a copy</strong> no later than the fifth day after filing (53.055), in person, by certified mail or by another traceable delivery (53.003).</li>
 <li><strong>Sue to foreclose</strong> no later than the first anniversary of the last day you could file the affidavit (53.158).</li>
 <li>These rules apply to contracts entered into on or after January 1, 2022. On a homestead, the lien depends on a written contract executed before the work starts and filed with the county clerk (53.254): if you have none, talk to a lawyer before filing.</li>

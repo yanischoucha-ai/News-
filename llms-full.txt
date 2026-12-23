@@ -177,7 +177,7 @@ Cite this article : Source: “STR Material Participation: Which Hours Count in 
 URL: https://www.margebrief.com/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026
 Language: en
 Published: 2026-12-22
-Updated: 2026-12-22
+Updated: 2026-12-23
 Publisher: Marge Brief
 
 The short version Housecall Pro's pricing page shows 50% off for 3 months, then Essentials goes from $94.50 to $189 a month, and Max annual billing can cost more than monthly with the promo. Card processing starts at 2.59% and CSR AI, the call-answering add-on, has no published price. At $250 margin per job, Essentials pays for itself with 0.76 extra jobs a month or about 5.4 hours of saved work at $35 an hour.
@@ -224,7 +224,7 @@ The hours test is the honest one for a one-truck shop. If you do not spend 5 hou
 
 ## If all you need is to stop losing the first call
 
-The software bundle is not the only way to answer that. A plain website with a tap-to-call button and a short booking form handles the same first contact for a fixed cost. You can build it yourself, hire a freelancer, or use a digital agency that builds small-business websites (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026&utm_content=small-business-websites). AlturaCom, the agency behind that link, also publishes Marge Brief, and its site is currently in French. It offers a free quote through its contact form.
+The software bundle is not the only way to answer that. A plain website with a tap-to-call button and a short booking form handles the same first contact for a fixed cost. You can build it yourself or hire a freelancer.
 
 ## Questions to put in writing before the trial ends
 
@@ -821,7 +821,7 @@ Citer cet article : Source : « Que reste-t-il à un artisan en micro après ses
 URL: https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026
 Language: en
 Published: 2026-12-19
-Updated: 2026-12-19
+Updated: 2026-12-23
 Publisher: Marge Brief
 
 The short version A price increase p breaks even until you lose p divided by (margin + p) of your jobs. After materials rose 11.5%, a contractor at a 31% margin can lose 24.4% of customers at +10% and 39.2% at +20% before profit falls. If you close 40% of estimates, the floor after +10% is a 30.2% close rate.
@@ -876,7 +876,7 @@ That is also the limit of the model. It treats direct labor as a cost that disap
 
 ## If the phone goes quiet after a raise
 
-The fix for an empty calendar is more estimate requests at the new price, not a return to the old one. The cheapest sources are the ones you already control: your Google Business Profile, reviews from your last ten customers, and a page on your website for each service you want more of. If you want help with a site and local visibility, web design and local visibility for small service businesses (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=contractor-price-increase-break-even-customer-loss-2026&utm_content=web-design-local-visibility) is what AlturaCom, the company that publishes this site, sells. Whether you hire anyone or not, the sequence is the same: send new quotes at the new price, record close rates for six weeks, and compare them with the break-even line from your own margin.
+The fix for an empty calendar is more estimate requests at the new price, not a return to the old one. The cheapest sources are the ones you already control: your Google Business Profile, reviews from your last ten customers, and a page on your website for each service you want more of. Whether you hire anyone or not, the sequence is the same: send new quotes at the new price, record close rates for six weeks, and compare them with the break-even line from your own margin.
 
 Two companion pieces cover adjacent ground: markup versus margin on a job explains why a 25% markup is a 20% margin, and the hourly rate that holds margin builds the rate from overhead up. The margin that matters here is the one after materials and direct labor on your own last twenty jobs. Next data point to watch: the Bureau of Labor Statistics publishes producer prices monthly, and AGC publishes its read the same day; if diesel keeps falling, the case for a second raise in spring gets weaker.
 
@@ -921,7 +921,7 @@ Cite this article : Source: “How Many Customers Can You Lose After a Price Inc
 URL: https://www.margebrief.com/fr/mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026
 Language: fr
 Published: 2026-12-18
-Updated: 2026-12-18
+Updated: 2026-12-23
 Publisher: Marge Brief
 
 L'essentiel La CNIL dispense de consentement une mesure d'audience limitée à l'éditeur et anonyme, sans recoupement ni suivi inter-sites. Le Conseil de l'UE a arrêté son mandat sur le Digital Omnibus le 21 octobre 2026, mais le Parlement n'a pas voté : rien ne change cette semaine. Avec un bandeau accepté par 55 % des visiteurs, un coût réel de 10 € par inscription s'affiche à 18,2 €.
@@ -960,7 +960,7 @@ Un point à connaître avant de comparer : les nouvelles offres de plugins premi
 
 Trois réglages font la différence, tous tirés de la page de la CNIL. Limiter le traceur à treize mois sans prolongation automatique. Conserver les données au plus vingt-cinq mois. Ne rattacher aucune donnée de visite à un autre fichier : pas de transmission de l'identifiant du visiteur au CRM, pas de partage avec un tiers. Si vous avez besoin de relier une inscription à son origine, passez par des paramètres de campagne dans l'adresse (utm_source, utm_campaign) lus au moment de l'inscription, plutôt que par un identifiant déposé sur le navigateur.
 
-Ces paramètres servent aussi à distinguer vos publications sociales. Pour faire le point sur ce qu'on publie avant de le mesurer, une analyse gratuite de stratégie réseaux sociaux (https://mayapilot.com/?utm_source=margebrief&utm_medium=article&utm_campaign=mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026&utm_content=analyse-gratuite-strategie-reseaux-sociaux) existe pour les éditeurs de SaaS.
+Ces paramètres servent aussi à distinguer vos publications sociales.
 
 ## Notre recommandation, avec ses conditions
 
@@ -1101,7 +1101,7 @@ Cite this article : Source: “ChatGPT Traffic to a SaaS Site: What Three Studie
 URL: https://www.margebrief.com/fr/devis-2027-clause-revision-prix-artisan-index-bt01
 Language: fr
 Published: 2026-12-17
-Updated: 2026-12-17
+Updated: 2026-12-23
 Publisher: Marge Brief
 
 L'essentiel Sur un marché privé, le prix d'un devis ne change que si une clause le prévoit. Indexez-la sur un index du bâtiment (jamais sur le Smic ni l'inflation), à la hausse comme à la baisse, et limitez la validité du devis.
@@ -1142,7 +1142,7 @@ Voici les valeurs du BT01 relevées pour ce calcul (base 2010), telles que repri
 
 | Septembre 2026 | 139,1 | référence |
 
-L'index d'octobre était attendu à la mi-décembre et ne figurait pas encore sur les pages consultées le 17 décembre. Notez aussi que le BT01 global (+3,0 % de février à septembre) monte moins vite que son seul poste matériaux cité par la FFB : l'index mêle main-d'œuvre, matériel et fournitures.
+L'index d'octobre était attendu à la mi-décembre et ne figurait pas encore sur les pages consultées le 17 décembre. La page ANIL relue le 23 décembre (copie du 26 octobre) donne 139,4 pour août 2026 : le chiffre de septembre vient d'un site tiers, relisez la série Insee avant de figer une valeur dans un contrat. Notez aussi que le BT01 global (+3,0 % de février à septembre) monte moins vite que son seul poste matériaux cité par la FFB : l'index mêle main-d'œuvre, matériel et fournitures.
 
 ## La formule, avec un chantier de mai
 
@@ -1293,7 +1293,7 @@ Cite this article : Source: “Local Services Ads are moving to Google Ads: what
 URL: https://www.margebrief.com/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs
 Language: fr
 Published: 2026-12-16
-Updated: 2026-12-21
+Updated: 2026-12-23
 Publisher: Marge Brief
 
 Au 21 décembre Dans le budget 2027 adopté définitivement le 18 décembre, l'amortissement d'un meublé non professionnel au réel est limité à 2,5 % et 10 000 € par an et par foyer, ou 1,5 % et 5 000 € pour un meublé de tourisme. Les locations commencées avant 2027 ne sont plus épargnées. La loi n'est pas encore promulguée : le Conseil constitutionnel doit d'abord statuer.
@@ -1362,9 +1362,9 @@ Ce montage suppose de passer de la location meublée à la location nue à loyer
 
 - Si vous achetez, calculer la rentabilité avec le plafond et sans le report. Notre calcul du rendement net d'un meublé donne la méthode avant impôt.
 
-Deux incertitudes restent. Le texte peut encore bouger jusqu'au vote final, et l'administration n'a publié aucun commentaire, notamment sur la répartition du plafond entre plusieurs biens. Le mobilier n'est pas cité par la règle de plafond, qui vise les locaux ; faites confirmer ce point sur votre tableau. Information, pas un conseil fiscal ; textes lus le 16 décembre 2026.
+Deux incertitudes restent. Le Conseil constitutionnel peut encore censurer ou réserver des dispositions, et l'administration n'a publié aucun commentaire, notamment sur la répartition du plafond entre plusieurs biens. Le mobilier n'est pas cité par la règle de plafond, qui vise les locaux ; faites confirmer ce point sur votre tableau. Information, pas un conseil fiscal ; textes lus le 16 décembre 2026.
 
-Prochaine date à surveiller : le vote attendu le vendredi 18 décembre, puis la publication de la loi de finances au Journal officiel, attendue fin décembre. Le budget retire aussi la surtaxe régionale de 30 % sur la taxe de séjour 2027.
+Prochaine date à surveiller : la décision du Conseil constitutionnel, saisi le 20 décembre par des sénateurs de droite selon Économie Matin (attendue avant la fin de l'année), puis la publication de la loi de finances au Journal officiel. Le budget retire aussi la surtaxe régionale de 30 % sur la taxe de séjour 2027.
 
 ## Sources
 
@@ -4705,7 +4705,7 @@ Cite this article : Source: “FCC Text Opt-Out Rule: What Contractors Must Chan
 URL: https://www.margebrief.com/en/str-loophole-2026-bonus-depreciation-cost-segregation-math
 Language: en
 Published: 2026-12-01
-Updated: 2026-12-01
+Updated: 2026-12-23
 Publisher: Marge Brief
 
 In short: Yes, if guests stay 7 days or less on average, you materially participate and you have income to offset. On a $500,000 rental, a cost segregation study can add about $77,000 to $135,000 of first-year deductions in our example, partly given back as recapture when you sell.
@@ -4726,7 +4726,7 @@ The four rules behind that answer (checked December 1, 2026)
 
 Before the 2025 law, bonus depreciation was phasing down and would have been 20% for 2026, according to AirROI's July 2026 guide. The law restored 100% and made it permanent. On January 14, 2026, Treasury and the IRS issued Notice 2026-11, interim guidance taxpayers can rely on if they apply all of its rules consistently; RSM notes that proposed regulations are still to come.
 
-Two details matter for a host. First, the key date is acquisition: RSM's reading of the notice is that property under a written binding contract entered before January 20, 2025 generally does not get the 100% rate. Second, the deduction lands in the year the property is placed in service. If you close in December but the furniture, listing and photos are not ready until January, the deduction moves to 2027. That is the deadline to watch this month: 30 days.
+Two details matter for a host. First, the key date is acquisition: RSM's reading of the notice is that property under a written binding contract entered before January 20, 2025 generally does not get the 100% rate. Second, the deduction lands in the year the property is placed in service. If you close in December but the furniture, listing and photos are not ready until January, the deduction moves to 2027. That is the deadline to watch: December 31, 2026.
 
 ## Why the building itself does not qualify, and what cost segregation does
 
@@ -6290,7 +6290,7 @@ La loi Le Meur du 19 novembre 2024 se déploie par étapes, ce qui entretient la
 
 | Amendes de l'article L324-1-1 | En vigueur | Vérifier déclaration et numéro |
 
-| Téléservice national pour tous les meublés | Annoncé au 4e trimestre 2026, pas ouvert selon les pages officielles | Suivre la procédure de la commune |
+| Téléservice national pour tous les meublés | Annoncé au 1er trimestre 2027 (DGE, 26 nov. 2026), pas ouvert | Suivre la procédure de la commune |
 
 | Autorisation de changement d'usage | En vigueur dans les communes qui l'ont instaurée | La demander à part du numéro |
 
@@ -6302,7 +6302,7 @@ Le plafond de jours connaît trois exceptions : obligation professionnelle, rais
 
 ## Faut-il encore passer par la mairie pour le numéro d'enregistrement ?
 
-Oui. La page de la Direction générale des entreprises sur l'API meublés, mise à jour le 23 juillet 2026, maintient une ouverture du téléservice au 4e trimestre 2026 et renvoie d'ici là aux règles actuelles de chaque commune. Il reste cinq semaines dans ce trimestre, des informations non confirmées évoquent un glissement à 2027, et aucune date ne doit être tenue pour acquise.
+Oui. La page de la Direction générale des entreprises sur l'API meublés, mise à jour le 26 novembre 2026 (lue le 23 décembre), annonce désormais la mise en service du téléservice national au premier trimestre 2027, sans date précise, et renvoie d'ici là aux règles actuelles de chaque commune : si votre commune a instauré une procédure d'enregistrement, vous devez continuer à l'utiliser. Les loueurs ne peuvent pas s'inscrire à l'API meublés, réservée aux communes et aux plateformes. Aucune date précise n'est donnée : ne la tenez pas pour acquise.
 
 Trois conséquences pratiques. Dans une commune sans procédure d'enregistrement, les plateformes ne peuvent pas exiger un numéro : signalez-le à la plateforme. Quand le téléservice ouvrira, tous les loueurs devront obtenir un nouveau numéro, y compris ceux qui en ont un, et les anciens numéros deviendront invalides après un délai de quelques mois. Enfin, la DGE annonce que l'avis d'imposition sera probablement demandé pour une résidence principale, avec la référence et la date de l'autorisation de changement d'usage quand elle existe.
 
@@ -7040,7 +7040,7 @@ The advice fails in two cases. If your buyers are not on LinkedIn (developer too
 URL: https://www.margebrief.com/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026
 Language: fr
 Published: 2026-11-21
-Updated: 2026-11-25
+Updated: 2026-12-23
 Publisher: Marge Brief
 
 En résumé : Pour un artisan de services célibataire, la micro-entreprise laisse plus de net que la SASU tant que les frais réels restent sous 53 % (30 000 € de CA), 44 % (60 000 €) ou 36 % (83 600 €) du chiffre d'affaires. Au-delà, la SASU en dividendes gagne, mais sans protection sociale.
@@ -7079,7 +7079,7 @@ La seule comparaison honnête met le même travail dans les deux structures et c
 
 - Impôt sur les sociétés : 15 % jusqu'à 42 500 € de bénéfice, 25 % au-delà (service-public.gouv.fr, fiche vérifiée le 17 février 2026). Dividendes : prélèvement forfaitaire de 31,4 % (12,8 % d'impôt plus 18,6 % de prélèvements sociaux), taux global depuis le 1er janvier 2026 selon economie.gouv.fr.
 
-- Barème : 0 % jusqu'à 11 600 €, 11 % jusqu'à 29 579 €, 30 % jusqu'à 84 577 €, 41 % jusqu'à 181 917 €, 45 % au-delà (service-public.gouv.fr, barème applicable aux revenus 2025, utilisé ici comme référence faute de barème 2026 voté).
+- Barème : 0 % jusqu'à 11 600 €, 11 % jusqu'à 29 579 €, 30 % jusqu'à 84 577 €, 41 % jusqu'à 181 917 €, 45 % au-delà (service-public.gouv.fr, barème applicable aux revenus 2025, utilisé ici comme référence). Le budget 2027, adopté le 18 décembre 2026 mais pas encore promulgué, relève les tranches de 2,2 % (LégiFiscal, 14 décembre) : l'effet sur ces calculs est de quelques dizaines à quelques centaines d'euros.
 
 ## Que reste-t-il dans la poche à 30 000, 60 000 et 83 600 € de chiffre d'affaires ?
 
