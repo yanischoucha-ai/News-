@@ -857,5 +857,25 @@
       "fr": "Une personne casquée regarde une tablette",
       "en": "A person wearing a hard hat looking at a tablet"
     }
+  },
+  "/fr/credit-immobilier-3-66-loyer-autofinancement-meuble-2026.html": {
+    "photo": "photo-1729505305192-610539203144",
+    "page": "https://unsplash.com/photos/ZZdsJmzuerA",
+    "author": "Jakub Żerdzicki",
+    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+    "alt": {
+      "fr": "Une clé de maison tenue devant une calculatrice et des documents",
+      "en": "A house key held in front of a calculator and documents"
+    }
+  },
+  "/en/str-material-participation-hours-tax-court-mirch-2026.html": {
+    "photo": "photo-1792628953547-784aefd6dcdf",
+    "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
+    "author": "Josh Lemmon",
+    "authorUrl": "https://unsplash.com/@wolfie_website",
+    "alt": {
+      "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
+      "en": "A white two-story house with a covered front porch and lawn under a blue sky"
+    }
   }
 }
