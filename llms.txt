@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [How Long Should a Remodeling Estimate Stay Valid in 2026?](https://www.margebrief.com/en/remodeling-estimate-validity-input-costs-8-6-percent-2026): Remodeling input prices rose 8.6% in a year (NAHB, Q3 2026). What that costs on a $24,000 job, by start delay, and the estimate terms that protect your margin.
 - [STR Material Participation: Which Hours Count in Court](https://www.margebrief.com/en/str-material-participation-hours-tax-court-mirch-2026): Short-term rental material participation: the 100-hour test compares you with your cleaner, and the Tax Court rejected a log built on standard blocks of hours.
 - [Housecall Pro After the 50% Promo: What Month 4 Costs and the Jobs That Cover It](https://www.margebrief.com/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026): Housecall Pro's 50% offer lasts 3 months, then Essentials goes from $94.50 to $189. Year-one cost, card fees, CSR AI add-on and the break-even in jobs and hours.
 - [Can Airbnb hosts require a rental agreement in 2026?](https://www.margebrief.com/en/airbnb-rental-agreement-rules-hosts-2026): Mostly no for Airbnb bookings made since Nov. 20, 2026. Contracts are allowed for law, HOA or insurer rules, optional amenities, 28+ nights and Luxe.
@@ -54,6 +55,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Quel chantier refuser en 2026 : le calcul de la marge par heure](https://www.margebrief.com/fr/refuser-chantier-marge-par-heure-artisan-2026): 28 % des artisans du bâtiment voient leurs marges baisser (CAPEB, T3 2026). Le calcul de la marge par heure pour trier les chantiers à prendre ou à refuser.
 - [Un crédit à 3,66 % exige un loyer de 9 % du prix](https://www.margebrief.com/fr/credit-immobilier-3-66-loyer-autofinancement-meuble-2026): Taux moyen à 3,66 % en novembre 2026 : sur un bien à 150 000 € emprunté à 100 %, le loyer d'équilibre est de 1 141 € par mois, calcul et hypothèses à refaire.
 - [Devis non signé : l'artisan a-t-il le droit de rappeler le client depuis le 11 août 2026 ?](https://www.margebrief.com/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026): Depuis le 11 août 2026, démarcher par téléphone exige un consentement. Ce que l'artisan peut faire pour relancer un devis, les créneaux, les preuves et les sanctions.
 - [Location au ski : janvier réservé à 35 % entre particuliers](https://www.margebrief.com/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier): Ski 2027 : les meublés loués entre particuliers sont réservés à 35 % en janvier, contre 60 % en agence. Semaine par semaine, où baisser le prix et où le tenir.

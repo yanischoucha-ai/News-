@@ -4,6 +4,140 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Quel chantier refuser en 2026 : le calcul de la marge par heure
+
+URL: https://www.margebrief.com/fr/refuser-chantier-marge-par-heure-artisan-2026
+Language: fr
+Published: 2026-12-24
+Updated: 2026-12-24
+Publisher: Marge Brief
+
+Pour les pressés Au 3e trimestre 2026, 28 % des entreprises d'artisanat du bâtiment déclarent une baisse de marge (5 % une hausse), selon la note de conjoncture CAPEB. Le tri se fait avec une seule mesure : la marge brute par heure productive, comparée à votre seuil. Sur trois chantiers d'exemple, deux passent sous le seuil de 54,5 € de l'heure et doivent être rechiffrés de 18 à 24 % ou refusés.
+
+Un artisan qui a dit oui à tout depuis trois ans regarde son carnet : près de 80 jours de travail devant lui, et pourtant le compte en banque ne suit pas. La note de conjoncture CAPEB du 3e trimestre 2026 (réalisée avec Xerfi, publiée en octobre) donne l'ordre de grandeur : 28 % des entreprises déclarent une baisse de marge, 5 % une hausse, soit un solde de moins 23 points.
+
+## Un carnet à 79 jours, des marges qui fondent : ce que dit la CAPEB
+L'activité de l'artisanat du bâtiment recule de 1 % en volume sur un an au 3e trimestre 2026, après moins 0,5 % au trimestre précédent. Les carnets de commandes représentent 82 jours de travail à fin septembre pour l'ensemble des entreprises, 79 jours pour celles de dix salariés ou moins, soit 8 jours de plus qu'un an plus tôt pour l'ensemble. L'argument « je ne peux pas refuser, je n'ai rien derrière » vaut donc moins qu'on ne le croit : près de 80 jours ouvrés de chantiers déjà signés, c'est une marge de manœuvre pour trier.
+Le point le plus parlant de la note concerne les prix. Sur la même période, les coûts de l'entretien-amélioration (indice BT50) montent de 3,9 % sur un an quand les prix facturés (indice IPEA) ne montent que de 2,1 %. Et 45 % des entreprises qui ont subi une hausse de coûts ne l'ont pas répercutée dans leurs prix, 26 % ne l'ont fait que partiellement. La trésorerie suit : 30 % des entreprises la jugent détériorée contre 7 % améliorée, et 24 % ont un besoin de financement, d'un montant moyen de 25 000 euros. Les causes citées sont la baisse d'activité (50 %), le carburant (45 %) et l'allongement des délais de paiement des clients (37 %). La note ne donne ni la taille de l'échantillon ni un nombre de jours de retard : ce sont des déclarations d'entreprises, pas des comptes audités.
+
+## Votre seuil : le nombre d'euros de marge brute qu'une heure doit rapporter
+La marge en pourcentage trompe sur les chantiers à fort contenu de matériaux : 25 % de marge sur 20 000 euros dont 12 000 de fournitures rapporte moins qu'un dépannage à 70 % sur 3 000 euros. La mesure qui tranche est la marge brute par heure productive : prix HT moins matériaux et sous-traitance, divisé par les heures que vous ou vos salariés passez réellement sur le chantier (trajets compris).
+Le seuil se calcule une fois par an. Exemple à remplacer par vos chiffres : un artisan doit dégager 60 000 euros de marge brute par an pour couvrir ses frais fixes (véhicule, assurances, outillage, comptable) et se payer, avec 1 100 heures productives vendues dans l'année. 60 000 divisés par 1 100 donnent 54,5 euros de l'heure. Tout chantier qui rapporte moins que cela consomme du temps que vous ne retrouverez pas. Le calcul du taux horaire complet est détaillé dans notre article sur le tarif horaire d'un artisan en 2026.
+
+## Trois chantiers sur la même table : un dépannage, une salle de bain, un lot pour un professionnel
+Les trois chantiers ci-dessous sont des exemples chiffrés, non des cas réels. Les matériaux et la sous-traitance sont déduits du prix, les heures incluent les trajets, les calculs sont faits avec le seuil de 54,5 euros.
+
+| Chantier (exemple) | Prix HT | Heures | Matériaux et sous-traitance | Marge brute | Marge par heure | Verdict |
+| Dépannage et réparation | 3 200 € | 36 h | 700 € | 2 500 € (78 %) | 69,4 € | à prendre |
+| Salle de bain pour un particulier | 9 800 € | 140 h | 3 900 € | 5 900 € (60 %) | 42,1 € | à rechiffrer de 18 % |
+| Lot pour un client professionnel, paiement à 60-90 jours | 24 000 € | 300 h | 13 300 € | 10 700 € (45 %) | 35,7 € | à rechiffrer de 24 % ou refuser |
+Pour atteindre 54,5 euros de l'heure, la salle de bain doit passer de 9 800 à 11 536 euros HT (plus 17,7 %), et le lot professionnel de 24 000 à 29 664 euros (plus 23,6 %). Le dépannage pourrait même baisser à 2 664 euros avant d'atteindre le seuil. Les pourcentages de marge brute (60 %, 78 %, 45 %) ne départagent pas ces chantiers aussi clairement que l'heure : la salle de bain paraît meilleure que le lot professionnel, alors que la différence tient surtout aux fournitures avancées.
+
+## 45 % des coûts non répercutés : ce que cela fait à un devis de 10 000 euros
+Reprenons l'ordre de grandeur de la CAPEB. Un devis de 10 000 euros HT avec 9 000 euros de coûts directs laisse 1 000 euros de marge, soit 10 %. Si les coûts montent de 3,9 % (BT50) et que le prix n'est relevé que de 2,1 % (IPEA), le chantier facturé 10 210 euros coûte désormais 9 351 euros : la marge tombe à 859 euros, soit 8,4 %. Si la hausse avait été répercutée à l'identique (plus 3,9 %), elle serait restée à 1 039 euros, soit 10 %. L'écart, 180 euros par tranche de 10 000, paraît faible. Il représente pourtant 17 % de la marge de départ, et il se répète à chaque devis signé sans révision de prix.
+
+## Ce que coûte vraiment d'avancer les fournitures d'un client qui paie tard
+La Banque de France (bulletin n° 266 de septembre-octobre 2026, données 2025 de la base FIBEN, entreprises de la construction hors microentreprises, 23 415 entreprises) mesure un délai clients de 59,7 jours de chiffre d'affaires, contre 67,0 jours en 2017, et note que 48 % d'entre elles ont subi des retards de paiement, dont 7 % de plus de deux mois. Le bulletin précise que les délais clients et fournisseurs atteignent leur plus bas niveau depuis 2007 : le retard de paiement existe, mais il baisse. Côté logiciel de devis, le baromètre Obat (plus de 3,7 millions de factures, des utilisateurs du logiciel, donc un échantillon non représentatif de tout le secteur ; les périodes citées dans le texte ne sont pas cohérentes entre elles) donne un délai moyen de 21 jours pour un particulier, 45 jours pour un client professionnel et jusqu'à 49 jours en sous-traitance.
+Sur le lot professionnel d'exemple, l'artisan avance 13 300 euros de fournitures et de sous-traitance et attend 75 jours. À un taux de financement de 8 % par an (hypothèse d'exemple, à remplacer par le coût réel de votre découvert), l'avance coûte environ 219 euros : 0,9 % du prix. Le coût financier direct est donc secondaire. Ce qui pèse est l'immobilisation : 13 300 euros sortis de la trésorerie, sur une entreprise dont 24 % des pairs déclarent un besoin de financement moyen de 25 000 euros. Notre calcul sur la facture payée à 60 jours reprend le raisonnement pour une micro-entreprise.
+
+## La règle de tri à appliquer dès le prochain devis
+Si la marge brute par heure dépasse votre seuil, prenez le chantier. Si elle est entre 80 et 100 % du seuil et que le client est un particulier qui paie à la livraison, prenez-le seulement quand votre planning a un trou à combler dans les quinze jours. En dessous de 80 % du seuil, rechiffrez : montrez le devis à 18 ou 24 % de plus, avec les matériaux détaillés et une clause de révision si le chantier démarre dans plus de trois mois. Le refus pur et simple convient quand le client ajoute un paiement à 60 jours ou plus et que le chantier est au-dessous du seuil : les deux défauts se cumulent.
+Cette règle ne s'applique pas à un artisan dont le carnet est vide : avec un carnet bien inférieur aux 79 jours de travail qu'affichent en moyenne les entreprises de dix salariés ou moins, un chantier à 36 euros de l'heure vaut mieux qu'une camionnette à l'arrêt, tant que les heures ne sont pas prises à un meilleur chantier. Le calcul reste utile pour savoir de combien vous devez remonter votre prochain devis.
+Prochaine donnée à surveiller : la note de conjoncture CAPEB du 4e trimestre 2026, dont la date n'est pas annoncée dans les pages lues. Elle dira si la baisse des marges de 28 % des entreprises se poursuit et si la répercussion des coûts progresse.
+
+## Sources
+
+- Note de conjoncture CAPEB, 3e trimestre 2026 (CAPEB-Xerfi) (https://www.capeb.fr/www/capeb/media/document/capeb-note-3-trimestre-2026-v2.pdf) — CAPEB, octobre 2026
+
+- Artisanat du bâtiment : l'activité recule encore, le mouvement « Laissez-nous travailler » s'amplifie (https://www.capeb.fr/actualites/artisanat-du-batiment-l-activite-recule-encore-le-mouvement-laissez-nous-travailler-s-amplifie) — CAPEB, 27 octobre 2026
+
+- Bulletin de la Banque de France n° 266/5, Délais de paiement (https://www.banque-france.fr/system/files/2026-10/BDF266_5_Delais_de_paiement.pdf) — Banque de France, octobre 2026
+
+- Délais de paiement dans le BTP : le baromètre Obat 2026 (https://www.obat.fr/blog/barometre-obat-delais-paiement/) — Obat, 20 novembre 2026
+
+## Questions posées par les artisans sur le tri des chantiers
+
+### Comment calculer la marge brute par heure d'un chantier ?
+
+Prenez le prix HT du devis, retirez les matériaux et la sous-traitance, puis divisez par toutes les heures passées sur le chantier, trajets compris. Un chantier à 9 800 euros HT avec 3 900 euros de fournitures et 140 heures rapporte 42,1 euros de l'heure.
+
+### Comment fixer son seuil de marge par heure ?
+
+Divisez la marge brute annuelle dont vous avez besoin (frais fixes plus votre rémunération) par vos heures productives vendues. Avec 60 000 euros et 1 100 heures, le seuil de l'exemple est de 54,5 euros de l'heure, à remplacer par vos chiffres.
+
+### Peut-on augmenter un devis sans perdre le client ?
+
+Détaillez les fournitures, expliquez la hausse des coûts (BT50 plus 3,9 % sur un an à fin juin 2026 selon la CAPEB) et ajoutez une clause de révision si le démarrage est à plus de trois mois. Un client qui refuse une hausse de 18 % sur un chantier à 42 euros de l'heure vous évite un chantier déficitaire par rapport à votre seuil.
+
+artisanmargedevistrésorerieCAPEB
+
+Citer cet article : Source : « Quel chantier refuser en 2026 : le calcul de la marge par heure », Marge Brief, 24 décembre 2026, https://www.margebrief.com/fr/refuser-chantier-marge-par-heure-artisan-2026
+
+---
+
+# How Long Should a Remodeling Estimate Stay Valid in 2026?
+
+URL: https://www.margebrief.com/en/remodeling-estimate-validity-input-costs-8-6-percent-2026
+Language: en
+Published: 2026-12-24
+Updated: 2026-12-24
+Publisher: Marge Brief
+
+The short version NAHB's remodeling input price index rose 8.6% year over year in Q3 2026, the fastest since Q3 2022, while average hourly earnings in remodeling rose 1.4%. On a $24,000 job with $10,800 of materials and a 20% margin, materials drift costs about $75 a month, so a 90-day estimate gives away roughly $225 of a $4,800 margin. The larger exposure is a fixed price on a job that starts months after signing.
+
+A homeowner emails on December 28: "Can you honor the number from your October estimate? We're ready to go in March." The estimate said valid for 90 days, so legally you can say no. Whether you should depends on one figure NAHB published on December 21, 2026: its Remodeling Input Price Index rose 8.6% year over year in the third quarter, up from 6.7% in the second quarter, the highest reading since Q3 2022 and the twelfth consecutive quarterly rise.
+
+## Inputs up 8.6%, wages up 1.4%: what NAHB measured in Q3
+The NAHB Economics blog (Eric Lynch, December 21, 2026) reports remodeling payroll employment of 454,300 in the third quarter, down 2,700 jobs (0.6%) from a year earlier, the second straight quarter of negative year-over-year growth. Average hourly earnings in remodeling were $38.23, up 1.4% on the year and the slowest wage growth since COVID. Input costs moved the other way: the 8.6% increase compares with 6.3% for the final demand producer price index and 10.3% for new residential construction inputs over the same period. The post cites labor shortages as a continuing headwind and does not give a sample size or a backlog figure, so it is an index of prices, not a survey of how many jobs you will have in spring.
+Read that as a split. Labor is getting dearer slowly, materials quickly. The index covers inputs to remodeling as a whole, and your supplier's lumber, drywall or copper quotes can sit well above or below 8.6%. Pull your own last three invoices before using any number in this article.
+
+## What waiting costs on a $24,000 kitchen: $75 in month one, $455 by month six
+The example below is illustrative, not a real job: a $24,000 remodel with $10,800 of materials (45%), $8,000 of labor, and a 20% margin of $4,800. Materials are assumed to track the 8.6% annual rate, compounded monthly (about 0.69% a month); labor is assumed to track the 1.4% wage rate.
+
+| Delay between estimate and purchase | Materials drift | Share of the $4,800 margin |
+| 1 month | $75 | 1.6% |
+| 3 months | $225 | 4.7% |
+| 6 months | $455 | 9.5% |
+Add six months of labor drift (about $56) and the total reaches roughly $510, or 10.6% of the margin and 2.1% of the price. If materials rose a full 8.6% over the life of the job, the hit would be $929, about 19% of the margin. The gap between a 30-day and a 90-day estimate is therefore about $150 on this job. That is real money but not the main risk. The main risk is the homeowner who signs in December, starts in June, and buys the cabinets in July at a price you set in October.
+
+## Four terms that move the risk back to where it belongs
+First, validity: 30 days for jobs where materials exceed 40% of the price, 60 days otherwise. Second, a start-date clause: the price holds if work starts within 60 days of signing, after which materials are re-quoted at supplier cost plus your stated markup. Third, buy early: when the deposit covers it, order the long-lead and price-volatile items at signing. State limits on deposits before you ask for more; the legal ceiling varies by state, as covered in our guide to contractor deposit limits by state. Fourth, an escalation line: if a named material's supplier quote rises more than 5% between signing and purchase, the difference passes through at cost, supported by the supplier's two quotes. Write the percentage into the contract so it is a rule, not a negotiation.
+Whether to pass a full markup on that re-quote is a separate question. The difference between markup and margin matters here: see markup versus margin with 2026 material prices for the arithmetic, and the price increase break-even piece for how many customers you can lose before a raise stops paying.
+
+## Payment terms decide how long you carry the cost
+A price that holds for 90 days is cheaper when you are paid fast. The Intuit QuickBooks 2026 Small Business Late Payments Report (vendor-commissioned, built on quarterly surveys of about 5,000 owners and a December 2025 survey of 1,305 owners with up to 250 employees, not specific to trades) finds 59% of small businesses with invoices overdue by 30 days or more, up from 47% a year earlier, and an average of $17.7K owed to businesses with unpaid invoices. Businesses on net-30 terms were more likely to have overdue invoices (55%) than those on immediate terms (26%). The report does not say which survey each figure comes from, so treat it as a direction rather than a measurement of remodelers.
+For subcontractors the picture is harsher, with a larger caveat. Siteline, which sells billing software to commercial trade contractors, reported in August 2026 that 92% of subcontractors floated payroll in the past year, 43% wait more than 90 days for final payment and retainage, and 56% missed a mechanic's lien deadline in the past two years. The survey covers 492 construction finance and operations professionals in May 2026, with no stated sampling method or subsample for subcontractors; Contractor Magazine's September 4 article repeats the vendor's release. Residential remodelers billing homeowners work under different terms, so use these numbers for commercial subcontract work only.
+
+## When a long estimate is the right call
+A 90-day validity is defensible in two cases: the job is labor-heavy (materials under 25% of the price), or the homeowner is committing a deposit now. A quote that holds longer also wins jobs against competitors who reprice at signing, and on a $24,000 job the cost of holding is $225 a quarter. If your close rate rises by two points on 50 estimates a year, that outweighs the drift. Run it with your own average job size and volume.
+What to watch next: NAHB says it publishes quarterly labor and input-price updates between its Remodeling Market Index and Spending releases; the fourth-quarter figures are not dated in the post. If input growth keeps climbing past 8.6%, move the 30-day validity to materials-heavy jobs first.
+
+## Sources
+
+- Negative Employment Growth, High Input Costs for Remodelers During Third Quarter (https://eyeonhousing.org/2026/12/negative-employment-growth-high-input-costs-for-remodelers-during-third-quarter/) — NAHB Eye on Housing, December 21, 2026
+
+- 2026 Small Business Late Payments Report (https://quickbooks.intuit.com/r/small-business-data/small-business-late-payments-report-2026/) — Intuit QuickBooks, 2026
+
+- 92% of Subcontractors Floated Payroll Last Year, New Siteline Report Finds (https://www.siteline.com/blog/92-percent-of-subcontractors-floated-payroll-last-year-new-siteline-report-finds) — Siteline, August 13, 2026
+
+- Subcontractors are Still Financing Their Own Jobs, 2026 Survey Finds (https://www.contractormag.com/management/news/55403190/subcontractors-are-still-financing-their-own-jobs-2026-survey-finds) — Contractor Magazine, September 4, 2026
+
+## Questions about estimate terms
+
+### How long should a remodeling estimate be valid?
+
+Thirty days for jobs where materials exceed 40% of the price, 60 days otherwise, and a longer window only when the homeowner commits a deposit. On a $24,000 job with $10,800 of materials, a 90-day window gives away about $225 at an 8.6% annual drift.
+
+### Can a contractor add an escalation clause to a residential contract?
+
+Contractors commonly write one into the contract, tied to a named material and a percentage threshold such as 5% between signing and purchase. State consumer rules differ, so check yours or ask a local attorney before relying on a template.
+
+remodelingestimatesinput costscontractorsNAHB
+
+Cite this article : Source: “How Long Should a Remodeling Estimate Stay Valid in 2026?”, Marge Brief, December 24, 2026, https://www.margebrief.com/en/remodeling-estimate-validity-input-costs-8-6-percent-2026
+
+---
+
 # Un crédit à 3,66 % exige un loyer de 9 % du prix
 
 URL: https://www.margebrief.com/fr/credit-immobilier-3-66-loyer-autofinancement-meuble-2026

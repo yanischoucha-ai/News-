@@ -877,5 +877,25 @@
       "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
       "en": "A white two-story house with a covered front porch and lawn under a blue sky"
     }
+  },
+  "/fr/refuser-chantier-marge-par-heure-artisan-2026.html": {
+    "photo": "photo-1584622650111-993a426fbf0a",
+    "page": "https://unsplash.com/photos/g51F6-WYzyU",
+    "author": "Lotus Design N Print",
+    "authorUrl": "https://unsplash.com/@lotusdnp",
+    "alt": {
+      "fr": "Salle de bain moderne avec douche et meuble vasque gris",
+      "en": "Modern bathroom with a shower and a grey vanity"
+    }
+  },
+  "/en/remodeling-estimate-validity-input-costs-8-6-percent-2026.html": {
+    "photo": "photo-1618832515490-e181c4794a45",
+    "page": "https://unsplash.com/photos/UqNEbyRQ660",
+    "author": "immo RENOVATION",
+    "authorUrl": "https://unsplash.com/@immorenovation",
+    "alt": {
+      "fr": "Cuisine en rénovation dont les meubles blancs sont recouverts de plastique et de papier kraft",
+      "en": "A kitchen under renovation with white cabinets covered in plastic and brown paper"
+    }
   }
 }
