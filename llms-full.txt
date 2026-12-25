@@ -4,6 +4,84 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# L’ANTS refuse votre fichier de plus de 1 Mo ? Comment faire passer la carte grise d’un utilitaire
+
+URL: https://www.margebrief.com/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan
+Language: fr
+Published: 2026-12-26
+Updated: 2026-12-26
+Publisher: Marge Brief
+
+Pour les pressés : Pour une carte grise, l’ANTS (France Titres) accepte des fichiers PDF, PNG ou JPEG de 1 Mo au plus, avec un nom de moins de 80 caractères et sans accent. Réduisez le scan à 0,95 Mo ou refaites-le à 150 points par pouce, vérifiez que les numéros restent lisibles, puis renvoyez-le. Vous avez un mois après l’achat du véhicule.
+
+« 2 heures de temps perdu ! » L’usager qui écrit cela sur Services Publics +, le site d’avis de l’administration, voulait envoyer deux papiers à l’ANTS : l’ancienne carte grise et le certificat de cession. Chaque fois, le même refus, en PDF comme en JPEG : le fichier dépassait 1 Mo. Des témoignages comme le sien, on en trouve de 2021 à 2026. La limite, elle, n’a pas bougé.
+
+Pour un artisan qui vient d’acheter un fourgon, l’affaire est plus gênante que pour un particulier. Le délai d’un mois court depuis la date de la vente, et un utilitaire arrêté coûte des chantiers.
+
+## 1 Mo par document, et ce n’est pas le seul motif de refus
+
+France Titres, le nouveau nom de l’ANTS, a rappelé ses conditions dans une réponse publiée le 17 février 2026 : un fichier PDF, PNG ou JPEG, 1 Mo au plus par document, un nom de moins de 80 caractères, sans accent ni signe comme &, % ou #. Pour le permis de conduire, la limite monte à 11 Mo. Beaucoup de blocages viennent de l’un de ces points, et le message affiché par le site n’indique pas toujours lequel.
+
+| Ce qui bloque | Ce qu’il faut faire |
+
+| Fichier de plus de 1 Mo | Le réduire à 0,95 Mo pour garder une marge |
+
+| Photo d’iPhone au format HEIC | La convertir en JPG |
+
+| Fichier ZIP | L’ouvrir et envoyer le PDF qu’il contient |
+
+| Nom comme « Carte grise n°2 – Trafic & remorque.pdf » | Renommer en carte-grise.pdf |
+
+| Document en plusieurs photos | Les réunir dans un seul PDF, puis le réduire |
+
+Le cas du ZIP est réel. Un usager raconte avoir suivi le conseil de compresser ses scans sur un site connu. Il a récupéré une archive ZIP, que l’ANTS a refusée. Ces sites livrent souvent un ZIP quand on leur confie plusieurs fichiers d’un coup : traitez-les un par un.
+
+## Passer un scan sous la limite en gardant un texte lisible
+
+Un scanner de bureau travaille souvent en 300 points par pouce et en couleur. C’est trop pour une carte grise lue à l’écran. Un autre usager a fini par trouver seul : il a rescanné à 150 points par pouce, et c’est passé. Diviser la finesse par deux divise le nombre de pixels par quatre.
+
+Si vous n’avez plus le papier sous la main, réduisez le fichier existant :
+
+- Ouvrez notre compresseur de PDF, déjà réglé sur 0,95 Mo. C’est un outil que nous éditons, gratuit et sans compte. Le document est traité sur votre appareil et n’est pas envoyé en ligne, ce qui compte pour une pièce d’identité.
+
+- Déposez le scan et téléchargez le résultat. Un fichier d’essai de 4 pages, numérisé à 300 points par pouce, est passé de 4,01 Mo à 420 Ko.
+
+- Zoomez sur le numéro d’immatriculation, le numéro de formule et les signatures. Si vous hésitez sur un chiffre, l’agent hésitera aussi : rescannez.
+
+- Renommez le fichier, court et sans accent.
+
+Pour une photo prise au téléphone, passez par la version image, réglée sur 950 Ko. Posez le papier à plat près d’une fenêtre et cadrez serré : une table qui dépasse pèse dans le fichier autant que le texte.
+
+## Quels papiers pour l’utilitaire d’un artisan ?
+
+Service-Public liste les copies numériques à préparer pour un véhicule d’occasion déjà immatriculé en France : la demande (cerfa 13750), un justificatif de domicile de moins de 6 mois, l’ancienne carte grise barrée, datée et signée par le vendeur, le contrôle technique, et le certificat de cession (cerfa 15776) signé des deux côtés. Demandez aussi au vendeur son code de cession. Sans lui, la démarche reste possible avec le numéro de formule et la date de l’ancienne carte grise.
+
+Côté contrôle technique, une camionnette de 3,5 tonnes au plus suit la même règle qu’une voiture : au-delà de 4 ans, il doit dater de moins de 6 mois le jour de la demande.
+
+La preuve d’identité dépend de votre statut :
+
+- Entreprise individuelle, micro-entreprise comprise : une attestation d’immatriculation au registre national des entreprises (RNE), un Kbis ou la carte de la chambre des métiers, avec un justificatif de l’adresse où vous exercez. Gardez aussi votre pièce d’identité à portée de main.
+
+- Société (EURL, SARL, SASU, SAS) : une attestation RNE, un Kbis ou une annonce légale, de moins de 2 ans.
+
+L’attestation RNE et le Kbis téléchargés en ligne sont des PDF légers. Envoyez-les tels quels : les imprimer pour les scanner ne fait que les alourdir.
+
+## Un mois pour agir, 135 euros en jeu
+
+La demande doit partir dans le mois qui suit l’achat. Passé ce délai, Service-Public indique, dans sa fiche sur le rachat d’un véhicule en leasing, une amende qui peut atteindre 750 €, en général une amende forfaitaire de 135 €. Une fois la demande validée, le certificat provisoire permet de rouler un mois, en France seulement.
+
+N’attendez donc pas la dernière semaine. Préparez tous les fichiers avant d’ouvrir le formulaire : un usager raconte que sa session a expiré pendant qu’il se battait avec ses pièces jointes.
+
+## Toujours refusé alors que le fichier est bon
+
+Cela arrive. Des usagers signalent des refus avec des fichiers de moins de 1 Mo, au bon format. Dans ce cas, le document n’y est peut-être pour rien. Reconnectez-vous avec FranceConnect : France Titres précise qu’un simple compte ANTS ne suffit pas pour certaines démarches, et l’un des usagers a débloqué son dossier de cette façon.
+
+Il reste ensuite deux aides gratuites : le 3400, du lundi au vendredi de 9 h à 17 h, et les espaces France Services, où un agent vous accompagne devant l’écran. Un garage habilité peut aussi s’occuper de tout, contre des frais qu’il fixe librement, en plus du prix de la carte grise. Pour un fourgon qui doit rouler lundi, le calcul peut se défendre.
+
+Les autres administrations ont chacune leur plafond. France Travail demande par exemple moins de 5 Mo par fichier. Nous tenons à jour la liste des limites relevées.
+
+---
+
 # Customer.io Flex After Essentials: What 5,000 Profiles Cost in 2026
 
 URL: https://www.margebrief.com/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026

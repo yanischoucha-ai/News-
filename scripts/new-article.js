@@ -202,7 +202,7 @@ function main() {
     const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
     if (!/^\d{4}-\d{2}-\d{2}$/.test(a.date) || a.date > today) fail([`date invalide ou future : ${a.date} (aujourd'hui : ${today})`]);
     if (src.includes(slugStr) || fs.existsSync(path.join(ROOT, a.lang, `${a.slug}.html`))) fail([`le slug ${a.lang}/${a.slug} existe déjà (utiliser "replace": true pour une mise à jour)`]);
-    const same = lines.some((l) => l.includes(`date: "${a.date}"`) && l.includes(`lang: "${a.lang}"`));
+    const same = lines.some((l) => l.includes(`date: "${a.date}"`) && l.includes(`lang: "${a.lang}"`) && !/extra: true/.test(l)); // un article hors série ne bloque pas celui du jour
     if (same && !a.extra) fail([`un article ${a.lang} est déjà publié le ${a.date} (ajouter "extra": true seulement pour une actualité majeure)`]);
     const end = lines.findIndex((l, i) => i > lines.findIndex((x) => x.includes('const SCHEDULE = [')) && /^\s*\];/.test(l));
     if (end < 0) fail(['tableau SCHEDULE introuvable']);
@@ -222,7 +222,7 @@ function main() {
   fs.writeFileSync(outPath, render(a, words, cat));
 
   const mins = Math.max(1, Math.round(words / 220));
-  lines[idx] = `    { date: ${JSON.stringify(a.date)}, title: ${JSON.stringify(a.title)}, lang: ${JSON.stringify(a.lang)}, slug: ${JSON.stringify(`/${a.lang}/${a.slug}.html`)}, tag: ${JSON.stringify(a.tagLabel || tag || CATS.find((c) => c.id === cat)[a.lang].name)}, cat: ${JSON.stringify(cat)}, min: ${mins}, desc: ${JSON.stringify(a.desc)} },`;
+  lines[idx] = `    { date: ${JSON.stringify(a.date)}, title: ${JSON.stringify(a.title)}, lang: ${JSON.stringify(a.lang)}, slug: ${JSON.stringify(`/${a.lang}/${a.slug}.html`)}, tag: ${JSON.stringify(a.tagLabel || tag || CATS.find((c) => c.id === cat)[a.lang].name)}, cat: ${JSON.stringify(cat)}, min: ${mins}, desc: ${JSON.stringify(a.desc)}${a.extra ? ', extra: true' : ''} },`;
   fs.writeFileSync(clockPath, lines.join('\n'));
   console.log(`✅ ${a.lang}/${a.slug}.html (${words} mots, ${mins} min) — SCHEDULE mis à jour`);
 }

@@ -1,6 +1,7 @@
 // Editorial-to-tool links. Each association must solve a concrete question raised by the article.
 // An omitted article receives no automatic tool box. Review new articles before adding them here.
 const ARTICLE_TOOL = {
+  'fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan': 'pdfcomp',
   'fr/avis-google-artisan-combien-en-faut-il-regles-2026': 'qr',
   'en/contractor-google-reviews-2026-rating-math-policy': 'qr',
   'fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026': 'artisans',
