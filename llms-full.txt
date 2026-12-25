@@ -4396,42 +4396,6 @@ Google ne publie ni le poids exact des avis dans le classement local, ni la part
 
 La décision à prendre, elle, est simple. Si votre note est sous celle de vos trois concurrents directs ou si votre dernier avis a plus de trois mois, mettez en place le SMS de fin de chantier dès lundi et répondez aux avis en attente. Si votre note dépasse 4,6 avec des avis réguliers, le temps passé sur les avis rapporte moins que celui passé à décrocher le téléphone et à rappeler les devis non signés.
 
-## Sources
-
-- Contenus interdits et soumis à des restrictions (https://support.google.com/business/answer/7400114?hl=fr) — Aide Fiche d'établissement Google, lu le 2026-12-03
-
-- Avis en ligne : attention aux faux commentaires ! (https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/avis-en-ligne-attention-aux-faux-commentaires) — DGCCRF, ministère de l'Économie, 2024-03
-
-- Le nombre d'avis clients explose sur les fiches d'établissements de Google (étude Geolid) (https://www.journaldunet.com/seo/1547275-etude-le-nombre-d-avis-clients-explose-sur-les-fiches-d-etablissements-de-google/) — Journal du Net, 2026-01
-
-- Google vient d'interdire ces contenus sur vos fiches (https://www.guest-suite.com/blog/google-business-profile-contenus-interdits) — Guest Suite, 2026-10
-
-- Google vient de cacher vos avis à une partie de vos clients (https://www.guest-suite.com/blog/google-maps-avis-connexion-obligatoire) — Guest Suite, 2026-10
-
-- Google Maps is now asking users if businesses paid for their reviews (https://ppc.land/google-maps-is-now-asking-users-if-businesses-paid-for-their-reviews/) — PPC Land, 2026-06
-
-## Questions fréquentes
-
-### Combien d'avis Google faut-il pour un artisan ?
-
-Il n'existe pas de seuil officiel. Le bon repère est la fiche de vos trois concurrents directs dans votre commune ; l'étude Geolid de janvier 2026 montre surtout que la régularité compte plus que le volume, mieux vaut quelques avis chaque mois qu'une rafale une fois par an.
-
-### Combien d'avis 5 étoiles pour passer de 4,4 à 4,6 ?
-
-Avec 38 avis à 4,4, il faut 19 avis à 5 étoiles pour atteindre 4,6. La formule : (note visée × avis actuels − note actuelle × avis actuels) ÷ (5 − note visée), arrondie au supérieur.
-
-### Peut-on offrir une remise contre un avis Google ?
-
-Non. Google interdit tout avantage (remise, cadeau, service gratuit) contre un avis et peut supprimer les avis concernés, même anciens. En France, un faux avis est une pratique commerciale trompeuse punie jusqu'à 2 ans de prison et 300 000 € d'amende.
-
-### Faut-il un compte Google pour voir les avis d'un artisan ?
-
-Depuis le 30 septembre 2026, la note et un aperçu restent visibles sans connexion, mais afficher et trier tous les avis demande d'être connecté. Les avis visibles dans l'aperçu, et vos réponses, pèsent donc davantage.
-
-avis GoogleartisansGoogle Business Profilevisibilité locale
-
-Citer cet article : Source : « Avis Google artisan : combien en faut-il et ce qui change », Marge Brief, 3 décembre 2026, https://www.margebrief.com/fr/avis-google-artisan-combien-en-faut-il-regles-2026
-
 ---
 
 # Contractor Markup vs Margin: 2026 Pricing After Cost Spikes
@@ -8154,46 +8118,6 @@ Fix the profile first if any of these is true: pending suggested edits, hours th
 Then run the review math with your own numbers. If you are under 20 reviews, getting to 20 is the first goal, because 47% in the BrightLocal panel say they won't use a business below that. If you are above 20 but under 4.5, use the formula. If you have both rating and count but nothing in the last three months, the job is cadence: one ask per completed job, every job, same day.
 
 The limit of this analysis: every consumer figure here is stated preference from a US panel, and we found no published study that measures the effect of review recency or rating on contractor bookings specifically. Track your own calls by source for 90 days before and after you change the process.
-
-## Sources
-
-- Local Consumer Review Survey 2026 (https://www.brightlocal.com/learn/local-consumer-review-survey/) — BrightLocal, 2026-02-11
-
-- Prohibited & restricted content (Maps and Business Profile) (https://support.google.com/contributionpolicy/answer/7400114?hl=en) — Google Business Profile Help, 2026-11
-
-- The Consumer Reviews and Testimonials Rule: Questions and Answers (https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) — Federal Trade Commission, 2026-11
-
-- Google Business Profile Changes: 4-Day Edits, Review Sign-In, New Rules (https://marketpros.ai/google-business-profile-changes-october-2026/) — MarketPros.AI (agency; cites Search Engine Roundtable), 2026-10-06
-
-- Google Review Guidelines 2026 Update (https://searchlabdigital.com/blog/google-review-guidelines-2026-update/) — SearchLab Digital (agency), 2026-03-31
-
-- Understand Google updates on your Business Profile (https://support.google.com/business/answer/3480441?hl=en) — Google Business Profile Help, read December 16, 2026
-
-- Google tightens Maps review policy: staff names and quotas now banned (https://ppc.land/google-tightens-maps-review-policy-staff-names-and-quotas-now-banned/) — PPC Land, 2026-04-17
-
-- Google Maps is now asking users if businesses paid for their reviews (https://ppc.land/google-maps-is-now-asking-users-if-businesses-paid-for-their-reviews/) — PPC Land, 2026-06-05
-
-## Frequently asked questions
-
-### How many Google reviews does a contractor need?
-
-In BrightLocal's 2026 survey of 1,002 US adults, 47% said they won't use a business with fewer than 20 reviews. Twenty is a floor, not a target, and 74% also say they only care about reviews written in the last three months.
-
-### Can I offer a discount for a Google review?
-
-Not on Google. Its content policy bars merchants from offering incentives such as payment, discounts or free goods or services for reviews. The FTC rule is narrower and allows incentives that are not conditioned on a particular sentiment, but Google's stricter rule is the one that gets reviews removed.
-
-### Can I ask customers to mention a technician by name in a review?
-
-No. Google's policy says merchants should not request that specific content be included, and gives asking for reviews that identify a staff member as an example. It also lists asking staff to solicit a certain number of reviews.
-
-### How many 5-star reviews does it take to raise a 4.3 average to 4.5?
-
-With 40 existing reviews, 16 new five-star reviews. The formula is current count × (target − current average) ÷ (5 − target). At 12 jobs a month and a 20% response rate, that takes about 6.7 months.
-
-google reviewscontractorsreputationlocal seogoogle business profile
-
-Cite this article : Source: “Contractor Google Reviews in 2026: The Rating Math and What Google Now Removes”, Marge Brief, November 19, 2026, https://www.margebrief.com/en/contractor-google-reviews-2026-rating-math-policy
 
 ---
 

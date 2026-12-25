@@ -59,6 +59,7 @@
     var ok = l.filter(function (f) { return /^image\//.test(f.type) || FT.isHeic(f); }); if (!ok.length) return FT.msg(t('Choisissez des images (JPG, PNG, WebP, HEIC).', 'Choose images (JPG, PNG, WebP, HEIC).'), true);
     files = files.concat(ok).slice(0, 60); FT.$('.ft-after').hidden = false; go();
   }
+  var pk = parseFloat(new URLSearchParams(location.search).get('kb')); if (!conv && pk > 0) { FT.$('[name=mode][value=kb]').checked = true; FT.$('[name=kb]').value = pk; FT.$('.ft-kb').hidden = false; }
   FT.drop(add);
   FT.$('.ft-opts').addEventListener('input', function () { clearTimeout(timer); var kb = FT.$('.ft-kb'); if (kb) kb.hidden = FT.val('mode') !== 'kb'; timer = setTimeout(go, 450); });
   FT.$('.ft-clear').onclick = function () { run++; files = []; out = []; list.textContent = ''; all.textContent = ''; FT.progress(null); FT.msg(''); FT.$('.ft-after').hidden = true; };

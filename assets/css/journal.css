@@ -1126,3 +1126,8 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
 .ft-hub{margin:0 0 1.2rem}.ft-hub .pr-drop{min-height:7.5rem}.ft-sug{margin:.8rem 0 0;font:600 1rem/1.45 var(--sans);overflow-wrap:anywhere}.ft-sug p{margin:0}
 @media (min-width:52rem){.ft-qrw{grid-template-columns:minmax(0,1fr) 19rem}}
 @media (max-width:32rem){.ft-row{grid-template-columns:48px minmax(0,1fr)}.ft-row .ft-th{width:48px;height:48px}.ft-row .ft-acts{grid-column:1/-1}.ft-row .pr-primary{flex:1}.ft-pages{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-tool .ft-go{width:100%}}
+/* Tableaux de référence des outils fichiers */
+.ft-tw{overflow-x:auto;margin:1rem 0 1.2rem}.ft-tw table{margin:0;min-width:30rem}.ft-tw caption{caption-side:bottom;text-align:left;padding:.5rem 0 0;font:.82rem/1.4 var(--sans);color:#5c635d}
+.ft-tw thead th{font-weight:700}.ft-tool h2[id]{scroll-margin-top:7rem}
+.ft-tool>p a,.ft-tool>ul a,.ft-tool td a{color:var(--ac);text-decoration:underline;text-underline-offset:.15em}
+@media (max-width:40rem){.ft-tw table{min-width:0;display:block}.ft-tw thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ft-tw caption,.ft-tw tbody{display:block}.ft-tw tr{display:block;padding:.7rem 0;border-top:1px solid var(--border)}.ft-tw tbody th,.ft-tw td{display:block;border:0;padding:.12rem 0;text-align:left}.ft-tw tbody th{font-weight:700}.ft-tw td::before{content:attr(data-l) " : ";font:600 .82rem/1.4 var(--sans);color:#5c635d}}

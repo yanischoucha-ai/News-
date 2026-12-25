@@ -10,7 +10,7 @@
   function summary(a, b) { var h = FT.el('p', 'ft-sum'); h.appendChild(FT.el('b', '', FT.size(a) + ' → ' + FT.size(b))); if (b < a) h.appendChild(FT.el('span', 'ft-gain', '−' + FT.gain(a, b) + ' %')); return h; }
 
   if (kind === 'pdfcomp') (function () {
-    var LEV = { light: [2200, .8], std: [1500, .68], strong: [1000, .52] }, file, run = 0;
+    var LEV = { light: [2200, .8], std: [1500, .68], strong: [1000, .52], low: [750, .42] }, file, run = 0;
     /* Lignes PNG d'une image Flate (prédicteurs 10 à 15). */
     function unpng(u, w, h, n) {
       var row = w * n, o = new Uint8Array(row * h), p = 0; if (u.length < (row + 1) * h) return null;
@@ -50,11 +50,11 @@
         } catch (e) { /* image laissée telle quelle */ }
       }
     }
-    async function raster(P, data, id) {
-      var js = await FT.pdfjs(), src = await js.open(data), out = await P.PDFDocument.create();
+    async function raster(P, data, id, dpi, q) {
+      var js = await FT.pdfjs(), src = await js.open(data.slice()), out = await P.PDFDocument.create();
       try { for (var n = 1; n <= src.numPages; n++) {
-        if (id !== run) return null; FT.progress((n - 1) / src.numPages, 'Page ' + n + ' / ' + src.numPages); var p = await src.getPage(n), v = p.getViewport({ scale: 1 }), c = await FT.page(p, Math.min(110 / 72, 3000 / Math.max(v.width, v.height)));
-        var j = await out.embedJpg(await bytes(await FT.blob(c, 'image/jpeg', .55))); c.width = 0; out.addPage([v.width, v.height]).drawImage(j, { x: 0, y: 0, width: v.width, height: v.height }); p.cleanup();
+        if (id !== run) return null; FT.progress((n - 1) / src.numPages, 'Page ' + n + ' / ' + src.numPages); var p = await src.getPage(n), v = p.getViewport({ scale: 1 }), c = await FT.page(p, Math.min((dpi || 110) / 72, 3000 / Math.max(v.width, v.height)));
+        var j = await out.embedJpg(await bytes(await FT.blob(c, 'image/jpeg', q || .55))); c.width = 0; out.addPage([v.width, v.height]).drawImage(j, { x: 0, y: 0, width: v.width, height: v.height }); p.cleanup();
       } } finally { src.loadingTask.destroy(); }
       return out.save({ useObjectStreams: true });
     }
@@ -63,16 +63,28 @@
       try {
         await FT.load(LIB); var P = window.PDFLib, data = await bytes(file), doc = await P.PDFDocument.load(data, { updateMetadata: false }), o, np = doc.getPageCount();
         var signed = doc.context.enumerateIndirectObjects().some(function (e) { return e[1] instanceof P.PDFDict && e[1].has(P.PDFName.of('ByteRange')); });
-        if (L === 'max') o = await raster(P, data, id); else { await images(P, doc, LEV[L], id); if (id !== run) return; FT.progress(.93, t('Écriture du PDF…', 'Writing the PDF…')); await FT.tick(); o = await doc.save({ useObjectStreams: true, objectsPerTick: 200 }); }
+        var goal = L === 'goal' ? parseFloat(FT.val('mb')) * 1e6 : 0, asImg = L === 'max';
+        if (L === 'goal') {
+          if (!(goal > 0)) { FT.progress(null); return FT.msg(t('Indiquez un poids en Mo.', 'Enter a size in MB.'), true); }
+          if (file.size <= goal) { FT.progress(null); return FT.msg(t('Ce PDF pèse déjà ', 'This PDF is already ') + FT.size(file.size) + t(' : il passe sous la limite sans rien changer.', ': it fits under the limit as is.')); }
+          /* D'abord les images seules (texte gardé), de plus en plus fort ; les pages en image en dernier recours. */
+          var ks = ['light', 'std', 'strong', 'low'], x, best = null;
+          for (x = 0; x < ks.length; x++) { if (x) doc = await P.PDFDocument.load(data, { updateMetadata: false }); await images(P, doc, LEV[ks[x]], id); if (id !== run) return; o = await doc.save({ useObjectStreams: true, objectsPerTick: 200 }); if (!best || o.length < best.length) best = o; if (o.length <= goal) break; }
+          if (o.length > goal) { var ds = [[130, .55], [110, .48], [92, .42], [75, .36]]; for (x = 0; x < ds.length; x++) { o = await raster(P, data, id, ds[x][0], ds[x][1]); if (!o || id !== run) return; asImg = true; if (o.length <= goal) break; } if (o.length > goal && best.length <= o.length) { o = best; asImg = false; } }
+        } else if (L === 'max') o = await raster(P, data, id); else { await images(P, doc, LEV[L], id); if (id !== run) return; FT.progress(.93, t('Écriture du PDF…', 'Writing the PDF…')); await FT.tick(); o = await doc.save({ useObjectStreams: true, objectsPerTick: 200 }); }
         if (id !== run) return; FT.progress(null); var small = o.length < file.size * .98, b = new Blob([o], { type: 'application/pdf' });
         if (!small) { FT.msg(L === 'max' ? t('Ce PDF est déjà plus léger que des pages en image : gardez l’original ou choisissez un autre niveau.', 'This PDF is already lighter than page images: keep the original or pick another level.') : t('Ce PDF est déjà bien compressé : il contient surtout du texte ou des images légères. Le niveau « Maximale » peut aider pour un document scanné.', 'This PDF is already well compressed: it is mostly text or light images. The “Maximum” level can help with a scanned document.')); return; }
-        res.appendChild(summary(file.size, b.size)); res.appendChild(FT.el('p', 'calc-small', np + ' page' + (np > 1 ? 's' : '') + ' · ' + (L === 'max' ? t('pages converties en images, texte non sélectionnable', 'pages turned into images, text not selectable') : t('texte et liens conservés', 'text and links kept'))));
+        res.appendChild(summary(file.size, b.size)); res.appendChild(FT.el('p', 'calc-small', np + ' page' + (np > 1 ? 's' : '') + ' · ' + (asImg ? t('pages converties en images, texte non sélectionnable', 'pages turned into images, text not selectable') : t('texte et liens conservés', 'text and links kept'))));
+        if (goal && b.size > goal) res.appendChild(FT.el('p', 'pr-warnline', t('Impossible de descendre sous ', 'Could not get under ') + FT.size(goal) + t(' en restant lisible. Séparez le document en plusieurs fichiers avec l’outil « Fusionner des PDF ».', ' and stay readable. Split the document into several files with the “Merge PDFs” tool.')));
+        else if (goal && asImg) res.appendChild(FT.el('p', 'pr-warnline', t('Relisez le fichier avant de l’envoyer : les petits caractères ont pu perdre en netteté.', 'Check the file before you send it: small print may be less sharp.')));
         if (signed) res.appendChild(FT.el('p', 'pr-warnline', t('Ce PDF porte une signature électronique : elle n’est plus valable dans la version compressée. Gardez l’original.', 'This PDF carries a digital signature: it is no longer valid in the compressed copy. Keep the original.')));
         res.appendChild(FT.actions(b, FT.base(file.name) + '-' + t('compresse', 'compressed') + '.pdf'));
       } catch (e) { if (id === run) { FT.progress(null); fail(e); } }
     }
     FT.drop(function (l) { var f = l.filter(isPdf)[0]; if (!f) return FT.msg(t('Choisissez un fichier PDF.', 'Choose a PDF file.'), true); file = f; FT.$('.ft-after').hidden = false; FT.$('.ft-file').textContent = f.name + ' · ' + FT.size(f.size); go(); });
-    FT.$('.ft-opts').addEventListener('change', go);
+    var sync = function () { FT.$('.ft-custom').hidden = FT.val('level') !== 'goal'; }, tm, pm = parseFloat(new URLSearchParams(location.search).get('mb'));
+    if (pm > 0) { FT.$('[name=level][value=goal]').checked = true; FT.$('[name=mb]').value = pm; } sync();
+    FT.$('.ft-opts').addEventListener('input', function () { sync(); clearTimeout(tm); tm = setTimeout(go, 500); });
   })();
 
   if (kind === 'pdfjpg') (function () {
