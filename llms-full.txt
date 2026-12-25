@@ -4,6 +4,228 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Customer.io Flex After Essentials: What 5,000 Profiles Cost in 2026
+
+URL: https://www.margebrief.com/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026
+Language: en
+Published: 2026-12-25
+Updated: 2026-12-25
+Publisher: Marge Brief
+
+In short: Flex charges $0.55 per 1,000 emails, $0.02 per active profile beyond 250 and $30 for a 5,000-profile storage pack. With 6 emails per active profile a month, Flex beats the old $100 Essentials plan below about 3,200 active profiles and costs $41.50 more at 5,000. Managed deliverability and chat support are not included.
+
+## The $100 plan that disappeared on Dec. 14
+
+Until mid-December, a small SaaS that wanted behavioral email from Customer.io could buy Essentials at $100 a month. A third-party price tracker (UsagePricing) recorded on Dec. 14, 2026 that Essentials was gone from the pricing page, replaced by Flex: free to start, then pay as you go with prepaid credits. The tracker lists the old plan as $100 a month for 5,000 profiles and 1 million emails. Treat those old numbers as a secondary source: Customer.io's current page no longer shows them, and it does not say what happens to existing Essentials accounts.
+
+What the current page does show, read on Dec. 25, 2026, is a different way to be charged. Instead of a bundle, you pay for each email, each active person and each stored profile. That helps a company with 500 users and hurts one with 5,000. The arithmetic below finds the crossover.
+
+## What Flex charges, line by line
+
+- Email (transactional and marketing): $0.55 per 1,000 sends, from the first send. Webhooks are priced the same, $0.55 per 1,000 calls.
+
+- Active profiles (people who trigger events or engage this month): 250 included, then $0.02 per profile.
+
+- Stored profiles and objects (people you keep but do not message or update this month): 250 included; packs start at 5,000 for $30.
+
+- Segments: 50 included, $250 a month for unlimited. Workspaces: 2. User seats: unlimited.
+
+- AI credits: first 100,000 free, then $10 per 100,000. Agent credits: first 100,000 free, then $20 per 100,000.
+
+- In-app messages, push and Slack: included at no charge. Payment: "Buy credits as needed."
+
+Premium starts at $1,000 a month, billed yearly, and Enterprise is custom. The page's own calculator, set to 50,000 emails, 10,000 webhook calls, 20 inbox previews, 5,000 active and 5,000 stored profiles and 50 segments, returns $163.00 a month. That figure checks out: $27.50 of email, $5.50 of webhooks, $5 of previews, $95 for 4,750 active profiles beyond the free 250, and $30 for the storage pack.
+
+## The calculation: 5,000 active profiles cost more, 2,000 cost less
+
+Assumptions, all adjustable: 6 marketing and lifecycle emails per active profile per month, 5,000 stored profiles (one $30 pack), no webhooks, no inbox previews, no extra segments.
+
+| Active profiles | Emails per month | Email cost | Active-profile cost | Storage | Flex total |
+
+| 1,000 | 6,000 | $3.30 | $15.00 | $30 | $48.30 |
+
+| 2,000 | 12,000 | $6.60 | $35.00 | $30 | $71.60 |
+
+| 3,000 | 18,000 | $9.90 | $55.00 | $30 | $94.90 |
+
+| 5,000 | 30,000 | $16.50 | $95.00 | $30 | $141.50 |
+
+Setting the total equal to the old $100: 0.02 × (A − 250) + $30 + 0.55 × 6 × A ÷ 1,000 = $100 gives A ≈ 3,219 active profiles. Below that, Flex is cheaper than Essentials was; above it, it costs more, and at 5,000 active profiles the monthly bill is $41.50 higher (a 41.5 % increase over $100). The crossover moves with your sending habits: at 12 emails per active profile it drops to about 2,700.
+
+The word "active" carries the bill. The page defines it as people who trigger events or engage this month, not everyone in your database. A SaaS with 5,000 accounts where 1,800 log in and fire events pays for 1,800. Pull last month's count of distinct users with a tracked event before using any table, including this one.
+
+## What Flex leaves out
+
+The comparison table on the page marks managed deliverability and chat support as "Not included" on Flex, and both are included from Premium ($1,000 a month). Flex also limits how far back segments, triggers and reports can look and sells a data-retention add-on at $20 a month; it includes one saved report against 20 on Premium. For a team sending 30,000 emails a month, deliverability help is the line to price: if one bad week lands your onboarding emails in spam, the cost is not on the invoice.
+
+The same page offers an exit for young companies: businesses that have raised less than $10 million get 12 months of funded usage through Customer.io's Startup Program. For a seed-stage SaaS, that makes the first year free to test, and the pricing calculation above matters for month 13.
+
+## The CAN-SPAM bill does not move with the plan
+
+Whichever platform sends the message, the FTC's CAN-SPAM guide says each separate email in violation is subject to penalties of up to $53,088, that more than one party can be held responsible (the company promoting the product and the one that sent the message), and that the law "makes no exception for business-to-business email." The requirements that touch tool setup: a valid physical postal address in every commercial message, a clear way to opt out, and honoring an opt-out within 10 business days with a mechanism that keeps working for at least 30 days after sending.
+
+The practical check before you switch tools: confirm the unsubscribe link and your postal address are in the template footer, and that suppressions carry over from the old system. A migration that resends to people who opted out is the way a $100 saving becomes a violation.
+
+## The free tier you are replacing may have shrunk too
+
+If the list lives in a CRM free plan, the cost comparison may be moot. PricingSaaS reported on Oct. 23, 2026 that HubSpot cut the Free plan's marketing email allowance from 2,000 to 300 emails per month and moved Starter onto shared HubSpot Credits. That is a tracker's reading; I did not read HubSpot's own page, so check it before relying on the 300 figure.
+
+Deciding what those emails say is the harder half of the budget. If the blocker is the content calendar rather than the sending tool, a free, no-account content draft (https://mayapilot.com/en?utm_source=margebrief&utm_medium=article&utm_campaign=customer-io-flex-pricing-small-saas-cost-per-profile-2026&utm_content=free-no-account-content-draft) built from your site gives you something to react to before you pay for any sender.
+
+## Which plan to pick
+
+- Under about 3,200 active profiles and fewer than 20,000 emails a month: Flex is the cheapest way in, and free for 12 months if you qualify for the Startup Program.
+
+- Between 3,200 and 5,000 active profiles: Flex costs more than Essentials did. Price a simpler sender with a flat plan before committing, and keep Customer.io only if you use its event-triggered messaging.
+
+- You depend on inbox placement, a dedicated support chat or long reporting windows: price Premium at $1,000 a month honestly, or accept the gaps in Flex.
+
+- You are sending to a purchased or scraped list: no plan fixes that, and the CAN-SPAM exposure above applies per email.
+
+Next date to watch: none is announced on the page. Reread the pricing page the day you buy credits, since the page does not state whether prepaid credits expire.
+
+## What is still uncertain
+
+Three things: what happens to existing Essentials customers (the page is silent), whether prepaid credits expire, and how storage is priced above one 5,000-profile pack (the page says only that packs start there). Each could move the table by tens of dollars at the high end.
+
+## Sources
+
+- Pricing & Plans (https://customer.io/pricing) — Customer.io, 2026-12
+
+- Customer.io: Flex replaces Essentials (Dec. 14, 2026) (https://www.usagepricing.com/blueprint/activity/customer-io-2026-12-14-flex-replaces-essentials) — UsagePricing, 2026-12
+
+- CAN-SPAM Act: A Compliance Guide for Business (https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) — Federal Trade Commission, 2026-12
+
+- HubSpot cuts Free plan email sends from 2,000 to 300, shifts Starter onto shared credits (https://pricingsaas.com/news/article/hubspot-cuts-free-plan-email-sends-from-2-000-to-300-shifts-starter-onto-shared-credits) — PricingSaaS, 2026-10
+
+## Frequently asked questions
+
+### How much does Customer.io Flex cost for a small SaaS?
+
+It is free to start, then $0.55 per 1,000 emails, $0.02 per active profile beyond 250 included, and $30 for a 5,000-profile storage pack. With 2,000 active profiles, 12,000 emails and 5,000 stored profiles, that comes to $71.60 a month.
+
+### Is Flex cheaper than the old Essentials plan?
+
+Below roughly 3,200 active profiles at 6 emails per profile a month, yes. At 5,000 active profiles and 30,000 emails Flex costs $141.50 against the $100 a tracker recorded for Essentials, which included 5,000 profiles.
+
+### Does CAN-SPAM apply to business-to-business email?
+
+Yes. The FTC guide says the law makes no exception for business-to-business email, and each non-compliant message can carry penalties of up to $53,088. Opt-outs must be honored within 10 business days.
+
+### Is there a free year for startups at Customer.io?
+
+The pricing page says companies that raised less than $10 million get 12 months of funded usage through the Startup Program. Check the program page for eligibility details before relying on it.
+
+Customer.ioSaaS emailpricingCAN-SPAMlifecycle email
+
+Cite this article : Source: “Customer.io Flex After Essentials: What 5,000 Profiles Cost in 2026”, Marge Brief, December 25, 2026, https://www.margebrief.com/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026
+
+---
+
+# Brevo : le Starter à 7 € coûte plus cher que le Standard à 15 €
+
+URL: https://www.margebrief.com/fr/brevo-starter-standard-logo-prix-reel-saas-2026
+Language: fr
+Published: 2026-12-25
+Updated: 2026-12-25
+Publisher: Marge Brief
+
+En résumé : Starter 7 € + option sans logo 8,10 € = 15,10 € par mois, contre 15,00 € pour le Standard, qui ajoute workflows et test A/B. Sur 12 mois en annuel : 173,16 € contre 162,00 €. Les crédits prépayés (30 € les 5 000 e-mails) ne battent l'abonnement que sous environ 1 200 à 2 500 e-mails par mois.
+
+## Le Starter à 7 € devient un plan à 15,10 €
+
+Sur la page tarifs de Brevo lue ce 25 décembre 2026, le plan Starter s'affiche à 7 € par mois en facturation mensuelle, 6,33 € en annuel (remise de 10 %). Le plan Standard s'affiche à 15 € par mois, 13,50 € en annuel. Sur le papier, 8 € d'écart. Dans la pratique, un éditeur de SaaS qui veut envoyer un e-mail sans le bandeau « Envoyé par Brevo » en bas du message paie l'option « Sans logo Brevo » à 8,10 € par mois en plus du Starter. Total : 15,10 € par mois, soit 10 centimes de plus que le Standard, qui retire le logo dans son prix.
+
+Le Standard ajoute en plus l'automation multi-étapes (les workflows), le test A/B, l'envoi à l'heure optimale, le suivi des événements sur le site et une landing page. Pour un SaaS qui envoie une séquence d'accueil après l'inscription à l'essai, ce sont précisément les fonctions utiles. Le Starter, lui, propose des formulaires d'inscription avec un e-mail de suivi déclenché à l'inscription, mais pas les workflows.
+
+## Ce que la page affiche, et pourquoi la lire depuis la France
+
+La même page tarifs, ouverte avec une adresse située hors de France, affichait ses montants dans une autre devise (6 pour le Starter, 13 pour le Standard) : les chiffres de cet article viennent de la lecture avec localisation France, en euros. La page ne dit pas si ces prix sont hors taxes ou toutes taxes comprises. Un éditeur assujetti à la TVA qui la récupère raisonne en HT ; une micro-entreprise en franchise en base de TVA doit vérifier sur la première facture, car l'écart est de 20 %.
+
+Autres lignes lues sur la même page : le Starter démarre à 5 000 e-mails par mois, le Pro (499 € par mois, 449,08 € en annuel d'après les données structurées de la page) démarre à 150 000 e-mails par mois avec 10 utilisateurs, et l'offre Entreprise est sur devis. Les montants de la ligne « sans logo » et du Standard ont été relevés au volume de départ de 5 000 e-mails : au-delà, la page propose un sélecteur de volume dont je n'ai pas relevé les paliers.
+
+## Le calcul sur 3 mois et sur 12 mois
+
+Hypothèse : un SaaS B2B de 1 000 contacts qui envoie une lettre par mois et une séquence de 4 messages à 100 nouveaux inscrits par mois. Volume : 1 000 + 100 × 4 = 1 400 e-mails par mois, très en dessous du plafond de 5 000. Le volume ne décide donc de rien ici ; ce sont les fonctions et le logo qui font le prix.
+
+| Option (volume de départ) | Par mois | 3 mois | 12 mois en annuel |
+
+| Starter avec logo Brevo | 7,00 € | 21,00 € | 75,96 € (6,33 € × 12) |
+
+| Starter + « Sans logo Brevo » | 15,10 € | 45,30 € | 173,16 € ((6,33 + 8,10) × 12) |
+
+| Standard (logo retiré, workflows, A/B) | 15,00 € | 45,00 € | 162,00 € (13,50 € × 12) |
+
+Je suppose que l'option sans logo reste à 8,10 € en annuel, la page n'affichant qu'un prix pour elle. L'écart sur un an est de 11,16 € en faveur du Standard : modeste, mais il va dans le sens inverse de ce que le prix d'appel laisse croire, et il ne couvre pas la différence de fonctions.
+
+## Quand les crédits à 30 € battent l'abonnement
+
+Brevo vend aussi des crédits e-mail prépayés : 5 000 e-mails pour 30,00 € sur la page « à la carte », sans limite d'envoi quotidienne, sans le logo Brevo et sans date d'expiration. Cela fait 6 € les 1 000 e-mails, contre 3 € les 1 000 pour le Standard rempli à 5 000 e-mails (15 € ÷ 5).
+
+Le point de bascule se calcule vite. Face au Starter à 7 €, les crédits sont moins chers sous 7 ÷ 0,006 = 1 167 e-mails par mois. Face au Starter sans logo à 15,10 €, ils le sont sous 15,10 ÷ 0,006 = 2 517 e-mails par mois, et seulement si vous n'avez pas besoin des workflows. Un SaaS qui n'envoie que des annonces de produit quelques fois par an, sans automation, achète des crédits ; celui qui a une séquence d'essai prend un abonnement.
+
+## Ce qui a changé début décembre
+
+D'après le suivi de prix PricingSaaS, une promotion Black Friday (code BREVOFRIDAY2026, jusqu'à 30 % sur les plans annuels Starter et Standard) est apparue sur la page de Brevo dans la semaine du 4 décembre et avait disparu dans la capture du 6 décembre, le bandeau étant remplacé par la remise annuelle ordinaire. La page lue le 25 décembre affiche bien « -10 % » : c'est le prix de référence pour l'année qui commence, sauf nouvelle promotion. Cette source est un outil de suivi tiers, pas Brevo : elle date l'événement, la page officielle fixe les montants.
+
+Conséquence pratique : un abonnement annuel pris en décembre se facture au prix plein moins 10 %. Attendre une promo pour économiser 20 points de plus sur un montant de 162 € par an représente 32 € au mieux, et ce gain suppose une promo qu'aucune page n'annonce.
+
+## La règle : quel plan choisir, et quand ne pas suivre ce calcul
+
+- Vous envoyez une séquence d'accueil ou de relance d'essai, ou vous voulez tester des objets : prenez le Standard, pas le Starter plus l'option logo, qui coûte autant pour moins de fonctions.
+
+- Vous envoyez une lettre ou une annonce par mois, sans automation, et le logo en pied de message ne vous gêne pas : le Starter à 7 € suffit.
+
+- Vous envoyez moins de 1 200 e-mails par mois, sans automation : les crédits prépayés sont une alternative défendable, mais comparez d'abord avec le plan gratuit de la page, dont les limites ne figurent pas sur la page tarifs lue.
+
+- Vous approchez 150 000 e-mails par mois ou avez besoin de 10 utilisateurs : demandez un devis au Pro ; ce calcul ne s'applique plus.
+
+Mesurez ensuite ce que rapporte l'outil : divisez le coût mensuel par le nombre de clients payants supplémentaires que la séquence amène. Exemple d'école, à remplacer par vos chiffres : si 2 clients de plus par mois viennent de la séquence, 15 € ÷ 2 = 7,50 € d'outil par client. Si vous ne savez pas combien viennent de la séquence, mettez un lien avec paramètre de suivi dans chaque e-mail et comptez les inscriptions payantes pendant 3 mois avant de changer de plan.
+
+## Ce que le plan ne règle pas : la nature du message
+
+Le tarif ne dit rien de la base légale de vos envois. La fiche CNIL sur les communications électroniques (publiée le 10 juin 2026) rappelle que la prospection par e-mail repose, en principe, sur le consentement, avec une souplesse pour la prospection entre professionnels si le message est en lien avec l'activité de la personne, si elle est informée de l'origine de ses données et si elle peut s'opposer simplement. Les messages d'un essai gratuit tombent selon leur contenu d'un côté ou de l'autre : la distinction est détaillée dans notre article sur les e-mails d'un essai gratuit. Le choix de Brevo ne change rien à cette obligation.
+
+## Ce qui reste à vérifier avant de payer
+
+Trois points : HT ou TTC sur la facture, prix de l'option sans logo au-delà de 5 000 e-mails, limites exactes du plan gratuit. Aucune des pages lues ne les donne. Relisez la page tarifs au moment de l'achat : elle peut changer sans préavis, et un suivi tiers a déjà capté un changement de promotion en une semaine.
+
+## Sources
+
+- Tarifs Brevo (page lue avec localisation France, 25 déc. 2026) (https://www.brevo.com/fr/pricing/) — Brevo, 2026-12
+
+- Tarifs à la carte : crédits e-mail prépayés (https://www.brevo.com/fr/tarifs/a-la-carte/?selected=email) — Brevo, 2026-12
+
+- Brevo, changements de prix détectés semaine 50 (fin de la promotion Black Friday) (https://pricingsaas.com/companies/brevo/diffs/2026W50) — PricingSaaS, 2026-12
+
+- Brevo, changements de prix détectés semaine 49 (lancement de la promotion) (https://pricingsaas.com/companies/brevo/diffs/2026W49) — PricingSaaS, 2026-12
+
+- Communication électronique aux prospects et clients : quelles règles respecter ? (https://www.cnil.fr/fr/communication-electronique-quelles-regles) — CNIL, 2026-06
+
+## Questions fréquentes
+
+### Combien coûte Brevo pour un SaaS qui veut retirer le logo ?
+
+Au volume de départ de 5 000 e-mails par mois, le Starter à 7 € plus l'option « Sans logo Brevo » à 8,10 € font 15,10 € par mois. Le Standard à 15 € inclut déjà le retrait du logo, d'après la page tarifs lue le 25 décembre 2026.
+
+### Les crédits e-mail de Brevo valent-ils mieux qu'un abonnement ?
+
+Pour 5 000 e-mails, la page « à la carte » affiche 30 €, sans limite quotidienne ni date d'expiration, soit 6 € les 1 000. L'abonnement Starter à 7 € devient moins cher dès 1 167 e-mails par mois, le Starter sans logo dès 2 517.
+
+### La remise annuelle de Brevo est-elle de 10 % ou de 30 % ?
+
+La page affiche 10 % le 25 décembre 2026. Une remise allant jusqu'à 30 % (code BREVOFRIDAY2026) a été relevée par un outil de suivi tiers début décembre puis retirée dans la capture du 6 décembre.
+
+### Les prix de Brevo sont-ils hors taxes ?
+
+La page tarifs lue ne le précise pas. Vérifiez sur le récapitulatif de commande ou la première facture, l'écart étant de 20 % avec la TVA.
+
+Brevoe-mailing SaaSprixemailingStarter Standard
+
+Citer cet article : Source : « Brevo : le Starter à 7 € coûte plus cher que le Standard à 15 € », Marge Brief, 25 décembre 2026, https://www.margebrief.com/fr/brevo-starter-standard-logo-prix-reel-saas-2026
+
+---
+
 # Quel chantier refuser en 2026 : le calcul de la marge par heure
 
 URL: https://www.margebrief.com/fr/refuser-chantier-marge-par-heure-artisan-2026

@@ -897,5 +897,25 @@
       "fr": "Cuisine en rénovation dont les meubles blancs sont recouverts de plastique et de papier kraft",
       "en": "A kitchen under renovation with white cabinets covered in plastic and brown paper"
     }
+  },
+  "/fr/brevo-starter-standard-logo-prix-reel-saas-2026.html": {
+    "photo": "photo-1691992979987-3c3288aa301e",
+    "page": "https://unsplash.com/photos/XPRmFf_eiJA",
+    "author": "Tasha Kostyuk",
+    "authorUrl": "https://unsplash.com/@tashakostyuk",
+    "alt": {
+      "fr": "Une rangée de boîtes aux lettres orange et marron numérotées",
+      "en": "A row of numbered orange and brown mailboxes"
+    }
+  },
+  "/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026.html": {
+    "photo": "photo-1789534887317-196b0f3ca11a",
+    "page": "https://unsplash.com/photos/UpTHgRJsifs",
+    "author": "Genevieve Ridgway",
+    "authorUrl": "https://unsplash.com/@casinyx",
+    "alt": {
+      "fr": "Fente de boîte aux lettres en métal marquée LETTERS dans un mur de briques rouges vieillies",
+      "en": "A vintage metal mail slot labeled LETTERS embedded in a weathered red brick wall"
+    }
   }
 }
