@@ -87,5 +87,6 @@ const COMPARE = {
     en: { title: 'Free PDF welcome book vs. Touch Stay', rows: [['Price', 'Free, no limits', 'Touch Stay: free plan capped at 20 guest views per guidebook per month; Starter from $8.25 per property per month, billed annually'], ['Format', 'Printable PDF, Wi-Fi QR code', 'Online guidebook link, automated messages'], ['Account', 'None', 'Required'], ['Upsells', 'No', 'Built-in store (5% commission on the free plan)']], verdict: 'A PDF book and a Wi-Fi sign cover the basics for one or two rentals. For larger portfolios or automatic sending before each check-in, a digital guidebook like Touch Stay saves time.', src: [['https://touchstay.com/digital-guidebook', 'Touch Stay plans and limits (free plan)'], ['https://touchstay.com/guest-experience-platform?hsLang=en', 'Touch Stay: from $8.25 per property per month']] },
   },
 };
+Object.assign(STEPS, require('./file-tools').pick('steps'));
 module.exports = { NEED, STEPS, stepsFor, COMPARE };
 

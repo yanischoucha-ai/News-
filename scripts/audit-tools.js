@@ -15,6 +15,6 @@ for(const url of pages){
  for(const src of scripts)if(!fs.existsSync(path.join(root,src.slice(1))))errors.push('Missing script '+src+' in '+rel);
  if(/(welcome-book|livret-accueil)/.test(rel)&&!scripts.some(s=>s.includes('qrcode-generator')))errors.push('No QR library '+rel);
 }
-if(pages.length!==31||count.fr!==16||count.en!==15)errors.push('Tool inventory '+JSON.stringify(count));
+if(pages.length!==47||count.fr!==24||count.en!==23)errors.push('Tool inventory '+JSON.stringify(count));
 console.log(JSON.stringify({total:pages.length,count,errors},null,2));
 if(errors.length)process.exitCode=1;

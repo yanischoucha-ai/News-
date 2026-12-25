@@ -196,6 +196,9 @@ ${chip(p, 484, 194, 180, fr ? 'Coefficient' : 'Multiplier', fr ? '1,30' : '1.30�
 ${chip(p, 484, 292, 180, fr ? 'Pour 25 % de marque' : 'For a 25% margin', fr ? '133,33 €' : '$133.33', true)}`); },
 };
 
+const FTI = require('./file-tools');
+FTI.IDS.forEach((id) => { L[id] = (lang) => FTI.illus(id, lang, { p: PAL.all, T, R, panel, chip, badge, sheet, photo, frame, qr, check }); });
+
 if (require.main === module) {
   const EX = require('./extras');
   // Version téléphone : même dessin recadré sur l'élément principal (carré, chiffre plus gros à l'écran).

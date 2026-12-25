@@ -53,4 +53,5 @@ const BRIEF = {
     en: 'Markup = profit ÷ cost; margin = profit ÷ price; multiplier = price ÷ cost. A $100 cost sold at $130 is a 30% markup but a 23.08% margin. To keep a 25% margin: price = cost ÷ (1 − 0.25) = $133.33. A 50% margin needs a 100% markup.' },
 };
 const COUNTRY = { fr: { code: 'FR', name: 'France', label: 'Règles françaises, montants en euros' }, en: { code: 'US', name: 'United States', label: 'US rules, amounts in dollars' } };
+Object.assign(BRIEF, require('./file-tools').pick('brief'));
 module.exports = { BRIEF, COUNTRY };

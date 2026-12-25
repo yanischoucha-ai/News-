@@ -282,6 +282,8 @@ TOOLS.push({ id: 'concierge', cat: 'hotes', date: '2026-12-05', updated: '2026-1
       out: ['Management fee per year', 'You keep with a manager', 'You keep self-managing (costs deducted)', 'Occupancy where the manager costs you nothing'],
       how: ['Revenue with a manager = your revenue × manager occupancy ÷ your occupancy × average-nightly-rate ratio (100% = same rate).', 'Fee = rate × revenue with the manager, divided by (1 − platform fee) if the fee is charged before platform fees.', 'With a manager: revenue − fee − other yearly manager costs. Self-managing: revenue − self-management costs. Break-even: the occupancy where both amounts are equal.', 'At the same nightly rate and no extra manager costs: $40,000 at 60%, a 25% manager reaching 70% yields $46,666.67 revenue, $11,666.67 fee, $35,000 kept vs $39,600 self-managing. Break-even is 79.2%.'],
       limits: 'Estimate before income tax, HOA dues and mortgage, assumed equal in both cases. If the manager takes cleaning from your share, include it in other yearly costs. Setup costs are spread across year one only. Compare average rates and occupancy for genuinely comparable homes with the same platform fee assumptions. Break-even occupancy above 100% is unreachable.', sources: [['https://www.airdna.co/blog/how-much-do-property-managers-charge', 'AirDNA, How Much Do Property Managers Charge for Airbnbs? (updated November 13, 2026)']] } });
+const FT = require('./file-tools'); // compresser vidéo / image / PDF, fusionner, convertir, QR code (26 déc. 2026)
+TOOLS.push(...FT.tools());
 const toolsFor = (lang) => TOOLS.filter((t) => !t.langs || t.langs.includes(lang));
 const langsOf = (t) => t.langs || ['fr', 'en'];
 // Titre pour les moteurs, questions fréquentes (réponses calculées avec les valeurs d'exemple) par outil
@@ -645,11 +647,13 @@ Object.assign(NAMES, {
     en: ['markup vs margin calculator', 'margin calculator', 'markup calculator', 'markup to margin conversion', 'margin to markup chart', 'contractor markup calculator', 'gross profit margin calculator', 'selling price calculator from cost', 'price multiplier calculator', 'how much to mark up materials'],
     feat: { fr: ['Marge, taux de marge, taux de marque, coefficient', 'Prix pour garder la marge visée', 'Tableau des coefficients', 'Lien partageable'], en: ['Profit, markup, margin, multiplier', 'Price for a target margin', 'Markup-to-margin table', 'Shareable link'] } },
 });
+Object.assign(SEO, FT.faqs()); Object.assign(NAMES, FT.names());
 // Formulations des lecteurs (scripts/tool-search.js) : questions fréquentes en plus et liens produits discrets.
 const TS = require('./tool-search');
 Object.keys(TS.FAQ).forEach((id) => Object.keys(TS.FAQ[id]).forEach((l) => SEO[id][l].faq.push(...TS.FAQ[id][l])));
 Object.keys(TS.PROMO).forEach((id) => Object.keys(TS.PROMO[id]).forEach((l) => { if (!SEO[id][l].promo) SEO[id][l].promo = TS.PROMO[id][l]; }));
 const QUERIES = TS.QUERIES;
+Object.assign(QUERIES, FT.pick('q'));
 Object.keys(TS.MORE).forEach((id) => Object.keys(TS.MORE[id]).forEach((l) => {
   if (!NAMES[id] || !NAMES[id][l]) return; const seen = new Set(NAMES[id][l].map(TS.norm));
   TS.MORE[id][l].names.forEach((x) => { if (!seen.has(TS.norm(x))) { seen.add(TS.norm(x)); NAMES[id][l].push(x); } });
@@ -779,13 +783,15 @@ function withBrief(html, t, lang) {
   const G = require('./tool-geo'); const b = (G.BRIEF[t.id] || {})[lang]; if (!b) return html;
   const fr = lang === 'fr'; const d = t.updated || t.date || '2026-11-30';
   const day = new Date(d + 'T12:00:00Z').toLocaleDateString(fr ? 'fr-FR' : 'en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-  const box = `<section class="tk-brief" aria-labelledby="brief-${t.id}"><h2 id="brief-${t.id}">${fr ? 'En bref' : 'In short'}</h2><p>${b}</p><p class="tk-brief-meta">${fr ? 'Pour la France' : 'For the United States'} · ${G.COUNTRY[lang].label} · ${fr ? 'vérifié le' : 'checked'} <time datetime="${d}">${day}</time></p></section>`;
+  const box = `<section class="tk-brief" aria-labelledby="brief-${t.id}"><h2 id="brief-${t.id}">${fr ? 'En bref' : 'In short'}</h2><p>${b}</p><p class="tk-brief-meta">${t.cat === 'fichiers' ? (fr ? 'Traitement sur votre appareil' : 'Runs on your device') : `${fr ? 'Pour la France' : 'For the United States'} · ${G.COUNTRY[lang].label}`} · ${fr ? 'vérifié le' : 'checked'} <time datetime="${d}">${day}</time></p></section>`;
+  if (t.cat === 'fichiers') return html.replace('<!--brief-->', () => box); // outil d'abord, explication ensuite
   return html.replace(/(<header class="tk-head[\s\S]*?<\/header>)/, (m) => m + '\n' + box);
 }
 function toolBody0(t, lang, related = []) {
   const more = toolMore(t, lang, related);
   const ui = '<script src="/assets/js/tool-ui.js" defer></script>';
   if (t.id === 'hotes') return require('./calc-lcd').body(lang).replace(/<\/main>\s*$/, () => `${more}\n${ui}\n</main>`);
+  if (t.cat === 'fichiers') return FT.body(t, lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   if (t.id === 'photo') return require('./photo-report').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   if (t.id === 'strhours') return require('./str-hours').body().replace(/<\/main>\s*$/, () => `${more}\n</main>`);
   if (t.id === 'lien') return require('./get-paid').body(lang).replace(/<\/main>\s*$/, () => `${more}\n</main>`);

@@ -18,9 +18,12 @@ const ICON = {
   marge: '<path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/>',
   concierge: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><circle cx="12" cy="14" r="2.5"/><path d="M12 16.5V20"/>',
 };
+const FT = require('./file-tools');
+FT.IDS.forEach((id) => { ICON[id] = FT.D[id].icon; });
+ICON.fichiers = '<path d="M12 4v10M8 10l4 4 4-4"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>';
 const icon = (id, cls = 'tl-ico') => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[id] || ICON.saas}</svg></span>`;
 
-const WHO = { artisans: { fr: 'Artisans', en: 'Contractors' }, hotes: { fr: 'Hôtes', en: 'Hosts' }, saas: { fr: 'SaaS', en: 'SaaS' } };
+const WHO = { fichiers: { fr: 'Fichiers', en: 'Files' }, artisans: { fr: 'Artisans', en: 'Contractors' }, hotes: { fr: 'Hôtes', en: 'Hosts' }, saas: { fr: 'SaaS', en: 'SaaS' } };
 const META = {
   social: { who: ['saas'], fr: ['Coût réel de vos posts par mois', 'Clients payants et coût par client', 'Seuil de visites par post pour être rentable'], en: ['What your posts really cost a month', 'Paying customers and cost per customer', 'Visits per post needed to pay back'] },
   contenu: { who: ['saas'], fr: ['MRR apporté par vos articles', 'Mois où le contenu se rembourse', 'Churn et délai de référencement inclus'], en: ['MRR your articles bring', 'Month content pays back', 'Churn and ranking delay included'] },
@@ -41,6 +44,7 @@ const META = {
   saas: { who: ['saas'], fr: ['CAC et délai de récupération', 'LTV et ratio LTV / CAC', 'Avec vos propres chiffres'], en: ['CAC and payback period', 'LTV and LTV / CAC ratio', 'With your own numbers'] },
 };
 const KIND = { nuits: { fr: 'Compteur', en: 'Day counter' }, tva: { fr: 'Assistant TVA', en: 'VAT helper' }, livret: { fr: 'Générateur de PDF', en: 'PDF maker' }, photo: { fr: 'Générateur de PDF', en: 'PDF maker' }, co: { fr: 'Générateur de PDF', en: 'PDF maker' }, strhours: { fr: 'Carnet d’heures', en: 'Hours log' }, lien: { fr: 'Suivi des impayés', en: 'Deadlines + letters' }, _: { fr: 'Calculateur', en: 'Calculator' } };
+FT.IDS.forEach((id) => { const d = FT.D[id]; META[id] = { who: ['fichiers'], fr: d.fr.pts, en: d.en.pts }; KIND[id] = { fr: d.fr.kind, en: d.en.kind }; });
 const kind = (t, lang) => (KIND[t.id] || KIND._)[lang];
 const go = (t, lang) => t[lang].go || (lang === 'fr' ? 'Ouvrir le calculateur →' : 'Open the calculator →');
 const whoTags = (t, lang) => (META[t.id] ? META[t.id].who : []).map((w) => `<span class="tl-who">${WHO[w][lang]}</span>`).join('');
@@ -78,6 +82,7 @@ const IDX_FAQ = {
 };
 
 const AUD = {
+  fichiers: { fr: ['Vidéo, image et PDF', 'Compresser, convertir, assembler : le fichier reste sur votre appareil.'], en: ['Video, image and PDF', 'Compress, convert, combine: the file stays on your device.'] },
   hotes: { fr: ['Hôtes et conciergeries', 'Taxe de séjour, limite des 120 nuits, prix Airbnb et Booking, commission de conciergerie, livret d’accueil, rentabilité.'], en: ['Hosts and co-hosts', 'Welcome book, Airbnb and Vrbo fees, property manager fees, the 14-day rule, material participation, profit.'] },
   artisans: { fr: ['Artisans et entreprises de services', 'Factures impayées, avenants, taux de TVA, marge, tarif horaire, rapport photo.'], en: ['Contractors and service businesses', 'Lien deadlines, change orders, markup vs margin, hourly rate, photo reports.'] },
   saas: { fr: ['Éditeurs de SaaS', 'Coût d’acquisition, rentabilité des réseaux sociaux et du contenu, avec vos chiffres.'], en: ['SaaS founders', 'Acquisition cost, social media and content ROI, with your own numbers.'] },
@@ -102,6 +107,7 @@ const SHORT = {
   marge: { fr: ['Taux de marge et de marque', 'Coefficient, taux de marge, taux de marque et prix pour garder votre marge.'], en: ['Markup vs margin', 'Markup, margin and the price to charge to keep your target margin.'] },
   saas: { fr: ['CAC et délai de récupération', 'Coût d’acquisition, délai de récupération et ratio LTV/CAC d’un SaaS.'], en: ['CAC payback', 'Acquisition cost, payback period and LTV/CAC for a SaaS.'] },
 };
+Object.assign(SHORT, FT.pick('short'));
 const il = (t, lang) => `/assets/img/tools/il-${t.id}-${lang}.svg`;
 const ilv = (t, lang, grp, m) => `/assets/img/tools/il-${t.id}-${lang}${t.id === 'photo' && grp === 'hotes' ? '-hotes' : ''}${m}.svg`;
 const FLAG = {
@@ -122,22 +128,23 @@ function indexBody(EX, lang, esc) {
   const fr = lang === 'fr'; const all = EX.toolsFor(lang);
   // Ordre par utilité pour chaque pays : d'abord les besoins fréquents et urgents (obligations, argent dû), ensuite les calculs ponctuels.
   const ORDER = {
-    fr: { hotes: ['sejour', 'nuits', 'fees', 'concierge', 'livret', 'hotes', 'photo'], artisans: ['lien', 'co', 'tva', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
-    en: { hotes: ['livret', 'fees', 'concierge', 'nuits', 'strhours', 'hotes', 'photo'], artisans: ['lien', 'co', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
+    fr: { fichiers: FT.IDS, hotes: ['sejour', 'nuits', 'fees', 'concierge', 'livret', 'hotes', 'photo'], artisans: ['lien', 'co', 'tva', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
+    en: { fichiers: FT.IDS, hotes: ['livret', 'fees', 'concierge', 'nuits', 'strhours', 'hotes', 'photo'], artisans: ['lien', 'co', 'marge', 'tarif', 'photo', 'artisans'], saas: ['social', 'contenu', 'saas'] },
   };
   const rank = (a, id) => { const i = ORDER[lang][a].indexOf(id); return i < 0 ? 99 : i; };
   const by = (a) => all.filter((t) => (META[t.id] ? META[t.id].who : []).includes(a)).sort((x, y) => rank(a, x.id) - rank(a, y.id));
-  const groups = ['hotes', 'artisans', 'saas'].map((a) => [a, by(a)]).filter((g) => g[1].length);
+  const groups = ['fichiers', 'hotes', 'artisans', 'saas'].map((a) => [a, by(a)]).filter((g) => g[1].length);
   const seen = new Set(); let first = true;
   return `<main class="tl-page tx-page" data-f="all">
 <header class="tx-hero">
 ${country(EX, lang)}
-<h1>${fr ? 'Outils gratuits pour faire tourner votre activité' : 'Free tools to run your business'}</h1>
-<p class="tx-lead">${fr ? 'Choisissez votre métier, ouvrez un outil : un calcul avec vos chiffres ou un document PDF prêt à envoyer.' : 'Pick your trade, open a tool: a calculation with your numbers or a PDF ready to send.'}</p>
+<h1>${fr ? 'Outils gratuits pour vos fichiers et votre activité' : 'Free tools for your files and your business'}</h1>
+<p class="tx-lead">${fr ? 'Un fichier à alléger, un calcul avec vos chiffres ou un document PDF prêt à envoyer : ouvrez l’outil, c’est immédiat.' : 'Shrink a file, run a calculation with your numbers or make a PDF ready to send: open the tool and go.'}</p>
 <ul class="tl-promise">${BADGES[lang].map((b) => `<li>${b}</li>`).join('')}</ul>
 </header>
+${FT.hub(EX, lang)}
 <div class="tx-pick"><p>${fr ? 'Vous êtes :' : 'You are:'}</p>${groups.map(([a, l]) => `<button type="button" data-f="${a}" class="tx-g-${a}">${icon(a === 'artisans' ? 'tarif' : a, 'tx-ico')}<span><b>${AUD[a][lang][0]}</b><small>${l.length} ${fr ? 'outils' : 'tools'}</small></span></button>`).join('')}<button type="button" data-f="all" class="tx-pick-all">${fr ? `Voir les ${all.length} outils` : `See all ${all.length} tools`}</button></div>
-<nav class="tx-tabs" aria-label="${fr ? 'Choisir votre métier' : 'Choose your trade'}"><span>${fr ? 'Votre métier' : 'Your trade'}</span>
+<nav class="tx-tabs" aria-label="${fr ? 'Choisir votre métier' : 'Choose your trade'}"><span>${fr ? 'Afficher' : 'Show'}</span>
 <button type="button" data-f="all" aria-pressed="true">${fr ? 'Tous' : 'All'} <b>${all.length}</b></button>
 ${groups.map(([a, l]) => `<button type="button" data-f="${a}" aria-pressed="false">${icon(a === 'artisans' ? 'tarif' : a, 'tx-ico')}${WHO[a][lang]} <b>${l.length}</b></button>`).join('')}
 </nav>
@@ -149,7 +156,7 @@ ${words(EX, lang, esc)}
 <section class="tl-faq tx-faq"><h2>${fr ? 'Questions fréquentes' : 'Frequently asked questions'}</h2>${IDX_FAQ[lang].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
 <script>(function(){var K='mb-tools-aud',m=document.querySelector('.tx-page'),t=document.querySelectorAll('.tx-tabs button'),g=document.querySelectorAll('.tx-group');function set(f,save){m.setAttribute('data-f',f);t.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===f?'true':'false');});g.forEach(function(e){e.hidden=f==='pick'||(f!=='all'&&e.getAttribute('data-g')!==f);});if(save)try{localStorage.setItem(K,f);}catch(e){}}
 m.addEventListener('click',function(e){var x=e.target.closest('button[data-f]');if(!x)return;var f=x.getAttribute('data-f');set(f,true);if(!x.closest('.tx-tabs'))m.querySelector('.tx-tabs').scrollIntoView({block:'start'});});
-var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(['all','hotes','artisans','saas'].indexOf(f)!==-1)set(f,false);else set('all',false);})();</script>
+var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;try{s=localStorage.getItem(K);}catch(e){}var f=q||s;if(['all','fichiers','hotes','artisans','saas'].indexOf(f)!==-1)set(f,false);else set('all',false);})();</script>
 </main>`;
 }
 // A short human-first route to the most common jobs. Keep other synonyms in internal search,
@@ -157,6 +164,8 @@ var q=new URLSearchParams(location.search).get('${fr ? 'pour' : 'for'}'),s=null;
 function words(EX, lang, esc) {
   const fr = lang === 'fr';
   const picks = fr ? [
+    ['vidcomp', 'Alléger une vidéo pour l’envoyer'],
+    ['pdfmerge', 'Réunir plusieurs documents en un PDF'],
     ['sejour', 'Calculer la taxe de séjour'],
     ['nuits', 'Compter mes nuits Airbnb (90 ou 120 jours)'],
     ['fees', 'Trouver le bon prix après les frais Airbnb'],
@@ -166,6 +175,8 @@ function words(EX, lang, esc) {
     ['marge', 'Fixer un prix qui garde ma marge'],
     ['contenu', 'Mesurer la rentabilité de mes articles SEO'],
   ] : [
+    ['vidcomp', 'Shrink a video to send it'],
+    ['pdfmerge', 'Combine documents into one PDF'],
     ['concierge', 'Calculate Airbnb property management fees'],
     ['livret', 'Create a free Airbnb welcome book'],
     ['hotes', 'Estimate net vacation rental profit'],
@@ -188,7 +199,7 @@ function indexLd(EX, lang, DOMAIN, title) {
   ];
 }
 function homeSection(EX, lang, esc) {
-  const fr = lang === 'fr'; const [first, ...rest] = EX.toolsFor(lang); const home = fr ? '/fr/outils' : '/en/tools';
+  const fr = lang === 'fr'; const allT = EX.toolsFor(lang); const first = allT[0]; const rest = [...['vidcomp', 'imgcomp', 'pdfcomp', 'pdfmerge'].map((id) => allT.find((t) => t.id === id)), ...allT.slice(1).filter((t) => t.cat !== 'fichiers')]; const home = fr ? '/fr/outils' : '/en/tools';
   return `<section class="tl-home" id="outils"><div class="j-wrap">
 <h2 class="j-side-h"><span>${fr ? 'Outils gratuits, sans inscription' : 'Free tools, no signup'}</span><a href="${home}">${fr ? 'Tous les outils →' : 'All tools →'}</a></h2>
 ${feature(EX, first, lang, esc)}

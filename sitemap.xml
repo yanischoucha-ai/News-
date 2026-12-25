@@ -466,6 +466,150 @@
     <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-concierge-en.png</image:loc></image:image>
   </url>
   <url>
+    <loc>https://www.margebrief.com/fr/outils/compresser-video</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compresser-video"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/compress-video"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-vidcomp-fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/compress-video</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compresser-video"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/compress-video"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-vidcomp-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/compresser-image</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compresser-image"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/compress-image"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-imgcomp-fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/compress-image</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compresser-image"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/compress-image"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-imgcomp-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/compresser-pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compresser-pdf"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/compress-pdf"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-pdfcomp-fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/compress-pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/compresser-pdf"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/compress-pdf"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-pdfcomp-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/fusionner-pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/fusionner-pdf"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/merge-pdf"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-pdfmerge-fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/merge-pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/fusionner-pdf"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/merge-pdf"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-pdfmerge-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/convertir-heic-en-jpg</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/convertir-heic-en-jpg"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/heic-to-jpg"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-imgconv-fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/heic-to-jpg</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/convertir-heic-en-jpg"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/heic-to-jpg"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-imgconv-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/pdf-en-jpg</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/pdf-en-jpg"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/pdf-to-jpg"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-pdfjpg-fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/pdf-to-jpg</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/pdf-en-jpg"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/pdf-to-jpg"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-pdfjpg-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/video-en-mp3</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/video-en-mp3"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/video-to-mp3"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-vidmp3-fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/video-to-mp3</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/video-en-mp3"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/video-to-mp3"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-vidmp3-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/outils/generateur-qr-code-gratuit</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/generateur-qr-code-gratuit"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/free-qr-code-generator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-qr-fr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/tools/free-qr-code-generator</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/generateur-qr-code-gratuit"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/free-qr-code-generator"/>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-qr-en.png</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.margebrief.com/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
