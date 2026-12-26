@@ -40,7 +40,10 @@ function load() {
 }
 function redirects() {
   const v = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8')); const out = [];
-  for (const r of v.redirects || []) {
+  // Seule « / » choisit l'édition selon le navigateur ; /fr et /en restent ouvertes à tous (Google, bouton FR/EN).
+  const home = (v.redirects || []).filter((r) => r.source === '/');
+  if (home.length !== 2 || home[0].destination !== '/fr' || !home[0].has || home[1].destination !== '/en' || home.some((r) => r.permanent)) out.push('Langue : redirection de « / » modifiée (français vers /fr, tout le reste vers /en, temporaire)');
+  for (const r of (v.redirects || []).filter((x) => x.source !== '/')) {
     if (/accept-language/i.test(JSON.stringify(r.has || []))) out.push(`Langue : redirection selon le navigateur (${r.source})`);
     if ((r.source.startsWith('/fr') && r.destination.startsWith('/en')) || (r.source.startsWith('/en') && r.destination.startsWith('/fr'))) out.push(`Langue : redirection d'un pays vers l'autre (${r.source})`);
   }

@@ -196,7 +196,7 @@ const footer = (lang) => {
   const other = lang === 'fr' ? 'en' : 'fr';
   return `<footer class="site-footer">
 <div class="sf-inner">
-<div class="sf-brand"><a class="sf-logo" href="/">${BRAND}</a><p>${esc(t.footAbout)}</p></div>
+<div class="sf-brand"><a class="sf-logo" href="/${lang}">${BRAND}</a><p>${esc(t.footAbout)}</p></div>
 <div class="sf-col"><p class="sf-h">${t.footTitle1}</p>${CATS.map((c) => `<a href="${catPath(lang, c.id)}">${esc(c[lang].name)}</a>`).join('')}</div>
 <div class="sf-col"><p class="sf-h">${t.footTitle2}</p><a href="/${lang}">${esc(t.latest)}</a><a href="${PAGES.echeances[lang]}">${lang === 'fr' ? 'Échéances à venir' : 'Upcoming deadlines'}</a><a href="${PAGES.write[lang]}">${esc(t.write)}</a><a href="${lang === 'fr' ? '/fr/tribune' : '/en/community'}">${lang === 'fr' ? 'Tribune des auteurs' : 'Community voices'}</a><a href="${PAGES.method[lang]}">${lang === 'fr' ? 'Comment nous travaillons' : 'How we work'}</a><a href="${PAGES.reuse[lang]}">${esc(t.reuse)}</a><a href="${PAGES.about[lang]}">${lang === 'fr' ? 'À propos' : 'About'}</a><a href="${PAGES.money[lang]}">${lang === 'fr' ? 'Comment nous gagnons de l’argent' : 'How we make money'}</a><a href="${PAGES.contact[lang]}">Contact</a><a href="${PAGES.legal[lang]}">${lang === 'fr' ? 'Mentions légales' : 'Legal notice'}</a><a href="${PAGES.search[lang]}">${lang === 'fr' ? 'Recherche' : 'Search'}</a><a href="/${other}">${esc(t.other)}</a></div>
 </div>
@@ -538,9 +538,12 @@ function buildHome() {
     .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(title)}">`)
     .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(desc)}">`)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => `<script type="application/ld+json">${JSON.stringify(ROOT_LD)}</script>`);
-  // Visiteur dont le navigateur est en anglais : simple proposition, jamais de redirection (Google doit voir les deux éditions).
-  html = html.replace('<!--S:HEAD-->', () => `<!--S:HEAD-->\n<a class="mh-us" id="mh-us" href="/en" lang="en" hidden>You are on the French edition. <b>Read the US edition →</b></a><script>if(/^en\\b/i.test(navigator.language||''))document.getElementById('mh-us').hidden=false</script>`);
   fs.writeFileSync(path.join(ROOT, 'index.html'), html);
+  // « / » redirige selon le navigateur (vercel.json) : l'identité du site est donc portée par les deux accueils.
+  ['fr', 'en'].forEach((l) => {
+    const f = path.join(ROOT, l, 'index.html');
+    fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('</head>', () => `  <script type="application/ld+json">${JSON.stringify(ROOT_LD)}</script>\n</head>`));
+  });
 }
 
 // Page 404 (servie par Vercel avec le code 404)
@@ -564,7 +567,7 @@ function buildSitemap(published) {
 ${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${freq}</changefreq>
     <priority>${prio}</priority>${alt ? `\n    <xhtml:link rel="alternate" hreflang="${hl.fr}" href="${DOMAIN}${alt.fr}"/>\n    <xhtml:link rel="alternate" hreflang="${hl.en}" href="${DOMAIN}${alt.en}"/>` : ''}${image ? `\n    <image:image><image:loc>${DOMAIN}${image}</image:loc></image:image>` : ''}
   </url>`;
-  const out = [url('/', latest, 'daily', '1.0'), url('/fr', latest, 'daily', '0.9', { fr: '/fr', en: '/en' }), url('/en', latest, 'daily', '0.9', { fr: '/fr', en: '/en' })];
+  const out = [url('/fr', latest, 'daily', '0.9', { fr: '/fr', en: '/en' }), url('/en', latest, 'daily', '0.9', { fr: '/fr', en: '/en' })];
   CATS.forEach((c) => ['fr', 'en'].forEach((l) => out.push(url(catPath(l, c.id), published.filter((a) => a.lang === l && a.cat === c.id).map((a) => a.date).sort().pop() || latest, 'daily', '0.7', { fr: catPath('fr', c.id), en: catPath('en', c.id) }))));
   // Pages fixes : pas de lastmod (une date qui bouge chaque jour sans changement réel fait ignorer les lastmod du site par Google). Recherche interne : noindex, hors sitemap.
   Object.values(PAGES).filter((pg) => pg !== PAGES.search).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], null, 'yearly', '0.3', pg))));

@@ -139,6 +139,23 @@
   },
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "[fF][rR]([-_,; ].*)?"
+        }
+      ],
+      "destination": "/fr",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "destination": "/en",
+      "permanent": false
+    },
+    {
       "source": "/fr/categorie/airbnb",
       "destination": "/fr/categorie/hotes",
       "permanent": true
