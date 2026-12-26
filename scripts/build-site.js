@@ -69,6 +69,50 @@ const modifiedOf = (a) => {
   return m && m[1] > a.date ? m[1] : a.date;
 };
 
+// À lire aussi : les 3 articles les plus proches, puis rééquilibrage pour que chaque article reçoive au moins 2 liens de sa rubrique.
+const RELATED_CACHE = new Map();
+function relatedFor(same, lang) {
+  const key = lang + same[0].cat;
+  if (RELATED_CACHE.has(key)) return RELATED_CACHE.get(key);
+  const normalize = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]{5,}/g) || [];
+  const stop = new Set(['airbnb','saas','short','rental','location','calcul','2026','2027','avec','pour','from','that','votre','their','about','before','after','comment','combien','quelle','quels','which','guide','cette','these','quelle','entre','using','business']);
+  const info = same.map((a) => ({ a, w: new Set(normalize(a.title).filter((w) => !stop.has(w))), t: ARTICLE_LINKS.suggestedTool(a.slug, lang, EX.toolsFor(lang))?.id }));
+  const score = (x, y) => [...y.w].filter((w) => x.w.has(w)).length * 2 + (x.t && x.t === y.t ? 4 : 0);
+  const pick = new Map(info.map((x) => [x, info.filter((y) => y !== x).sort((p, q) => score(x, q) - score(x, p) || q.a.date.localeCompare(p.a.date)).slice(0, 3)]));
+  const inl = (y) => [...pick.values()].filter((l) => l.includes(y)).length;
+  const MIN = Math.min(2, same.length - 1);
+  for (let guard = 0; guard < 500; guard++) {
+    const poor = info.filter((y) => inl(y) < MIN).sort((p, q) => inl(p) - inl(q))[0];
+    if (!poor) break;
+    let best = null;
+    for (const [x, l] of pick) {
+      if (x === poor || l.includes(poor)) continue;
+      l.forEach((y, i) => { if (inl(y) > MIN) { const gain = score(x, poor) - score(x, y); if (!best || gain > best.gain) best = { l, i, gain }; } });
+    }
+    if (!best) break;
+    best.l[best.i] = poor;
+  }
+  const out = new Map([...pick].map(([x, l]) => [x.a.slug, l.map((y) => y.a)]));
+  RELATED_CACHE.set(key, out);
+  return out;
+}
+
+// Sommaire présent dans le HTML (lisible sans JavaScript)
+function staticToc(html) {
+  const st = html.indexOf('<div class="article-body"'); const en = html.indexOf('<footer class="article-footer"', st);
+  if (st < 0 || en < 0 || !/<div id="toc"/.test(html)) return html;
+  let n = 0; const items = [];
+  const body = html.slice(st, en).replace(/<aside[\s\S]*?<\/aside>|<h2([^>]*)>([\s\S]*?)<\/h2>/g, (m, at, tx) => {
+    if (tx === undefined) return m;
+    let id = (at.match(/\bid="([^"]+)"/) || [])[1];
+    if (!id) { id = `section-${n}`; at += ` id="${id}"`; }
+    n++; items.push(`<li><a href="#${id}">${tx.replace(/<[^>]+>/g, '').trim()}</a></li>`);
+    return `<h2${at}>${tx}</h2>`;
+  });
+  if (items.length < 2) return html;
+  return (html.slice(0, st) + body + html.slice(en)).replace(/(<div id="toc"[^>]*>\s*<strong>[^<]*<\/strong>)(?:<ol>[\s\S]*?<\/ol>)?/, (m, h) => `${h}<ol>${items.join('')}</ol>`);
+}
+
 // Données structurées de l'article (image, auteur, éditeur) et fil d'Ariane
 function enrichArticle(html, lang, slug, im) {
   html = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (m, raw) => {
@@ -287,7 +331,7 @@ ${toolsSection(lang)}
 <div class="j-wrap">${catSecs}</div>
 <div style="height:2.5rem"></div>`;
   wr(`${lang}/index.html`, shell({
-    lang, title: `${t.siteTitle} | ${BRAND}`, desc: t.siteDesc, urlPath: `/${lang}`, alt: { fr: '/fr', en: '/en' }, body, current: 'home',
+    lang, title: `${lang === 'fr' ? 'Hôtes, artisans, SaaS : calculs et outils gratuits' : 'Numbers and Free Tools for US Hosts, Contractors & SaaS'} | ${BRAND}`, desc: t.siteDesc, urlPath: `/${lang}`, alt: { fr: '/fr', en: '/en' }, body, current: 'home',
     jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${BRAND} — ${t.siteTitle}`, description: t.siteDesc, url: `${DOMAIN}/${lang}`, inLanguage: t.locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } },
   }));
 }
@@ -345,8 +389,8 @@ ${pillarExtras(lang, cat, list)}
 ${newsletter(lang, cat.id)}`);
   const urlPath = catPath(lang, cat.id);
   wr(urlPath.slice(1) + '.html', shell({
-    lang, title: `${c.name} | ${BRAND}`, desc: c.desc, urlPath, alt: { fr: catPath('fr', cat.id), en: catPath('en', cat.id) }, body, current: cat.id,
-    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.name, description: c.desc, url: DOMAIN + urlPath, inLanguage: t.locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } },
+    lang, title: `${c.seo || c.name} | ${BRAND}`, desc: c.desc, urlPath, alt: { fr: catPath('fr', cat.id), en: catPath('en', cat.id) }, body, current: cat.id,
+    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: BRAND, item: `${DOMAIN}/${lang}` }, { '@type': 'ListItem', position: 2, name: c.name, item: DOMAIN + urlPath }] }, name: c.name, description: c.desc, url: DOMAIN + urlPath, inLanguage: t.locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } },
   }));
 }
 
@@ -375,7 +419,7 @@ function buildStaticPage(key, lang) {
   const p = PAGE_CONTENT[key][lang];
   const urlPath = PAGES[key][lang];
   wr(urlPath.slice(1) + '.html', shell({
-    lang, title: `${p.title} | ${BRAND}`, desc: p.meta, urlPath, alt: PAGES[key], body: `<main class="s-page">${p.html()}</main>`,
+    lang, title: `${p.seo || p.title} | ${BRAND}`, desc: p.meta, urlPath, alt: PAGES[key], body: `<main class="s-page">${p.html()}</main>`,
     jsonld: key === 'about' ? aboutLd(p, lang, urlPath) : { '@context': 'https://schema.org', '@type': 'WebPage', name: p.title, description: p.meta, url: DOMAIN + urlPath, inLanguage: T[lang].locale, isPartOf: { '@type': 'WebSite', name: BRAND, url: DOMAIN + '/' } },
   }));
 }
@@ -443,16 +487,7 @@ function processArticle(file, lang) {
   const same = LISTED.filter((a) => a.lang === lang && a.cat === SLUG_CAT[slug]);
   const at = same.findIndex((a) => a.slug === slug);
   if (at !== -1 && same.length > 1) {
-    const normalize = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]{5,}/g) || [];
-    const stop = new Set(['airbnb','saas','short','rental','location','calcul','2026','2027','avec','pour','from','that','votre','their','about','before','after','comment','combien','quelle','quels','which','guide','cette','these','quelle','entre','using','business']);
-    const tokens = (a) => new Set(normalize(a.title).filter((w) => !stop.has(w)));
-    const subject = tokens(same[at]);
-    const srcTool = ARTICLE_LINKS.suggestedTool(slug, lang, EX.toolsFor(lang));
-    const next = same.filter((a) => a.slug !== slug).map((a) => {
-      const theirTool = ARTICLE_LINKS.suggestedTool(a.slug, lang, EX.toolsFor(lang));
-      const overlap = [...tokens(a)].filter((w) => subject.has(w)).length;
-      return { article: a, score: overlap * 2 + (srcTool && theirTool && srcTool.id === theirTool.id ? 4 : 0) };
-    }).sort((a,b) => b.score - a.score || b.article.date.localeCompare(a.article.date)).slice(0,3).map((x) => x.article);
+    const next = relatedFor(same, lang).get(slug);
     const rel = `<aside class="article-related"><strong>${lang === 'fr' ? 'À lire aussi' : 'Read next'}</strong><ul>${next.map((a) => { const ri = imgOf(a.slug); return `<li><a href="${prettyUrl(a.slug)}">${ri ? `<img src="${ri.sm}" alt="" width="160" height="90" loading="lazy" decoding="async">` : ''}${(() => { const q = QUESTIONS[prettyUrl(a.slug)]; return q ? `<span><b class="ar-q">${esc(q)}</b><small class="ar-t">${esc(a.title)}</small></span>` : `<span>${esc(a.title)}</span>`; })()}</a></li>`; }).join('')}</ul></aside>`;
     html = setBlock(html, 'RELATED', rel, (h, b) => h.replace(/(<div class="article-nav-links">|<\/article>)/, (m) => `${b}\n        ${m}`));
   }
@@ -470,6 +505,8 @@ function processArticle(file, lang) {
     html = html.replace(/(<span class="article-tag">[^<]*<\/span>)/, `$1\n          <span class="article-by"><span>${fr ? 'Par la rédaction de' : 'By the'} ${BRAND}${fr ? '' : ' newsroom'}</span> · <a href="${PAGES.method[lang]}">${fr ? 'notre méthode' : 'our method'}</a></span>`);
     html = html.replace(/<span id="read-time">[^<]*<\/span>/, (m) => m.replace(/min de lecture|min read/, fr ? 'min de lecture' : 'min read'));
   }
+  html = staticToc(html);
+  if (lang === 'en') html = html.replace('<strong>Cite this article :</strong>', '<strong>Cite this article:</strong>');
   html = enrichArticle(html, lang, slug, im);
   const dup = html.replace(/&#39;/g, "'").replace(/<script[\s\S]*?<\/script>/g, '').match(/([^<>"\n]{35,}?[.!?])(?:\s*\1)+/);
   if (dup) console.warn(`⚠️  Phrase répétée dans ${slug} : « ${dup[1].trim().slice(0, 90)} » — à corriger avant de publier.`);
@@ -504,6 +541,19 @@ function buildHome() {
   fs.writeFileSync(path.join(ROOT, 'index.html'), html);
 }
 
+// Page 404 (servie par Vercel avec le code 404)
+function build404() {
+  const col = (l) => `<div lang="${l}"><h2>${l === 'fr' ? 'En français' : 'In English'}</h2><ul>
+<li><a href="/${l}">${l === 'fr' ? 'Derniers articles' : 'Latest articles'}</a></li>
+<li><a href="${TOOL_HOME(l)}">${l === 'fr' ? 'Outils gratuits' : 'Free tools'}</a></li>
+${CATS.map((c) => `<li><a href="${catPath(l, c.id)}">${esc(c[l].name)}</a></li>`).join('\n')}
+<li><a href="${PAGES.search[l]}">${l === 'fr' ? 'Rechercher un article' : 'Search articles'}</a></li></ul></div>`;
+  wr('404.html', shell({ lang: 'fr', title: `Page introuvable · Page not found | ${BRAND}`, desc: 'Cette page n’existe pas ou a changé d’adresse. This page does not exist or has moved.', urlPath: '/404', alt: { fr: '/fr', en: '/en' }, single: true,
+    body: `<main class="s-page"><h1>Page introuvable</h1><p class="s-intro">Cette adresse n’existe pas ou a changé. <span lang="en">This page does not exist or has moved.</span></p>${col('fr')}${col('en')}</main>`,
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebPage', name: '404' } })
+    .replace(`content="${ROBOTS}"`, 'content="noindex, follow"').replace(/\n\s*<link rel="canonical"[^>]*>/, ''));
+}
+
 // ── Sitemap ──────────────────────────────────────────────────────────────────
 function buildSitemap(published) {
   const latest = published.map((a) => a.date).sort().pop() || new Date().toISOString().slice(0, 10);
@@ -513,11 +563,12 @@ ${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${freq}</
     <priority>${prio}</priority>${alt ? `\n    <xhtml:link rel="alternate" hreflang="${hl.fr}" href="${DOMAIN}${alt.fr}"/>\n    <xhtml:link rel="alternate" hreflang="${hl.en}" href="${DOMAIN}${alt.en}"/>` : ''}${image ? `\n    <image:image><image:loc>${DOMAIN}${image}</image:loc></image:image>` : ''}
   </url>`;
   const out = [url('/', latest, 'daily', '1.0'), url('/fr', latest, 'daily', '0.9', { fr: '/fr', en: '/en' }), url('/en', latest, 'daily', '0.9', { fr: '/fr', en: '/en' })];
-  CATS.forEach((c) => ['fr', 'en'].forEach((l) => out.push(url(catPath(l, c.id), latest, 'daily', '0.7', { fr: catPath('fr', c.id), en: catPath('en', c.id) }))));
+  CATS.forEach((c) => ['fr', 'en'].forEach((l) => out.push(url(catPath(l, c.id), published.filter((a) => a.lang === l && a.cat === c.id).map((a) => a.date).sort().pop() || latest, 'daily', '0.7', { fr: catPath('fr', c.id), en: catPath('en', c.id) }))));
   // Pages fixes : pas de lastmod (une date qui bouge chaque jour sans changement réel fait ignorer les lastmod du site par Google). Recherche interne : noindex, hors sitemap.
   Object.values(PAGES).filter((pg) => pg !== PAGES.search).forEach((pg) => ['fr', 'en'].forEach((l) => out.push(url(pg[l], null, 'yearly', '0.3', pg))));
   const HLR = { fr: 'fr-FR', en: 'en-US' };
-  out.push(url(TOOL_HOME('fr'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR), url(TOOL_HOME('en'), latest, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR));
+  const toolsLast = EX.TOOLS.map(toolModified).sort().pop();
+  out.push(url(TOOL_HOME('fr'), toolsLast, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR), url(TOOL_HOME('en'), toolsLast, 'monthly', '0.8', { fr: TOOL_HOME('fr'), en: TOOL_HOME('en') }, HLR));
   EX.TOOLS.forEach((t) => EX.langsOf(t).forEach((l) => {
     const picture = `/assets/img/og/tool-${t.id}-${l}.png`;
     out.push(url(EX.toolPath(t, l), toolModified(t), 'monthly', '0.7', t.langs || t.translated === false ? null : { fr: EX.toolPath(t, 'fr'), en: EX.toolPath(t, 'en') }, HLR, fs.existsSync(path.join(ROOT, picture.slice(1))) ? picture : null));
@@ -635,7 +686,7 @@ function versionAssets() {
     }
     return hashes[rel];
   };
-  const files = [path.join(ROOT, 'index.html')];
+  const files = [path.join(ROOT, 'index.html'), path.join(ROOT, '404.html')];
   ['fr', 'en'].forEach((l) => {
     const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).forEach((d) => {
       const f = path.join(dir, d.name);
@@ -714,6 +765,7 @@ function build() {
   });
 
   buildHome();
+  build404();
   buildSitemap(published);
   buildFeeds(listed);
   buildLlms(published);

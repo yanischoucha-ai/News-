@@ -18,7 +18,7 @@
 // 2. Table of contents (auto-generated from h2)
 (function() {
   const toc = document.getElementById('toc');
-  if (!toc) return;
+  if (!toc || toc.querySelector('ol')) return;
   const headings = document.querySelectorAll('.article-body h2');
   if (headings.length < 2) { toc.remove(); return; }
 

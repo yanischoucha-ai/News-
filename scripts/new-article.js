@@ -170,7 +170,7 @@ ${faqList.length ? `        <h2 id="faq">${esc(a.faqTitle || L.faq)}</h2>\n${faq
 
       <footer class="article-footer">
         <div class="article-tags">${(a.tags || []).map((t) => `<span>${esc(t)}</span>`).join('')}</div>
-        <p class="article-cite" style="font:.8rem/1.6 system-ui,sans-serif;color:#666;margin-bottom:1.25rem"><strong>${L.cite} :</strong> ${esc(L.citeTpl)}</p>
+        <p class="article-cite" style="font:.8rem/1.6 system-ui,sans-serif;color:#666;margin-bottom:1.25rem"><strong>${L.cite}${a.lang === 'en' ? ':' : ' :'}</strong> ${esc(L.citeTpl)}</p>
         <div class="article-nav-links"><a href="${L.home}" class="back-link">${L.back}</a></div>
       </footer>
     </article>

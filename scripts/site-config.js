@@ -9,14 +9,14 @@ const READERS = '100+'; // audience hebdomadaire déclarée
 // Rubriques = thématiques par jour de semaine (0 = dimanche)
 const CATS = [
   { id: 'hotes',
-    fr: { name: 'Hôtes & location courte durée', desc: 'Gestion, rentabilité nette, réglementation, fiscalité, investissement locatif : les calculs et les règles à connaître quand on loue en courte durée en France.' },
-    en: { name: 'Hosts & short-term rentals', desc: 'Operations, net profitability, regulation, taxes and rental investing: the numbers and rules every short-term rental host in the US should know.' } },
+    fr: { name: 'Hôtes & location courte durée', seo: 'Location courte durée : rentabilité, règles, fiscalité', desc: 'Gestion, rentabilité nette, réglementation, fiscalité, investissement locatif : les calculs et les règles à connaître quand on loue en courte durée en France.' },
+    en: { name: 'Hosts & short-term rentals', seo: 'Short-Term Rental Hosts: Profit, Rules and Taxes', desc: 'Operations, net profitability, regulation, taxes and rental investing: the numbers and rules every short-term rental host in the US should know.' } },
   { id: 'artisans',
-    fr: { name: 'Artisans & petites entreprises de services', desc: 'Appels manqués, devis, tarifs, visibilité, avis, statuts, trésorerie : le quotidien des artisans et des petites entreprises de services, chiffres à l’appui.' },
-    en: { name: 'Contractors & small service businesses', desc: 'Missed calls, quotes, pricing, visibility, reviews, business structure and cash flow: the daily reality of US contractors and small service businesses, with the math.' } },
+    fr: { name: 'Artisans & petites entreprises de services', seo: 'Artisans : devis, tarifs, trésorerie et obligations', desc: 'Appels manqués, devis, tarifs, visibilité, avis, statuts, trésorerie : le quotidien des artisans et des petites entreprises de services, chiffres à l’appui.' },
+    en: { name: 'Contractors & small service businesses', seo: 'Contractors: Pricing, Leads, Taxes and Cash Flow', desc: 'Missed calls, quotes, pricing, visibility, reviews, business structure and cash flow: the daily reality of US contractors and small service businesses, with the math.' } },
   { id: 'saas',
-    fr: { name: 'Marketing & croissance SaaS', desc: 'Contenu, community management, réseaux sociaux, algorithmes : ce qui fait croître un éditeur de SaaS, avec des données et des méthodes applicables.' },
-    en: { name: 'SaaS marketing & growth', desc: 'Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.' } },
+    fr: { name: 'Marketing & croissance SaaS', seo: 'Marketing SaaS : acquisition, contenu, réseaux sociaux', desc: 'Contenu, community management, réseaux sociaux, algorithmes : ce qui fait croître un éditeur de SaaS, avec des données et des méthodes applicables.' },
+    en: { name: 'SaaS marketing & growth', seo: 'SaaS Marketing: Costs, Channels and Benchmarks', desc: 'Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.' } },
 ];
 
 // Pilier d'une date (planning) : lun/mer = hôtes, mar/jeu/sam = artisans, ven/dim = SaaS

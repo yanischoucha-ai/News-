@@ -238,7 +238,7 @@ Not always. In our model the five-year cash totals differ by about 0.5%, so the 
 
 Schedule CSection 179cash flowself-employment taxsole proprietor
 
-Cite this article : Source: “Section 179 Moves Profit, Not Cash: A $30,000 Tool in Year Two”, Marge Brief, December 26, 2026, https://www.margebrief.com/en/schedule-c-profit-vs-cash-section-179-equipment-loan-2027
+Cite this article: Source: “Section 179 Moves Profit, Not Cash: A $30,000 Tool in Year Two”, Marge Brief, December 26, 2026, https://www.margebrief.com/en/schedule-c-profit-vs-cash-section-179-equipment-loan-2027
 
 ---
 
@@ -356,7 +356,7 @@ The pricing page says companies that raised less than $10 million get 12 months 
 
 Customer.ioSaaS emailpricingCAN-SPAMlifecycle email
 
-Cite this article : Source: “Customer.io Flex After Essentials: What 5,000 Profiles Cost in 2026”, Marge Brief, December 25, 2026, https://www.margebrief.com/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026
+Cite this article: Source: “Customer.io Flex After Essentials: What 5,000 Profiles Cost in 2026”, Marge Brief, December 25, 2026, https://www.margebrief.com/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026
 
 ---
 
@@ -594,7 +594,7 @@ Contractors commonly write one into the contract, tied to a named material and a
 
 remodelingestimatesinput costscontractorsNAHB
 
-Cite this article : Source: “How Long Should a Remodeling Estimate Stay Valid in 2026?”, Marge Brief, December 24, 2026, https://www.margebrief.com/en/remodeling-estimate-validity-input-costs-8-6-percent-2026
+Cite this article: Source: “How Long Should a Remodeling Estimate Stay Valid in 2026?”, Marge Brief, December 24, 2026, https://www.margebrief.com/en/remodeling-estimate-validity-input-costs-8-6-percent-2026
 
 ---
 
@@ -762,7 +762,7 @@ According to the summary of Mirch we read, no: availability was not counted, onl
 
 short-term rentalmaterial participationTax Courtpassive lossSchedule E
 
-Cite this article : Source: “STR Material Participation: Which Hours Count in Court”, Marge Brief, December 23, 2026, https://www.margebrief.com/en/str-material-participation-hours-tax-court-mirch-2026
+Cite this article: Source: “STR Material Participation: Which Hours Count in Court”, Marge Brief, December 23, 2026, https://www.margebrief.com/en/str-material-participation-hours-tax-court-mirch-2026
 
 ---
 
@@ -864,7 +864,7 @@ The pricing page says card processing starts at 2.59% and bank payments carry a 
 
 Housecall Procontractor software pricingfield service softwareCSR AIbreak-evensmall business
 
-Cite this article : Source: “Housecall Pro After the 50% Promo: What Month 4 Costs and the Jobs That Cover It”, Marge Brief, December 22, 2026, https://www.margebrief.com/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026
+Cite this article: Source: “Housecall Pro After the 50% Promo: What Month 4 Costs and the Jobs That Cover It”, Marge Brief, December 22, 2026, https://www.margebrief.com/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026
 
 ---
 
@@ -1144,7 +1144,7 @@ Reservations booked before November 20, 2026 fall under the previous policy, whi
 
 Airbnb rental agreementhouse rulesAirCoverhost policy
 
-Cite this article : Source: “Can Airbnb hosts require a rental agreement in 2026?”, Marge Brief, December 21, 2026, https://www.margebrief.com/en/airbnb-rental-agreement-rules-hosts-2026
+Cite this article: Source: “Can Airbnb hosts require a rental agreement in 2026?”, Marge Brief, December 21, 2026, https://www.margebrief.com/en/airbnb-rental-agreement-rules-hosts-2026
 
 ---
 
@@ -1304,7 +1304,7 @@ Buffer's 2026 data reports that after January 2025 engagement for Premium and re
 
 XalgorithmSaaS founderssocial mediaopen source
 
-Cite this article : Source: “What X's Dec. 15 Algorithm Update Means for a SaaS Founder”, Marge Brief, December 20, 2026, https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights
+Cite this article: Source: “What X's Dec. 15 Algorithm Update Means for a SaaS Founder”, Marge Brief, December 20, 2026, https://www.margebrief.com/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights
 
 ---
 
@@ -1506,7 +1506,7 @@ Your close rate on estimates sent after the change. If you close 40% today and r
 
 contractor pricingprice increasebreak-evenmarginmaterials costs
 
-Cite this article : Source: “How Many Customers Can You Lose After a Price Increase?”, Marge Brief, December 19, 2026, https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026
+Cite this article: Source: “How Many Customers Can You Lose After a Price Increase?”, Marge Brief, December 19, 2026, https://www.margebrief.com/en/contractor-price-increase-break-even-customer-loss-2026
 
 ---
 
@@ -1686,7 +1686,7 @@ A custom channel group with a source regex applies retroactively, so older sessi
 
 GA4AI referral trafficChatGPTSaaSanalytics
 
-Cite this article : Source: “ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4”, Marge Brief, December 18, 2026, https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026
+Cite this article: Source: “ChatGPT Traffic to a SaaS Site: What Three Studies Measure, and How to Count It in GA4”, Marge Brief, December 18, 2026, https://www.margebrief.com/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026
 
 ---
 
@@ -1878,7 +1878,7 @@ Your lead history (contacts, messages, call recordings) carries over. Performanc
 
 Local Services AdsGoogle Adscontractorsleads
 
-Cite this article : Source: “Local Services Ads are moving to Google Ads: what to do”, Marge Brief, December 17, 2026, https://www.margebrief.com/en/local-services-ads-moving-to-google-ads-contractor-checklist-2026
+Cite this article: Source: “Local Services Ads are moving to Google Ads: what to do”, Marge Brief, December 17, 2026, https://www.margebrief.com/en/local-services-ads-moving-to-google-ads-contractor-checklist-2026
 
 ---
 
@@ -2094,7 +2094,7 @@ The 1099 is a reporting duty separate from the deduction. Keep receipts and proo
 
 Airbnb1099-NECCleanersShort-term rentalTaxes
 
-Cite this article : Source: “Do Airbnb hosts need to send a 1099 to their cleaner?”, Marge Brief, December 16, 2026, https://www.margebrief.com/en/airbnb-host-1099-nec-cleaner-2000-threshold-2026
+Cite this article: Source: “Do Airbnb hosts need to send a 1099 to their cleaner?”, Marge Brief, December 16, 2026, https://www.margebrief.com/en/airbnb-host-1099-nec-cleaner-2000-threshold-2026
 
 ---
 
@@ -2256,7 +2256,7 @@ The $99 per month add-on includes 100 conversations per billing cycle and charge
 
 AIcontractorsCensussmall businessJobber
 
-Cite this article : Source: “Under 10% of construction firms use AI. Does yours need to?”, Marge Brief, December 15, 2026, https://www.margebrief.com/en/do-contractors-need-ai-census-construction-under-10-percent-2026
+Cite this article: Source: “Under 10% of construction firms use AI. Does yours need to?”, Marge Brief, December 15, 2026, https://www.margebrief.com/en/do-contractors-need-ai-census-construction-under-10-percent-2026
 
 ---
 
@@ -2501,7 +2501,7 @@ No independent study we could find measures the effect of the November change on
 URL: https://www.margebrief.com/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026
 Language: fr
 Published: 2026-12-12
-Updated: 2026-12-16
+Updated: 2026-12-26
 Publisher: Marge Brief
 
 En résumé : Un délai client de 60 jours immobilise en moyenne deux mois de chiffre d'affaires. Avec 72 000 € HT par an, c'est 11 836 € de trésorerie bloquée, contre 5 918 € à 30 jours. Les règles entre professionnels et le calcul des pénalités sont lus sur service-public.fr et economie.gouv.fr (vérifiés le 7 août 2026 et écrits le 23 décembre 2025).
@@ -2528,7 +2528,7 @@ Si vos charges fixes sont de 2 500 € par mois, cela fait environ 6 000 € sur
 ## Ce que disent les règles : 30, 45 ou 60 jours, et à partir de quand
 Selon service-public.fr (page vérifiée le 7 août 2026), entre professionnels le délai de paiement est, à défaut d'accord, de 30 jours à compter de la réception des marchandises ou de l'exécution de la prestation. Le délai peut aller jusqu'à 60 jours à compter de la date d'émission de la facture, à condition de le prévoir dans les conditions générales de vente ou de le convenir entre les deux professionnels. Le 45 jours fin de mois doit figurer dans le contrat et ne pas constituer un abus envers le fournisseur. La DGCCRF rappelle la même limite de 60 jours nets dans sa fiche « Délais de paiement » (écrite le 23 décembre 2025).
 Le point de départ compte autant que la durée. Service-public donne l'exemple d'une facture émise le 1er août 2026 avec un délai de 45 jours fin de mois : selon la méthode de calcul retenue, l'échéance tombe le 15 octobre ou le 30 septembre. Si votre CGV ne dit pas laquelle s'applique, l'ambiguïté profite au client. Écrivez la méthode dans la CGV ou sur la facture.
-Les pénalités de retard courent sans rappel, à partir du lendemain de la date de paiement indiquée sur la facture. Le taux recommandé est le taux de refinancement de la BCE majoré de 10 points, fixé au 1er janvier pour le premier semestre et au 1er juillet pour le second. Service-public indique 12,40 % pour le second semestre 2026 (refinancement à 2,40 %). Attention au 1er janvier 2027 : la BCE a porté ce taux à 2,65 % (https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.fr.html) le 16 septembre 2026 ; s'il est encore à ce niveau au 1er janvier, le taux du premier semestre 2027 sera de 12,65 %. Sur une facture de 6 000 € payée avec 30 jours de retard, cela fait 61,15 € de pénalités, plus l'indemnité forfaitaire de recouvrement de 40 €, soit 101,15 €.
+Les pénalités de retard courent sans rappel, à partir du lendemain de la date de paiement indiquée sur la facture. Le taux recommandé est le taux de refinancement de la BCE majoré de 10 points, fixé au 1er janvier pour le premier semestre et au 1er juillet pour le second. Service-public indique 12,40 % pour le second semestre 2026 (refinancement à 2,40 %). Attention au 1er janvier 2027 : la BCE a porté ce taux à 2,90 % (https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html) à compter du 23 décembre 2026, ce qui donne 12,90 % pour le premier semestre 2027. Au taux de 12,40 %, une facture de 6 000 € payée avec 30 jours de retard coûte 61,15 € de pénalités, plus l'indemnité forfaitaire de recouvrement de 40 €, soit 101,15 €.
 Ces règles sont celles entre professionnels. Pour les travaux d'un particulier, elles ne s'appliquent pas de la même façon, et les pages lues ici ne tranchent pas ce cas. Les règles sectorielles listées par service-public (alimentation, transport, etc.) ne visent pas le bâtiment ; vérifiez le contrat ou les CGV de chaque client, notamment les marchés privés de travaux, dont la page de la FFB n'a pas pu être lue pour cet article.
 
 ## Où un acompte change le calcul, et où il ne suffit pas
@@ -2625,7 +2625,7 @@ The rate is 15.3%: 12.4% for Social Security on earnings up to $184,500 in 2026,
 
 estimated taxself-employedcash flowsole proprietorIRS
 
-Cite this article : Source: “Estimated Tax Due Jan 15, 2027: Sole Proprietor Cash Math”, Marge Brief, December 12, 2026, https://www.margebrief.com/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math
+Cite this article: Source: “Estimated Tax Due Jan 15, 2027: Sole Proprietor Cash Math”, Marge Brief, December 12, 2026, https://www.margebrief.com/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math
 
 ---
 
@@ -3054,7 +3054,7 @@ The Texas Comptroller assesses a $50 penalty on each hotel occupancy tax report 
 
 lodging taxoccupancy taxAirbnbTexasIllinoisdirect bookings
 
-Cite this article : Source: “Does Airbnb collect lodging tax for you? Not all of it”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026
+Cite this article: Source: “Does Airbnb collect lodging tax for you? Not all of it”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026
 
 ---
 
@@ -3262,7 +3262,7 @@ The IRS says rental income may be reported on Schedule E or Schedule C and does 
 
 1099-KIRSAirbnbVrborental incomeSchedule E
 
-Cite this article : Source: “Will Airbnb hosts get a 1099-K for 2026? The $20,000 test”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026
+Cite this article: Source: “Will Airbnb hosts get a 1099-K for 2026? The $20,000 test”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026
 
 ---
 
@@ -3478,7 +3478,7 @@ The FTC alleged false or unsupported claims since at least mid-2014 about lead q
 
 Angilead costscontractorsbreak-even
 
-Cite this article : Source: “What an Angi lead costs per job, and the close rate that breaks even”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/angi-leads-cost-per-job-close-rate-break-even-2026
+Cite this article: Source: “What an Angi lead costs per job, and the close rate that breaks even”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/angi-leads-cost-per-job-close-rate-break-even-2026
 
 ---
 
@@ -3682,7 +3682,7 @@ Yes, within limits. G2's guidelines, which Capterra and Software Advice now poin
 
 G2software reviewsSaaS marketingreview sitespricing
 
-Cite this article : Source: “Is a Paid G2 Plan Worth It for a Small SaaS in 2026?”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/g2-paid-plan-worth-it-small-saas-reviews-2026
+Cite this article: Source: “Is a Paid G2 Plan Worth It for a Small SaaS in 2026?”, Marge Brief, December 11, 2026, https://www.margebrief.com/en/g2-paid-plan-worth-it-small-saas-reviews-2026
 
 ---
 
@@ -3987,7 +3987,7 @@ It can in some cases. The Endorsement Guides are not regulations, but the FTC's 
 
 FTCLinkedInendorsement guidesSaaSdisclosureemployee advocacy
 
-Cite this article : Source: “Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers”, Marge Brief, December 6, 2026, https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026
+Cite this article: Source: “Do SaaS Founders and Employees Have to Disclose on LinkedIn? The FTC's Answers”, Marge Brief, December 6, 2026, https://www.margebrief.com/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026
 
 ---
 
@@ -4265,7 +4265,7 @@ For returns due in 2027, $60 per form if up to 30 days late, $130 through August
 
 1099-NECcontractorsIRSself-employed2027
 
-Cite this article : Source: “1099-NEC for 2026: $2,000 Threshold, Due Feb. 1, 2027”, Marge Brief, December 5, 2026, https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
+Cite this article: Source: “1099-NEC for 2026: $2,000 Threshold, Due Feb. 1, 2027”, Marge Brief, December 5, 2026, https://www.margebrief.com/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027
 
 ---
 
@@ -5254,7 +5254,7 @@ Yes, if it only confirms the request and contains no marketing. Within five minu
 
 TCPAtext opt-outcontractorsFCCcompliance
 
-Cite this article : Source: “FCC Text Opt-Out Rule: What Contractors Must Change Now”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors
+Cite this article: Source: “FCC Text Opt-Out Rule: What Contractors Must Change Now”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/fcc-text-opt-out-rules-november-25-2026-contractors
 
 ---
 
@@ -5486,7 +5486,7 @@ Put a progress payment in the contract that falls due when the materials are del
 
 contractorsdeposithome improvementpayment schedulestate law
 
-Cite this article : Source: “Contractor Deposit Limits by State: What You Can Ask”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/contractor-deposit-limits-by-state-2026
+Cite this article: Source: “Contractor Deposit Limits by State: What You Can Ask”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/contractor-deposit-limits-by-state-2026
 
 ---
 
@@ -5639,7 +5639,7 @@ When it saves more time than it costs. At $25 an hour, a $30 monthly plan pays f
 
 Airbnb cleaning appturnover softwareTurnoBreezewayHospitable
 
-Cite this article : Source: “Airbnb Cleaning App: What Turnover Software Costs”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/airbnb-cleaning-app-turnover-software-cost-2026
+Cite this article: Source: “Airbnb Cleaning App: What Turnover Software Costs”, Marge Brief, December 1, 2026, https://www.margebrief.com/en/airbnb-cleaning-app-turnover-software-cost-2026
 
 ---
 
@@ -7265,7 +7265,7 @@ Housecall Pro suggests 24 to 48 hours after sending, 4 to 5 days after that, and
 
 estimatesfollow-upautomationZapierMakecontractors
 
-Cite this article : Source: “Contractor Estimate Follow-Up: Zapier vs Make vs By Hand”, Marge Brief, November 24, 2026, https://www.margebrief.com/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026
+Cite this article: Source: “Contractor Estimate Follow-Up: Zapier vs Make vs By Hand”, Marge Brief, November 24, 2026, https://www.margebrief.com/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026
 
 ---
 
@@ -7853,7 +7853,7 @@ $184,500 for 2026 (IRS) and $192,300 for 2027, announced by the Social Security 
 
 sole proprietorLLCS corporationself-employment taxcontractorsQBI deduction
 
-Cite this article : Source: “Sole Proprietor vs. LLC vs. S-Corp: The Salary Share That Decides Whether the Election Pays (2026 Math)”, Marge Brief, November 21, 2026, https://www.margebrief.com/en/sole-proprietor-llc-s-corp-salary-share-math-2026
+Cite this article: Source: “Sole Proprietor vs. LLC vs. S-Corp: The Salary Share That Decides Whether the Election Pays (2026 Math)”, Marge Brief, November 21, 2026, https://www.margebrief.com/en/sole-proprietor-llc-s-corp-salary-share-math-2026
 
 ---
 
@@ -8135,7 +8135,7 @@ As of mid-October 2026, only West Virginia and Florida had federal approval for 
 
 heat pumpshort-term rentaldepreciationrental taxenergy rebates
 
-Cite this article : Source: “Heat Pump for a US Short-Term Rental: The Federal Credit Is Gone, and the Payback Math Depends on Your Electric Rate”, Marge Brief, November 20, 2026, https://www.margebrief.com/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026
+Cite this article: Source: “Heat Pump for a US Short-Term Rental: The Federal Credit Is Gone, and the Payback Math Depends on Your Electric Rate”, Marge Brief, November 20, 2026, https://www.margebrief.com/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026
 
 ---
 

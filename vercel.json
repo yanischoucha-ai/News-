@@ -212,6 +212,105 @@
       "source": "/en/heat-pump-rental-uk-price-cap-ratio-2026",
       "destination": "/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026",
       "permanent": true
+    },
+    {
+      "source": "/blog/automatiser-conciergerie-airbnb",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/fr/automatiser-conciergerie-airbnb",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automatiser-conciergerie-airbnb.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/fr/automatiser-conciergerie-airbnb",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-pour-artisans-comment-se-lancer",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/fr/ia-pour-artisans-comment-se-lancer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-pour-artisans-comment-se-lancer.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/fr/ia-pour-artisans-comment-se-lancer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/airbnb-host-concierge-app-2026",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/en/airbnb-host-concierge-app-2026",
+      "permanent": true
+    },
+    {
+      "source": "/blog/airbnb-host-concierge-app-2026.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/en/airbnb-host-concierge-app-2026",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-for-hvac-plumbing-contractors",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/en/ai-for-hvac-plumbing-contractors",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-for-hvac-plumbing-contractors.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/en/ai-for-hvac-plumbing-contractors",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.margebrief.com"
+        }
+      ],
+      "destination": "/fr",
+      "permanent": true
     }
   ],
   "ignoreCommand": "[ \"$VERCEL_GIT_COMMIT_REF\" = \"main\" ] || exit 0; P=${VERCEL_GIT_PREVIOUS_SHA:-HEAD^}; git cat-file -e \"$P^{commit}\" 2>/dev/null || exit 1; git diff --quiet \"$P\" HEAD -- . ':(exclude)docs' ':(exclude)scripts'"
