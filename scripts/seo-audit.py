@@ -62,5 +62,10 @@ for a, b in itertools.combinations(h1s, 2):
         linked = (b.replace('.html', '').split('/')[-1] in pages[a]) and (a.replace('.html', '').split('/')[-1] in pages[b])
         if j >= 0.6 and not linked: issues.append(f'DOUBLON possible ({j:.0%} des mots du H1) : {a} / {b} -> fusionner, ou différencier les requêtes et les faire se citer')
 
+# Séparation France / États-Unis (scripts/audit-langues.js) : un point signalé ici interdit de publier
+import subprocess
+r = subprocess.run(['node', 'scripts/audit-langues.js'], capture_output=True, text=True)
+if r.returncode: issues += [x for x in (r.stdout or r.stderr).splitlines() if x.strip()]
+
 print(f'{len(h1s)} articles indexables audités, {len(issues)} point(s) :')
 for i in issues: print(' -', i)

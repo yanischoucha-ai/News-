@@ -1132,3 +1132,9 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
 .ft-tool>p a,.ft-tool>ul a,.ft-tool td a{color:var(--ac);text-decoration:underline;text-underline-offset:.15em}
 @media (max-width:40rem){.ft-tw table{min-width:0;display:block}.ft-tw thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ft-tw caption,.ft-tw tbody{display:block}.ft-tw tr{display:block;padding:.7rem 0;border-top:1px solid var(--border)}.ft-tw tbody th,.ft-tw td{display:block;border:0;padding:.12rem 0;text-align:left}.ft-tw tbody th{font-weight:700}.ft-tw td::before{content:attr(data-l) " : ";font:600 .82rem/1.4 var(--sans);color:#5c635d}}
 .ft-next{display:flex;flex-wrap:wrap;align-items:baseline;gap:.45rem 1.2rem;margin:1.1rem 0 1.6rem;font:500 .95rem/1.4 var(--sans)}.ft-next b{font-weight:650}.ft-next a{color:var(--ac);text-decoration:underline;text-underline-offset:.15em;padding:.25rem 0}
+
+/* Accueil / : proposition de l'édition US aux navigateurs en anglais */
+.mh-us { display: block; padding: .6rem 1rem; text-align: center; font: 500 .85rem/1.4 var(--sans, Inter, system-ui, sans-serif); color: #555; background: #f6f7f6; border-bottom: 1px solid #e6e6e6; text-decoration: none; }
+.mh-us[hidden] { display: none; }
+.mh-us b { font-weight: 600; color: #0b7a43; white-space: nowrap; }
+.mh-us:hover b { text-decoration: underline; }

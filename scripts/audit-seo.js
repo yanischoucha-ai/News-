@@ -56,5 +56,6 @@ for(const tool of tools.TOOLS){
     }
   }
 }
+errors.push(...require('./audit-langues').auditLangues());
 console.log(JSON.stringify({pages:urls.length,tools:urls.filter(u=>/\/(outils|tools)\//.test(u)).length,errors,warnings},null,2));
 if(errors.length)process.exitCode=1;

@@ -538,6 +538,8 @@ function buildHome() {
     .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(title)}">`)
     .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(desc)}">`)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => `<script type="application/ld+json">${JSON.stringify(ROOT_LD)}</script>`);
+  // Visiteur dont le navigateur est en anglais : simple proposition, jamais de redirection (Google doit voir les deux éditions).
+  html = html.replace('<!--S:HEAD-->', () => `<!--S:HEAD-->\n<a class="mh-us" id="mh-us" href="/en" lang="en" hidden>You are on the French edition. <b>Read the US edition →</b></a><script>if(/^en\\b/i.test(navigator.language||''))document.getElementById('mh-us').hidden=false</script>`);
   fs.writeFileSync(path.join(ROOT, 'index.html'), html);
 }
 
