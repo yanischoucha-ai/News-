@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Section 179 Moves Profit, Not Cash: A $30,000 Tool in Year Two](https://www.margebrief.com/en/schedule-c-profit-vs-cash-section-179-equipment-loan-2027): A $30,000 financed tool expensed in year one: Schedule C profit reads $57,784, then $88,206. Same cash, $9,026 more federal tax. Math at $50K, $90K, $150K.
 - [Customer.io Flex After Essentials: What 5,000 Profiles Cost in 2026](https://www.margebrief.com/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026): Customer.io swapped its $100 Essentials plan for Flex on Dec. 14, 2026. At 5,000 active profiles the bill is $141.50; below 3,200 it is cheaper. The math.
 - [How Long Should a Remodeling Estimate Stay Valid in 2026?](https://www.margebrief.com/en/remodeling-estimate-validity-input-costs-8-6-percent-2026): Remodeling input prices rose 8.6% in a year (NAHB, Q3 2026). What that costs on a $24,000 job, by start delay, and the estimate terms that protect your margin.
 - [STR Material Participation: Which Hours Count in Court](https://www.margebrief.com/en/str-material-participation-hours-tax-court-mirch-2026): Short-term rental material participation: the 100-hour test compares you with your cleaner, and the Tax Court rejected a log built on standard blocks of hours.
@@ -57,6 +58,7 @@
 
 ## Articles (Français)
 - [L’ANTS refuse votre fichier de plus de 1 Mo ? Comment faire passer la carte grise d’un utilitaire](https://www.margebrief.com/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan): L’ANTS refuse les fichiers de plus de 1 Mo. Comment réduire un scan sans le rendre illisible, quels papiers pour l’utilitaire d’un artisan, et sous quel délai.
+- [Un bénéfice de 45 000 € laisse 29 000 € à l'artisan, pas 45 000](https://www.margebrief.com/fr/artisan-benefice-45000-euros-reste-cotisations-impot-emprunt-2027): Artisan au réel : à 45 000 € de bénéfice, il reste 29 081 € après cotisations, impôt et emprunt. Calcul à 25 000, 45 000 et 70 000 €, taux Urssaf 2026.
 - [Brevo : le Starter à 7 € coûte plus cher que le Standard à 15 €](https://www.margebrief.com/fr/brevo-starter-standard-logo-prix-reel-saas-2026): Brevo Starter 7 € ou Standard 15 € ? Avec l'option sans logo à 8,10 €, le Starter revient à 15,10 €. Calcul sur 3 et 12 mois, crédits à 30 €, règle de choix.
 - [Quel chantier refuser en 2026 : le calcul de la marge par heure](https://www.margebrief.com/fr/refuser-chantier-marge-par-heure-artisan-2026): 28 % des artisans du bâtiment voient leurs marges baisser (CAPEB, T3 2026). Le calcul de la marge par heure pour trier les chantiers à prendre ou à refuser.
 - [Un crédit à 3,66 % exige un loyer de 9 % du prix](https://www.margebrief.com/fr/credit-immobilier-3-66-loyer-autofinancement-meuble-2026): Taux moyen à 3,66 % en novembre 2026 : sur un bien à 150 000 € emprunté à 100 %, le loyer d'équilibre est de 1 141 € par mois, calcul et hypothèses à refaire.

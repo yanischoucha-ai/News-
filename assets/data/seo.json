@@ -1,181 +1,184 @@
 {
-  "_doc": "Titres (balise <title>, 60 caractères max, mots de la requête en premier) et descriptions (155 max) pour Google, appliqués par scripts/build-site.js. Le titre H1 de l'article ne change pas.",
-  "/fr/automatiser-conciergerie-airbnb.html": {
-    "title": "Conciergerie Airbnb à 20 % : le calcul de rentabilité"
-  },
-  "/fr/investir-location-courte-duree-2026.html": {
-    "title": "Investir en location courte durée 2026 : le calcul net"
-  },
-  "/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.html": {
-    "title": "Pompe à chaleur meublé de tourisme : rentable sans aides ?",
-    "desc": "DPE F ou G en meublé de tourisme : calendrier 2025-2034, aides pompe à chaleur réservées à la résidence principale, retour sur investissement chiffré."
-  },
-  "/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026.html": {
-    "title": "Micro-entreprise ou SASU 2026 : le seuil de frais décisif"
-  },
-  "/fr/frequence-publication-saas-linkedin-donnees-2026.html": {
-    "title": "Combien de posts LinkedIn par semaine pour un SaaS ?"
-  },
-  "/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026.html": {
-    "title": "Meilleure heure pour publier sur LinkedIn en B2B (SaaS)"
-  },
-  "/fr/ia-pour-artisans-comment-se-lancer.html": {
-    "title": "IA pour artisans : par où commencer en 2026",
-    "desc": "30 % des entreprises du bâtiment utilisent déjà l'IA (France Num 2026). Les usages à tester d'abord, le gain en euros et les règles CNIL sur les appels."
-  },
-  "/fr/devis-repondre-vite-sans-y-passer-2h-par-jour.html": {
-    "title": "Répondre vite à un devis sans y passer 2 h par jour"
-  },
-  "/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026.html": {
-    "desc": "Logiciel de location courte durée : prix pour 1, 3 et 10 logements (lus le 1er déc. 2026), ce qu'Airbnb fait déjà gratuitement et le seuil de rentabilité."
-  },
-  "/fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026.html": {
-    "desc": "Réseaux sociaux d'un petit SaaS : coût réel du fondateur, d'un freelance (140 €/jour selon Codeur), d'une agence ou d'un outil IA, et la grille de choix."
-  },
-  "/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026.html": {
-    "desc": "Studio meublé de 30 m² : rendement brut 5,1 %, net 3,6 % à Lyon, cash-flow de −299 €/mois. Le calcul sur trois villes avec taux, loyers et fiscalité 2026."
-  },
-  "/en/airbnb-host-concierge-app-2026.html": {
-    "title": "Airbnb Host Software: The 15.5% Fee Switch to Check"
-  },
-  "/en/airbnb-host-plateau-3-listings.html": {
-    "title": "Going From 2 to 3 Airbnb Listings: Time and Tax Math"
-  },
-  "/en/honest-guide-ai-tools-contractors-2026.html": {
-    "title": "AI Answering Service for Contractors: Cost and Break-Even"
-  },
-  "/en/contractor-google-reviews-2026-rating-math-policy.html": {
-    "title": "How Many Google Reviews Does a Contractor Need? (2026)",
-    "desc": "47% of consumers skip businesses under 20 reviews (BrightLocal 2026). How many reviews lift 4.3 to 4.5, what Google bars you from asking, what changed."
-  },
-  "/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html": {
-    "title": "Heat Pump for a Short-Term Rental: Tax Rules and Payback"
-  },
-  "/en/sole-proprietor-llc-s-corp-salary-share-math-2026.html": {
-    "title": "Sole Prop vs LLC vs S-Corp: When the S-Corp Pays (2026)"
-  },
-  "/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html": {
-    "desc": "Three follow-ups per estimate cost about $15 of time by hand. Zapier or Make pays off from 6 to 8 estimates a month: math, Nov. 2026 prices, FCC text rule."
-  },
-  "/en/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026.html": {
-    "desc": "Who should run a small SaaS's social media? Monthly cost of the founder, a freelancer ($14-35/hour on Upwork), an agency or an AI tool, with a decision grid."
-  },
-  "/en/ahrefs-vs-semrush-small-saas-3-month-cost-2026.html": {
-    "desc": "Two seats for three months: Ahrefs Lite $507, Semrush SEO $552 (Dec. 2026 list prices). Credit caps, AI tracking, and when free Search Console is enough."
-  },
-  "/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027.html": {
-    "title": "Facture électronique artisan, quel risque au 1er janvier ?",
-    "desc": "Facture électronique : rien de nouveau au 1er janvier 2027. Sans plateforme agréée, mise en demeure puis 500 € ; 50 € par facture dès sept. 2027."
-  },
-  "/en/us-short-term-rental-rules-4-checks-before-you-buy-2026.html": {
-    "title": "US Short-Term Rental Rules: 4 Checks Before You Buy",
-    "desc": "Before buying a US short-term rental: stress-test current mortgage rates, read the HOA covenant, track local votes and price new lodging taxes."
-  },
-  "/en/airbnb-cleaning-app-turnover-software-cost-2026.html": {
-    "title": "Airbnb Turnover Software: Cleaning App Costs & Break-Even",
-    "desc": "Compare Airbnb cleaning and turnover software costs, including Turno fees for 1, 3 and 10 listings, with a worked break-even calculation."
-  },
-  "/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026.html": {
-    "title": "Format de post LinkedIn SaaS : ce que disent les études"
-  },
-  "/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026.html": {
-    "title": "LinkedIn Posts by SaaS Founders: FTC Disclosure Rules",
-    "desc": "FTC rules for LinkedIn posts by SaaS founders, employees and paid creators: when to disclose, the 2024 testimonial rule, and a policy to copy."
-  },
-  "/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026.html": {
-    "title": "Short-term rental occupancy: the wrong number to track",
-    "desc": "US occupancy was 55.4% in October 2026; AirDNA estimates 57.3% for the year. Net revenue per available night after fees and cleaning ranks listings better."
-  },
-  "/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.html": {
-    "title": "TVA 2027 : fin du régime simplifié, CA3 et acomptes",
-    "desc": "Calendrier et exemple chiffré de la bascule prévue du régime simplifié de TVA pour les artisans : déclaration CA3 et acomptes."
-  },
-  "/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026.html": {
-    "title": "Assistant vocal IA artisan : coût et seuil rentable",
-    "description": "Un assistant vocal à 119 € par mois sans engagement annuel se rentabilise à 2 ou 3 appels récupérés si le chantier vaut des centaines d'euros.",
-    "desc": "Un assistant vocal à 119 € par mois sans engagement annuel se rentabilise à 2 ou 3 appels récupérés si le chantier vaut des centaines d'euros."
-  },
-  "/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026.html": {
-    "title": "Jobber AI Receptionist Cost: $99 for 100 Conversations",
-    "description": "Jobber's AI Receptionist costs $99 a month for 100 conversations, then $0.79 each. Plan prices and the jobs needed to break even.",
-    "desc": "Jobber's AI Receptionist costs $99 a month for 100 conversations, then $0.79 each. Plan prices and the jobs needed to break even."
-  },
-  "/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026.html": {
-    "desc": "Airbnb collects some lodging taxes, not all, and none on direct bookings. Texas state and city tax, Illinois rules, a worked example and a checklist."
-  },
-  "/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027.html": {
-    "desc": "Le téléservice national du numéro d'enregistrement des meublés de tourisme ouvrira au 1er trimestre 2027 (DGE, 26 nov. 2026). Que faire d'ici là ?"
-  },
-  "/en/angi-leads-cost-per-job-close-rate-break-even-2026.html": {
-    "title": "Angi Lead Cost per Job: Break-Even Close Rate",
-    "desc": "Angi publishes no lead price. Break-even close rate for a $30 to $300 lead, the $287.99 fee, shared-lead complaints and what the FTC alleged."
-  },
-  "/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation.html": {
-    "desc": "Au 1er janvier 2027, l'entreprise qui facture des travaux aidés sous-traités doit être RGE. Qui est visé, calcul pour amortir la qualification, sanctions."
-  },
-  "/en/g2-paid-plan-worth-it-small-saas-reviews-2026.html": {
-    "desc": "G2 Starter: $2,999 in year one, typically $6,000 a year after. Break-even math, the $100 review incentive cap, and what the free plan covers."
-  },
-  "/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math.html": {
-    "title": "Estimated Tax Due Jan 15, 2027: Safe Harbor Math",
-    "desc": "The last 2026 estimated payment is due Jan. 15, 2027. See the 90%/100% safe harbor, or file and pay in full by Feb. 1 and skip it."
-  },
-  "/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026.html": {
-    "title": "Meublés de tourisme : nuitées hors été selon l’INSEE",
-    "desc": "INSEE Occitanie et Pays de la Loire : la saisonnalité des meublés de tourisme et le nombre de nuits à vendre hors été."
-  },
-  "/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math.html": {
-    "title": "Airbnb 2027 Revenue Forecast: AirDNA's 4.1% Explained",
-    "desc": "AirDNA projects U.S. RevPAR growth for 2027. See a one-property income example after rising costs and what the forecast does not guarantee."
-  },
-  "/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026.html": {
-    "title": "Taux d’engagement Instagram 2026 : quels benchmarks ?",
-    "desc": "Buffer et Socialinsider publient des taux d’engagement différents. Comparez les méthodes de calcul avant de fixer un objectif SaaS."
-  },
-  "/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026.html": {
-    "title": "Facture à 60 jours : quel impact sur la trésorerie ?",
-    "desc": "Exemple chiffré du besoin de trésorerie quand une facture est payée à 60 jours plutôt qu’à 30 jours, et rappels sur les pénalités."
-  },
-  "/fr/7-outils-ia-business-2026.html": {
-    "title": "Outils IA petite entreprise : prix et comparatif 2026",
-    "desc": "Comparez les prix de sept outils IA pour une petite entreprise, les usages à tester et le coût mensuel d’une pile avant de vous abonner."
-  },
-  "/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027.html": {
-    "title": "Prêt garanti IA pour artisan : faut-il emprunter ?"
-  },
-  "/en/do-contractors-need-ai-census-construction-under-10-percent-2026.html": {
-    "title": "Do contractors need AI? Census: under 10% use it"
-  },
-  "/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026.html": {
-    "desc": "Interdire Airbnb : majorité des copropriétaires et deux tiers des voix, avec une clause d'habitation bourgeoise. Validé le 19 mars 2026."
-  },
-  "/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026.html": {
-    "desc": "Airbnb's 2026 1099-K test is over $20,000 and 200 transactions, with lower limits in some states. What to report if no form comes."
-  },
-  "/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027.html": {
-    "desc": "2026 1099-NEC threshold: $2,000, due Feb. 1, 2027. E-filing runs through IRIS, and a TCC can take 45 days. Penalties: $60 to $340."
-  },
-  "/fr/devis-2027-clause-revision-prix-artisan-index-bt01.html": {
-    "title": "Devis 2027 : clause de révision de prix pour artisan"
-  },
-  "/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale.html": {
-    "title": "Taxe de séjour 2027 : barème officiel et tarifs",
-    "desc": "Taxe de séjour 2027 : barème inchangé, de 0,20 € à 4,90 €. La commune peut relever son tarif ; la surtaxe régionale de 30 % a été retirée le 11 décembre."
-  },
-  "/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026.html": {
-    "title": "Rappeler un client après un devis : la loi depuis août 2026",
-    "desc": "Depuis le 11 août 2026, démarcher par téléphone exige un consentement. Ce que l'artisan peut faire pour relancer un devis : créneaux, preuves, sanctions."
-  },
-  "/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026.html": {
-    "title": "Housecall Pro Pricing After the 50% Promo: Month 4 Cost",
-    "desc": "Housecall Pro's 50% offer lasts 3 months, then Essentials goes from $94.50 to $189. Year-one cost, card fees, CSR AI add-on and break-even in jobs and hours."
-  },
-  "/fr/brevo-starter-standard-logo-prix-reel-saas-2026.html": {
-    "title": "Brevo Starter à 7 € ou Standard à 15 € : le vrai coût",
-    "desc": "Brevo Starter 7 € ou Standard 15 € ? Avec l'option sans logo à 8,10 €, le Starter revient à 15,10 €. Calcul sur 3 et 12 mois, crédits à 30 €, règle de choix."
-  },
-  "/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan.html": {
-    "title": "ANTS : fichier de plus de 1 Mo refusé, que faire ?",
-    "desc": "L’ANTS refuse les fichiers de plus de 1 Mo. Réduire un scan sans le rendre illisible, papiers pour l’utilitaire d’un artisan, délai et amende."
-  }
+ "_doc": "Titres (balise <title>, 60 caractères max, mots de la requête en premier) et descriptions (155 max) pour Google, appliqués par scripts/build-site.js. Le titre H1 de l'article ne change pas.",
+ "/fr/automatiser-conciergerie-airbnb.html": {
+  "title": "Conciergerie Airbnb à 20 % : le calcul de rentabilité"
+ },
+ "/fr/investir-location-courte-duree-2026.html": {
+  "title": "Investir en location courte durée 2026 : le calcul net"
+ },
+ "/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.html": {
+  "title": "Pompe à chaleur meublé de tourisme : rentable sans aides ?",
+  "desc": "DPE F ou G en meublé de tourisme : calendrier 2025-2034, aides pompe à chaleur réservées à la résidence principale, retour sur investissement chiffré."
+ },
+ "/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026.html": {
+  "title": "Micro-entreprise ou SASU 2026 : le seuil de frais décisif"
+ },
+ "/fr/frequence-publication-saas-linkedin-donnees-2026.html": {
+  "title": "Combien de posts LinkedIn par semaine pour un SaaS ?"
+ },
+ "/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026.html": {
+  "title": "Meilleure heure pour publier sur LinkedIn en B2B (SaaS)"
+ },
+ "/fr/ia-pour-artisans-comment-se-lancer.html": {
+  "title": "IA pour artisans : par où commencer en 2026",
+  "desc": "30 % des entreprises du bâtiment utilisent déjà l'IA (France Num 2026). Les usages à tester d'abord, le gain en euros et les règles CNIL sur les appels."
+ },
+ "/fr/devis-repondre-vite-sans-y-passer-2h-par-jour.html": {
+  "title": "Répondre vite à un devis sans y passer 2 h par jour"
+ },
+ "/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026.html": {
+  "desc": "Logiciel de location courte durée : prix pour 1, 3 et 10 logements (lus le 1er déc. 2026), ce qu'Airbnb fait déjà gratuitement et le seuil de rentabilité."
+ },
+ "/fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026.html": {
+  "desc": "Réseaux sociaux d'un petit SaaS : coût réel du fondateur, d'un freelance (140 €/jour selon Codeur), d'une agence ou d'un outil IA, et la grille de choix."
+ },
+ "/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026.html": {
+  "desc": "Studio meublé de 30 m² : rendement brut 5,1 %, net 3,6 % à Lyon, cash-flow de −299 €/mois. Le calcul sur trois villes avec taux, loyers et fiscalité 2026."
+ },
+ "/en/airbnb-host-concierge-app-2026.html": {
+  "title": "Airbnb Host Software: The 15.5% Fee Switch to Check"
+ },
+ "/en/airbnb-host-plateau-3-listings.html": {
+  "title": "Going From 2 to 3 Airbnb Listings: Time and Tax Math"
+ },
+ "/en/honest-guide-ai-tools-contractors-2026.html": {
+  "title": "AI Answering Service for Contractors: Cost and Break-Even"
+ },
+ "/en/contractor-google-reviews-2026-rating-math-policy.html": {
+  "title": "How Many Google Reviews Does a Contractor Need? (2026)",
+  "desc": "47% of consumers skip businesses under 20 reviews (BrightLocal 2026). How many reviews lift 4.3 to 4.5, what Google bars you from asking, what changed."
+ },
+ "/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html": {
+  "title": "Heat Pump for a Short-Term Rental: Tax Rules and Payback"
+ },
+ "/en/sole-proprietor-llc-s-corp-salary-share-math-2026.html": {
+  "title": "Sole Prop vs LLC vs S-Corp: When the S-Corp Pays (2026)"
+ },
+ "/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html": {
+  "desc": "Three follow-ups per estimate cost about $15 of time by hand. Zapier or Make pays off from 6 to 8 estimates a month: math, Nov. 2026 prices, FCC text rule."
+ },
+ "/en/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026.html": {
+  "desc": "Who should run a small SaaS's social media? Monthly cost of the founder, a freelancer ($14-35/hour on Upwork), an agency or an AI tool, with a decision grid."
+ },
+ "/en/ahrefs-vs-semrush-small-saas-3-month-cost-2026.html": {
+  "desc": "Two seats for three months: Ahrefs Lite $507, Semrush SEO $552 (Dec. 2026 list prices). Credit caps, AI tracking, and when free Search Console is enough."
+ },
+ "/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027.html": {
+  "title": "Facture électronique artisan, quel risque au 1er janvier ?",
+  "desc": "Facture électronique : rien de nouveau au 1er janvier 2027. Sans plateforme agréée, mise en demeure puis 500 € ; 50 € par facture dès sept. 2027."
+ },
+ "/en/us-short-term-rental-rules-4-checks-before-you-buy-2026.html": {
+  "title": "US Short-Term Rental Rules: 4 Checks Before You Buy",
+  "desc": "Before buying a US short-term rental: stress-test current mortgage rates, read the HOA covenant, track local votes and price new lodging taxes."
+ },
+ "/en/airbnb-cleaning-app-turnover-software-cost-2026.html": {
+  "title": "Airbnb Turnover Software: Cleaning App Costs & Break-Even",
+  "desc": "Compare Airbnb cleaning and turnover software costs, including Turno fees for 1, 3 and 10 listings, with a worked break-even calculation."
+ },
+ "/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026.html": {
+  "title": "Format de post LinkedIn SaaS : ce que disent les études"
+ },
+ "/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026.html": {
+  "title": "LinkedIn Posts by SaaS Founders: FTC Disclosure Rules",
+  "desc": "FTC rules for LinkedIn posts by SaaS founders, employees and paid creators: when to disclose, the 2024 testimonial rule, and a policy to copy."
+ },
+ "/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026.html": {
+  "title": "Short-term rental occupancy: the wrong number to track",
+  "desc": "US occupancy was 55.4% in October 2026; AirDNA estimates 57.3% for the year. Net revenue per available night after fees and cleaning ranks listings better."
+ },
+ "/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.html": {
+  "title": "TVA 2027 : fin du régime simplifié, CA3 et acomptes",
+  "desc": "Calendrier et exemple chiffré de la bascule prévue du régime simplifié de TVA pour les artisans : déclaration CA3 et acomptes."
+ },
+ "/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026.html": {
+  "title": "Assistant vocal IA artisan : coût et seuil rentable",
+  "description": "Un assistant vocal à 119 € par mois sans engagement annuel se rentabilise à 2 ou 3 appels récupérés si le chantier vaut des centaines d'euros.",
+  "desc": "Un assistant vocal à 119 € par mois sans engagement annuel se rentabilise à 2 ou 3 appels récupérés si le chantier vaut des centaines d'euros."
+ },
+ "/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026.html": {
+  "title": "Jobber AI Receptionist Cost: $99 for 100 Conversations",
+  "description": "Jobber's AI Receptionist costs $99 a month for 100 conversations, then $0.79 each. Plan prices and the jobs needed to break even.",
+  "desc": "Jobber's AI Receptionist costs $99 a month for 100 conversations, then $0.79 each. Plan prices and the jobs needed to break even."
+ },
+ "/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026.html": {
+  "desc": "Airbnb collects some lodging taxes, not all, and none on direct bookings. Texas state and city tax, Illinois rules, a worked example and a checklist."
+ },
+ "/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027.html": {
+  "desc": "Le téléservice national du numéro d'enregistrement des meublés de tourisme ouvrira au 1er trimestre 2027 (DGE, 26 nov. 2026). Que faire d'ici là ?"
+ },
+ "/en/angi-leads-cost-per-job-close-rate-break-even-2026.html": {
+  "title": "Angi Lead Cost per Job: Break-Even Close Rate",
+  "desc": "Angi publishes no lead price. Break-even close rate for a $30 to $300 lead, the $287.99 fee, shared-lead complaints and what the FTC alleged."
+ },
+ "/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation.html": {
+  "desc": "Au 1er janvier 2027, l'entreprise qui facture des travaux aidés sous-traités doit être RGE. Qui est visé, calcul pour amortir la qualification, sanctions."
+ },
+ "/en/g2-paid-plan-worth-it-small-saas-reviews-2026.html": {
+  "desc": "G2 Starter: $2,999 in year one, typically $6,000 a year after. Break-even math, the $100 review incentive cap, and what the free plan covers."
+ },
+ "/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math.html": {
+  "title": "Estimated Tax Due Jan 15, 2027: Safe Harbor Math",
+  "desc": "The last 2026 estimated payment is due Jan. 15, 2027. See the 90%/100% safe harbor, or file and pay in full by Feb. 1 and skip it."
+ },
+ "/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026.html": {
+  "title": "Meublés de tourisme : nuitées hors été selon l’INSEE",
+  "desc": "INSEE Occitanie et Pays de la Loire : la saisonnalité des meublés de tourisme et le nombre de nuits à vendre hors été."
+ },
+ "/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math.html": {
+  "title": "Airbnb 2027 Revenue Forecast: AirDNA's 4.1% Explained",
+  "desc": "AirDNA projects U.S. RevPAR growth for 2027. See a one-property income example after rising costs and what the forecast does not guarantee."
+ },
+ "/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026.html": {
+  "title": "Taux d’engagement Instagram 2026 : quels benchmarks ?",
+  "desc": "Buffer et Socialinsider publient des taux d’engagement différents. Comparez les méthodes de calcul avant de fixer un objectif SaaS."
+ },
+ "/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026.html": {
+  "title": "Facture à 60 jours : quel impact sur la trésorerie ?",
+  "desc": "Exemple chiffré du besoin de trésorerie quand une facture est payée à 60 jours plutôt qu’à 30 jours, et rappels sur les pénalités."
+ },
+ "/fr/7-outils-ia-business-2026.html": {
+  "title": "Outils IA petite entreprise : prix et comparatif 2026",
+  "desc": "Comparez les prix de sept outils IA pour une petite entreprise, les usages à tester et le coût mensuel d’une pile avant de vous abonner."
+ },
+ "/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027.html": {
+  "title": "Prêt garanti IA pour artisan : faut-il emprunter ?"
+ },
+ "/en/do-contractors-need-ai-census-construction-under-10-percent-2026.html": {
+  "title": "Do contractors need AI? Census: under 10% use it"
+ },
+ "/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026.html": {
+  "desc": "Interdire Airbnb : majorité des copropriétaires et deux tiers des voix, avec une clause d'habitation bourgeoise. Validé le 19 mars 2026."
+ },
+ "/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026.html": {
+  "desc": "Airbnb's 2026 1099-K test is over $20,000 and 200 transactions, with lower limits in some states. What to report if no form comes."
+ },
+ "/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027.html": {
+  "desc": "2026 1099-NEC threshold: $2,000, due Feb. 1, 2027. E-filing runs through IRIS, and a TCC can take 45 days. Penalties: $60 to $340."
+ },
+ "/fr/devis-2027-clause-revision-prix-artisan-index-bt01.html": {
+  "title": "Devis 2027 : clause de révision de prix pour artisan"
+ },
+ "/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale.html": {
+  "title": "Taxe de séjour 2027 : barème officiel et tarifs",
+  "desc": "Taxe de séjour 2027 : barème inchangé, de 0,20 € à 4,90 €. La commune peut relever son tarif ; la surtaxe régionale de 30 % a été retirée le 11 décembre."
+ },
+ "/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026.html": {
+  "title": "Rappeler un client après un devis : la loi depuis août 2026",
+  "desc": "Depuis le 11 août 2026, démarcher par téléphone exige un consentement. Ce que l'artisan peut faire pour relancer un devis : créneaux, preuves, sanctions."
+ },
+ "/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026.html": {
+  "title": "Housecall Pro Pricing After the 50% Promo: Month 4 Cost",
+  "desc": "Housecall Pro's 50% offer lasts 3 months, then Essentials goes from $94.50 to $189. Year-one cost, card fees, CSR AI add-on and break-even in jobs and hours."
+ },
+ "/fr/brevo-starter-standard-logo-prix-reel-saas-2026.html": {
+  "title": "Brevo Starter à 7 € ou Standard à 15 € : le vrai coût",
+  "desc": "Brevo Starter 7 € ou Standard 15 € ? Avec l'option sans logo à 8,10 €, le Starter revient à 15,10 €. Calcul sur 3 et 12 mois, crédits à 30 €, règle de choix."
+ },
+ "/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan.html": {
+  "title": "ANTS : fichier de plus de 1 Mo refusé, que faire ?",
+  "desc": "L’ANTS refuse les fichiers de plus de 1 Mo. Réduire un scan sans le rendre illisible, papiers pour l’utilitaire d’un artisan, délai et amende."
+ },
+ "/fr/artisan-benefice-45000-euros-reste-cotisations-impot-emprunt-2027.html": {
+  "title": "Artisan : bénéfice de 45 000 €, il reste 29 081 € net"
+ }
 }

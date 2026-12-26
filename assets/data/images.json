@@ -1,931 +1,951 @@
 {
-  "/fr/automatiser-conciergerie-airbnb.html": {
-    "photo": "photo-1779216032276-250b67929698",
-    "page": "https://unsplash.com/photos/4TLjuwu4lAE",
-    "author": "Rads Vacation",
-    "authorUrl": "https://unsplash.com/@radsvacation",
-    "alt": {
-      "fr": "Salon et coin repas d'une location de vacances meublée",
-      "en": "Living and dining area of a furnished vacation rental"
-    }
-  },
-  "/en/airbnb-host-concierge-app-2026.html": {
-    "photo": "photo-1746682975155-ae1cce0853a3",
-    "page": "https://unsplash.com/photos/z8OGyY0v24w",
-    "author": "Jakub Żerdzicki",
-    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-    "alt": {
-      "fr": "Une main tient un trousseau de clés devant une porte ouverte",
-      "en": "A hand holds a keyring near an open door"
-    }
-  },
-  "/en/airbnb-host-plateau-3-listings.html": {
-    "photo": "photo-1650137938625-11576502aecd",
-    "page": "https://unsplash.com/photos/G4fICun7Q48",
-    "author": "Steph Wilson",
-    "authorUrl": "https://unsplash.com/@stephwilll",
-    "alt": {
-      "fr": "Salon lumineux d'un appartement meublé",
-      "en": "Bright living room in a furnished apartment"
-    }
-  },
-  "/fr/investir-location-courte-duree-2026.html": {
-    "photo": "photo-1729505305192-610539203144",
-    "page": "https://unsplash.com/photos/ZZdsJmzuerA",
-    "author": "Jakub Żerdzicki",
-    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-    "alt": {
-      "fr": "Une clé de maison tenue devant une calculatrice et des documents",
-      "en": "A house key held in front of a calculator and documents"
-    }
-  },
-  "/fr/ia-pour-artisans-comment-se-lancer.html": {
-    "photo": "photo-1683115096447-5d01c11d3ead",
-    "page": "https://unsplash.com/photos/KLW7Ql_k9Sc",
-    "author": "Ryno Marais",
-    "authorUrl": "https://unsplash.com/@ryno_marais",
-    "alt": {
-      "fr": "Un menuisier travaille une pièce de bois dans son atelier",
-      "en": "A carpenter working on a piece of wood in his workshop"
-    }
-  },
-  "/en/ai-for-hvac-plumbing-contractors.html": {
-    "photo": "photo-1792799881226-e841c0f9c125",
-    "page": "https://unsplash.com/photos/8RbiLgfqoqQ",
-    "author": "Joel Muniz",
-    "authorUrl": "https://unsplash.com/@jmuniz",
-    "alt": {
-      "fr": "Un technicien entretient une unité extérieure de climatisation",
-      "en": "A technician servicing an outdoor air conditioning unit"
-    }
-  },
-  "/fr/7-outils-ia-business-2026.html": {
-    "photo": "photo-1729714055320-4d1c5d5e213d",
-    "page": "https://unsplash.com/photos/jdS1UfbbIA8",
-    "author": "Mina Rad",
-    "authorUrl": "https://unsplash.com/@miinrad",
-    "alt": {
-      "fr": "Une personne travaille sur un ordinateur portable à son bureau",
-      "en": "A person typing on a laptop at a desk"
-    }
-  },
-  "/en/honest-guide-ai-tools-contractors-2026.html": {
-    "photo": "photo-1771122453274-d3270e73cf94",
-    "page": "https://unsplash.com/photos/IYgVzZrZeOw",
-    "author": "Toni Reed",
-    "authorUrl": "https://unsplash.com/@trfotos",
-    "alt": {
-      "fr": "Sac à outils d'artisan rempli d'outils",
-      "en": "A contractor's tool bag filled with tools"
-    }
-  },
-  "/fr/devis-repondre-vite-sans-y-passer-2h-par-jour.html": {
-    "photo": "photo-1716037991590-c975184b37df",
-    "page": "https://unsplash.com/photos/MThcHX1xBAs",
-    "author": "Wesley Pacífico",
-    "authorUrl": "https://unsplash.com/@wpacifico",
-    "alt": {
-      "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
-      "en": "A construction professional in a hard hat reviewing a document on site"
-    }
-  },
-  "/en/contractor-google-reviews-2026-rating-math-policy.html": {
-    "photo": "photo-1621255457330-7ef4e88ec27f",
-    "page": "https://unsplash.com/photos/_joofjYCG1Q",
-    "author": "David Hahn",
-    "authorUrl": "https://unsplash.com/@hahn_david_com",
-    "alt": {
-      "fr": "Un professionnel au téléphone avec un client",
-      "en": "A business owner on a phone call with a client"
-    }
-  },
-  "/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.html": {
-    "photo": "photo-1788469161958-60a29310c780",
-    "page": "https://unsplash.com/photos/AGq9nhgaMRQ",
-    "author": "Yuanzheng Xiang",
-    "authorUrl": "https://unsplash.com/@yuan2heng",
-    "alt": {
-      "fr": "Gros plan sur la poignée en bois et la vanne d'un radiateur en fonte ancien",
-      "en": "Close-up of the wooden handle and valve of an old cast iron radiator"
-    }
-  },
-  "/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026.html": {
-    "photo": "photo-1687422810663-c316494f725a",
-    "page": "https://unsplash.com/photos/PxlKOcj0a3Q",
-    "author": "Ali Mkumbwa",
-    "authorUrl": "https://unsplash.com/@mkumbwajr",
-    "alt": {
-      "fr": "Un menuisier souriant travaille une pièce de bois dans son atelier",
-      "en": "A smiling carpenter works on a piece of wood in his workshop"
-    }
-  },
-  "/en/sole-proprietor-llc-s-corp-salary-share-math-2026.html": {
-    "photo": "photo-1647085215540-ba65ac35f182",
-    "page": "https://unsplash.com/photos/hX10i1RGFHo",
-    "author": "laura adai",
-    "authorUrl": "https://unsplash.com/@lauraadaiphoto",
-    "alt": {
-      "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
-      "en": "A person sitting at a desk with a laptop and papers"
-    }
-  },
-  "/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html": {
-    "photo": "photo-1599028274511-e02a767949a3",
-    "page": "https://unsplash.com/photos/ihx1LdtnGXw",
-    "author": "Julian Hochgesang",
-    "authorUrl": "https://unsplash.com/@julianhochgesang",
-    "alt": {
-      "fr": "Un radiateur blanc ancien devant un mur carrelé et une fenêtre en bois",
-      "en": "An old white radiator in front of a tiled wall and a wooden window"
-    }
-  },
-  "/fr/frequence-publication-saas-linkedin-donnees-2026.html": {
-    "photo": "photo-1683921045416-3c511862e8de",
-    "page": "https://unsplash.com/photos/d4EqtySGBNk",
-    "author": "Fiona Murray-deGraaff",
-    "authorUrl": "https://unsplash.com/@fionamurrayphoto",
-    "alt": {
-      "fr": "Un bloc-notes posé sur un ordinateur portable sur un fond pêche, vue de dessus",
-      "en": "A notepad resting on a laptop against a peach background, seen from above"
-    }
-  },
-  "/en/saas-founder-linkedin-posting-frequency-timing-data-2026.html": {
-    "photo": "photo-1770250959829-de36726e99c4",
-    "page": "https://unsplash.com/photos/drg6s76J8YU",
-    "author": "LOGAN WEAVER | @LGNWVR",
-    "authorUrl": "https://unsplash.com/@lgnwvr",
-    "alt": {
-      "fr": "Un homme écrit sur un grand calendrier mural 2026",
-      "en": "A man writing on a large 2026 wall calendar"
-    }
-  },
-  "/fr/conciergerie-airbnb-ou-seul-seuil-euros-par-heure-2026.html": {
-    "photo": "photo-1685886069739-c1b96bba7953",
-    "page": "https://unsplash.com/photos/5Dp7XJxILTk",
-    "author": "Ries Bosch",
-    "authorUrl": "https://unsplash.com/@ries_bosch",
-    "alt": {
-      "fr": "Un trousseau de clés accroché à un crochet",
-      "en": "A bunch of keys hanging on a hook"
-    }
-  },
-  "/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html": {
-    "photo": "photo-1790148574034-1d1756d1fcbf",
-    "page": "https://unsplash.com/photos/zWvy2pp-lUw",
-    "author": "engin akyurt",
-    "authorUrl": "https://unsplash.com/@enginakyurt",
-    "alt": {
-      "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
-      "en": "Two white towels folded into bow shapes on a bed with grey bedding"
-    }
-  },
-  "/fr/relance-devis-automatique-artisan-make-zapier-main-2026.html": {
-    "photo": "photo-1450101499163-c8848c66ca85",
-    "page": "https://unsplash.com/photos/OQMZwNd3ThU",
-    "author": "Scott Graham",
-    "authorUrl": "https://unsplash.com/@amstram",
-    "alt": {
-      "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
-      "en": "A hand holding a pen over sheets of paper on a table"
-    }
-  },
-  "/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html": {
-    "photo": "photo-1659353590883-49110aa0036a",
-    "page": "https://unsplash.com/photos/dWooWJ2TxQQ",
-    "author": "Fotos",
-    "authorUrl": "https://unsplash.com/@fotospk",
-    "alt": {
-      "fr": "Un ouvrier casqué écrit sur un bloc-notes orange sur fond rose",
-      "en": "A worker in a hard hat writing on an orange clipboard against a pink background"
-    }
-  },
-  "/fr/loi-le-meur-2026-regles-hotes-airbnb-amortissement-lmnp.html": {
-    "photo": "photo-1787826249483-edfeee468445",
-    "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
-    "author": "Athithan Vignakaran",
-    "authorUrl": "https://unsplash.com/@avignakaran",
-    "alt": {
-      "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
-      "en": "A Haussmann-style stone facade with black iron balconies in Paris"
-    }
-  },
-  "/en/us-short-term-rental-rules-4-checks-before-you-buy-2026.html": {
-    "photo": "photo-1792628953547-784aefd6dcdf",
-    "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
-    "author": "Josh Lemmon",
-    "authorUrl": "https://unsplash.com/@wolfie_website",
-    "alt": {
-      "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
-      "en": "A white two-story house with a covered front porch and lawn under a blue sky"
-    }
-  },
-  "/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation.html": {
-    "photo": "photo-1761544775659-aaa6fa2e5b3d",
-    "page": "https://unsplash.com/photos/WWLuyDP3t1U",
-    "author": "Minh Đức",
-    "authorUrl": "https://unsplash.com/@meanduck",
-    "alt": {
-      "fr": "Rabots, ciseaux à bois et outils de menuiserie rangés sur un mur sombre",
-      "en": "Hand planes, chisels and woodworking tools arranged on a dark wall"
-    }
-  },
-  "/en/trade-pricing-2026-hourly-rate-that-holds-margin.html": {
-    "photo": "photo-1779031242528-da09f3af18c7",
-    "page": "https://unsplash.com/photos/aTWyvqRJoYY",
-    "author": "Minh Đức",
-    "authorUrl": "https://unsplash.com/@meanduck",
-    "alt": {
-      "fr": "Un artisan penché sur son ouvrage dans un atelier à la lumière chaude",
-      "en": "A craftsman leaning over his work in a warmly lit workshop"
-    }
-  },
-  "/fr/calendrier-editorial-saas-notion-airtable-tableur-2026.html": {
-    "photo": "photo-1435527173128-983b87201f4d",
-    "page": "https://unsplash.com/photos/FoKO4DpXamQ",
-    "author": "Eric Rothermel",
-    "authorUrl": "https://unsplash.com/@erothermel",
-    "alt": {
-      "fr": "Un agenda mensuel ouvert sur un bureau en bois",
-      "en": "An open monthly planner on a wooden desk"
-    }
-  },
-  "/en/saas-content-calendar-notion-vs-airtable-vs-sheets-2026.html": {
-    "photo": "photo-1590402494587-44b71d7772f6",
-    "page": "https://unsplash.com/photos/v89zhr0iBFY",
-    "author": "airfocus",
-    "authorUrl": "https://unsplash.com/@airfocus",
-    "alt": {
-      "fr": "Deux personnes organisent un plan trimestriel avec des notes adhésives sur une paroi vitrée",
-      "en": "Two people arranging a quarterly plan with sticky notes on a glass wall"
-    }
-  },
-  "/fr/augmenter-prix-micro-entreprise-seuil-tva-2026.html": {
-    "photo": "photo-1728379891769-5429538b17fc",
-    "page": "https://unsplash.com/photos/WsE66WTJCwE",
-    "author": "Bob van Aubel",
-    "authorUrl": "https://unsplash.com/@bobvanaubel",
-    "alt": {
-      "fr": "Un artisan travaille sur un ancien châssis vitré dans son atelier",
-      "en": "A craftsperson works on an old window frame in a workshop"
-    }
-  },
-  "/en/1099-rate-vs-w2-salary-2027-math.html": {
-    "photo": "photo-1626266061368-46a8f578ddd6",
-    "page": "https://unsplash.com/photos/JhevWHCbVyw",
-    "author": "Towfiqu barbhuiya",
-    "authorUrl": "https://unsplash.com/@towfiqu999999",
-    "alt": {
-      "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
-      "en": "Hands using a calculator on a desk next to a mug"
-    }
-  },
-  "/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026.html": {
-    "photo": "photo-1749703996043-f9a937fe6d52",
-    "page": "https://unsplash.com/photos/JFrN7-3wXPE",
-    "author": "Kailun Zhang",
-    "authorUrl": "https://unsplash.com/@kailun2019",
-    "alt": {
-      "fr": "Horloge à volets affichant 8:45 sur une étagère verte",
-      "en": "Flip clock showing 8:45 on a green shelf"
-    }
-  },
-  "/en/best-time-to-post-linkedin-b2b-saas-test-2026.html": {
-    "photo": "photo-1525562929550-63ef340cfe1d",
-    "page": "https://unsplash.com/photos/QrPDA15pRkM",
-    "author": "Luis Cortes",
-    "authorUrl": "https://unsplash.com/@luiscortestamez",
-    "alt": {
-      "fr": "Cinq horloges murales étiquetées Sydney, Londres, Monterrey, Vancouver et New York",
-      "en": "Five wall clocks labeled Sydney, London, Monterrey, Vancouver and New York"
-    }
-  },
-  "/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html": {
-    "photo": "photo-1737442886747-9fb768b96ed2",
-    "page": "https://unsplash.com/photos/a-person-is-holding-a-key-to-a-door-UBIqmkNE96M",
-    "author": "Jakub Żerdzicki",
-    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-    "alt": {
-      "fr": "Une main tient un trousseau de clés devant une porte d'entrée ouverte",
-      "en": "A hand holding a set of keys in front of an open front door"
-    }
-  },
-  "/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html": {
-    "photo": "photo-1634224143538-ce0221abf732",
-    "page": "https://unsplash.com/photos/a-close-up-of-a-metal-object-with-numbers-on-it-eNxYF6cexYU",
-    "author": "rc.xyz NFT gallery",
-    "authorUrl": "https://unsplash.com/@moneyphotos",
-    "alt": {
-      "fr": "Un clavier à code métallique fixé sur un mur",
-      "en": "A metal numeric keypad mounted on a wall"
-    }
-  },
-  "/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe.html": {
-    "photo": "photo-1581309558346-f325181f9df6",
-    "page": "https://unsplash.com/photos/white-and-black-ip-desk-phone-_geAgtjqLzY",
-    "author": "Giorgio Trovato",
-    "authorUrl": "https://unsplash.com/@giorgiotrovato",
-    "alt": {
-      "fr": "Un téléphone fixe de bureau clair, au cordon torsadé, posé sur une table près d'une fenêtre",
-      "en": "A cream desk phone with a coiled cord on a table near a window"
-    }
-  },
-  "/en/fcc-text-opt-out-rules-november-25-2026-contractors.html": {
-    "photo": "photo-1448038381486-cdc73f604609",
-    "page": "https://unsplash.com/photos/man-in-white-shirt-holding-smartphone-sitting-near-chest-cooler-0O1K6kDPWDM",
-    "author": "Gaetan Boutet",
-    "authorUrl": "https://unsplash.com/@lobster",
-    "alt": {
-      "fr": "Un vendeur assis contre son camion-restaurant consulte son téléphone",
-      "en": "A food truck worker sitting on the trailer step checks his phone"
-    }
-  },
-  "/en/str-loophole-2026-bonus-depreciation-cost-segregation-math.html": {
-    "photo": "photo-1792628953547-784aefd6dcdf",
-    "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
-    "author": "Josh Lemmon",
-    "authorUrl": "https://unsplash.com/@wolfie_website",
-    "alt": {
-      "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
-      "en": "A white two-story house with a covered front porch and lawn under a blue sky"
-    }
-  },
-  "/en/contractor-deposit-limits-by-state-2026.html": {
-    "photo": "photo-1659353590883-49110aa0036a",
-    "page": "https://unsplash.com/photos/dWooWJ2TxQQ",
-    "author": "Fotos",
-    "authorUrl": "https://unsplash.com/@fotospk",
-    "alt": {
-      "fr": "Un ouvrier casqué écrit sur un bloc-notes orange sur fond rose",
-      "en": "A worker in a hard hat writing on an orange clipboard against a pink background"
-    }
-  },
-  "/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026.html": {
-    "photo": "photo-1779216032276-250b67929698",
-    "page": "https://unsplash.com/photos/4TLjuwu4lAE",
-    "author": "Rads Vacation",
-    "authorUrl": "https://unsplash.com/@radsvacation",
-    "alt": {
-      "fr": "Salon et coin repas d'une location de vacances meublée",
-      "en": "Living and dining area of a furnished vacation rental"
-    }
-  },
-  "/en/airbnb-cleaning-app-turnover-software-cost-2026.html": {
-    "photo": "photo-1790148574034-1d1756d1fcbf",
-    "page": "https://unsplash.com/photos/zWvy2pp-lUw",
-    "author": "engin akyurt",
-    "authorUrl": "https://unsplash.com/@enginakyurt",
-    "alt": {
-      "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
-      "en": "Two white towels folded into bow shapes on a bed with grey bedding"
-    }
-  },
-  "/fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026.html": {
-    "photo": "photo-1683921045416-3c511862e8de",
-    "page": "https://unsplash.com/photos/d4EqtySGBNk",
-    "author": "Fiona Murray-deGraaff",
-    "authorUrl": "https://unsplash.com/@fionamurrayphoto",
-    "alt": {
-      "fr": "Un bloc-notes posé sur un ordinateur portable sur un fond pêche, vue de dessus",
-      "en": "A notepad resting on a laptop against a peach background, seen from above"
-    }
-  },
-  "/en/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026.html": {
-    "photo": "photo-1590402494587-44b71d7772f6",
-    "page": "https://unsplash.com/photos/v89zhr0iBFY",
-    "author": "airfocus",
-    "authorUrl": "https://unsplash.com/@airfocus",
-    "alt": {
-      "fr": "Deux personnes organisent un plan trimestriel avec des notes adhésives sur une paroi vitrée",
-      "en": "Two people arranging a quarterly plan with sticky notes on a glass wall"
-    }
-  },
-  "/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026.html": {
-    "photo": "photo-1729505305192-610539203144",
-    "page": "https://unsplash.com/photos/ZZdsJmzuerA",
-    "author": "Jakub Żerdzicki",
-    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-    "alt": {
-      "fr": "Une clé de maison tenue devant une calculatrice et des documents",
-      "en": "A house key held in front of a calculator and documents"
-    }
-  },
-  "/en/short-term-rental-break-even-7-percent-mortgage-350k-600k-900k-2026.html": {
-    "photo": "photo-1792628953547-784aefd6dcdf",
-    "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
-    "author": "Josh Lemmon",
-    "authorUrl": "https://unsplash.com/@wolfie_website",
-    "alt": {
-      "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
-      "en": "A white two-story house with a covered front porch and lawn under a blue sky"
-    }
-  },
-  "/fr/avis-google-artisan-combien-en-faut-il-regles-2026.html": {
-    "photo": "photo-1512428559087-560fa5ceab42",
-    "page": "https://unsplash.com/photos/q8U1YgBaRQk",
-    "author": "NordWood Themes",
-    "authorUrl": "https://unsplash.com/@nordwood",
-    "alt": {
-      "fr": "Une personne en chemise blanche tient un smartphone Android blanc",
-      "en": "A person in a white shirt holding a white Android smartphone"
-    }
-  },
-  "/en/contractor-markup-vs-margin-2026-material-prices.html": {
-    "photo": "photo-1721622045818-a2dd08ebb884",
-    "page": "https://unsplash.com/photos/jDnxSM15iaM",
-    "author": "engin akyurt",
-    "authorUrl": "https://unsplash.com/@enginakyurt",
-    "alt": {
-      "fr": "Une pile de tuyaux métalliques entassés les uns sur les autres",
-      "en": "A pile of metal pipes stacked on top of each other"
-    }
-  },
-  "/fr/trafic-non-marque-saas-search-console-roi-contenu-2026.html": {
-    "photo": "photo-1551288049-bebda4e38f71",
-    "page": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
-    "author": "Luke Chesser",
-    "authorUrl": "https://unsplash.com/@lukechesser",
-    "alt": {
-      "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
-      "en": "Performance analytics graphs on a laptop screen"
-    }
-  },
-  "/en/ahrefs-vs-semrush-small-saas-3-month-cost-2026.html": {
-    "photo": "photo-1551288049-bebda4e38f71",
-    "page": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
-    "author": "Luke Chesser",
-    "authorUrl": "https://unsplash.com/@lukechesser",
-    "alt": {
-      "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
-      "en": "Performance analytics graphs on a laptop screen"
-    }
-  },
-  "/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale.html": {
-    "photo": "photo-1729505305192-610539203144",
-    "page": "https://unsplash.com/photos/ZZdsJmzuerA",
-    "author": "Jakub Żerdzicki",
-    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-    "alt": {
-      "fr": "Une clé de maison tenue devant une calculatrice et des documents",
-      "en": "A house key held in front of a calculator and documents"
-    }
-  },
-  "/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027.html": {
-    "photo": "photo-1716037991590-c975184b37df",
-    "page": "https://unsplash.com/photos/MThcHX1xBAs",
-    "author": "Wesley Pacífico",
-    "authorUrl": "https://unsplash.com/@wpacifico",
-    "alt": {
-      "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
-      "en": "A construction professional in a hard hat reviewing a document on site"
-    }
-  },
-  "/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027.html": {
-    "photo": "photo-1647085215540-ba65ac35f182",
-    "page": "https://unsplash.com/photos/hX10i1RGFHo",
-    "author": "laura adai",
-    "authorUrl": "https://unsplash.com/@lauraadaiphoto",
-    "alt": {
-      "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
-      "en": "A person sitting at a desk with a laptop and papers"
-    }
-  },
-  "/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026.html": {
-    "photo": "photo-1743184437508-f1b3b793922b",
-    "page": "https://unsplash.com/photos/person-using-a-smartphone-with-a-cup-of-coffee-t8OuU12Wt7o",
-    "author": "Marco Palumbo",
-    "authorUrl": "https://unsplash.com/@sapporo2025",
-    "alt": {
-      "fr": "Une personne dans un café consulte son smartphone, une tasse de café rouge posée sur la table",
-      "en": "A person in a café looking at a smartphone, a red coffee cup on the table"
-    }
-  },
-  "/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026.html": {
-    "photo": "photo-1732408425578-464d66066441",
-    "page": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-pile-of-papers-d8-78LclvmQ",
-    "author": "Andres Vera",
-    "authorUrl": "https://unsplash.com/@canonvera",
-    "alt": {
-      "fr": "Un stylo posé sur une pile de documents",
-      "en": "A pen resting on a pile of papers"
-    }
-  },
-  "/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026.html": {
-    "photo": "photo-1729505305192-610539203144",
-    "page": "https://unsplash.com/photos/a-person-holding-a-house-key-in-front-of-a-calculator-ZZdsJmzuerA",
-    "author": "Jakub Żerdzicki",
-    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-    "alt": {
-      "fr": "Une personne tient une clé de maison devant une calculatrice",
-      "en": "A person holding a house key in front of a calculator"
-    }
-  },
-  "/fr/cfe-qui-paie-avant-15-decembre-2026.html": {
-    "photo": "photo-1775363949851-9b05cd14a67d",
-    "page": "https://unsplash.com/photos/calendar-marked-with-tax-day-on-the-15th-JZh7Tzl8xWQ",
-    "author": "Vitalii Abakumov",
-    "authorUrl": "https://unsplash.com/@vitaliiabakumov",
-    "alt": {
-      "fr": "Un calendrier avec une date fiscale entourée, le 15"
-    }
-  },
-  "/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.html": {
-    "photo": "photo-1716037991590-c975184b37df",
-    "page": "https://unsplash.com/photos/MThcHX1xBAs",
-    "author": "Wesley Pacífico",
-    "authorUrl": "https://unsplash.com/@wpacifico",
-    "alt": {
-      "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
-      "en": "A construction professional in a hard hat reviewing a document on site"
-    }
-  },
-  "/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026.html": {
-    "photo": "photo-1581309558346-f325181f9df6",
-    "page": "https://unsplash.com/photos/white-and-black-ip-desk-phone-_geAgtjqLzY",
-    "author": "Giorgio Trovato",
-    "authorUrl": "https://unsplash.com/@giorgiotrovato",
-    "alt": {
-      "fr": "Un téléphone fixe de bureau clair, au cordon torsadé, posé sur une table près d'une fenêtre",
-      "en": "A cream desk phone with a coiled cord on a table near a window"
-    }
-  },
-  "/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026.html": {
-    "photo": "photo-1621255457330-7ef4e88ec27f",
-    "page": "https://unsplash.com/photos/_joofjYCG1Q",
-    "author": "David Hahn",
-    "authorUrl": "https://unsplash.com/@hahn_david_com",
-    "alt": {
-      "fr": "Un professionnel au téléphone avec un client",
-      "en": "A business owner on a phone call with a client"
-    }
-  },
-  "/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026.html": {
-    "photo": "photo-1787826249483-edfeee468445",
-    "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
-    "author": "Athithan Vignakaran",
-    "authorUrl": "https://unsplash.com/@avignakaran",
-    "alt": {
-      "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
-      "en": "A Haussmann-style stone facade with black iron balconies in Paris"
-    }
-  },
-  "/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026.html": {
-    "photo": "photo-1729505305192-610539203144",
-    "page": "https://unsplash.com/photos/a-person-holding-a-house-key-in-front-of-a-calculator-ZZdsJmzuerA",
-    "author": "Jakub Żerdzicki",
-    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-    "alt": {
-      "fr": "Une personne tient une clé de maison devant une calculatrice",
-      "en": "A person holding a house key in front of a calculator"
-    }
-  },
-  "/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027.html": {
-    "photo": "photo-1685886069739-c1b96bba7953",
-    "page": "https://unsplash.com/photos/5Dp7XJxILTk",
-    "author": "Ries Bosch",
-    "authorUrl": "https://unsplash.com/@ries_bosch",
-    "alt": {
-      "fr": "Un trousseau de clés accroché à un crochet",
-      "en": "A bunch of keys hanging on a hook"
-    }
-  },
-  "/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026.html": {
-    "photo": "photo-1792628953547-784aefd6dcdf",
-    "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
-    "author": "Josh Lemmon",
-    "authorUrl": "https://unsplash.com/@wolfie_website",
-    "alt": {
-      "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
-      "en": "A white two-story house with a covered front porch and lawn under a blue sky"
-    }
-  },
-  "/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation.html": {
-    "photo": "photo-1716037991590-c975184b37df",
-    "page": "https://unsplash.com/photos/MThcHX1xBAs",
-    "author": "Wesley Pacífico",
-    "authorUrl": "https://unsplash.com/@wpacifico",
-    "alt": {
-      "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
-      "en": "A construction professional in a hard hat reviewing a document on site"
-    }
-  },
-  "/en/angi-leads-cost-per-job-close-rate-break-even-2026.html": {
-    "photo": "photo-1647085215540-ba65ac35f182",
-    "page": "https://unsplash.com/photos/hX10i1RGFHo",
-    "author": "laura adai",
-    "authorUrl": "https://unsplash.com/@lauraadaiphoto",
-    "alt": {
-      "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
-      "en": "A person sitting at a desk with a laptop and papers"
-    }
-  },
-  "/fr/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026.html": {
-    "photo": "photo-1768483538267-fce52de424d5",
-    "page": "https://unsplash.com/photos/pPpUCaudT5Q",
-    "author": "Gabriel Weyand",
-    "authorUrl": "https://unsplash.com/@werealproduction",
-    "alt": {
-      "fr": "Une personne travaille sur un ordinateur portable à un bureau",
-      "en": "A person working on a laptop at a desk"
-    }
-  },
-  "/en/g2-paid-plan-worth-it-small-saas-reviews-2026.html": {
-    "photo": "photo-1551288049-bebda4e38f71",
-    "page": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
-    "author": "Luke Chesser",
-    "authorUrl": "https://unsplash.com/@lukechesser",
-    "alt": {
-      "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
-      "en": "Performance analytics graphs on a laptop screen"
-    }
-  },
-  "/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026.html": {
-    "photo": "photo-1626266061368-46a8f578ddd6",
-    "page": "https://unsplash.com/photos/JhevWHCbVyw",
-    "author": "Towfiqu barbhuiya",
-    "authorUrl": "https://unsplash.com/@towfiqu999999",
-    "alt": {
-      "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
-      "en": "Hands using a calculator on a desk next to a mug"
-    }
-  },
-  "/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math.html": {
-    "photo": "photo-1746221331496-a87689fc8eb9",
-    "page": "https://unsplash.com/photos/calculator-and-office-supplies-on-a-desk-54bvLAWhWAM",
-    "author": "maks_d",
-    "authorUrl": "https://unsplash.com/@maks_d",
-    "alt": {
-      "fr": "Calculatrice et fournitures de bureau posées sur un bureau",
-      "en": "Calculator and office supplies on a desk"
-    }
-  },
-  "/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026.html": {
-    "photo": "photo-1686061592689-312bbfb5c055",
-    "page": "https://unsplash.com/photos/a-computer-screen-with-a-bar-chart-on-it-yqaskj8lQBE",
-    "author": "1981 Digital",
-    "authorUrl": "https://unsplash.com/@1981digital",
-    "alt": {
-      "fr": "Un écran d'ordinateur affichant un tableau de bord d'analyse avec un graphique en barres",
-      "en": "A computer screen showing an analytics dashboard with a bar chart"
-    }
-  },
-  "/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026.html": {
-    "photo": "photo-1599658880436-c61792e70672",
-    "page": "https://unsplash.com/photos/person-using-macbook-pro-on-black-table-eveI7MOcSmw",
-    "author": "Myriam Jessier",
-    "authorUrl": "https://unsplash.com/@mjessier",
-    "alt": {
-      "fr": "Une personne consulte un rapport Google Analytics sur un MacBook Pro",
-      "en": "A person reviewing an analytics overview report on a MacBook Pro"
-    }
-  },
-  "/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026.html": {
-    "photo": "photo-1769029299328-31fa8472ef67",
-    "page": "https://unsplash.com/photos/wooden-chalets-nestled-on-a-snowy-mountainside-72ehzxwCZIw",
-    "author": "Franck Ridel",
-    "authorUrl": "https://unsplash.com/@cryptrz",
-    "alt": {
-      "fr": "Chalets en bois sur un versant enneigé",
-      "en": "Wooden chalets on a snowy mountainside"
-    }
-  },
-  "/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math.html": {
-    "photo": "photo-1650137938625-11576502aecd",
-    "page": "https://unsplash.com/photos/G4fICun7Q48",
-    "author": "Steph Wilson",
-    "authorUrl": "https://unsplash.com/@stephwilll",
-    "alt": {
-      "fr": "Salon lumineux d'un appartement meublé",
-      "en": "Bright living room in a furnished apartment"
-    }
-  },
-  "/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027.html": {
-    "photo": "photo-1626266061368-46a8f578ddd6",
-    "page": "https://unsplash.com/photos/JhevWHCbVyw",
-    "author": "Towfiqu barbhuiya",
-    "authorUrl": "https://unsplash.com/@towfiqu999999",
-    "alt": {
-      "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
-      "en": "Hands using a calculator on a desk next to a mug"
-    }
-  },
-  "/en/do-contractors-need-ai-census-construction-under-10-percent-2026.html": {
-    "photo": "photo-1771122453274-d3270e73cf94",
-    "page": "https://unsplash.com/photos/IYgVzZrZeOw",
-    "author": "Toni Reed",
-    "authorUrl": "https://unsplash.com/@trfotos",
-    "alt": {
-      "fr": "Sac à outils d'artisan rempli d'outils",
-      "en": "A contractor's tool bag filled with tools"
-    }
-  },
-  "/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs.html": {
-    "photo": "photo-1787826249483-edfeee468445",
-    "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
-    "author": "Athithan Vignakaran",
-    "authorUrl": "https://unsplash.com/@avignakaran",
-    "alt": {
-      "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
-      "en": "A Haussmann-style stone facade with black iron balconies in Paris"
-    }
-  },
-  "/en/airbnb-host-1099-nec-cleaner-2000-threshold-2026.html": {
-    "photo": "photo-1790148574034-1d1756d1fcbf",
-    "page": "https://unsplash.com/photos/zWvy2pp-lUw",
-    "author": "engin akyurt",
-    "authorUrl": "https://unsplash.com/@enginakyurt",
-    "alt": {
-      "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
-      "en": "Two white towels folded into bow shapes on a bed with grey bedding"
-    }
-  },
-  "/fr/devis-2027-clause-revision-prix-artisan-index-bt01.html": {
-    "photo": "photo-1450101499163-c8848c66ca85",
-    "page": "https://unsplash.com/photos/OQMZwNd3ThU",
-    "author": "Scott Graham",
-    "authorUrl": "https://unsplash.com/@amstram",
-    "alt": {
-      "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
-      "en": "A hand holding a pen over sheets of paper on a table"
-    }
-  },
-  "/en/local-services-ads-moving-to-google-ads-contractor-checklist-2026.html": {
-    "photo": "photo-1792799881226-e841c0f9c125",
-    "page": "https://unsplash.com/photos/8RbiLgfqoqQ",
-    "author": "Joel Muniz",
-    "authorUrl": "https://unsplash.com/@jmuniz",
-    "alt": {
-      "fr": "Un technicien entretient une unité extérieure de climatisation",
-      "en": "A technician servicing an outdoor air conditioning unit"
-    }
-  },
-  "/fr/mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026.html": {
-    "photo": "photo-1599658880436-c61792e70672",
-    "page": "https://unsplash.com/photos/person-using-macbook-pro-on-black-table-eveI7MOcSmw",
-    "author": "Myriam Jessier",
-    "authorUrl": "https://unsplash.com/@mjessier",
-    "alt": {
-      "fr": "Une personne consulte un rapport Google Analytics sur un MacBook Pro",
-      "en": "A person reviewing an analytics overview report on a MacBook Pro"
-    }
-  },
-  "/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026.html": {
-    "photo": "photo-1686061592689-312bbfb5c055",
-    "page": "https://unsplash.com/photos/a-computer-screen-with-a-bar-chart-on-it-yqaskj8lQBE",
-    "author": "1981 Digital",
-    "authorUrl": "https://unsplash.com/@1981digital",
-    "alt": {
-      "fr": "Un écran d'ordinateur affichant un tableau de bord d'analyse avec un graphique en barres",
-      "en": "A computer screen showing an analytics dashboard with a bar chart"
-    }
-  },
-  "/fr/artisan-micro-entreprise-net-apres-frais-cotisations-impot-2027.html": {
-    "photo": "photo-1753955900090-d252808f350d",
-    "page": "https://unsplash.com/photos/bills-and-calculator-sit-on-a-desk-hBhouoXClKw",
-    "author": "Giorgio Tomassetti",
-    "authorUrl": "https://unsplash.com/@gtomassetti",
-    "alt": {
-      "fr": "Factures et calculatrice posées sur un bureau",
-      "en": "Bills and calculator on a desk"
-    }
-  },
-  "/en/contractor-price-increase-break-even-customer-loss-2026.html": {
-    "photo": "photo-1742112125567-3e8967bad60f",
-    "page": "https://unsplash.com/photos/construction-workers-review-plans-at-a-job-site-IvEYfb-3B70",
-    "author": "RONNAKORN TRIRAGANON",
-    "authorUrl": "https://unsplash.com/@ront73",
-    "alt": {
-      "fr": "Ouvriers du bâtiment qui relisent des plans sur un chantier",
-      "en": "Construction workers reviewing plans at a job site"
-    }
-  },
-  "/fr/threads-saas-b2b-france-algorithme-meta-7-decembre-2026.html": {
-    "photo": "photo-1593733925160-6f78dc0be8b6",
-    "page": "https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-black-smartphone-cr-Gh5A_9Nc",
-    "author": "Kelli McClintock",
-    "authorUrl": "https://unsplash.com/@kelli_mcclintock",
-    "alt": {
-      "fr": "Une personne en pull blanc tient un smartphone noir devant elle",
-      "en": "A person in a white sweater holding a black smartphone"
-    }
-  },
-  "/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights.html": {
-    "photo": "photo-1781606989115-380a1075e920",
-    "page": "https://unsplash.com/photos/smartphone-on-tripod-shows-social-media-next-to-a-tablet-dpSS99j9QKw",
-    "author": "Detail .co",
-    "authorUrl": "https://unsplash.com/@detailvideo",
-    "alt": {
-      "fr": "Un smartphone sur trépied affiche un fil de réseau social, à côté d'une tablette",
-      "en": "A smartphone on a tripod showing a social media feed next to a tablet"
-    }
-  },
-  "/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier.html": {
-    "photo": "photo-1459196305771-53130577277a",
-    "page": "https://unsplash.com/photos/houses-covered-with-snow-during-daytime-uofUohLb7AU",
-    "author": "Toa Heftiba",
-    "authorUrl": "https://unsplash.com/@heftiba",
-    "alt": {
-      "fr": "Village de station de ski aux toits enneigés en montagne",
-      "en": "Ski resort village with snow-covered roofs in the mountains"
-    }
-  },
-  "/en/airbnb-rental-agreement-rules-hosts-2026.html": {
-    "photo": "photo-1450101499163-c8848c66ca85",
-    "page": "https://unsplash.com/photos/OQMZwNd3ThU",
-    "author": "Scott Graham",
-    "authorUrl": "https://unsplash.com/@amstram",
-    "alt": {
-      "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
-      "en": "A hand holding a pen over sheets of paper on a table"
-    }
-  },
-  "/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026.html": {
-    "photo": "photo-1697289165702-e8e59add4802",
-    "page": "https://unsplash.com/photos/a-man-wearing-a-helmet-talking-on-a-cell-phone-mi3baLFzZtA",
-    "author": "Thi Nguyen Duc",
-    "authorUrl": "https://unsplash.com/@ndthi21",
-    "alt": {
-      "fr": "Un homme casqué téléphone avec un téléphone portable",
-      "en": "A man wearing a helmet talking on a cell phone"
-    }
-  },
-  "/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026.html": {
-    "photo": "photo-1659353586512-bcc4c7182d01",
-    "page": "https://unsplash.com/photos/a-person-wearing-a-hard-hat-and-looking-at-a-tablet-QPRAhc5AqXg",
-    "author": "Fotos",
-    "authorUrl": "https://unsplash.com/@fotospk",
-    "alt": {
-      "fr": "Une personne casquée regarde une tablette",
-      "en": "A person wearing a hard hat looking at a tablet"
-    }
-  },
-  "/fr/credit-immobilier-3-66-loyer-autofinancement-meuble-2026.html": {
-    "photo": "photo-1729505305192-610539203144",
-    "page": "https://unsplash.com/photos/ZZdsJmzuerA",
-    "author": "Jakub Żerdzicki",
-    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
-    "alt": {
-      "fr": "Une clé de maison tenue devant une calculatrice et des documents",
-      "en": "A house key held in front of a calculator and documents"
-    }
-  },
-  "/en/str-material-participation-hours-tax-court-mirch-2026.html": {
-    "photo": "photo-1792628953547-784aefd6dcdf",
-    "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
-    "author": "Josh Lemmon",
-    "authorUrl": "https://unsplash.com/@wolfie_website",
-    "alt": {
-      "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
-      "en": "A white two-story house with a covered front porch and lawn under a blue sky"
-    }
-  },
-  "/fr/refuser-chantier-marge-par-heure-artisan-2026.html": {
-    "photo": "photo-1584622650111-993a426fbf0a",
-    "page": "https://unsplash.com/photos/g51F6-WYzyU",
-    "author": "Lotus Design N Print",
-    "authorUrl": "https://unsplash.com/@lotusdnp",
-    "alt": {
-      "fr": "Salle de bain moderne avec douche et meuble vasque gris",
-      "en": "Modern bathroom with a shower and a grey vanity"
-    }
-  },
-  "/en/remodeling-estimate-validity-input-costs-8-6-percent-2026.html": {
-    "photo": "photo-1618832515490-e181c4794a45",
-    "page": "https://unsplash.com/photos/UqNEbyRQ660",
-    "author": "immo RENOVATION",
-    "authorUrl": "https://unsplash.com/@immorenovation",
-    "alt": {
-      "fr": "Cuisine en rénovation dont les meubles blancs sont recouverts de plastique et de papier kraft",
-      "en": "A kitchen under renovation with white cabinets covered in plastic and brown paper"
-    }
-  },
-  "/fr/brevo-starter-standard-logo-prix-reel-saas-2026.html": {
-    "photo": "photo-1691992979987-3c3288aa301e",
-    "page": "https://unsplash.com/photos/XPRmFf_eiJA",
-    "author": "Tasha Kostyuk",
-    "authorUrl": "https://unsplash.com/@tashakostyuk",
-    "alt": {
-      "fr": "Une rangée de boîtes aux lettres orange et marron numérotées",
-      "en": "A row of numbered orange and brown mailboxes"
-    }
-  },
-  "/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026.html": {
-    "photo": "photo-1789534887317-196b0f3ca11a",
-    "page": "https://unsplash.com/photos/UpTHgRJsifs",
-    "author": "Genevieve Ridgway",
-    "authorUrl": "https://unsplash.com/@casinyx",
-    "alt": {
-      "fr": "Fente de boîte aux lettres en métal marquée LETTERS dans un mur de briques rouges vieillies",
-      "en": "A vintage metal mail slot labeled LETTERS embedded in a weathered red brick wall"
-    }
-  },
-  "/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan.html": {
-    "photo": "photo-1732408425578-464d66066441",
-    "page": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-pile-of-papers-d8-78LclvmQ",
-    "author": "Andres Vera",
-    "authorUrl": "https://unsplash.com/@canonvera",
-    "alt": {
-      "fr": "Un stylo posé sur une pile de documents",
-      "en": "A pen resting on a pile of papers"
-    }
+ "/fr/automatiser-conciergerie-airbnb.html": {
+  "photo": "photo-1779216032276-250b67929698",
+  "page": "https://unsplash.com/photos/4TLjuwu4lAE",
+  "author": "Rads Vacation",
+  "authorUrl": "https://unsplash.com/@radsvacation",
+  "alt": {
+   "fr": "Salon et coin repas d'une location de vacances meublée",
+   "en": "Living and dining area of a furnished vacation rental"
   }
+ },
+ "/en/airbnb-host-concierge-app-2026.html": {
+  "photo": "photo-1746682975155-ae1cce0853a3",
+  "page": "https://unsplash.com/photos/z8OGyY0v24w",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une main tient un trousseau de clés devant une porte ouverte",
+   "en": "A hand holds a keyring near an open door"
+  }
+ },
+ "/en/airbnb-host-plateau-3-listings.html": {
+  "photo": "photo-1650137938625-11576502aecd",
+  "page": "https://unsplash.com/photos/G4fICun7Q48",
+  "author": "Steph Wilson",
+  "authorUrl": "https://unsplash.com/@stephwilll",
+  "alt": {
+   "fr": "Salon lumineux d'un appartement meublé",
+   "en": "Bright living room in a furnished apartment"
+  }
+ },
+ "/fr/investir-location-courte-duree-2026.html": {
+  "photo": "photo-1729505305192-610539203144",
+  "page": "https://unsplash.com/photos/ZZdsJmzuerA",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une clé de maison tenue devant une calculatrice et des documents",
+   "en": "A house key held in front of a calculator and documents"
+  }
+ },
+ "/fr/ia-pour-artisans-comment-se-lancer.html": {
+  "photo": "photo-1683115096447-5d01c11d3ead",
+  "page": "https://unsplash.com/photos/KLW7Ql_k9Sc",
+  "author": "Ryno Marais",
+  "authorUrl": "https://unsplash.com/@ryno_marais",
+  "alt": {
+   "fr": "Un menuisier travaille une pièce de bois dans son atelier",
+   "en": "A carpenter working on a piece of wood in his workshop"
+  }
+ },
+ "/en/ai-for-hvac-plumbing-contractors.html": {
+  "photo": "photo-1792799881226-e841c0f9c125",
+  "page": "https://unsplash.com/photos/8RbiLgfqoqQ",
+  "author": "Joel Muniz",
+  "authorUrl": "https://unsplash.com/@jmuniz",
+  "alt": {
+   "fr": "Un technicien entretient une unité extérieure de climatisation",
+   "en": "A technician servicing an outdoor air conditioning unit"
+  }
+ },
+ "/fr/7-outils-ia-business-2026.html": {
+  "photo": "photo-1729714055320-4d1c5d5e213d",
+  "page": "https://unsplash.com/photos/jdS1UfbbIA8",
+  "author": "Mina Rad",
+  "authorUrl": "https://unsplash.com/@miinrad",
+  "alt": {
+   "fr": "Une personne travaille sur un ordinateur portable à son bureau",
+   "en": "A person typing on a laptop at a desk"
+  }
+ },
+ "/en/honest-guide-ai-tools-contractors-2026.html": {
+  "photo": "photo-1771122453274-d3270e73cf94",
+  "page": "https://unsplash.com/photos/IYgVzZrZeOw",
+  "author": "Toni Reed",
+  "authorUrl": "https://unsplash.com/@trfotos",
+  "alt": {
+   "fr": "Sac à outils d'artisan rempli d'outils",
+   "en": "A contractor's tool bag filled with tools"
+  }
+ },
+ "/fr/devis-repondre-vite-sans-y-passer-2h-par-jour.html": {
+  "photo": "photo-1716037991590-c975184b37df",
+  "page": "https://unsplash.com/photos/MThcHX1xBAs",
+  "author": "Wesley Pacífico",
+  "authorUrl": "https://unsplash.com/@wpacifico",
+  "alt": {
+   "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
+   "en": "A construction professional in a hard hat reviewing a document on site"
+  }
+ },
+ "/en/contractor-google-reviews-2026-rating-math-policy.html": {
+  "photo": "photo-1621255457330-7ef4e88ec27f",
+  "page": "https://unsplash.com/photos/_joofjYCG1Q",
+  "author": "David Hahn",
+  "authorUrl": "https://unsplash.com/@hahn_david_com",
+  "alt": {
+   "fr": "Un professionnel au téléphone avec un client",
+   "en": "A business owner on a phone call with a client"
+  }
+ },
+ "/fr/pompe-a-chaleur-meuble-tourisme-dpe-aides-2027.html": {
+  "photo": "photo-1788469161958-60a29310c780",
+  "page": "https://unsplash.com/photos/AGq9nhgaMRQ",
+  "author": "Yuanzheng Xiang",
+  "authorUrl": "https://unsplash.com/@yuan2heng",
+  "alt": {
+   "fr": "Gros plan sur la poignée en bois et la vanne d'un radiateur en fonte ancien",
+   "en": "Close-up of the wooden handle and valve of an old cast iron radiator"
+  }
+ },
+ "/fr/micro-entreprise-ou-sasu-seuil-frais-calcul-2026.html": {
+  "photo": "photo-1687422810663-c316494f725a",
+  "page": "https://unsplash.com/photos/PxlKOcj0a3Q",
+  "author": "Ali Mkumbwa",
+  "authorUrl": "https://unsplash.com/@mkumbwajr",
+  "alt": {
+   "fr": "Un menuisier souriant travaille une pièce de bois dans son atelier",
+   "en": "A smiling carpenter works on a piece of wood in his workshop"
+  }
+ },
+ "/en/sole-proprietor-llc-s-corp-salary-share-math-2026.html": {
+  "photo": "photo-1647085215540-ba65ac35f182",
+  "page": "https://unsplash.com/photos/hX10i1RGFHo",
+  "author": "laura adai",
+  "authorUrl": "https://unsplash.com/@lauraadaiphoto",
+  "alt": {
+   "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
+   "en": "A person sitting at a desk with a laptop and papers"
+  }
+ },
+ "/en/heat-pump-short-term-rental-us-tax-credit-gone-depreciation-math-2026.html": {
+  "photo": "photo-1599028274511-e02a767949a3",
+  "page": "https://unsplash.com/photos/ihx1LdtnGXw",
+  "author": "Julian Hochgesang",
+  "authorUrl": "https://unsplash.com/@julianhochgesang",
+  "alt": {
+   "fr": "Un radiateur blanc ancien devant un mur carrelé et une fenêtre en bois",
+   "en": "An old white radiator in front of a tiled wall and a wooden window"
+  }
+ },
+ "/fr/frequence-publication-saas-linkedin-donnees-2026.html": {
+  "photo": "photo-1683921045416-3c511862e8de",
+  "page": "https://unsplash.com/photos/d4EqtySGBNk",
+  "author": "Fiona Murray-deGraaff",
+  "authorUrl": "https://unsplash.com/@fionamurrayphoto",
+  "alt": {
+   "fr": "Un bloc-notes posé sur un ordinateur portable sur un fond pêche, vue de dessus",
+   "en": "A notepad resting on a laptop against a peach background, seen from above"
+  }
+ },
+ "/en/saas-founder-linkedin-posting-frequency-timing-data-2026.html": {
+  "photo": "photo-1770250959829-de36726e99c4",
+  "page": "https://unsplash.com/photos/drg6s76J8YU",
+  "author": "LOGAN WEAVER | @LGNWVR",
+  "authorUrl": "https://unsplash.com/@lgnwvr",
+  "alt": {
+   "fr": "Un homme écrit sur un grand calendrier mural 2026",
+   "en": "A man writing on a large 2026 wall calendar"
+  }
+ },
+ "/fr/conciergerie-airbnb-ou-seul-seuil-euros-par-heure-2026.html": {
+  "photo": "photo-1685886069739-c1b96bba7953",
+  "page": "https://unsplash.com/photos/5Dp7XJxILTk",
+  "author": "Ries Bosch",
+  "authorUrl": "https://unsplash.com/@ries_bosch",
+  "alt": {
+   "fr": "Un trousseau de clés accroché à un crochet",
+   "en": "A bunch of keys hanging on a hook"
+  }
+ },
+ "/en/self-manage-airbnb-vs-property-manager-hours-break-even-2026.html": {
+  "photo": "photo-1790148574034-1d1756d1fcbf",
+  "page": "https://unsplash.com/photos/zWvy2pp-lUw",
+  "author": "engin akyurt",
+  "authorUrl": "https://unsplash.com/@enginakyurt",
+  "alt": {
+   "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
+   "en": "Two white towels folded into bow shapes on a bed with grey bedding"
+  }
+ },
+ "/fr/relance-devis-automatique-artisan-make-zapier-main-2026.html": {
+  "photo": "photo-1450101499163-c8848c66ca85",
+  "page": "https://unsplash.com/photos/OQMZwNd3ThU",
+  "author": "Scott Graham",
+  "authorUrl": "https://unsplash.com/@amstram",
+  "alt": {
+   "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
+   "en": "A hand holding a pen over sheets of paper on a table"
+  }
+ },
+ "/en/contractor-estimate-follow-up-zapier-vs-make-vs-by-hand-2026.html": {
+  "photo": "photo-1659353590883-49110aa0036a",
+  "page": "https://unsplash.com/photos/dWooWJ2TxQQ",
+  "author": "Fotos",
+  "authorUrl": "https://unsplash.com/@fotospk",
+  "alt": {
+   "fr": "Un ouvrier casqué écrit sur un bloc-notes orange sur fond rose",
+   "en": "A worker in a hard hat writing on an orange clipboard against a pink background"
+  }
+ },
+ "/fr/loi-le-meur-2026-regles-hotes-airbnb-amortissement-lmnp.html": {
+  "photo": "photo-1787826249483-edfeee468445",
+  "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
+  "author": "Athithan Vignakaran",
+  "authorUrl": "https://unsplash.com/@avignakaran",
+  "alt": {
+   "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
+   "en": "A Haussmann-style stone facade with black iron balconies in Paris"
+  }
+ },
+ "/en/us-short-term-rental-rules-4-checks-before-you-buy-2026.html": {
+  "photo": "photo-1792628953547-784aefd6dcdf",
+  "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
+  "author": "Josh Lemmon",
+  "authorUrl": "https://unsplash.com/@wolfie_website",
+  "alt": {
+   "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
+   "en": "A white two-story house with a covered front porch and lawn under a blue sky"
+  }
+ },
+ "/fr/tarif-horaire-artisan-2026-calcul-avant-augmentation.html": {
+  "photo": "photo-1761544775659-aaa6fa2e5b3d",
+  "page": "https://unsplash.com/photos/WWLuyDP3t1U",
+  "author": "Minh Đức",
+  "authorUrl": "https://unsplash.com/@meanduck",
+  "alt": {
+   "fr": "Rabots, ciseaux à bois et outils de menuiserie rangés sur un mur sombre",
+   "en": "Hand planes, chisels and woodworking tools arranged on a dark wall"
+  }
+ },
+ "/en/trade-pricing-2026-hourly-rate-that-holds-margin.html": {
+  "photo": "photo-1779031242528-da09f3af18c7",
+  "page": "https://unsplash.com/photos/aTWyvqRJoYY",
+  "author": "Minh Đức",
+  "authorUrl": "https://unsplash.com/@meanduck",
+  "alt": {
+   "fr": "Un artisan penché sur son ouvrage dans un atelier à la lumière chaude",
+   "en": "A craftsman leaning over his work in a warmly lit workshop"
+  }
+ },
+ "/fr/calendrier-editorial-saas-notion-airtable-tableur-2026.html": {
+  "photo": "photo-1435527173128-983b87201f4d",
+  "page": "https://unsplash.com/photos/FoKO4DpXamQ",
+  "author": "Eric Rothermel",
+  "authorUrl": "https://unsplash.com/@erothermel",
+  "alt": {
+   "fr": "Un agenda mensuel ouvert sur un bureau en bois",
+   "en": "An open monthly planner on a wooden desk"
+  }
+ },
+ "/en/saas-content-calendar-notion-vs-airtable-vs-sheets-2026.html": {
+  "photo": "photo-1590402494587-44b71d7772f6",
+  "page": "https://unsplash.com/photos/v89zhr0iBFY",
+  "author": "airfocus",
+  "authorUrl": "https://unsplash.com/@airfocus",
+  "alt": {
+   "fr": "Deux personnes organisent un plan trimestriel avec des notes adhésives sur une paroi vitrée",
+   "en": "Two people arranging a quarterly plan with sticky notes on a glass wall"
+  }
+ },
+ "/fr/augmenter-prix-micro-entreprise-seuil-tva-2026.html": {
+  "photo": "photo-1728379891769-5429538b17fc",
+  "page": "https://unsplash.com/photos/WsE66WTJCwE",
+  "author": "Bob van Aubel",
+  "authorUrl": "https://unsplash.com/@bobvanaubel",
+  "alt": {
+   "fr": "Un artisan travaille sur un ancien châssis vitré dans son atelier",
+   "en": "A craftsperson works on an old window frame in a workshop"
+  }
+ },
+ "/en/1099-rate-vs-w2-salary-2027-math.html": {
+  "photo": "photo-1626266061368-46a8f578ddd6",
+  "page": "https://unsplash.com/photos/JhevWHCbVyw",
+  "author": "Towfiqu barbhuiya",
+  "authorUrl": "https://unsplash.com/@towfiqu999999",
+  "alt": {
+   "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
+   "en": "Hands using a calculator on a desk next to a mug"
+  }
+ },
+ "/fr/quand-publier-linkedin-saas-b2b-etudes-test-2026.html": {
+  "photo": "photo-1749703996043-f9a937fe6d52",
+  "page": "https://unsplash.com/photos/JFrN7-3wXPE",
+  "author": "Kailun Zhang",
+  "authorUrl": "https://unsplash.com/@kailun2019",
+  "alt": {
+   "fr": "Horloge à volets affichant 8:45 sur une étagère verte",
+   "en": "Flip clock showing 8:45 on a green shelf"
+  }
+ },
+ "/en/best-time-to-post-linkedin-b2b-saas-test-2026.html": {
+  "photo": "photo-1525562929550-63ef340cfe1d",
+  "page": "https://unsplash.com/photos/QrPDA15pRkM",
+  "author": "Luis Cortes",
+  "authorUrl": "https://unsplash.com/@luiscortestamez",
+  "alt": {
+   "fr": "Cinq horloges murales étiquetées Sydney, Londres, Monterrey, Vancouver et New York",
+   "en": "Five wall clocks labeled Sydney, London, Monterrey, Vancouver and New York"
+  }
+ },
+ "/fr/check-in-autonome-airbnb-boite-a-cles-regle-20-novembre-2026.html": {
+  "photo": "photo-1737442886747-9fb768b96ed2",
+  "page": "https://unsplash.com/photos/a-person-is-holding-a-key-to-a-door-UBIqmkNE96M",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une main tient un trousseau de clés devant une porte d'entrée ouverte",
+   "en": "A hand holding a set of keys in front of an open front door"
+  }
+ },
+ "/en/airbnb-self-check-in-rules-november-20-smart-lock-math-2026.html": {
+  "photo": "photo-1634224143538-ce0221abf732",
+  "page": "https://unsplash.com/photos/a-close-up-of-a-metal-object-with-numbers-on-it-eNxYF6cexYU",
+  "author": "rc.xyz NFT gallery",
+  "authorUrl": "https://unsplash.com/@moneyphotos",
+  "alt": {
+   "fr": "Un clavier à code métallique fixé sur un mur",
+   "en": "A metal numeric keypad mounted on a wall"
+  }
+ },
+ "/fr/fin-du-cuivre-31-janvier-2027-artisan-garder-numero-fixe.html": {
+  "photo": "photo-1581309558346-f325181f9df6",
+  "page": "https://unsplash.com/photos/white-and-black-ip-desk-phone-_geAgtjqLzY",
+  "author": "Giorgio Trovato",
+  "authorUrl": "https://unsplash.com/@giorgiotrovato",
+  "alt": {
+   "fr": "Un téléphone fixe de bureau clair, au cordon torsadé, posé sur une table près d'une fenêtre",
+   "en": "A cream desk phone with a coiled cord on a table near a window"
+  }
+ },
+ "/en/fcc-text-opt-out-rules-november-25-2026-contractors.html": {
+  "photo": "photo-1448038381486-cdc73f604609",
+  "page": "https://unsplash.com/photos/man-in-white-shirt-holding-smartphone-sitting-near-chest-cooler-0O1K6kDPWDM",
+  "author": "Gaetan Boutet",
+  "authorUrl": "https://unsplash.com/@lobster",
+  "alt": {
+   "fr": "Un vendeur assis contre son camion-restaurant consulte son téléphone",
+   "en": "A food truck worker sitting on the trailer step checks his phone"
+  }
+ },
+ "/en/str-loophole-2026-bonus-depreciation-cost-segregation-math.html": {
+  "photo": "photo-1792628953547-784aefd6dcdf",
+  "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
+  "author": "Josh Lemmon",
+  "authorUrl": "https://unsplash.com/@wolfie_website",
+  "alt": {
+   "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
+   "en": "A white two-story house with a covered front porch and lawn under a blue sky"
+  }
+ },
+ "/en/contractor-deposit-limits-by-state-2026.html": {
+  "photo": "photo-1659353590883-49110aa0036a",
+  "page": "https://unsplash.com/photos/dWooWJ2TxQQ",
+  "author": "Fotos",
+  "authorUrl": "https://unsplash.com/@fotospk",
+  "alt": {
+   "fr": "Un ouvrier casqué écrit sur un bloc-notes orange sur fond rose",
+   "en": "A worker in a hard hat writing on an orange clipboard against a pink background"
+  }
+ },
+ "/fr/logiciel-conciergerie-airbnb-prix-nombre-de-logements-2026.html": {
+  "photo": "photo-1779216032276-250b67929698",
+  "page": "https://unsplash.com/photos/4TLjuwu4lAE",
+  "author": "Rads Vacation",
+  "authorUrl": "https://unsplash.com/@radsvacation",
+  "alt": {
+   "fr": "Salon et coin repas d'une location de vacances meublée",
+   "en": "Living and dining area of a furnished vacation rental"
+  }
+ },
+ "/en/airbnb-cleaning-app-turnover-software-cost-2026.html": {
+  "photo": "photo-1790148574034-1d1756d1fcbf",
+  "page": "https://unsplash.com/photos/zWvy2pp-lUw",
+  "author": "engin akyurt",
+  "authorUrl": "https://unsplash.com/@enginakyurt",
+  "alt": {
+   "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
+   "en": "Two white towels folded into bow shapes on a bed with grey bedding"
+  }
+ },
+ "/fr/community-manager-saas-fondateur-freelance-agence-ou-ia-cout-2026.html": {
+  "photo": "photo-1683921045416-3c511862e8de",
+  "page": "https://unsplash.com/photos/d4EqtySGBNk",
+  "author": "Fiona Murray-deGraaff",
+  "authorUrl": "https://unsplash.com/@fionamurrayphoto",
+  "alt": {
+   "fr": "Un bloc-notes posé sur un ordinateur portable sur un fond pêche, vue de dessus",
+   "en": "A notepad resting on a laptop against a peach background, seen from above"
+  }
+ },
+ "/en/saas-social-media-manager-founder-freelancer-agency-ai-cost-2026.html": {
+  "photo": "photo-1590402494587-44b71d7772f6",
+  "page": "https://unsplash.com/photos/v89zhr0iBFY",
+  "author": "airfocus",
+  "authorUrl": "https://unsplash.com/@airfocus",
+  "alt": {
+   "fr": "Deux personnes organisent un plan trimestriel avec des notes adhésives sur une paroi vitrée",
+   "en": "Two people arranging a quarterly plan with sticky notes on a glass wall"
+  }
+ },
+ "/fr/rendement-net-meuble-calcul-avant-achat-lyon-aix-montpellier-2026.html": {
+  "photo": "photo-1729505305192-610539203144",
+  "page": "https://unsplash.com/photos/ZZdsJmzuerA",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une clé de maison tenue devant une calculatrice et des documents",
+   "en": "A house key held in front of a calculator and documents"
+  }
+ },
+ "/en/short-term-rental-break-even-7-percent-mortgage-350k-600k-900k-2026.html": {
+  "photo": "photo-1792628953547-784aefd6dcdf",
+  "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
+  "author": "Josh Lemmon",
+  "authorUrl": "https://unsplash.com/@wolfie_website",
+  "alt": {
+   "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
+   "en": "A white two-story house with a covered front porch and lawn under a blue sky"
+  }
+ },
+ "/fr/avis-google-artisan-combien-en-faut-il-regles-2026.html": {
+  "photo": "photo-1512428559087-560fa5ceab42",
+  "page": "https://unsplash.com/photos/q8U1YgBaRQk",
+  "author": "NordWood Themes",
+  "authorUrl": "https://unsplash.com/@nordwood",
+  "alt": {
+   "fr": "Une personne en chemise blanche tient un smartphone Android blanc",
+   "en": "A person in a white shirt holding a white Android smartphone"
+  }
+ },
+ "/en/contractor-markup-vs-margin-2026-material-prices.html": {
+  "photo": "photo-1721622045818-a2dd08ebb884",
+  "page": "https://unsplash.com/photos/jDnxSM15iaM",
+  "author": "engin akyurt",
+  "authorUrl": "https://unsplash.com/@enginakyurt",
+  "alt": {
+   "fr": "Une pile de tuyaux métalliques entassés les uns sur les autres",
+   "en": "A pile of metal pipes stacked on top of each other"
+  }
+ },
+ "/fr/trafic-non-marque-saas-search-console-roi-contenu-2026.html": {
+  "photo": "photo-1551288049-bebda4e38f71",
+  "page": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
+  "author": "Luke Chesser",
+  "authorUrl": "https://unsplash.com/@lukechesser",
+  "alt": {
+   "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
+   "en": "Performance analytics graphs on a laptop screen"
+  }
+ },
+ "/en/ahrefs-vs-semrush-small-saas-3-month-cost-2026.html": {
+  "photo": "photo-1551288049-bebda4e38f71",
+  "page": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
+  "author": "Luke Chesser",
+  "authorUrl": "https://unsplash.com/@lukechesser",
+  "alt": {
+   "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
+   "en": "Performance analytics graphs on a laptop screen"
+  }
+ },
+ "/fr/taxe-de-sejour-2027-bareme-surtaxe-regionale.html": {
+  "photo": "photo-1729505305192-610539203144",
+  "page": "https://unsplash.com/photos/ZZdsJmzuerA",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une clé de maison tenue devant une calculatrice et des documents",
+   "en": "A house key held in front of a calculator and documents"
+  }
+ },
+ "/fr/facture-electronique-micro-entreprise-artisan-sanctions-2027.html": {
+  "photo": "photo-1716037991590-c975184b37df",
+  "page": "https://unsplash.com/photos/MThcHX1xBAs",
+  "author": "Wesley Pacífico",
+  "authorUrl": "https://unsplash.com/@wpacifico",
+  "alt": {
+   "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
+   "en": "A construction professional in a hard hat reviewing a document on site"
+  }
+ },
+ "/en/1099-nec-2000-threshold-contractors-file-by-february-1-2027.html": {
+  "photo": "photo-1647085215540-ba65ac35f182",
+  "page": "https://unsplash.com/photos/hX10i1RGFHo",
+  "author": "laura adai",
+  "authorUrl": "https://unsplash.com/@lauraadaiphoto",
+  "alt": {
+   "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
+   "en": "A person sitting at a desk with a laptop and papers"
+  }
+ },
+ "/fr/format-post-linkedin-saas-document-carrousel-video-etudes-2026.html": {
+  "photo": "photo-1743184437508-f1b3b793922b",
+  "page": "https://unsplash.com/photos/person-using-a-smartphone-with-a-cup-of-coffee-t8OuU12Wt7o",
+  "author": "Marco Palumbo",
+  "authorUrl": "https://unsplash.com/@sapporo2025",
+  "alt": {
+   "fr": "Une personne dans un café consulte son smartphone, une tasse de café rouge posée sur la table",
+   "en": "A person in a café looking at a smartphone, a red coffee cup on the table"
+  }
+ },
+ "/en/saas-founder-employee-linkedin-posts-ftc-disclosure-rules-2026.html": {
+  "photo": "photo-1732408425578-464d66066441",
+  "page": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-pile-of-papers-d8-78LclvmQ",
+  "author": "Andres Vera",
+  "authorUrl": "https://unsplash.com/@canonvera",
+  "alt": {
+   "fr": "Un stylo posé sur une pile de documents",
+   "en": "A pen resting on a pile of papers"
+  }
+ },
+ "/en/short-term-rental-occupancy-wrong-metric-revenue-per-night-2026.html": {
+  "photo": "photo-1729505305192-610539203144",
+  "page": "https://unsplash.com/photos/a-person-holding-a-house-key-in-front-of-a-calculator-ZZdsJmzuerA",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une personne tient une clé de maison devant une calculatrice",
+   "en": "A person holding a house key in front of a calculator"
+  }
+ },
+ "/fr/cfe-qui-paie-avant-15-decembre-2026.html": {
+  "photo": "photo-1775363949851-9b05cd14a67d",
+  "page": "https://unsplash.com/photos/calendar-marked-with-tax-day-on-the-15th-JZh7Tzl8xWQ",
+  "author": "Vitalii Abakumov",
+  "authorUrl": "https://unsplash.com/@vitaliiabakumov",
+  "alt": {
+   "fr": "Un calendrier avec une date fiscale entourée, le 15"
+  }
+ },
+ "/fr/fin-regime-simplifie-tva-1er-janvier-2027-artisan-ca3-acomptes.html": {
+  "photo": "photo-1716037991590-c975184b37df",
+  "page": "https://unsplash.com/photos/MThcHX1xBAs",
+  "author": "Wesley Pacífico",
+  "authorUrl": "https://unsplash.com/@wpacifico",
+  "alt": {
+   "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
+   "en": "A construction professional in a hard hat reviewing a document on site"
+  }
+ },
+ "/fr/appel-manque-artisan-assistant-vocal-ia-seuil-rentabilite-2026.html": {
+  "photo": "photo-1581309558346-f325181f9df6",
+  "page": "https://unsplash.com/photos/white-and-black-ip-desk-phone-_geAgtjqLzY",
+  "author": "Giorgio Trovato",
+  "authorUrl": "https://unsplash.com/@giorgiotrovato",
+  "alt": {
+   "fr": "Un téléphone fixe de bureau clair, au cordon torsadé, posé sur une table près d'une fenêtre",
+   "en": "A cream desk phone with a coiled cord on a table near a window"
+  }
+ },
+ "/en/jobber-ai-receptionist-conversation-count-99-dollar-plan-100-limit-2026.html": {
+  "photo": "photo-1621255457330-7ef4e88ec27f",
+  "page": "https://unsplash.com/photos/_joofjYCG1Q",
+  "author": "David Hahn",
+  "authorUrl": "https://unsplash.com/@hahn_david_com",
+  "alt": {
+   "fr": "Un professionnel au téléphone avec un client",
+   "en": "A business owner on a phone call with a client"
+  }
+ },
+ "/fr/interdire-airbnb-copropriete-vote-deux-tiers-conseil-constitutionnel-2026.html": {
+  "photo": "photo-1787826249483-edfeee468445",
+  "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
+  "author": "Athithan Vignakaran",
+  "authorUrl": "https://unsplash.com/@avignakaran",
+  "alt": {
+   "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
+   "en": "A Haussmann-style stone facade with black iron balconies in Paris"
+  }
+ },
+ "/en/airbnb-lodging-tax-host-still-owes-texas-illinois-direct-bookings-2026.html": {
+  "photo": "photo-1729505305192-610539203144",
+  "page": "https://unsplash.com/photos/a-person-holding-a-house-key-in-front-of-a-calculator-ZZdsJmzuerA",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une personne tient une clé de maison devant une calculatrice",
+   "en": "A person holding a house key in front of a calculator"
+  }
+ },
+ "/fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027.html": {
+  "photo": "photo-1685886069739-c1b96bba7953",
+  "page": "https://unsplash.com/photos/5Dp7XJxILTk",
+  "author": "Ries Bosch",
+  "authorUrl": "https://unsplash.com/@ries_bosch",
+  "alt": {
+   "fr": "Un trousseau de clés accroché à un crochet",
+   "en": "A bunch of keys hanging on a hook"
+  }
+ },
+ "/en/form-1099-k-airbnb-vrbo-hosts-20000-200-transactions-2026.html": {
+  "photo": "photo-1792628953547-784aefd6dcdf",
+  "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
+  "author": "Josh Lemmon",
+  "authorUrl": "https://unsplash.com/@wolfie_website",
+  "alt": {
+   "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
+   "en": "A white two-story house with a covered front porch and lawn under a blue sky"
+  }
+ },
+ "/fr/sous-traiter-travaux-aides-2027-entreprise-principale-rge-facturation.html": {
+  "photo": "photo-1716037991590-c975184b37df",
+  "page": "https://unsplash.com/photos/MThcHX1xBAs",
+  "author": "Wesley Pacífico",
+  "authorUrl": "https://unsplash.com/@wpacifico",
+  "alt": {
+   "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
+   "en": "A construction professional in a hard hat reviewing a document on site"
+  }
+ },
+ "/en/angi-leads-cost-per-job-close-rate-break-even-2026.html": {
+  "photo": "photo-1647085215540-ba65ac35f182",
+  "page": "https://unsplash.com/photos/hX10i1RGFHo",
+  "author": "laura adai",
+  "authorUrl": "https://unsplash.com/@lauraadaiphoto",
+  "alt": {
+   "fr": "Une personne à un bureau avec un ordinateur portable et des papiers",
+   "en": "A person sitting at a desk with a laptop and papers"
+  }
+ },
+ "/fr/emails-essai-gratuit-saas-cnil-prospection-ou-service-2026.html": {
+  "photo": "photo-1768483538267-fce52de424d5",
+  "page": "https://unsplash.com/photos/pPpUCaudT5Q",
+  "author": "Gabriel Weyand",
+  "authorUrl": "https://unsplash.com/@werealproduction",
+  "alt": {
+   "fr": "Une personne travaille sur un ordinateur portable à un bureau",
+   "en": "A person working on a laptop at a desk"
+  }
+ },
+ "/en/g2-paid-plan-worth-it-small-saas-reviews-2026.html": {
+  "photo": "photo-1551288049-bebda4e38f71",
+  "page": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
+  "author": "Luke Chesser",
+  "authorUrl": "https://unsplash.com/@lukechesser",
+  "alt": {
+   "fr": "Graphiques d'analyse de performance affichés sur l'écran d'un ordinateur portable",
+   "en": "Performance analytics graphs on a laptop screen"
+  }
+ },
+ "/fr/facture-payee-60-jours-tresorerie-artisan-calcul-2026.html": {
+  "photo": "photo-1626266061368-46a8f578ddd6",
+  "page": "https://unsplash.com/photos/JhevWHCbVyw",
+  "author": "Towfiqu barbhuiya",
+  "authorUrl": "https://unsplash.com/@towfiqu999999",
+  "alt": {
+   "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
+   "en": "Hands using a calculator on a desk next to a mug"
+  }
+ },
+ "/en/sole-proprietor-estimated-tax-jan-15-2027-cash-math.html": {
+  "photo": "photo-1746221331496-a87689fc8eb9",
+  "page": "https://unsplash.com/photos/calculator-and-office-supplies-on-a-desk-54bvLAWhWAM",
+  "author": "maks_d",
+  "authorUrl": "https://unsplash.com/@maks_d",
+  "alt": {
+   "fr": "Calculatrice et fournitures de bureau posées sur un bureau",
+   "en": "Calculator and office supplies on a desk"
+  }
+ },
+ "/fr/taux-engagement-benchmark-buffer-socialinsider-saas-b2b-2026.html": {
+  "photo": "photo-1686061592689-312bbfb5c055",
+  "page": "https://unsplash.com/photos/a-computer-screen-with-a-bar-chart-on-it-yqaskj8lQBE",
+  "author": "1981 Digital",
+  "authorUrl": "https://unsplash.com/@1981digital",
+  "alt": {
+   "fr": "Un écran d'ordinateur affichant un tableau de bord d'analyse avec un graphique en barres",
+   "en": "A computer screen showing an analytics dashboard with a bar chart"
+  }
+ },
+ "/en/linkedin-ai-comment-crackdown-saas-founders-reply-plan-2026.html": {
+  "photo": "photo-1599658880436-c61792e70672",
+  "page": "https://unsplash.com/photos/person-using-macbook-pro-on-black-table-eveI7MOcSmw",
+  "author": "Myriam Jessier",
+  "authorUrl": "https://unsplash.com/@mjessier",
+  "alt": {
+   "fr": "Une personne consulte un rapport Google Analytics sur un MacBook Pro",
+   "en": "A person reviewing an analytics overview report on a MacBook Pro"
+  }
+ },
+ "/fr/nuitees-meuble-tourisme-hors-ete-insee-occitanie-pays-de-la-loire-2026.html": {
+  "photo": "photo-1769029299328-31fa8472ef67",
+  "page": "https://unsplash.com/photos/wooden-chalets-nestled-on-a-snowy-mountainside-72ehzxwCZIw",
+  "author": "Franck Ridel",
+  "authorUrl": "https://unsplash.com/@cryptrz",
+  "alt": {
+   "fr": "Chalets en bois sur un versant enneigé",
+   "en": "Wooden chalets on a snowy mountainside"
+  }
+ },
+ "/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math.html": {
+  "photo": "photo-1650137938625-11576502aecd",
+  "page": "https://unsplash.com/photos/G4fICun7Q48",
+  "author": "Steph Wilson",
+  "authorUrl": "https://unsplash.com/@stephwilll",
+  "alt": {
+   "fr": "Salon lumineux d'un appartement meublé",
+   "en": "Bright living room in a furnished apartment"
+  }
+ },
+ "/fr/pret-garanti-ia-artisan-faut-il-emprunter-osez-l-ia-2027.html": {
+  "photo": "photo-1626266061368-46a8f578ddd6",
+  "page": "https://unsplash.com/photos/JhevWHCbVyw",
+  "author": "Towfiqu barbhuiya",
+  "authorUrl": "https://unsplash.com/@towfiqu999999",
+  "alt": {
+   "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
+   "en": "Hands using a calculator on a desk next to a mug"
+  }
+ },
+ "/en/do-contractors-need-ai-census-construction-under-10-percent-2026.html": {
+  "photo": "photo-1771122453274-d3270e73cf94",
+  "page": "https://unsplash.com/photos/IYgVzZrZeOw",
+  "author": "Toni Reed",
+  "authorUrl": "https://unsplash.com/@trfotos",
+  "alt": {
+   "fr": "Sac à outils d'artisan rempli d'outils",
+   "en": "A contractor's tool bag filled with tools"
+  }
+ },
+ "/fr/lmnp-budget-2027-49-3-plafond-10000-euros-anciens-loueurs.html": {
+  "photo": "photo-1787826249483-edfeee468445",
+  "page": "https://unsplash.com/photos/BEyTxiQFFpQ",
+  "author": "Athithan Vignakaran",
+  "authorUrl": "https://unsplash.com/@avignakaran",
+  "alt": {
+   "fr": "Façade haussmannienne en pierre avec des balcons en fer noir à Paris",
+   "en": "A Haussmann-style stone facade with black iron balconies in Paris"
+  }
+ },
+ "/en/airbnb-host-1099-nec-cleaner-2000-threshold-2026.html": {
+  "photo": "photo-1790148574034-1d1756d1fcbf",
+  "page": "https://unsplash.com/photos/zWvy2pp-lUw",
+  "author": "engin akyurt",
+  "authorUrl": "https://unsplash.com/@enginakyurt",
+  "alt": {
+   "fr": "Deux serviettes blanches pliées en nœud sur un lit au linge gris",
+   "en": "Two white towels folded into bow shapes on a bed with grey bedding"
+  }
+ },
+ "/fr/devis-2027-clause-revision-prix-artisan-index-bt01.html": {
+  "photo": "photo-1450101499163-c8848c66ca85",
+  "page": "https://unsplash.com/photos/OQMZwNd3ThU",
+  "author": "Scott Graham",
+  "authorUrl": "https://unsplash.com/@amstram",
+  "alt": {
+   "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
+   "en": "A hand holding a pen over sheets of paper on a table"
+  }
+ },
+ "/en/local-services-ads-moving-to-google-ads-contractor-checklist-2026.html": {
+  "photo": "photo-1792799881226-e841c0f9c125",
+  "page": "https://unsplash.com/photos/8RbiLgfqoqQ",
+  "author": "Joel Muniz",
+  "authorUrl": "https://unsplash.com/@jmuniz",
+  "alt": {
+   "fr": "Un technicien entretient une unité extérieure de climatisation",
+   "en": "A technician servicing an outdoor air conditioning unit"
+  }
+ },
+ "/fr/mesure-audience-saas-sans-bandeau-cookies-cnil-matomo-plausible-2026.html": {
+  "photo": "photo-1599658880436-c61792e70672",
+  "page": "https://unsplash.com/photos/person-using-macbook-pro-on-black-table-eveI7MOcSmw",
+  "author": "Myriam Jessier",
+  "authorUrl": "https://unsplash.com/@mjessier",
+  "alt": {
+   "fr": "Une personne consulte un rapport Google Analytics sur un MacBook Pro",
+   "en": "A person reviewing an analytics overview report on a MacBook Pro"
+  }
+ },
+ "/en/chatgpt-traffic-saas-ga4-ai-assistant-channel-conversion-studies-2026.html": {
+  "photo": "photo-1686061592689-312bbfb5c055",
+  "page": "https://unsplash.com/photos/a-computer-screen-with-a-bar-chart-on-it-yqaskj8lQBE",
+  "author": "1981 Digital",
+  "authorUrl": "https://unsplash.com/@1981digital",
+  "alt": {
+   "fr": "Un écran d'ordinateur affichant un tableau de bord d'analyse avec un graphique en barres",
+   "en": "A computer screen showing an analytics dashboard with a bar chart"
+  }
+ },
+ "/fr/artisan-micro-entreprise-net-apres-frais-cotisations-impot-2027.html": {
+  "photo": "photo-1753955900090-d252808f350d",
+  "page": "https://unsplash.com/photos/bills-and-calculator-sit-on-a-desk-hBhouoXClKw",
+  "author": "Giorgio Tomassetti",
+  "authorUrl": "https://unsplash.com/@gtomassetti",
+  "alt": {
+   "fr": "Factures et calculatrice posées sur un bureau",
+   "en": "Bills and calculator on a desk"
+  }
+ },
+ "/en/contractor-price-increase-break-even-customer-loss-2026.html": {
+  "photo": "photo-1742112125567-3e8967bad60f",
+  "page": "https://unsplash.com/photos/construction-workers-review-plans-at-a-job-site-IvEYfb-3B70",
+  "author": "RONNAKORN TRIRAGANON",
+  "authorUrl": "https://unsplash.com/@ront73",
+  "alt": {
+   "fr": "Ouvriers du bâtiment qui relisent des plans sur un chantier",
+   "en": "Construction workers reviewing plans at a job site"
+  }
+ },
+ "/fr/threads-saas-b2b-france-algorithme-meta-7-decembre-2026.html": {
+  "photo": "photo-1593733925160-6f78dc0be8b6",
+  "page": "https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-black-smartphone-cr-Gh5A_9Nc",
+  "author": "Kelli McClintock",
+  "authorUrl": "https://unsplash.com/@kelli_mcclintock",
+  "alt": {
+   "fr": "Une personne en pull blanc tient un smartphone noir devant elle",
+   "en": "A person in a white sweater holding a black smartphone"
+  }
+ },
+ "/en/x-algorithm-open-source-dec-15-2026-saas-founder-quote-video-not-interested-weights.html": {
+  "photo": "photo-1781606989115-380a1075e920",
+  "page": "https://unsplash.com/photos/smartphone-on-tripod-shows-social-media-next-to-a-tablet-dpSS99j9QKw",
+  "author": "Detail .co",
+  "authorUrl": "https://unsplash.com/@detailvideo",
+  "alt": {
+   "fr": "Un smartphone sur trépied affiche un fil de réseau social, à côté d'une tablette",
+   "en": "A smartphone on a tripod showing a social media feed next to a tablet"
+  }
+ },
+ "/fr/reservations-ski-2027-meubles-particuliers-janvier-fevrier.html": {
+  "photo": "photo-1459196305771-53130577277a",
+  "page": "https://unsplash.com/photos/houses-covered-with-snow-during-daytime-uofUohLb7AU",
+  "author": "Toa Heftiba",
+  "authorUrl": "https://unsplash.com/@heftiba",
+  "alt": {
+   "fr": "Village de station de ski aux toits enneigés en montagne",
+   "en": "Ski resort village with snow-covered roofs in the mountains"
+  }
+ },
+ "/en/airbnb-rental-agreement-rules-hosts-2026.html": {
+  "photo": "photo-1450101499163-c8848c66ca85",
+  "page": "https://unsplash.com/photos/OQMZwNd3ThU",
+  "author": "Scott Graham",
+  "authorUrl": "https://unsplash.com/@amstram",
+  "alt": {
+   "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
+   "en": "A hand holding a pen over sheets of paper on a table"
+  }
+ },
+ "/fr/devis-non-signe-rappeler-client-demarchage-telephonique-artisan-11-aout-2026.html": {
+  "photo": "photo-1697289165702-e8e59add4802",
+  "page": "https://unsplash.com/photos/a-man-wearing-a-helmet-talking-on-a-cell-phone-mi3baLFzZtA",
+  "author": "Thi Nguyen Duc",
+  "authorUrl": "https://unsplash.com/@ndthi21",
+  "alt": {
+   "fr": "Un homme casqué téléphone avec un téléphone portable",
+   "en": "A man wearing a helmet talking on a cell phone"
+  }
+ },
+ "/en/housecall-pro-pricing-month-4-cost-promo-ends-break-even-2026.html": {
+  "photo": "photo-1659353586512-bcc4c7182d01",
+  "page": "https://unsplash.com/photos/a-person-wearing-a-hard-hat-and-looking-at-a-tablet-QPRAhc5AqXg",
+  "author": "Fotos",
+  "authorUrl": "https://unsplash.com/@fotospk",
+  "alt": {
+   "fr": "Une personne casquée regarde une tablette",
+   "en": "A person wearing a hard hat looking at a tablet"
+  }
+ },
+ "/fr/credit-immobilier-3-66-loyer-autofinancement-meuble-2026.html": {
+  "photo": "photo-1729505305192-610539203144",
+  "page": "https://unsplash.com/photos/ZZdsJmzuerA",
+  "author": "Jakub Żerdzicki",
+  "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+  "alt": {
+   "fr": "Une clé de maison tenue devant une calculatrice et des documents",
+   "en": "A house key held in front of a calculator and documents"
+  }
+ },
+ "/en/str-material-participation-hours-tax-court-mirch-2026.html": {
+  "photo": "photo-1792628953547-784aefd6dcdf",
+  "page": "https://unsplash.com/photos/VGQW9jBq0Sk",
+  "author": "Josh Lemmon",
+  "authorUrl": "https://unsplash.com/@wolfie_website",
+  "alt": {
+   "fr": "Maison blanche à deux étages avec un porche couvert et une pelouse sous un ciel bleu",
+   "en": "A white two-story house with a covered front porch and lawn under a blue sky"
+  }
+ },
+ "/fr/refuser-chantier-marge-par-heure-artisan-2026.html": {
+  "photo": "photo-1584622650111-993a426fbf0a",
+  "page": "https://unsplash.com/photos/g51F6-WYzyU",
+  "author": "Lotus Design N Print",
+  "authorUrl": "https://unsplash.com/@lotusdnp",
+  "alt": {
+   "fr": "Salle de bain moderne avec douche et meuble vasque gris",
+   "en": "Modern bathroom with a shower and a grey vanity"
+  }
+ },
+ "/en/remodeling-estimate-validity-input-costs-8-6-percent-2026.html": {
+  "photo": "photo-1618832515490-e181c4794a45",
+  "page": "https://unsplash.com/photos/UqNEbyRQ660",
+  "author": "immo RENOVATION",
+  "authorUrl": "https://unsplash.com/@immorenovation",
+  "alt": {
+   "fr": "Cuisine en rénovation dont les meubles blancs sont recouverts de plastique et de papier kraft",
+   "en": "A kitchen under renovation with white cabinets covered in plastic and brown paper"
+  }
+ },
+ "/fr/brevo-starter-standard-logo-prix-reel-saas-2026.html": {
+  "photo": "photo-1691992979987-3c3288aa301e",
+  "page": "https://unsplash.com/photos/XPRmFf_eiJA",
+  "author": "Tasha Kostyuk",
+  "authorUrl": "https://unsplash.com/@tashakostyuk",
+  "alt": {
+   "fr": "Une rangée de boîtes aux lettres orange et marron numérotées",
+   "en": "A row of numbered orange and brown mailboxes"
+  }
+ },
+ "/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026.html": {
+  "photo": "photo-1789534887317-196b0f3ca11a",
+  "page": "https://unsplash.com/photos/UpTHgRJsifs",
+  "author": "Genevieve Ridgway",
+  "authorUrl": "https://unsplash.com/@casinyx",
+  "alt": {
+   "fr": "Fente de boîte aux lettres en métal marquée LETTERS dans un mur de briques rouges vieillies",
+   "en": "A vintage metal mail slot labeled LETTERS embedded in a weathered red brick wall"
+  }
+ },
+ "/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan.html": {
+  "photo": "photo-1732408425578-464d66066441",
+  "page": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-pile-of-papers-d8-78LclvmQ",
+  "author": "Andres Vera",
+  "authorUrl": "https://unsplash.com/@canonvera",
+  "alt": {
+   "fr": "Un stylo posé sur une pile de documents",
+   "en": "A pen resting on a pile of papers"
+  }
+ },
+ "/en/schedule-c-profit-vs-cash-section-179-equipment-loan-2027.html": {
+  "photo": "photo-1626266061368-46a8f578ddd6",
+  "page": "https://unsplash.com/photos/JhevWHCbVyw",
+  "author": "Towfiqu barbhuiya",
+  "authorUrl": "https://unsplash.com/@towfiqu999999",
+  "alt": {
+   "fr": "Des mains utilisent une calculatrice sur un bureau, à côté d'une tasse",
+   "en": "Hands using a calculator on a desk next to a mug"
+  }
+ },
+ "/fr/artisan-benefice-45000-euros-reste-cotisations-impot-emprunt-2027.html": {
+  "photo": "photo-1771122453274-d3270e73cf94",
+  "page": "https://unsplash.com/photos/IYgVzZrZeOw",
+  "author": "Toni Reed",
+  "authorUrl": "https://unsplash.com/@trfotos",
+  "alt": {
+   "fr": "Un sac à outils d'artisan rempli d'outils",
+   "en": "A contractor's tool bag filled with tools"
+  }
+ }
 }

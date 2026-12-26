@@ -82,6 +82,166 @@ Les autres administrations ont chacune leur plafond. France Travail demande par 
 
 ---
 
+# Un bénéfice de 45 000 € laisse 29 000 € à l'artisan, pas 45 000
+
+URL: https://www.margebrief.com/fr/artisan-benefice-45000-euros-reste-cotisations-impot-emprunt-2027
+Language: fr
+Published: 2026-12-26
+Updated: 2026-12-26
+Publisher: Marge Brief
+
+Le calcul en une phrase À 45 000 € de bénéfice, un artisan au réel garde 29 081 € (64,6 %) après cotisations Urssaf de 14 104 €, impôt de 2 511 € et remboursement d'un emprunt de camionnette. Pour 2 500 € par mois, il faut environ 47 000 € de bénéfice.
+
+Sur le papier, un artisan à l'EURL ou en entreprise individuelle au réel qui affiche 45 000 € de bénéfice a gagné 3 750 € par mois. Dans sa poche, après cotisations, impôt et remboursement d'un emprunt de camionnette, il reste environ 29 100 €, soit 2 420 € par mois. L'écart de 15 900 € ne figure nulle part dans son compte de résultat, parce que ce document mesure ce que l'entreprise a gagné, pas ce que son dirigeant peut dépenser.
+
+## Ce que l'URSSAF calcule vraiment sur votre bénéfice
+
+Depuis la déclaration des revenus 2025, faite au printemps 2026, les cotisations des indépendants se calculent sur le revenu brut des cotisations sociales, abattu de 26 % de façon forfaitaire (page « Réforme de l'assiette sociale », Urssaf, mise à jour le 7 mai 2026 (https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/reforme-cotisations-independants.html)). Un bénéfice de 45 000 € donne donc une assiette de 33 300 €. Sur cette assiette, la page des taux de l'Urssaf pour les artisans (mise à jour le 27 février 2026 (https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-ac-plnr.html)) fixe, pour 2026 : retraite de base 17,87 % jusqu'au plafond de la Sécurité sociale (48 060 €), retraite complémentaire 8,10 %, invalidité-décès 1,30 %, indemnités journalières 0,50 %, CSG-CRDS 9,70 %, plus une maladie dont le taux grimpe de 0 à 8,5 % avec le revenu.
+
+À 33 300 € d'assiette, le taux maladie interpolé entre 4 % et 6,5 % est d'environ 4,46 %. Le total des cotisations et contributions atteint 14 104 €, soit 31,3 % du bénéfice. L'Urssaf régularise ensuite sur le revenu réellement déclaré : une bonne année se paie donc avec un décalage, au moment où l'on a déjà dépensé l'argent.
+
+## Trois bénéfices, trois « restes à vivre »
+
+Hypothèses du calcul : célibataire, une part, sans autre revenu ; une camionnette de 30 000 € financée à 100 % sur 60 mois à 6 % (mensualité 580 €), amortie sur 5 ans. Le bénéfice est déjà net de l'amortissement (6 000 €) et des intérêts de la première année (1 656 €). Côté trésorerie, l'amortissement n'a rien coûté en caisse, alors que 5 304 € de capital ont été remboursés : l'écart de 696 € s'ajoute au bénéfice. L'impôt utilise un barème 2027 revalorisé de 2,2 % (11 % à partir de 11 855 €, 30 % à partir de 30 230 €), hypothèse rapportée par la presse spécialisée avant la promulgation. Calculs faits en Python le 26 décembre 2026.
+
+| Bénéfice annuel | 25 000 € | 45 000 € | 70 000 € |
+
+| Assiette sociale (bénéfice moins 26 %) | 18 500 € | 33 300 € | 51 800 € |
+
+| Cotisations et CSG-CRDS | 7 328 € (29,3 %) | 14 104 € (31,3 %) | 22 206 € (31,7 %) |
+
+| Impôt sur le revenu | 699 € | 2 511 € | 7 741 € |
+
+| Capital d'emprunt remboursé, net de l'amortissement | moins 696 € (gain) | moins 696 € (gain) | moins 696 € (gain) |
+
+| Reste à vivre sur l'année | 17 669 € (70,7 %) | 29 081 € (64,6 %) | 40 749 € (58,2 %) |
+
+| Par mois | 1 472 € | 2 423 € | 3 396 € |
+
+Le bénéfice de 25 000 € paraît le plus protégé (70,7 % conservés), mais c'est surtout l'effet des taux maladie qui montent avec le revenu et d'un impôt encore bas. Entre 45 000 et 70 000 €, chaque euro de bénéfice supplémentaire en laisse 47 centimes : le reste part en cotisations et en impôt.
+
+## Quel bénéfice viser pour 2 500 € par mois
+
+Pour vivre avec 30 000 € par an après tout (2 500 € par mois), le même modèle demande environ 47 000 € de bénéfice. Chaque tranche de 1 000 € de bénéfice manquant se traduit par environ 460 € de moins dans votre poche à ce niveau. Refaites le calcul avec votre bénéfice de l'an dernier : multipliez-le par 0,74, appliquez les taux ci-dessus pour obtenir les cotisations (près de 31 % du bénéfice à ces niveaux), retirez les cotisations et 6,8 points de CSG de la base d'impôt, appliquez le barème, puis retranchez le capital que vous remboursez et ajoutez ce que vous amortissez.
+
+Ce raisonnement change la façon de lire un devis. Un chantier qui laisse 1 000 € de marge laisse 460 € de pouvoir d'achat, ce qui rend les remises « pour décrocher le client » plus coûteuses qu'elles n'y paraissent. Pour le détail de la marge par heure, voir notre calcul sur les chantiers à refuser.
+
+## Ce qui change cette semaine, et ce qui reste à confirmer
+
+Le projet de loi de finances pour 2027 a été définitivement adopté par l'Assemblée nationale le 18 décembre 2026, et le Conseil constitutionnel est saisi (CMS Francis Lefebvre, 22 décembre 2026 (https://cms.law/en/fra/legal-updates/le-projet-de-loi-de-finances-pour-2027-definitivement-adopte-par-l-assemblee-nationale)). Parmi les mesures citées par ce cabinet : un suramortissement temporaire pour les PME et ETI industrielles (article 35) et des dispositifs de reprise de TPE et PME (article 36). Ces pages ne mentionnent aucune mesure sur le barème de l'impôt ni sur les cotisations des artisans : nous l'avons donc modélisé par hypothèse, sans la confirmation du texte final.
+
+Prochaine date à surveiller : la décision du Conseil constitutionnel puis la promulgation au Journal officiel, dont les dates ne sont pas connues à ce jour. Si le barème est finalement gelé, l'impôt de la colonne 45 000 € monterait de 152 € (2 663 € au lieu de 2 511 €), ce qui ne change pas la conclusion : ce sont les cotisations, à plus de 29 % du bénéfice, qui pèsent.
+
+## La décision à prendre avant le 31 décembre
+
+Prenez votre bénéfice 2026 provisoire (chiffre d'affaires encaissé moins charges, après amortissement) et calculez votre « reste à vivre » avec les taux ci-dessus. S'il est inférieur à vos dépenses personnelles annuelles, il y a trois leviers : augmenter vos prix, réduire les charges, ou remplir le planning. Le troisième relève de l'acquisition de clients plutôt que de la comptabilité : site web, référencement local, avis. Une agence de communication digitale comme AlturaCom, l'éditeur de ce média (https://alturacom-production.odoo.com/?utm_source=margebrief&utm_medium=article&utm_campaign=artisan-benefice-45000-euros-reste-cotisations-impot-emprunt-2027&utm_content=site-web-visibilite-locale-artisan), travaille sur ce sujet (devis gratuit) ; les deux premiers leviers se règlent sans elle.
+
+Limites du calcul : le taux maladie est interpolé linéairement entre les bornes de l'Urssaf, qui indique un « taux progressif » sans formule détaillée sur la page lue ; nous avons déduit les cotisations et 6,8 points de CSG du bénéfice imposable (règle générale à faire confirmer par votre comptable) ; ni la décote, ni l'ACRE, ni la CFE, ni la TVA, ni les cotisations minimales, ni un foyer avec enfants ne sont modélisés. Information, pas conseil fiscal ou juridique, vérifiée le 26 décembre 2026.
+
+## Sources
+
+- Taux de cotisations - Artisan, commerçant et profession libérale non réglementée (https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-ac-plnr.html) — Urssaf, 2026-02
+
+- Réforme de l'assiette sociale et du barème des cotisations sociales (https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/reforme-cotisations-independants.html) — Urssaf, 2026-05
+
+- Le projet de loi de finances pour 2027 définitivement adopté par l'Assemblée nationale (https://cms.law/en/fra/legal-updates/le-projet-de-loi-de-finances-pour-2027-definitivement-adopte-par-l-assemblee-nationale) — CMS Francis Lefebvre Avocats, 2026-12
+
+## Questions sur le calcul
+
+### Les cotisations d'un artisan au réel représentent combien de son bénéfice ?
+
+Environ 29 à 32 % du bénéfice dans notre modèle (29,3 % à 25 000 €, 31,3 % à 45 000 €, 31,7 % à 70 000 €), sur la base des taux 2026 de l'Urssaf et de l'assiette abattue de 26 %.
+
+### L'amortissement d'un véhicule sort-il de la trésorerie ?
+
+Non : il réduit le bénéfice sans décaisser d'argent. Ce qui sort en caisse, c'est le capital et les intérêts de l'emprunt, d'où l'écart entre bénéfice et trésorerie.
+
+### Le barème de l'impôt 2027 est-il connu ?
+
+Pas définitivement : la loi de finances a été adoptée le 18 décembre 2026 mais le Conseil constitutionnel est saisi. Notre calcul retient une revalorisation de 2,2 % rapportée par la presse spécialisée.
+
+artisanbénéficecotisationstrésorerieUrssaf
+
+Citer cet article : Source : « Un bénéfice de 45 000 € laisse 29 000 € à l'artisan, pas 45 000 », Marge Brief, 26 décembre 2026, https://www.margebrief.com/fr/artisan-benefice-45000-euros-reste-cotisations-impot-emprunt-2027
+
+---
+
+# Section 179 Moves Profit, Not Cash: A $30,000 Tool in Year Two
+
+URL: https://www.margebrief.com/en/schedule-c-profit-vs-cash-section-179-equipment-loan-2027
+Language: en
+Published: 2026-12-26
+Updated: 2026-12-26
+Publisher: Marge Brief
+
+The short version Expensing a $30,000 financed tool lifts year-two profit by $30,422 and federal tax by $9,026 at $90,000 pre-equipment profit, while cash before tax stays near $82,700. Reserve tax from cash flow, not from Schedule C.
+
+A sole proprietor who finances a $30,000 piece of equipment and deducts all of it in year one sees Schedule C profit of $57,784. Twelve months later, with the same cash coming in and the same loan payments going out, profit reads $88,206. That is $30,422 more profit, no more cash, and a federal tax bill that rises from $12,361 to $21,387. The profit line moved; the bank balance did not.
+
+## The model: one tool, one loan, three profit levels
+
+The numbers below come from a Python model run on December 26, 2026, for a single filer in tax year 2027. A sole proprietor earns a profit before the equipment of $50,000, $90,000 or $150,000. In January the business buys $30,000 of equipment with 100% financing at 8% over 60 months, a payment of $608.29 a month ($7,300 a year). Year one pays $5,083 of principal and $2,216 of interest.
+
+The tax side uses the figures the IRS published on November 5, 2026 (IR-2026-133 (https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts)): a 2027 standard deduction of $16,600 for single filers, brackets starting at 10% to $12,800, 12% to $52,025, 22% to $109,125, 24% to $208,325, and a Section 179 expensing limit of $2,640,000. Self-employment tax is 12.4% for Social Security plus 2.9% for Medicare on 92.35% of net earnings, with half deductible (IRS Topic 554 (https://www.irs.gov/taxtopics/tc554)). The Social Security wage base for 2027 is $192,300 (Social Security Administration (https://www.ssa.gov/oact/cola/cbb.html)), a ceiling none of the three profit levels reaches.
+
+## Why the loan never appears on the tax return the way you pay it
+
+Money borrowed through a bona fide loan is not income, says IRS Publication 334 (2025 edition, Tax Guide for Small Business (https://www.irs.gov/publications/p334)). The flip side shows on the form itself: Schedule C has a line for interest and none for repaying principal. So the $5,083 of principal you repay in year one never reduces profit, while the $30,000 you elect to expense under Section 179 reduces it all at once. The tax return and the bank account follow two different calendars for the same purchase.
+
+## Year one against year two, at three profit levels
+
+| Profit before the equipment | Year 1 Schedule C profit | Year 2 Schedule C profit | Year 1 federal tax | Year 2 federal tax | Tax jump |
+
+| $50,000 | $17,784 | $48,206 | $2,513 | $9,939 | +$7,426 |
+
+| $90,000 | $57,784 | $88,206 | $12,361 | $21,387 | +$9,026 |
+
+| $150,000 | $117,784 | $148,206 | $31,614 | $42,372 | +$10,758 |
+
+At $90,000, cash left after loan payments and federal tax is $70,340 in year one and $61,314 in year two. The $9,026 gap is the tax you postponed, not income you lost. Taxes here are federal income tax plus self-employment tax only: no state tax, no qualified business income deduction, no health insurance or retirement deductions, all of which change the real figures.
+
+## What expensing buys over five years
+
+Compare expensing the full $30,000 in year one with deducting $6,000 a year over five years, the pattern ordinary depreciation produces. At $90,000 of pre-equipment profit, expensing leaves $70,340 of cash in year one against $63,534, a $6,806 advantage. By year five it leaves $60,799 against $62,874. The five-year totals are $314,593 and $316,085, a difference of 0.5%. In this model the choice is mostly about timing, so it pays only if you actually keep the year-one savings set aside for the year-two bill. Whether the deduction fits your situation depends on facts a model cannot see, such as the limit tied to your business income, so run it past a CPA.
+
+## What changes before the next payment
+
+The 2027 figures are now fixed: the IRS published them on November 5, and the Social Security base is set at $192,300. If you bought equipment in 2026, your return will show the deduction while your payments continue; if you plan a purchase for 2027, the model above applies to 2027 brackets. Next date to watch: the fourth-quarter 2026 estimated payment due January 15, 2027, covered in our estimated-tax walkthrough.
+
+## The rule to adopt
+
+Set aside tax from cash flow, not from Schedule C profit. In the year you expense a large purchase, reserve as if the deduction had not happened: at $90,000, move at least $9,026 into a separate account so year two does not arrive as a surprise. If next year's profit will be lower than this year's, the logic reverses and the deduction is worth more taken early. This analysis stops at federal tax for a single filer with no other income and no payroll; it is information, not tax advice, verified against IRS and SSA pages on December 26, 2026.
+
+## Sources
+
+- IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133) (https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts) — Internal Revenue Service, 2026-11
+
+- Topic no. 554, Self-employment tax (https://www.irs.gov/taxtopics/tc554) — Internal Revenue Service, 2026
+
+- Contribution and Benefit Base (2027: $192,300) (https://www.ssa.gov/oact/cola/cbb.html) — Social Security Administration, 2026
+
+- Publication 334 (2025), Tax Guide for Small Business (https://www.irs.gov/publications/p334) — Internal Revenue Service, 2025
+
+## Questions on the math
+
+### Does repaying equipment loan principal reduce Schedule C profit?
+
+No. Schedule C has a line for interest but none for principal repayments, so principal reduces your cash without reducing taxable profit.
+
+### What is the 2027 Social Security wage base for self-employment tax?
+
+$192,300, set by the Social Security Administration. The 12.4% Social Security portion applies only up to that amount; the 2.9% Medicare portion has no cap.
+
+### Is expensing under Section 179 always better than depreciating?
+
+Not always. In our model the five-year cash totals differ by about 0.5%, so the benefit is mainly timing; it helps most if this year's profit is higher than future years'.
+
+Schedule CSection 179cash flowself-employment taxsole proprietor
+
+Cite this article : Source: “Section 179 Moves Profit, Not Cash: A $30,000 Tool in Year Two”, Marge Brief, December 26, 2026, https://www.margebrief.com/en/schedule-c-profit-vs-cash-section-179-equipment-loan-2027
+
+---
+
 # Customer.io Flex After Essentials: What 5,000 Profiles Cost in 2026
 
 URL: https://www.margebrief.com/en/customer-io-flex-pricing-small-saas-cost-per-profile-2026
