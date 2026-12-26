@@ -14,6 +14,7 @@
   };
   FT.time = function (s) { s = Math.round(s); var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; };
   FT.gain = function (a, b) { return Math.round((1 - b / a) * 100); };
+  FT.pc = fr ? ' %' : '%';
   FT.base = function (n) { return (n || 'fichier').replace(/\.[^.]+$/, '').slice(0, 80) || 'fichier'; };
   FT.tick = function () { return new Promise(function (r) { setTimeout(r, 0); }); };
   var loaded = {};
@@ -26,7 +27,7 @@
   FT.msg = function (txt, bad) { var m = FT.$('.ft-msg'); if (!m) return; m.textContent = txt || ''; m.hidden = !txt; m.classList.toggle('is-bad', !!bad); };
   FT.progress = function (p, txt) {
     var b = FT.$('.ft-prog'); if (!b) return; b.hidden = p == null; if (p == null) return;
-    b.querySelector('progress').value = p; b.querySelector('span').textContent = txt || Math.round(p * 100) + ' %';
+    b.querySelector('progress').value = p; b.querySelector('span').textContent = txt || Math.round(p * 100) + FT.pc;
   };
   FT.save = function (blob, name) {
     var u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();

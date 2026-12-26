@@ -59,7 +59,7 @@
     try {
       var c = await M.Conversion.init(opt); if (!c.isValid || c.discardedTracks.some(function (d) { return d.track.type === 'video'; })) throw new Error('codec');
       job = c; if (stopped) throw new Error('stop');
-      var t0 = Date.now(); c.onProgress = function (x) { var e = (Date.now() - t0) / 1000, left = x > .03 ? e / x - e : 0; FT.progress(x, lab + Math.round(x * 100) + ' %' + (left > 2 ? ' · ' + t('encore ', '') + FT.time(left) + t('', ' left') : '')); };
+      var t0 = Date.now(); c.onProgress = function (x) { var e = (Date.now() - t0) / 1000, left = x > .03 ? e / x - e : 0; FT.progress(x, lab + Math.round(x * 100) + FT.pc + (left > 2 ? ' · ' + t('encore ', '') + FT.time(left) + t('', ' left') : '')); };
       await c.execute(); return { blob: new Blob([o.target.buffer], { type: 'video/mp4' }), mute: !!info.a && c.discardedTracks.some(function (d) { return d.track.type === 'audio'; }) };
     } finally { i.dispose(); }
   }
@@ -87,7 +87,7 @@
   }
   function show(blob, name, p, mute, codec) {
     res.textContent = ''; var m = document.createElement(mp3 ? 'audio' : 'video'); m.controls = true; m.playsInline = true; m.preload = 'metadata'; m.src = URL.createObjectURL(blob); m.className = 'ft-media';
-    var h = FT.el('p', 'ft-sum'); h.appendChild(FT.el('b', '', FT.size(file.size) + ' → ' + FT.size(blob.size))); var g = FT.gain(file.size, blob.size); if (g > 0) h.appendChild(FT.el('span', 'ft-gain', '−' + g + ' %'));
+    var h = FT.el('p', 'ft-sum'); h.appendChild(FT.el('b', '', FT.size(file.size) + ' → ' + FT.size(blob.size))); var g = FT.gain(file.size, blob.size); if (g > 0) h.appendChild(FT.el('span', 'ft-gain', '−' + g + FT.pc));
     res.appendChild(h); res.appendChild(FT.actions(blob, name)); res.appendChild(m);
     if (p && p.goal && blob.size > p.goal) res.appendChild(FT.el('p', 'pr-warnline', t('Le résultat dépasse encore la limite : coupez la vidéo pour y arriver.', 'The result is still over the limit: trim the video to get there.')));
     if (mute) res.appendChild(FT.el('p', 'pr-warnline', t('Le son n’a pas pu être converti par ce navigateur : la vidéo est muette.', 'This browser could not convert the audio: the video is silent.')));

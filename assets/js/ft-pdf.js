@@ -7,7 +7,7 @@
     var m = String(e && (e.name + ' ' + e.message)); console.error(e);
     FT.msg(/encrypt|password/i.test(m) ? t('Ce PDF est protégé par un mot de passe ou contre la modification. Retirez la protection dans l’application d’origine, puis réessayez.', 'This PDF is protected by a password or against editing. Remove the protection in the original app, then try again.') : /^Error load/.test(m) ? t('Chargement impossible, vérifiez votre connexion.', 'Could not load, check your connection.') : t('Ce PDF n’a pas pu être lu. Il est peut-être abîmé.', 'This PDF could not be read. It may be damaged.'), true);
   }
-  function summary(a, b) { var h = FT.el('p', 'ft-sum'); h.appendChild(FT.el('b', '', FT.size(a) + ' → ' + FT.size(b))); if (b < a) h.appendChild(FT.el('span', 'ft-gain', '−' + FT.gain(a, b) + ' %')); return h; }
+  function summary(a, b) { var h = FT.el('p', 'ft-sum'); h.appendChild(FT.el('b', '', FT.size(a) + ' → ' + FT.size(b))); if (b < a) h.appendChild(FT.el('span', 'ft-gain', '−' + FT.gain(a, b) + FT.pc)); return h; }
 
   if (kind === 'pdfcomp') (function () {
     var LEV = { light: [2200, .8], std: [1500, .68], strong: [1000, .52], low: [750, .42] }, file, run = 0;
@@ -24,6 +24,8 @@
       while (i + 4 < u.length && u[i] === 255 && u[i + 1] !== 218) { var n = 2 + (u[i + 2] << 8 | u[i + 3]); if (u[i + 1] !== 225) k.push(u.subarray(i, i + n)); i += n; }
       k.push(u.subarray(i)); return new Blob(k, { type: 'image/jpeg' });
     }
+    /* Firefox refuse certains JPEG dans createImageBitmap mais les lit dans une balise image. */
+    async function bitmap(b) { try { return await createImageBitmap(b); } catch (e) { var i = await FT.image(new File([b], 'x.jpg', { type: b.type })), c = FT.canvas(i, i.naturalWidth, i.naturalHeight, i.naturalWidth, i.naturalHeight); FT.free(i); c.close = function () { c.width = 0; }; return c; } }
     async function images(P, doc, lev, id) {
       var N = P.PDFName, ctx = doc.context, l = ctx.enumerateIndirectObjects().filter(function (e) { return e[1] instanceof P.PDFRawStream && e[1].dict.lookup(N.of('Subtype')) === N.of('Image'); }), max = lev[0], q = lev[1];
       for (var k = 0; k < l.length; k++) {
@@ -36,7 +38,7 @@
           var cs = g('ColorSpace'), n = cs === N.of('DeviceRGB') || cs === N.of('CalRGB') ? 3 : cs === N.of('DeviceGray') ? 1 : 0;
           if (cs instanceof P.PDFArray && cs.lookup(0) === N.of('ICCBased')) n = cs.lookup(1).dict.lookup(N.of('N')).asNumber();
           if (n !== 1 && n !== 3) continue;
-          if (f === N.of('DCTDecode')) { src = await createImageBitmap(noexif(raw)); if (src.width !== w || src.height !== h) { src.close(); continue; } }
+          if (f === N.of('DCTDecode')) { src = await bitmap(noexif(raw)); if (src.width !== w || src.height !== h) { src.close(); continue; } }
           else if (f === N.of('FlateDecode')) {
             var dp = g('DecodeParms'); if (dp instanceof P.PDFArray) dp = dp.size() ? dp.lookup(dp.size() - 1) : null; var pr = dp && dp.lookup ? dp.lookup(N.of('Predictor')) : null, u = P.decodePDFRawStream(P.PDFRawStream.of(ctx.obj({ Filter: 'FlateDecode' }), raw)).decode();
             pr = pr ? pr.asNumber() : 1; if (pr >= 10) u = unpng(u, w, h, n); else if (pr !== 1) continue; if (!u || u.length < w * h * n) continue;

@@ -186,7 +186,7 @@ function app(id, fr) {
 <div class="ft-after" hidden><p class="ft-file"></p><fieldset class="ft-opts">${chips('fmt', 'Format', [['mp3', 'MP3', T('lisible partout', 'plays anywhere'), 1], ['wav', 'WAV', T('pour le montage', 'for editing')]])}${chips('kbps', T('Qualité du MP3', 'MP3 quality'), [['128', '128 kbit/s', T('voix', 'speech')], ['192', '192 kbit/s', T('courant', 'everyday'), 1], ['320', '320 kbit/s', T('musique', 'music')]]).replace(/kbit\/s/g, fr ? 'kbit/s' : 'kbps')}${trim}</fieldset>${run(T('Extraire le son', 'Extract the audio'))}${prog}</div><div class="ft-res" aria-live="polite"></div>`;
     case 'imgcomp': return `${drop(T('Glissez vos images ici, collez-les ou <u>choisissez-les</u>', 'Drop images here, paste them or <u>choose them</u>'), 'image/*,.heic,.heif', true, T('JPG, PNG, WebP, HEIC, jusqu’à 60 images', 'JPG, PNG, WebP, HEIC, up to 60 images'))}${msg}
 <div class="ft-after" hidden><fieldset class="ft-opts">${chips('mode', T('Compression', 'Compression'), [['.85', T('Légère', 'Light'), T('proche de l’original', 'close to the original')], ['.72', T('Recommandée', 'Recommended'), T('bon équilibre', 'good balance'), 1], ['.5', T('Forte', 'Strong'), T('fichier petit', 'small file')], ['kb', T('Poids maximum', 'Maximum size'), T('en Ko', 'in KB')]])}<div class="ft-kb" hidden>${inp('kb', T('Poids maximum par image (Ko)', 'Maximum size per image (KB)'), { type: 'number', val: 200, extra: ' min="5" inputmode="numeric"' })}</div>
-<div class="pr-grid"><div class="s-field"><label for="ft-max">${T('Plus grand côté', 'Longest side')}</label><select id="ft-max" name="max"><option value="0">${T('Garder les dimensions', 'Keep dimensions')}</option>${[2560, 1920, 1600, 1200, 800].map((n) => `<option value="${n}">${n} px</option>`).join('')}</select></div><div class="s-field"><label for="ft-fmt">Format</label><select id="ft-fmt" name="fmt"><option value="same">${T('Garder le format', 'Keep the format')}</option><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option></select></div></div></fieldset>${prog}<div class="ft-all ft-acts"></div><ul class="ft-list"></ul>${clear(T('Tout retirer', 'Remove all'))}</div>`;
+<div class="pr-grid"><div class="s-field"><label for="ft-max">${T('Plus grand côté', 'Longest side')}</label><select id="ft-max" name="max"><option value="0">${T('Garder les dimensions', 'Keep dimensions')}</option>${[2560, 1920, 1600, 1200, 800].map((n) => `<option value="${n}">${n} px</option>`).join('')}</select></div><div class="s-field"><label for="ft-crop">${T('Cadrage', 'Crop')}</label><select id="ft-crop" name="crop"><option value="">${T('Photo entière', 'Whole photo')}</option><option value="sq">${T('Carré, au centre', 'Square, centered')}</option></select></div><div class="s-field"><label for="ft-fmt">Format</label><select id="ft-fmt" name="fmt"><option value="same">${T('Garder le format', 'Keep the format')}</option><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option></select></div></div></fieldset>${prog}<div class="ft-all ft-acts"></div><ul class="ft-list"></ul>${clear(T('Tout retirer', 'Remove all'))}</div>`;
     case 'imgconv': return `${drop(T('Glissez vos photos ici ou <u>choisissez-les</u>', 'Drop photos here or <u>choose them</u>'), 'image/*,.heic,.heif', true, T('HEIC, PNG, WebP, AVIF, JPG, jusqu’à 60 images', 'HEIC, PNG, WebP, AVIF, JPG, up to 60 images'))}${msg}
 <div class="ft-after" hidden><fieldset class="ft-opts">${chips('fmt', T('Convertir en', 'Convert to'), [['image/jpeg', 'JPG', T('lisible partout', 'opens anywhere'), 1], ['image/png', 'PNG', T('transparence', 'transparency')], ['image/webp', 'WebP', T('pour un site', 'for websites')]])}</fieldset>${prog}<div class="ft-all ft-acts"></div><ul class="ft-list"></ul>${clear(T('Tout retirer', 'Remove all'))}</div>`;
     case 'pdfcomp': return `${drop(T('Glissez un PDF ici ou <u>choisissez-le</u>', 'Drop a PDF here or <u>choose it</u>'), 'application/pdf,.pdf', false, T('La compression démarre seule', 'Compression starts by itself'))}${msg}
@@ -202,12 +202,30 @@ function app(id, fr) {
 <div class="ft-cols"><label>${T('Motif', 'Pattern')} <input type="color" name="fg" value="#0d0d0d"></label><label>${T('Fond', 'Background')} <input type="color" name="bg" value="#ffffff"></label></div></form><div class="ft-qrp"><div class="ft-qr"></div>${msg}<div class="ft-res"></div></div></div>`;
   }
 }
+// Suite logique après le résultat : une action sur le fichier, puis un outil métier du même pays.
+const NEXT = {
+  vidcomp: { fr: [['vidmp3', 'Garder seulement le son'], ['photo', 'Montrer un chantier en photos datées'], ['artisans', 'Calculer le coût d’un appel manqué']], en: [['vidmp3', 'Keep only the audio'], ['photo', 'Show a job in dated photos'], ['co', 'Write a change order']] },
+  vidmp3: { fr: [['vidcomp', 'Alléger la vidéo elle-même'], ['contenu', 'Planifier une semaine de contenu SaaS']], en: [['vidcomp', 'Shrink the video itself'], ['contenu', 'Plan a week of SaaS content']] },
+  imgcomp: { fr: [['pdfmerge', 'Mettre ces photos dans un PDF'], ['photo', 'Faire un rapport photo daté'], ['livret', 'Créer le livret d’accueil d’un logement']], en: [['pdfmerge', 'Put these photos in a PDF'], ['photo', 'Make a dated photo report'], ['livret', 'Make a guest welcome book']] },
+  imgconv: { fr: [['imgcomp', 'Alléger ces photos'], ['pdfmerge', 'Les réunir dans un PDF'], ['photo', 'En faire un rapport photo daté']], en: [['imgcomp', 'Shrink these photos'], ['pdfmerge', 'Combine them into a PDF'], ['photo', 'Turn them into a dated photo report']] },
+  pdfcomp: { fr: [['pdfmerge', 'Retirer ou réunir des pages'], ['lien', 'Réclamer une facture impayée'], ['tarif', 'Vérifier votre tarif horaire']], en: [['pdfmerge', 'Remove or combine pages'], ['co', 'Write a change order'], ['lien', 'Check a mechanics lien deadline']] },
+  pdfmerge: { fr: [['pdfcomp', 'Alléger le PDF obtenu'], ['photo', 'Ajouter un rapport photo'], ['lien', 'Réclamer une facture impayée']], en: [['pdfcomp', 'Shrink the finished PDF'], ['photo', 'Add a photo report'], ['co', 'Write a change order']] },
+  pdfjpg: { fr: [['imgcomp', 'Alléger les images'], ['contenu', 'Planifier vos publications']], en: [['imgcomp', 'Shrink the images'], ['contenu', 'Plan your posts']] },
+  qr: { fr: [['livret', 'Créer le livret d’accueil d’un logement'], ['photo', 'Faire un rapport photo de chantier']], en: [['livret', 'Make a guest welcome book'], ['photo', 'Make a job photo report']] },
+};
+function next(id, lang) {
+  const EX = require('./extras'), by = Object.fromEntries(EX.toolsFor(lang).map((t) => [t.id, t]));
+  NEXT[id][lang].forEach(([k]) => { if (!by[k]) throw new Error(`file-tools : outil inconnu ${k} (${lang})`); });
+  const L = NEXT[id][lang].map(([k, txt]) => `<a href="${EX.toolPath(by[k], lang)}">${txt}</a>`);
+  return `<div class="ft-next"><b>${lang === 'fr' ? 'Et ensuite ?' : 'What next?'}</b>${L.join('')}</div>`;
+}
 function body(t, lang) {
   const d = D[t.id], c = d[lang], fr = lang === 'fr';
   return `<main class="s-page s-tool pr-tool ft-tool" data-ft="${t.id}" data-lang="${lang}">
 ${require('./tools-ui').toolHead(t.id, lang, c.h1, c.intro)}
 <noscript><p class="pr-warn">${fr ? 'Cet outil a besoin de JavaScript.' : 'This tool needs JavaScript.'}</p></noscript>
 <div class="pr-app"><section class="pr-step ft-app">${app(t.id, fr)}</section></div>
+${next(t.id, lang)}
 <!--brief-->
 ${GUIDE[t.id][lang].html}
 ${(() => { const L = (d.src || []).map((k) => [S[k][0], S[k][1][lang]]).concat(GUIDE[t.id][lang].src || []); return L.length ? `<h2>Sources</h2><ul>${L.map((x) => `<li><a href="${x[0]}" rel="noopener">${x[1]}</a></li>`).join('')}</ul><p class="calc-small">${fr ? 'Limites relevées le 26 décembre 2026. Elles peuvent changer : en cas de refus, fiez-vous au message du site.' : 'Limits checked December 26, 2026. They can change: if a site refuses your file, go by its own message.'}</p>` : ''; })()}

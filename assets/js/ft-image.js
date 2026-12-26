@@ -9,6 +9,7 @@
   }
   async function one(f, o) {
     var i = await FT.image(f), sw = i.naturalWidth, sh = i.naturalHeight; if (!sw) throw new Error('decode');
+    if (o.sq && sw !== sh) { /* carré centré, sans agrandir */ var sd = Math.min(sw, sh), cq = document.createElement('canvas'); cq.width = cq.height = sd; cq.getContext('2d').drawImage(i, (sw - sd) / 2, (sh - sd) / 2, sd, sd, 0, 0, sd, sd); FT.free(i); i = cq; sw = sh = sd; }
     var src = f.type === 'image/png' ? 'image/png' : f.type === 'image/webp' ? 'image/webp' : 'image/jpeg';
     var type = o.fmt === 'same' ? src : o.fmt, k = Math.min(1, o.max ? o.max / Math.max(sw, sh) : 1), b, w, h;
     try {
@@ -25,12 +26,12 @@
         k *= Math.max(.5, Math.min(.9, Math.sqrt(o.target / b.size) * .97));
       }
     } finally { FT.free(i); }
-    var keep = !conv && b.size >= f.size && k === 1 && type === src && !FT.isHeic(f);
+    var keep = !conv && b.size >= f.size && k === 1 && type === src && !FT.isHeic(f) && !o.sq;
     return { blob: keep ? f : b, kept: keep, over: !!o.target && b.size > o.target && !(keep && f.size <= o.target), w: keep ? sw : w, h: keep ? sh : h, name: FT.base(f.name) + (conv ? '' : '-' + t('compresse', 'compressed')) + '.' + (keep ? (f.name.split('.').pop() || EXT[type]) : EXT[type]) };
   }
   function opts() {
     var m = FT.val('mode'), kb = parseFloat(FT.val('kb'));
-    return { fmt: FT.val('fmt') || 'same', max: parseInt(FT.val('max'), 10) || 0, q: parseFloat(conv ? (FT.val('q') || .9) : (m && m !== 'kb' ? m : .72)), target: m === 'kb' && kb > 0 ? kb * 1000 : 0 };
+    return { sq: FT.val('crop') === 'sq', fmt: FT.val('fmt') || 'same', max: parseInt(FT.val('max'), 10) || 0, q: parseFloat(conv ? (FT.val('q') || .9) : (m && m !== 'kb' ? m : .72)), target: m === 'kb' && kb > 0 ? kb * 1000 : 0 };
   }
   async function go() {
     var id = ++run, o = opts(); out = []; list.textContent = ''; all.textContent = ''; FT.msg(''); if (!files.length) return;
@@ -43,7 +44,8 @@
         var im = new Image(); im.alt = ''; im.src = URL.createObjectURL(r.blob); th.appendChild(im);
         var g = FT.gain(f.size, r.blob.size); sm.textContent = FT.size(f.size) + ' → ' + FT.size(r.blob.size) + ' · ' + r.w + ' × ' + r.h + ' px';
         if (r.kept) sm.textContent = FT.size(f.size) + ' · ' + t('déjà bien compressée, fichier d’origine gardé', 'already well compressed, original kept');
-        else if (g > 0) md.appendChild(FT.el('span', 'ft-gain', '−' + g + ' %'));
+        else if (g > 0) md.appendChild(FT.el('span', 'ft-gain', '−' + g + FT.pc));
+        if (!conv && FT.isHeic(f) && g < 0) md.appendChild(FT.el('small', '', t('Le HEIC est déjà très compressé : cette copie JPG s’ouvre partout mais pèse plus lourd. Pour l’alléger, choisissez WebP, « Forte » ou un poids maximum.', 'HEIC is already tightly compressed: this JPG copy opens anywhere but is heavier. To shrink it, pick WebP, “Strong” or a maximum size.')));
         if (r.over) md.appendChild(FT.el('small', 'pr-warnline', t('Poids demandé impossible à atteindre pour cette image.', 'This image could not reach the size you asked for.')));
         li.appendChild(FT.actions(r.blob, r.name));
       } catch (e) { if (id !== run) return; sm.textContent = t('Image illisible par ce navigateur.', 'This browser cannot read this image.'); sm.className = 'pr-warnline'; }
@@ -52,7 +54,7 @@
     if (out.length > 1) {
       var a = files.reduce(function (x, f) { return x + f.size; }, 0), z = out.reduce(function (x, r) { return x + r.blob.size; }, 0), b = FT.el('button', 'pr-primary', t('Tout télécharger (ZIP, ', 'Download all (ZIP, ') + FT.size(z) + ')'); b.type = 'button';
       b.onclick = async function () { b.disabled = true; try { FT.save(await FT.zip(out), 'images-' + t('marge-brief', 'marge-brief') + '.zip'); } finally { b.disabled = false; } };
-      all.appendChild(b); if (!conv && a > z) all.appendChild(FT.el('span', 'ft-gain', '−' + FT.gain(a, z) + ' %'));
+      all.appendChild(b); if (!conv && a > z) all.appendChild(FT.el('span', 'ft-gain', '−' + FT.gain(a, z) + FT.pc));
     }
   }
   function add(l) {
