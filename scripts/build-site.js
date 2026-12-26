@@ -50,7 +50,7 @@ const altOf = (im, lang) => (im.alt && (im.alt[lang] || im.alt.fr || im.alt.en))
 const thumb = (a, lang, cls = 'j-thumb', size = 'sm', eager = false) => {
   const im = imgOf(a.slug);
   if (!im) return '';
-  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}"${size === 'big' && im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${lang === 'fr' ? 'Photo :' : 'Photo:'} ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span>` : ''}`;
+  return `<span class="${cls}"><img src="${size === 'big' ? im.big : im.sm}"${size === 'big' && im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 92vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="${size === 'big' ? 1600 : 720}" height="${size === 'big' ? 900 : 405}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></span>${size === 'big' ? `<span class="j-cap">${lang === 'fr' ? 'Photo :' : 'Photo:'} ${esc(im.author || '')} / ${esc(im.source || 'Unsplash')}</span>` : ''}`;
 };
 const creditHtml = (im, lang) => {
   const src = im.source || 'Unsplash';
@@ -468,7 +468,7 @@ function processArticle(file, lang) {
   }
   const im = imgOf(slug);
   if (im) {
-    const fig = `<figure class="article-hero"><img src="${im.big}"${im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 100vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${creditHtml(im, lang)}</figcaption></figure>`;
+    const fig = `<figure class="article-hero"><img src="${im.big}"${im.sm !== im.big ? ` srcset="${im.sm} 720w, ${im.big} 1600w" sizes="(max-width: 900px) 92vw, 760px"` : ''} alt="${esc(altOf(im, lang))}" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>${creditHtml(im, lang)}</figcaption></figure>`;
     html = setBlock(html, 'IMG', fig, (h, b) => h.replace(/(<header class="article-header">[\s\S]*?<\/header>)/, (m) => `${m}\n      ${b}`));
     const og = `<meta property="og:image" content="${DOMAIN}${im.big}">\n  <meta property="og:image:width" content="1600">\n  <meta property="og:image:height" content="900">\n  <meta property="og:image:alt" content="${esc(altOf(im, lang))}">\n  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:image" content="${DOMAIN}${im.big}">`;
     html = setBlock(html, 'OGIMG', og, (h, b) => h.replace('</head>', () => `  ${b}\n</head>`));

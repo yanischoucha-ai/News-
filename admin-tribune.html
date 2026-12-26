@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Admin Tribune</title>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Admin Marge Brief</title>
 <style>body{font:16px/1.5 system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#111}input,button{font:inherit;padding:.5rem .8rem}button{cursor:pointer;border:1px solid #ccc;background:#fff;border-radius:8px}.ok{background:#0a7a44;color:#fff;border-color:#0a7a44}.no{color:#b00020;border-color:#b00020}.m{color:#666;font-size:14px}.c{border:1px solid #ddd;border-radius:12px;padding:1rem;margin:1rem 0}.c.p{border-color:#e0a800;background:#fffbeb}.b{white-space:pre-wrap;max-height:240px;overflow:auto;background:#fafafa;border:1px solid #eee;padding:.7rem;border-radius:8px;font-size:14px;margin:.6rem 0}.tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:.1rem .5rem;border-radius:999px;border:1px solid #ccc}.row{display:flex;gap:.5rem;flex-wrap:wrap}h2{margin:2rem 0 0;font-size:1.1rem}</style></head>
 <body><h1>Tribune : relecture des textes</h1>
 <form id="k"><input id="key" type="password" placeholder="Clé admin" autocomplete="current-password" required> <button>Voir</button> <span id="e" class="no" style="border:0"></span></form>
 <div id="out"></div>
+<div id="msg"></div>
 <script>
 var U='https://tucpoqyxtbxqqwtjmyqk.supabase.co/rest/v1/rpc/',K='sb_publishable_AUE4MfiPR88DXuiY1FP9fg_pbHRWUUb',key='';
 function rpc(n,b){return fetch(U+n,{method:'POST',headers:{'Content-Type':'application/json',apikey:K,Authorization:'Bearer '+K},body:JSON.stringify(b)}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
@@ -26,13 +27,19 @@ function card(r){
  btn('Supprimer','no',function(){if(!confirm('Supprimer définitivement ce texte ?'))return;rpc('marge_admin_delete',{p_key:key,p_id:r.id}).then(load)});
  return d}
 var last='';
+function msgs(){return rpc('marge_admin_messages',{p_key:key}).then(function(rows){
+ var o=document.getElementById('msg');o.innerHTML='';if(!rows.length)return;
+ var h=document.createElement('h2');h.textContent='Messages reçus ('+rows.length+')';o.appendChild(h);
+ rows.forEach(function(m){var d=document.createElement('div');d.className='c';
+  d.innerHTML='<div class=m>'+esc((m.created_at||'').slice(0,10))+' · '+esc((m.lang||'').toUpperCase())+' · '+esc(m.name)+' · '+esc(m.email)+'</div><div class=b>'+esc(m.message)+'</div>';o.appendChild(d)})}).catch(function(){})}
 function load(auto){rpc('marge_admin_list',{p_key:key}).then(function(rows){
+ msgs();
  var sig=JSON.stringify(rows);if(auto===true&&sig===last)return;last=sig;
  document.getElementById('e').textContent='';var o=document.getElementById('out');o.innerHTML='';
  var g={pending:[],approved:[],rejected:[],draft:[]};rows.forEach(function(r){(g[r.status]||g.draft).push(r)});
  if(!rows.length)o.innerHTML='<p class=m>Aucun texte.</p>';
  ['pending','approved','rejected','draft'].forEach(function(s){if(!g[s].length)return;var h=document.createElement('h2');h.textContent=LBL[s]+' ('+g[s].length+')';o.appendChild(h);g[s].forEach(function(r){o.appendChild(card(r))})})
-}).catch(function(){document.getElementById('e').textContent='Clé invalide.';document.getElementById('out').innerHTML=''})}
+}).catch(function(x){document.getElementById('e').textContent=x.message==='429'?'Trop d’essais. Réessayez dans 15 minutes.':x.message==='403'?'Clé invalide.':'Connexion impossible, réessayez.';if(x.message==='403'||x.message==='429'){key='';document.getElementById('out').innerHTML='';document.getElementById('msg').innerHTML=''}})}
 document.getElementById('k').onsubmit=function(e){e.preventDefault();key=document.getElementById('key').value;last='';load()};
 setInterval(function(){if(key&&!document.hidden)load(true)},60000);
 </script></body></html>
