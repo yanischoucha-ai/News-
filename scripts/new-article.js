@@ -23,6 +23,7 @@
  *   "tags": ["...", "..."],
  *   "cat": "hotes|artisans|saas",  // pilier du sujet (défaut : pilier du jour)
  *   "tagLabel": "Fiscalité",         // étiquette courte du sujet
+ *   "actions": ["...", "...", "..."],          // OBLIGATOIRE (sauf replace) : 3 à 6 conseils concrets, extraits mot pour mot du corps
  *   "replace": true, "modified": "2026-11-18"   // facultatif : réécrit un article déjà publié (même slug, date d'origine conservée)
  * }
  * Le script REFUSE l'article (exit 1) s'il contient des tournures génériques, moins de 3 sources, ou une longueur hors plage.
@@ -68,6 +69,14 @@ function validate(a) {
   else a.sources.forEach((s, i) => { if (!/^https?:\/\//.test(s.url || '') || !s.title || !s.publisher) errs.push(`source #${i + 1} incomplète (title, publisher, url https)`); });
   if (a.faq !== undefined && (!Array.isArray(a.faq) || a.faq.length > 6)) errs.push('la FAQ est facultative : 0 à 6 questions');
   if (Array.isArray(a.faq)) a.faq.forEach((f, i) => { if (!f || !f.q || !f.a) errs.push(`FAQ #${i + 1} incomplète (q, a)`); });
+  if (!a.replace) {
+    const flat = (t) => plain(t).replace(/[’‘]/g, "'").toLowerCase();
+    const corps = flat(a.bodyHtml); const acts = Array.isArray(a.actions) ? a.actions : [];
+    if (acts.length < 3) errs.push('actions : au moins 3 conseils concrets que le lecteur peut appliquer (extraits exacts du corps), voir docs/EDITORIAL.md « Conseils concrets »');
+    acts.forEach((x) => { if (!corps.includes(flat(String(x)))) errs.push(`action absente du corps : « ${String(x).slice(0, 80)} »`); });
+    const tl = (a.bodyHtml.match(/href="\/(fr\/outils|en\/tools)\//g) || []).length;
+    if (tl > 2) errs.push(`${tl} liens vers les outils : 2 au plus, l'article ne doit pas ressembler à une publicité`);
+  }
   const h2s = [...a.bodyHtml.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => plain(m[1]));
   if (h2s.length < 3) errs.push("au moins 3 intertitres H2 narratifs");
   h2s.forEach((h) => { if (GENERIC_H2.test(h)) errs.push(`H2 générique interdit : « ${h} »`); });

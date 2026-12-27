@@ -32,3 +32,12 @@ Créé le 5 déc. 2026 après l'audit qualité FR/US. Une échéance qui tombe d
 |---|---|---|---|---|
 | T1 2027 (sans jour précis) | FR | Téléservice national d'enregistrement des meublés de tourisme (plus « 4e trimestre 2026 ») | entreprises.gouv.fr, page « API meublés » mise à jour le 26 nov. 2026 | /fr/numero-enregistrement-meuble-tourisme-teleservice-national-premier-trimestre-2027 ; /fr/loi-le-meur-2026-… corrigé le 23 déc. |
 | 1er janv. 2027 | FR | Taux légal du 1er semestre 2027 (arrêté attendu fin déc.) ; valeur BT01 de septembre/octobre 2026 à relire sur Insee | Légifrance / Insee | outil impayés (provisoire), article devis-2027 (valeur septembre non confirmée) |
+
+## Ajouts du 27 déc. 2026
+| Date | Pays | Quoi | Source | Article |
+|---|---|---|---|---|
+| 1er janv. 2027 | FR | Mention de franchise de TVA : L. 233-3 du CIBS (293 B du CGI admis jusqu'au 30 juin 2028 ; L. 223-3 est faux) | Légifrance, BOI-RES-TVA-000253 | publié le 27 déc. |
+| 1er janv. 2027 | FR | Nantes : résidence principale limitée à 90 jours | délibération n° 26 du 4 déc. 2026 | ajouté à /fr/loi-le-meur-2026-… |
+| 1er janv. 2027 | FR | Nouveau code APE (NAF 2025) ; cotisations prélevées par les plateformes (dates contradictoires selon les sites) | sirene.gouv.fr, urssaf.fr à lire | à vérifier avant d'écrire |
+| 31 déc. 2026 | US | Barème IRS 2026 : 72,5 ¢ puis 76 ¢ dès le 1er juillet ; barème 2027 pas encore annoncé | IRS Announcement 2026-11 | publié le 27 déc., à compléter dès l'annonce 2027 |
+| 1er janv. 2027 | US | Atlanta : ordonnance 26-O-1510 ; règle du DOL sur les independent contractors | atlantaga.gov, dol.gov | Atlanta ajouté à /en/us-short-term-rental-rules-… ; DOL à écrire |

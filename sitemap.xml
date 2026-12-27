@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/artisans</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/artisans</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -618,6 +618,20 @@
     <image:image><image:loc>https://www.margebrief.com/assets/img/articles/linkedin-link-preview-card-impressions-buffer-3-million-posts-saas-founder-2026.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://www.margebrief.com/fr/tva-non-applicable-2027-mention-facture-293-b-cibs</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/tva-non-applicable-2027-mention-facture-293-b-cibs.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/2026-irs-mileage-rate-two-rates-july-1-contractor-log</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/2026-irs-mileage-rate-two-rates-july-1-contractor-log.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.margebrief.com/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1136,7 +1150,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/us-short-term-rental-rules-4-checks-before-you-buy-2026</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.margebrief.com/assets/img/articles/us-short-term-rental-rules-4-checks-before-you-buy-2026.jpg</image:loc></image:image>

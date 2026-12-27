@@ -174,6 +174,190 @@ Cite this article: Source: “Do Links Hurt LinkedIn Reach? Buffer's 3.1M-Post S
 
 ---
 
+# TVA non applicable en 2027 : que mettre à la place de l’article 293 B ?
+
+URL: https://www.margebrief.com/fr/tva-non-applicable-2027-mention-facture-293-b-cibs
+Language: fr
+Published: 2026-12-27
+Updated: 2026-12-27
+Publisher: Marge Brief
+
+À retenir avant janvier : À partir du 1er janvier 2027, la mention devient « TVA non applicable, article L. 233-3 du CIBS ». L’ancienne, « article 293 B du CGI », reste admise jusqu’au 30 juin 2028. Évitez « L. 223-3 », un numéro abandonné en juillet 2026.
+
+Vendredi, vos premières factures de 2027 partiront avec une référence de loi qui aura changé de numéro. La petite phrase « TVA non applicable, article 293 B du CGI », imprimée au bas de toutes les factures en franchise, renvoie à un article qui déménage le 1er janvier du code général des impôts vers le code des impositions sur les biens et services, le CIBS.
+
+Personne ne vous oblige à changer le jour même. En revanche, un mauvais numéro circule, y compris sur des sites sérieux, et mieux vaut ne pas l’imprimer pour dix-huit mois.
+
+## La phrase à écrire, et celle à éviter
+
+| Mention | Peut-on l’utiliser en 2027 ? |
+
+| TVA non applicable, article 293 B du CGI | Oui, jusqu’au 30 juin 2028 |
+
+| TVA non applicable, article L. 233-3 du CIBS | Oui, à partir du 1er janvier 2027 |
+
+| TVA non applicable, article L. 223-3 du CIBS | Non : c’est l’ancien numéro du projet |
+
+La confusion vient du calendrier. Une première version de la réforme plaçait la franchise à l’article L. 223-3. L’ordonnance n° 2026-671 du 27 juillet 2026 a repoussé l’entrée en vigueur du 1er septembre 2026 au 1er janvier 2027 et renuméroté le chapitre au passage. Sur Légifrance, la version applicable au 1er janvier 2027 range les « entreprises franchisées » aux articles L. 233-1 à L. 233-24, et c’est bien le L. 233-3 qui définit l’entreprise en franchise. Le cabinet Gexperteam signale que la page d’impots.gouv.fr destinée aux micro-entrepreneurs affichait encore l’ancien numéro dans sa version du 14 octobre 2026.
+
+## À faire avant votre première facture de janvier
+
+- Cherchez « 293 B » dans vos modèles. Facture, devis, avoir, conditions de vente, pied de mail : la phrase s’y cache souvent plusieurs fois.
+
+- Ouvrez les réglages de votre logiciel de facturation. Certains basculent seuls au 1er janvier, d’autres non. Chez Abby, par exemple, une facture récurrente ou dupliquée prend la nouvelle mention du compte, tandis qu’un document déjà finalisé garde l’ancienne.
+
+- Remplacez par la formule L. 233-3 ou gardez l’ancienne, mais partout la même. Un devis et sa facture qui citent deux textes différents attirent les questions d’un client.
+
+- Ne refaites aucune facture de 2026. Celles déjà envoyées restent valables.
+
+- Notez le 30 juin 2028 dans votre agenda si vous choisissez de ne rien changer maintenant.
+
+## Le vrai contrôle : avez-vous encore droit à la franchise ?
+
+C’est là que l’argent se joue. L’article L. 233-3 prévoit deux sorties. Si votre chiffre d’affaires de 2026 a dépassé le plafond de l’année précédente, la franchise s’arrête le 1er janvier 2027. Si vous franchissez en cours d’année le plafond majoré, elle s’arrête le jour du dépassement.
+
+| Activité | Plafond sur 2026 | Plafond en cours d’année |
+
+| Prestations de services | 37 500 € | 41 250 € |
+
+| Vente, restauration, hébergement | 85 000 € | 93 500 € |
+
+Prenons une plaquiste qui a facturé 39 000 € de prestations en 2026. Elle est restée sous 41 250 €, donc en franchise toute l’année. Mais elle dépasse 37 500 € : à partir du 1er janvier, elle facture la TVA, et aucune des deux phrases du tableau n’a plus sa place sur ses factures. Un chantier signé en décembre à 4 000 € sans TVA et facturé en janvier lui coûtera cher si elle n’a rien prévu : à 10 %, 400 € de TVA sont à ajouter, ou à prendre sur sa marge si le client refuse.
+
+Faites donc l’addition avant jeudi soir. Au-dessus du plafond, demandez votre numéro de TVA, prévenez les clients dont le chantier est à cheval sur janvier, et lisez comment ajuster vos prix quand on passe le seuil. Vous entrerez directement dans le nouveau rythme de déclaration, expliqué dans notre article sur la fin du régime simplifié de TVA.
+
+## Sous-traitants du bâtiment et travaux à 10 %
+
+La franchise n’est pas la seule mention concernée. Un sous-traitant qui facture en autoliquidation cite aujourd’hui l’article 283-2 nonies du CGI. Selon la table de correspondance publiée par Abby, il devient l’article L. 231-38 du CIBS. Le taux de 10 % sur la rénovation des logements de plus de deux ans passe, lui, de l’article 279-0 bis à l’article L. 213-248. Nous n’avons pas pu relire ces deux derniers numéros sur Légifrance : dans le doute, gardez l’ancienne référence, elle est admise jusqu’à la même date.
+
+Prochaine date à surveiller : le 1er septembre 2027, quand les micro-entreprises devront émettre leurs factures entre professionnels au format électronique. Une mention propre dès janvier, c’est un réglage de moins ce jour-là.
+
+Information générale, à vérifier avec votre comptable ou votre service des impôts pour votre cas.
+
+## Sources
+
+- CIBS, entreprises franchisées, articles L. 233-1 à L. 233-24, version au 1er janvier 2027 (https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000044595989/LEGISCTA000054518689/2027-01-01) — Légifrance, consulté le 27 décembre 2026
+
+- Recodification de la TVA : les précisions de l’administration du 7 octobre 2026 (BOI-RES-TVA-000253) (https://www.pwcavocats.com/fr/ealertes/ealertes-france/2026/octobre/recodification-de-la-tva-dans-le-cibs-des-precisions-de-l-administration-avant-l-entree-en-vigueur-au-1er-janvier-2027.html) — PwC Société d’Avocats, octobre 2026
+
+- TVA non applicable 2027 : la nouvelle mention CIBS sur vos factures (https://www.gexperteam.fr/tva-non-applicable-2027/) — Gexperteam, décembre 2026
+
+- Comment fonctionnent les nouvelles mentions de TVA (CIBS) au 1er janvier 2027 ? (https://aide.abby.fr/fr/articles/18540706-comment-fonctionnent-les-nouvelles-mentions-de-tva-cibs-au-1er-janvier-2027) — Abby, décembre 2026
+
+## Questions fréquentes
+
+### Peut-on encore écrire « article 293 B du CGI » en 2027 ?
+
+Oui. Les anciennes références au code général des impôts restent admises sur les factures et les contrats jusqu’au 30 juin 2028.
+
+### Faut-il refaire les factures de 2026 avec la nouvelle mention ?
+
+Non. Une facture déjà émise avec l’article 293 B reste valable, elle n’a pas à être rééditée.
+
+### Est-ce l’article L. 233-3 ou L. 223-3 du CIBS ?
+
+L. 233-3. Le numéro L. 223-3 vient d’une première version de la réforme, modifiée par l’ordonnance du 27 juillet 2026.
+
+TVAmicro-entreprisefactureCIBS
+
+Citer cet article : Source : « TVA non applicable en 2027 : que mettre à la place de l’article 293 B ? », Marge Brief, 27 décembre 2026, https://www.margebrief.com/fr/tva-non-applicable-2027-mention-facture-293-b-cibs
+
+---
+
+# 2026 IRS Mileage Rate Changed July 1: How to Split Your Log
+
+URL: https://www.margebrief.com/en/2026-irs-mileage-rate-two-rates-july-1-contractor-log
+Language: en
+Published: 2026-12-27
+Updated: 2026-12-27
+Publisher: Marge Brief
+
+The short version: For 2026, the IRS standard mileage rate is 72.5 cents per business mile from January 1 to June 30 and 76 cents from July 1 to December 31. You need a mile count for each half. Photograph your odometer on December 31, then rebuild the June 30 reading from dated receipts.
+
+If you drove your own truck to jobs in 2026, one annual mileage total will not get you to the right deduction. The IRS changed the standard rate on July 1, something it had not done mid-year since 2022, and blamed fuel prices. Miles driven through June 30 are worth 72.5 cents. Miles driven from July 1 on are worth 76.
+
+So before the holiday week is over, take a photo of your odometer on December 31. It takes ten seconds and it closes the second half of your log.
+
+## What the split is worth on 20,000 miles
+
+Take a painter who drove 9,000 business miles from January through June and 11,000 from July through December.
+
+| How the miles are priced | Deduction |
+
+| 9,000 at 72.5¢ plus 11,000 at 76¢ (correct) | $14,885 |
+
+| All 20,000 at 72.5¢ | $14,500, or $385 left behind |
+
+| All 20,000 at 76¢ | $15,200, or $315 too much |
+
+The gap is modest. The reason to get it right is that the wrong total is easy to spot: anyone who divides your deduction by your miles sees 76 cents flat and knows the first half of the year was overpriced.
+
+## No odometer reading from June 30? Rebuild it this way
+
+The IRS asks for adequate records, or sufficient evidence backing up your own statement. A guess that half the miles fell in each half of the year is neither. Work from paper that already exists:
+
+- Find a dated odometer reading near July 1. Oil change invoices, tire receipts and state inspections usually print one.
+
+- Bridge the gap with your calendar. List the jobs between that date and June 30, map the round trips, and add or subtract those miles.
+
+- Pull the phone history. Google Maps Timeline or your field service app can confirm which addresses you visited on which days.
+
+- Write down how you got the number. A note saved with the receipts today beats a memory two years from now.
+
+## Check that your truck still qualifies
+
+Some contractors cannot use the per-mile rate at all, and a tax move from an earlier year is often why. Per IRS Topic 510, you are out if you claimed a Section 179 deduction or special depreciation on that vehicle, if you used MACRS on it, or if you run five or more vehicles at once. You also had to pick the mileage rate in the first year the vehicle went to work. Do that and you may switch to actual expenses later. Start with actual expenses and the mileage rate is generally gone for that truck.
+
+That matters if you are shopping for a truck right now. Writing it off up front and taking 76 cents a mile are mutually exclusive on the same vehicle. We ran the cash side of that choice in our Section 179 piece on a financed purchase.
+
+## Money people forget to add
+
+- Tolls and business parking are deductible on top of the mileage rate. Gas, oil, insurance and repairs are already inside it.
+
+- Crew members using their own cars: the IRS lets employers reimburse at these same rates. If you kept paying 72.5 cents after July 1, you may want to true up the second half.
+
+- The January 15 payment: the mileage deduction lowers your Schedule C profit, so finish the log before you work out your fourth-quarter estimated tax.
+
+Leave out commuting. H&R Block’s guidance is that ordinary trips between home and a regular workplace do not count as business miles.
+
+## The 2027 rate was still missing on December 27
+
+The IRS usually announces the next year’s figure in mid to late December. None of the trackers we read had it yet. Until it lands on irs.gov, start a fresh log on January 1, record the odometer, and hold off on updating your reimbursement policy. Every 2026 mile keeps its 2026 rate, even on a return you file next spring.
+
+General information, not tax advice. Confirm your situation with a tax professional.
+
+## Sources
+
+- Announcement 2026-11, Internal Revenue Bulletin 2026-29, revised standard mileage rates (https://www.irs.gov/pub/irs-irbs/irb26-29.pdf) — IRS, July 2026
+
+- Topic no. 510, Business use of car (https://www.irs.gov/taxtopics/tc510) — IRS, read December 27, 2026
+
+- IRS raises standard mileage rates for remainder of 2026 (https://www.journalofaccountancy.com/news/2026/jul/irs-raises-standard-mileage-rates-for-remainder-of-2026/) — Journal of Accountancy, July 2026
+
+- 2027 Tax Changes: Mileage, Payroll and 1099 Numbers (https://www.abelladvisors.com/post/2027-mileage-payroll-and-tax-changes) — Abell Advisors, December 2026
+
+- Deducting business vehicle expenses (https://www.hrblock.com/tax-center/filing/adjustments-and-deductions/tax-deductions-for-cars/) — H&R Block
+
+## Frequently asked questions
+
+### What is the IRS mileage rate for the second half of 2026?
+
+76 cents per business mile for driving from July 1 through December 31, 2026, up from 72.5 cents in the first half, under IRS Announcement 2026-11.
+
+### Can I average the two rates and apply it to all my miles?
+
+No. Each mile takes the rate in force the day you drove it, so you need separate totals for January through June and July through December.
+
+### Can I use the mileage rate if I took Section 179 on my truck?
+
+No. IRS Topic 510 excludes a vehicle on which you claimed a Section 179 deduction, special depreciation or MACRS.
+
+IRSmileageSchedule Ccontractors
+
+Cite this article: Source: “2026 IRS Mileage Rate Changed July 1: How to Split Your Log”, Marge Brief, December 27, 2026, https://www.margebrief.com/en/2026-irs-mileage-rate-two-rates-july-1-contractor-log
+
+---
+
 # L’ANTS refuse votre fichier de plus de 1 Mo ? Comment faire passer la carte grise d’un utilitaire
 
 URL: https://www.margebrief.com/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan
@@ -7000,7 +7184,7 @@ En résumé : La résidence principale est plafonnée à 120 jours et les amende
 
 Changement sur l'amortissementMis à jour le 21 décembre 2026. Le budget 2027 adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi n’est pas encore promulguée : le Conseil constitutionnel doit d’abord statuer. En meublé classique, le plafond passe à 10 000 € (5 000 € en meublé de tourisme). Détail : plafond LMNP après le 49.3.
 
-Depuis le 20 mai 2026, une résidence principale louée en meublé de tourisme ne peut pas dépasser 120 jours par année civile (90 si la commune le décide), et l'amende pour dépassement atteint 15 000 €. Deux choses annoncées ne s'appliquent pas encore au 25 novembre 2026 : le téléservice national d'enregistrement, et le plafond d'amortissement LMNP du budget 2027, qui n'est pas définitivement voté.
+Depuis le 20 mai 2026, une résidence principale louée en meublé de tourisme ne peut pas dépasser 120 jours par année civile (90 si la commune le décide), et l'amende pour dépassement atteint 15 000 €. Deux choses annoncées ne s'appliquent pas encore : le téléservice national d'enregistrement, et le plafond d'amortissement LMNP du budget 2027, adopté le 18 décembre 2026 mais pas encore promulgué au 27 décembre.
 
 À retenir
 
@@ -7015,6 +7199,8 @@ La loi Le Meur du 19 novembre 2024 se déploie par étapes, ce qui entretient la
 | Règle | Statut au 25 novembre 2026 | Votre geste |
 
 | Plafond de 120 jours en résidence principale (90 possibles) | En vigueur là où la déclaration avec numéro s'applique | Compter les nuits par année civile |
+
+| Nantes : plafond abaissé à 90 jours | Voté le 4 décembre 2026, applicable au 1er janvier 2027 dans la seule commune de Nantes | Refaire son calendrier 2027 : 50 jours déjà réservés en laissent 40, toutes plateformes confondues |
 
 | Amendes de l'article L324-1-1 | En vigueur | Vérifier déclaration et numéro |
 
@@ -7101,7 +7287,7 @@ Elle ne couvre ni la location meublée professionnelle, ni les sociétés à l'i
 URL: https://www.margebrief.com/en/us-short-term-rental-rules-4-checks-before-you-buy-2026
 Language: en
 Published: 2026-11-25
-Updated: 2026-12-16
+Updated: 2026-12-27
 Publisher: Marge Brief
 
 In short: At the November 25 average mortgage rate of 7.21%, our example property loses about $174 a month as a long-term rental. A 5-4 Oklahoma ruling shows covenant wording can end nightly stays. Check the fallback, the covenant, pending votes and tax changes before you make an offer.
@@ -7146,7 +7332,7 @@ The ruling turns on that wording and does not settle every Oklahoma HOA, much le
 
 ## What is your city or county about to change?
 
-A permit that exists today tells you little about next quarter. November alone produced moves in opposite directions.
+A permit that exists today tells you little about next quarter. The fall of 2026 produced moves in opposite directions.
 
 | Place | What happened | What a buyer should do |
 
@@ -7155,6 +7341,8 @@ A permit that exists today tells you little about next quarter. November alone p
 | Orange Beach, Alabama | Council passed, 5-0, rules requiring the responsible renter's name and age, a direct contact, an acknowledgment of the maximum occupancy limit | Add these items to your booking flow |
 
 | Clark County, Nevada | Lottery dropped in favor of a 45-day review; new applications in December, processing in January | Confirm the parcel qualifies before applying |
+
+| Atlanta, Georgia | Council voted 9-5 on September 21 to delete the primary-residence-plus-one limit, effective January 1, 2027 (Ordinance 26-O-1510). The $150 yearly license stays | Budget for a license per unit, wait for approval before taking bookings, and put the number on every ad |
 
 | Dunes City, Oregon | Measure to ban new short-term rentals rejected with 56% against | Check the existing rules, which still apply |
 

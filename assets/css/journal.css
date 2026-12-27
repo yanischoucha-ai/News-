@@ -1133,3 +1133,18 @@ html[lang^="en"] .tk-needs li::before{content:"“"}html[lang^="en"] .tk-needs l
 @media (max-width:40rem){.ft-tw table{min-width:0;display:block}.ft-tw thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ft-tw caption,.ft-tw tbody{display:block}.ft-tw tr{display:block;padding:.7rem 0;border-top:1px solid var(--border)}.ft-tw tbody th,.ft-tw td{display:block;border:0;padding:.12rem 0;text-align:left}.ft-tw tbody th{font-weight:700}.ft-tw td::before{content:attr(data-l) " : ";font:600 .82rem/1.4 var(--sans);color:#5c635d}}
 .ft-next{display:flex;flex-wrap:wrap;align-items:baseline;gap:.45rem 1.2rem;margin:1.1rem 0 1.6rem;font:500 .95rem/1.4 var(--sans)}.ft-next b{font-weight:650}.ft-next a{color:var(--ac);text-decoration:underline;text-underline-offset:.15em;padding:.25rem 0}
 .calc-cards>.calc-card.calc-neg:nth-child(2) strong{color:#ffa79d}
+
+/* Pages d'échéances : tableau lisible, empilé sur téléphone */
+.s-page > table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font: 400 .95rem/1.5 var(--sans); }
+.s-page > table th { text-align: left; font-weight: 600; font-size: .85rem; padding: .5rem .8rem .5rem 0; border-bottom: 2px solid #111; }
+.s-page > table td { vertical-align: top; padding: .9rem .8rem .9rem 0; border-bottom: 1px solid #e6e6e6; }
+.s-page > table td:first-child { white-space: nowrap; }
+.s-page > table td a, .s-page > p a:not([class]) { color: #0a7a44; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 640px) {
+  .s-page > table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .s-page > table, .s-page > table tbody, .s-page > table tr, .s-page > table td { display: block; }
+  .s-page > table tr { padding: 1rem 0; border-bottom: 1px solid #e6e6e6; }
+  .s-page > table td { padding: 0; border: 0; }
+  .s-page > table td:first-child { color: #0a7a44; font-size: .85rem; }
+  .s-page > table td:nth-child(2) { font-weight: 600; margin: .15rem 0 .3rem; }
+}

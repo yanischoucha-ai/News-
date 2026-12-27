@@ -967,5 +967,25 @@
       "fr": "Gros plan sur une chaîne en métal gris devant un fond flou",
       "en": "A weathered metal chain in close-up against a blurred background"
     }
+  },
+  "/fr/tva-non-applicable-2027-mention-facture-293-b-cibs.html": {
+    "photo": "photo-1450101499163-c8848c66ca85",
+    "page": "https://unsplash.com/photos/OQMZwNd3ThU",
+    "author": "Scott Graham",
+    "authorUrl": "https://unsplash.com/@amstram",
+    "alt": {
+      "fr": "Une main tient un stylo au-dessus de feuilles posées sur une table",
+      "en": "A hand holding a pen over sheets of paper on a table"
+    }
+  },
+  "/en/2026-irs-mileage-rate-two-rates-july-1-contractor-log.html": {
+    "photo": "photo-1746221331496-a87689fc8eb9",
+    "page": "https://unsplash.com/photos/calculator-and-office-supplies-on-a-desk-54bvLAWhWAM",
+    "author": "maks_d",
+    "authorUrl": "https://unsplash.com/@maks_d",
+    "alt": {
+      "fr": "Calculatrice et fournitures de bureau posées sur un bureau",
+      "en": "Calculator and office supplies on a desk"
+    }
   }
 }
