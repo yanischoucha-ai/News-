@@ -4,6 +4,176 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Tenir trois comptes sociaux quand on édite un SaaS : le temps avant l'outil
+
+URL: https://www.margebrief.com/fr/tenir-trois-comptes-sociaux-saas-temps-par-semaine-metricool-calcul-2026
+Language: fr
+Published: 2026-12-27
+Updated: 2026-12-27
+Publisher: Marge Brief
+
+Le calcul en bref La formule gratuite de Metricool plafonne à 20 posts par mois et exclut LinkedIn ; Starter coûte de 16 à 20 € par mois pour 5 marques. Sur 30 posts mensuels, l'outil se rembourse dès 0,66 minute gagnée par post à 60 € l'heure. Le vrai coût est l'écriture : décliner une idée sur trois comptes (48 minutes) plutôt que la réécrire trois fois (84) fait tenir 7 posts par semaine en 2 h 04.
+
+Sept posts par semaine sur trois comptes, cela fait 30,3 publications par mois (7 × 52 ÷ 12). La formule gratuite de Metricool en autorise 20 et ne se connecte pas à LinkedIn. Voilà où se joue la décision : pas sur le prix de l'outil, qui tient dans l'arrondi, mais sur les minutes que chaque post avale avant même d'être programmé.
+
+## Ce que la grille de Metricool laisse passer, et ce qu'elle bloque
+
+Lue le 27 décembre 2026, la page tarifs de Metricool (dernière modification technique de la page : 17 décembre 2026) propose quatre formules : Free, Starter, Advanced et Custom. La formule Free donne 1 marque et « 20 posts par mois » programmés. Starter démarre à 16 € par mois pour 5 marques et monte à 29 € pour 10 marques ; les mêmes paliers sont affichés à 20 € et 37 € dans l'autre mode de facturation de la page. L'écart d'environ 22 % correspond à la remise annuelle annoncée par l'éditeur (« jusqu'à 24 % »). Les prix s'entendent hors TVA, selon la page.
+
+Deux détails pèsent plus lourd que le tarif. Dans l'article d'aide publié le 9 novembre 2026, Metricool écrit que chaque marque accepte un profil par réseau, et la grille précise que LinkedIn n'est pas disponible en Free. Pour un éditeur de SaaS dont le premier canal est LinkedIn, la formule gratuite ne sert donc qu'à essayer l'interface. Le programme illimité des formules payantes reste soumis à une « politique d'utilisation raisonnable », dont la page ne donne pas le plafond.
+
+Hootsuite plafonne son offre d'entrée à 5 comptes et son palier suivant à 10, d'après sa page française ; ses prix y sont affichés dans une autre monnaie que l'euro, ce qui empêche de les comparer honnêtement à ceux de Metricool sans inventer un taux de change. Nous ne les chiffrons donc pas.
+
+## Le chrono qui manque à tous les comparatifs
+
+Nous n'avons trouvé aucune étude publique qui mesure le temps moyen passé par post, tous métiers confondus. Les chiffres qui suivent sont donc des hypothèses, à remplacer par vos propres relevés. La méthode tient en un tableau à remplir sur cinq posts réels, chronomètre en main : écriture, visuel, mise en forme et programmation, réponses aux commentaires le jour même.
+
+Hypothèses de l'exemple : 20 minutes d'écriture, 6 minutes de visuel, 2 minutes pour programmer. Un post coûte alors 28 minutes. Décliné sur un deuxième compte (la page entreprise LinkedIn, par exemple), l'adaptation prend 6 minutes plus 2 de programmation. Sur un troisième compte, Instagram, il faut recadrer le visuel et raccourcir le texte : 10 minutes plus 2. Une idée publiée sur trois comptes coûte donc 28 + 8 + 12 = 48 minutes, contre 84 minutes si l'on écrit trois fois de zéro.
+
+## Deux heures par semaine : combien de posts tiennent dans l'enveloppe
+
+Enveloppe fixée : 120 minutes. Écrire chaque post séparément (28 minutes) donne 4 posts, soit 112 minutes. Décliner une même idée sur les trois comptes donne 2 idées complètes (96 minutes) puis 24 minutes de reste, trop peu pour un post LinkedIn entier mais assez pour préparer la première ligne et le visuel de la semaine suivante. Pour atteindre les 7 posts hebdomadaires de départ, il faut 2 idées déclinées plus 1 post LinkedIn seul : 2 × 48 + 28 = 124 minutes, soit 2 h 04 par semaine ou environ 9 heures par mois (124 × 52 ÷ 12 ≈ 537 minutes).
+
+Le calcul, avec vos chiffres : posts par semaine = enveloppe en minutes ÷ minutes par post, avec le coût d'un post décliné calculé comme ci-dessus. Remplacez 20, 6, 2, 6 et 10 par vos relevés.
+
+## À partir de quand l'outil se rembourse
+
+La question se règle avec une seule division. Un abonnement de 20 € par mois et un temps de travail valorisé 60 € l'heure : l'outil est rentable dès 20 minutes économisées par mois, soit 0,66 minute par post sur 30 posts. À 30 € l'heure, le seuil monte à 40 minutes par mois, 1,3 minute par post. Le tableau donne la valeur du temps gagné, par mois, pour 30,3 posts.
+
+| Temps gagné par post | Temps gagné par mois | À 30 € l'heure | À 60 € l'heure | À 100 € l'heure |
+
+| 2 minutes | 1 h 01 | 30 € | 61 € | 101 € |
+
+| 4 minutes | 2 h 01 | 61 € | 121 € | 202 € |
+
+| 6 minutes | 3 h 02 | 91 € | 182 € | 303 € |
+
+Même la ligne la plus pessimiste dépasse la fourchette de 16 à 20 €. Un fondateur qui gagne 2 minutes par post en programmant par lots (toutes les publications de la semaine d'un coup, plutôt qu'à l'unité) couvre l'abonnement à partir de 30 € l'heure. L'outil ne coûte pas cher ; ce qui coûte cher, c'est l'écriture, qui représente 20 des 28 minutes de l'exemple.
+
+## Ce que nous recommandons selon la situation
+
+Un seul compte, deux posts par semaine, aucun LinkedIn : la formule Free suffit (8 à 9 posts par mois, sous la limite de 20). Dès que LinkedIn entre dans le plan, ou que le total dépasse 20 posts mensuels, Starter est le bon palier, et 5 marques couvrent largement un éditeur de SaaS qui gère aussi un produit annexe ou une page de fondateur. Le palier Advanced (43 € par mois pour 15 marques dans le premier mode de facturation) ne se justifie que pour une agence ou une équipe qui a besoin de membres illimités et d'approbation de posts, deux fonctions que la grille réserve à Advanced et Custom.
+
+Avant de payer, faites l'essai en deux semaines avec le chrono : si l'écriture dépasse 25 minutes par post, c'est elle qu'il faut raccourcir (trame fixe, une idée par semaine déclinée), pas l'outil qu'il faut changer. Les prix, les limites de la formule Free et la liste des réseaux ont été relus sur les pages de l'éditeur le 27 décembre 2026 ; vérifiez-les au moment de souscrire, l'éditeur les modifie sans préavis.
+
+Limite de ce calcul : il suppose que vos posts partent tous de zéro dans une seule langue, et que la déclinaison sur plusieurs comptes prend les temps indiqués. Si vos comptes visent des audiences différentes, la déclinaison coûte plus cher, et l'économie de 36 minutes par idée (84 − 48) fond d'autant.
+
+## Sources
+
+- Metricool : forfaits et prix (https://metricool.com/fr/pricing/) — Metricool, 2026-12
+
+- Forfaits, options et accès à l'API : tout comprendre (https://help.metricool.com/fr/plans-add-ons-and-api-access-explained-xux1u) — Aide Metricool, 2026-11
+
+- Hootsuite : forfaits (https://hootsuite.com/fr/forfaits) — Hootsuite, 2026-12
+
+## Ce que les éditeurs de SaaS demandent avant de s'abonner
+
+### La formule gratuite de Metricool permet-elle de programmer sur LinkedIn ?
+
+Non. D'après l'article d'aide de Metricool publié en novembre 2026, la connexion LinkedIn n'est disponible que sur les formules Starter et Advanced. La formule Free se limite à 1 marque et 20 posts programmés par mois.
+
+### Combien de posts par mois faut-il pour passer à une formule payante ?
+
+Au-delà de 20 posts programmés par mois, ou dès que LinkedIn fait partie du plan. Sept posts par semaine représentent 30,3 posts par mois (7 × 52 ÷ 12), donc 10 de trop pour la formule gratuite.
+
+### Une marque Metricool correspond-elle à un compte social ?
+
+Pas exactement : l'aide précise qu'une marque accepte un profil par réseau. Une entreprise présente sur LinkedIn, Instagram et YouTube tient dans une seule marque ; deux profils LinkedIn demandent deux marques.
+
+### Comment mesurer le temps réellement passé par post ?
+
+Chronométrer cinq posts réels en notant quatre étapes : écriture, visuel, programmation, réponses aux commentaires. Les 20, 6 et 2 minutes de l'exemple sont des hypothèses, pas des mesures publiées.
+
+réseaux sociauxSaaSMetricoolplanificationtemps de travail
+
+Citer cet article : Source : « Tenir trois comptes sociaux quand on édite un SaaS : le temps avant l'outil », Marge Brief, 27 décembre 2026, https://www.margebrief.com/fr/tenir-trois-comptes-sociaux-saas-temps-par-semaine-metricool-calcul-2026
+
+---
+
+# Do Links Hurt LinkedIn Reach? Buffer's 3.1M-Post Study
+
+URL: https://www.margebrief.com/en/linkedin-link-preview-card-impressions-buffer-3-million-posts-saas-founder-2026
+Language: en
+Published: 2026-12-27
+Updated: 2026-12-27
+Publisher: Marge Brief
+
+The short version Buffer's December 21, 2026 analysis found link preview cards got 28% fewer impressions and 44% fewer engagements than the same accounts' no-link posts; a plain URL in the text lost 16% of impressions. It is observational, skewed toward frequent posters, and has no click data. LinkedIn says it does not penalize links. A founder can test removing the card and placing the link in a comment over four weeks.
+
+A LinkedIn post with a link preview card reached 28% fewer people than the same account's no-link posts, and drew 44% fewer reactions, comments and shares combined. That is the headline of a Buffer analysis published December 21, 2026, and it is also the number most likely to be quoted without its fine print.
+
+## What Buffer measured, and the three groups it compared
+
+Buffer looked at roughly 22.5 million LinkedIn posts sent through its scheduler over 365 days, across 362,033 connected channels. It split link posts into three kinds: a post where LinkedIn builds a preview card, a post with the URL pasted into the text and no card, and a post where the account drops the URL in its own first comment within 24 hours. Each group was compared with the same channel's no-link posts in the same calendar month, and a channel-month only counted with at least 5 posts in each group.
+
+| Placement | Posts analyzed | Impressions | Engagements | Engagement rate | Shares |
+
+| Link preview card | 284,165 | -28% (841 vs 1,174) | -44% (8.5 vs 15.1) | -22% (1.29% to 1.01%) | -5% |
+
+| URL in the text, no card | 2,832,745 | -16% (1,149 vs 1,364) | -16% (14.2 vs 16.9) | No change (1.24%) | +24% |
+
+| Link in own first comment | 107,045 | +15% (3,626 vs 3,156) | +7% | -7% | +39% |
+
+The pattern holds when Buffer slices the data: image posts with a URL lost 9.5% of impressions, video posts 11.1%, and cards had lower engagement every single month of the year, by 34% to 55%. Pages and personal profiles behaved alike on engagement (-41.2% and -46.5% for cards).
+
+## The fine print that changes how far you should trust it
+
+Three limits matter for a founder reading this. First, the data is observational: Buffer cannot say the card caused the drop, only that posts with cards did worse than the same account's other posts. Second, the sample leans toward heavy publishers. A typical matched channel posted 118 times in the year, while the typical active LinkedIn channel on Buffer posted 24. Third, impression data covered about 39% of channels, and clicks are not in the analysis at all, because LinkedIn reports them differently for profiles and Pages.
+
+The first-comment result deserves the most suspicion. Its no-link baseline is 3,156 impressions, two to three times the baseline of the other groups, which suggests larger, more active accounts chose that tactic. Buffer itself calls it "promising rather than proof." Social Media Today's write-up of the study says the first comment was the best option, a stronger reading than Buffer's own.
+
+## Does LinkedIn actually penalize links? The company says no
+
+Social Media Today quotes earlier statements from two LinkedIn executives. Rishi Jobanputra, then a senior director of product management, said LinkedIn does not intentionally penalize links, and that link posts underperform because they are built to drive traffic rather than conversation. Daniel Roth, LinkedIn's VP of Content, said earlier this year that there is no specific algorithm penalty. Both statements are secondhand here: we read them through Social Media Today and did not open the original LinkedIn posts.
+
+The statements and the data can both be true. If a card post invites a click instead of a comment, the reactions that feed distribution never happen, and the gap Buffer sees would show up with no penalty written anywhere in the code. Buffer's own reading is similar: engagement falls faster than reach, so the people who do see a card post are a bit less likely to react.
+
+Other studies point the same direction with different sizes. Buffer lists a 18.8% median reach drop from Richard van der Blom's 1.3 million posts, a 36% median impressions gap from a 358,000-post LinkPost study, and a Forbes figure of around 60%. They compare different accounts and use medians, where Buffer uses averages of per-account comparisons, so the range of 16% to 60% is a spread of methods, not a contradiction. A separate Carnegie Mellon and Stanford paper on 995,629 LinkedIn posts by 420,288 authors, which we only saw through a report by Unite.AI, found that AI-assisted posts contain fewer external links and draw more engagement; the report adds that the link penalty itself is disputed.
+
+## What the numbers cost a founder who posts eight times a month
+
+Take a founder who publishes 8 posts a month with a link and averages 1,000 impressions on posts without one (replace both with your analytics). Applying Buffer's averages: 8 card posts would reach 5,760 people instead of 8,000, a loss of 2,240 impressions (8 × 1,000 × 0.28). The same 8 posts with the URL in the text and no card would reach 6,720, a loss of 1,280. Removing the card alone recovers 960 impressions a month in this example, and Buffer's own practice is exactly that: paste the URL, wait for the card to load, click the X.
+
+What the study cannot tell you is whether those lost impressions were worth anything. If a card post earns clicks to a demo page that a plain post would not, the trade can favor the card. Nobody has published click data at this scale, and Buffer says so.
+
+## A four-week test that fits a SaaS founder's posting rate
+
+Borrow Buffer's rule. At three posts a week you publish about 13 a month, enough for at least 5 link posts and 5 no-link posts per month, the minimum Buffer used. For four weeks, publish link posts with the card removed and the URL at the end, then repeat for four weeks with the URL as the first comment, keeping the topics and posting days comparable. Compare impressions and engagement rate per post against your own no-link posts in the same month, and count clicks in your own website analytics, since LinkedIn's click figure is not comparable between profiles and Pages.
+
+The decision rule that follows from the data: if the post's job is to be read, write it to stand alone and put the link last or in a comment. If its job is to send traffic and you can measure signups from it, keep the card on a small share of posts and judge it by signups, not by LinkedIn impressions. If you cannot measure either, default to no card. Figures were checked against Buffer's study and Social Media Today on December 27, 2026.
+
+## Sources
+
+- Do Links Hurt Your Reach on LinkedIn? We Analyzed 3M+ Posts to Find Out (https://buffer.com/resources/data-linkedin-links/) — Buffer, 2026-12-21
+
+- Adding links to LinkedIn posts limits reach: report (https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/) — Social Media Today, 2026-12-21
+
+- Why AI slop beats humans for engagement on LinkedIn (https://www.unite.ai/why-ai-slop-beats-humans-for-engagement-on-linkedin/) — Unite.AI, 2026-11-30
+
+## Questions founders ask about links on LinkedIn
+
+### Does LinkedIn officially penalize posts with links?
+
+LinkedIn executives have said it does not. Rishi Jobanputra and Daniel Roth, quoted by Social Media Today, said link posts perform worse because they are built to drive traffic, not conversation, rather than because of a specific penalty.
+
+### Is putting the link in the first comment better?
+
+Buffer's data shows +15% impressions for 107,045 first-comment posts, but those come from a smaller, self-selected group of accounts with a much higher baseline. Buffer calls the result promising rather than proof and suggests testing it on your own account.
+
+### Do link posts at least get more clicks?
+
+Unknown. Neither Buffer nor Social Media Today reports clicks, because LinkedIn reports them differently for personal profiles and company Pages. Measure signups or visits in your own analytics.
+
+### Does this apply to a small account that posts twice a week?
+
+Not necessarily. Buffer's matched accounts averaged 118 posts a year against 24 for a typical active channel, so the result describes frequent publishers. Test your own link and no-link posts in the same month.
+
+LinkedInSaaS founderBuffer studylink previeworganic reach
+
+Cite this article: Source: “Do Links Hurt LinkedIn Reach? Buffer's 3.1M-Post Study”, Marge Brief, December 27, 2026, https://www.margebrief.com/en/linkedin-link-preview-card-impressions-buffer-3-million-posts-saas-founder-2026
+
+---
+
 # L’ANTS refuse votre fichier de plus de 1 Mo ? Comment faire passer la carte grise d’un utilitaire
 
 URL: https://www.margebrief.com/fr/ants-document-trop-lourd-1-mo-carte-grise-utilitaire-artisan
