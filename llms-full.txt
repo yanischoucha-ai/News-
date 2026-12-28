@@ -4,6 +4,192 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Frais Airbnb de 15,5 % et plafond micro-BIC à surveiller
+
+URL: https://www.margebrief.com/fr/frais-airbnb-15-5-seuil-micro-bic-15000-prix-a-afficher-2026
+Language: fr
+Published: 2026-12-28
+Updated: 2026-12-28
+Publisher: Marge Brief
+
+Pour les pressés Airbnb déduit désormais 15,5 % du versement de l'hôte au lieu de 3 %. Pour toucher le même net, il faut afficher le net visé divisé par 0,845, soit 14,8 % de plus qu'avec l'ancien modèle. Si votre chiffre d'affaires micro-BIC se mesure au prix de la nuit, le plafond de 15 000 € d'un meublé non classé (83 600 € en classé) se rapproche, et la question mérite une réponse écrite de votre service des impôts.
+
+Un loueur en meublé non classé qui touche 12 500 € par an avec l'ancienne structure d'Airbnb affichait environ 12 887 € de nuitées. Pour garder les mêmes 12 500 € après le passage aux frais uniques de 15,5 %, il doit afficher 14 793 €. Mesuré au prix de la nuit, son chiffre d'affaires micro-BIC vient de gagner 1 906 € sans qu'il loue un jour de plus, et sa marge sous le plafond de 15 000 € est passée de 2 113 € à 207 €.
+
+## Pourquoi 100 € de nuit ne rapportent plus 97 €
+
+Sur sa page d'aide française, Airbnb écrit : « Pour la plupart des hôtes, les frais s'élèvent à 15,5 % » et « la totalité des frais est déduite du versement de l'hôte » (centre d'aide Airbnb, article 1857, copie lue le 27 octobre 2026). Le changement « ne s'appliquera qu'aux nouvelles réservations » : une réservation prise avant votre passage aux frais uniques garde l'ancienne répartition.
+
+La base de calcul est le sous-total de la réservation. L'article 104 du même centre d'aide précise qu'il comprend le prix par nuit et les frais ajoutés par l'hôte, le ménage par exemple, mais pas les taxes ni les frais de service voyageur. Avant, selon Toutsurmesfinances et Locationcourteduree, l'hôte payait environ 3 % et le voyageur entre 14,1 % et 16,5 % en plus. Airbnb a basculé la France et l'Espace économique européen le 13 octobre 2026 (mêmes deux sites ; Airbnb lui-même ne donne que « en 2026 »).
+
+La conséquence arithmétique ne dépend d'aucune opinion : si l'hôte veut toucher N, il doit afficher N ÷ 0,97 sous l'ancien modèle et N ÷ 0,845 sous le nouveau. L'écart est de 14,8 %. Le voyageur, lui, ne voit plus de frais de service séparés, ce que décrivent les sites spécialisés mais qu'Airbnb ne formule pas explicitement dans les pages lues ; son total à payer reste donc voisin de ce qu'il payait avant, frais voyageur compris.
+
+## Le calcul à faire avec vos propres montants
+
+Prenez le montant net que vous voulez voir arriver sur votre compte sur l'année, divisez-le par 0,97 pour retrouver le prix affiché de l'ancien modèle, puis par 0,845 pour le prix à afficher aujourd'hui. Le tableau applique cette règle à quatre cas, avec les plafonds des revenus 2026 (déclarés en 2027). Le calcul ignore la TVA éventuelle sur les frais, dont le traitement est discuté plus bas.
+
+| Net visé sur l'année | Prix affiché, ancien modèle (÷ 0,97) | Prix affiché, frais de 15,5 % (÷ 0,845) | Plafond micro-BIC |
+
+| 8 000 € | 8 247 € | 9 467 € | 15 000 € (non classé) |
+
+| 12 500 € | 12 887 € | 14 793 € | 15 000 € (non classé) |
+
+| 12 675 € | 13 067 € | 15 000 € | atteint (non classé) |
+
+| 70 000 € | 72 165 € | 82 840 € | 83 600 € (classé) |
+
+Lecture : au-dessus de 12 675 € nets par an, un meublé non classé qui a relevé ses prix pour conserver son net franchit 15 000 € de prix affichés. Pour un meublé classé, le même point se situe à 70 642 € nets, soit 83 600 € × 0,845. Avec l'ancien modèle, il aurait fallu 14 550 € nets, ou 81 092 € pour un classé, pour toucher les mêmes plafonds.
+
+## Ce que disent les textes : 15 000 € et 83 600 €
+
+Pour les revenus perçus en 2026 et déclarés en 2027, service-public.gouv.fr (actualité A18880, « Meublés de tourisme ») donne un plafond de 15 000 € pour un meublé de tourisme non classé et de 83 600 € pour un classé, avec un abattement de 30 % pour le premier et de 50 % pour le second. La fiche F39451 de l'administration, vérifiée le 6 novembre 2026, reprend les mêmes montants. Pour les revenus de 2025, le plafond des classés est de 77 700 €.
+
+Dépasser le plafond une seule année ne fait pas basculer au réel : la FAQ LMNP de l'administration fiscale indique que le micro-BIC « continue de s'appliquer si le dépassement ne se produit qu'une seule année ». Le réel devient obligatoire quand le plafond est franchi deux années de suite.
+
+Reste la question qui décide de tout : la commission d'Airbnb entre-t-elle dans le chiffre d'affaires du plafond ? Les trois pages officielles lues ne le disent pas. L'hypothèse la plus naturelle est que oui, puisque l'abattement forfaitaire de 30 % ou 50 % est censé couvrir les charges, commission comprise, et que le chiffre d'affaires se mesure alors au prix payé pour la nuit. Si votre service des impôts des entreprises répond autrement, la marge du tableau change du tout au tout, et c'est pour cela qu'il faut lui poser la question avant de relever vos prix.
+
+## Si la commission supporte de la TVA, le plafond se franchit plus tôt
+
+Airbnb écrit que la TVA « peut être appliquée » aux frais selon la législation du territoire et que les frais affichés aux hôtes « incluent la TVA, le cas échéant ». Aucun taux n'y figure. Rentalscaleup, un éditeur de logiciel de tarification, calcule une charge réelle d'environ 18,4 % en France pour un hôte qui ne récupère pas cette TVA ; ce chiffre est le sien, pas celui d'Airbnb, et nous ne l'avons pas confirmé.
+
+À titre de sensibilité seulement : avec une charge de 18,4 %, le prix à afficher pour toucher 12 500 € monte à 15 319 €, soit 319 € au-dessus du plafond. Dans ce cas, la formule à 0,845 sous-estime le prix à afficher d'environ 3,5 %. Demandez à votre comptable de lire votre facture de frais de service avant d'arrêter le coefficient.
+
+## Avant le prochain relèvement de prix
+
+Relevez dans votre tableau de bord Airbnb le montant brut des nuitées et des frais de ménage de 2026, avant commission, et comparez-le à 15 000 € si votre meublé n'est pas classé, à 83 600 € s'il l'est. Si vous êtes à moins de 2 500 € du plafond, demandez à votre service des impôts des entreprises si la commission se compte dans votre chiffre d'affaires, et gardez la réponse écrite.
+
+Divisez ensuite le net que vous visez par 0,845 plutôt que de majorer vos tarifs de 15,5 % : une hausse de 15,5 % ne suffit pas, car 115,50 € affichés laissent 97,60 € et non 100 €. Notez aussi les réservations faites avant votre passage aux frais uniques : elles gardent l'ancienne structure, donc votre chiffre d'affaires de 2027 mélange deux calculs.
+
+Prochaine date à surveiller : le Conseil constitutionnel, saisi du budget 2027 sous le numéro 2026-919 DC, doit statuer avant la fin de l'année. Nous n'avons pas relevé dans le texte adopté de disposition qui modifie ces plafonds, mais nous n'avons pas pu lire la décision ; relisez service-public.gouv.fr dès la promulgation. Ces informations ne remplacent pas l'avis d'un expert-comptable ou de votre service des impôts.
+
+## Sources
+
+- Frais de service pour les hôtes (article 1857) (https://www.airbnb.fr/help/article/1857) — Airbnb, centre d'aide, copie du 27 oct. 2026
+
+- Service fees for hosts (article 104) (https://www.airbnb.fr/help/article/104) — Airbnb, centre d'aide
+
+- Meublés de tourisme (actualité A18880) (https://www.service-public.gouv.fr/particuliers/actualites/A18880) — service-public.gouv.fr, lu le 28 déc. 2026
+
+- Hébergement touristique et micro-entreprise (F39451) (https://entreprendre.service-public.gouv.fr/vosdroits/F39451?lang=fr) — entreprendre.service-public.gouv.fr, vérifié le 6 nov. 2026
+
+- FAQ LMNP (https://www.impots.gouv.fr/sites/default/files/media/1_metier/5_international/actualite/faq-lmnp-03_2026.pdf) — impots.gouv.fr
+
+- Airbnb supprime les frais voyageur : les hôtes ont un mois pour ajuster leurs prix (https://www.toutsurmesfinances.com/actualites/a/airbnb-supprime-les-frais-voyageur-les-hotes-ont-un-mois-pour-ajuster-leurs-prix) — Toutsurmesfinances (source secondaire), 13 sept. 2026
+
+- La commission unique de 15,5 % pour tous les hôtes Airbnb (https://www.rentalscaleup.com/fr/la-commission-unique-de-155-pour-les-hotes-airbnb-arrive-pour-tous-dans-quel-cas-etes-vous-que-faire-et-le-bon-calcul/) — Rentalscaleup (source secondaire), mis à jour le 23 déc. 2026
+
+## Autres questions posées par les hôtes
+
+### Les frais Airbnb de 15,5 % comptent-ils dans le plafond micro-BIC de 15 000 € ?
+
+Les pages officielles lues ne le précisent pas. L'hypothèse la plus naturelle est que le chiffre d'affaires se mesure au prix payé pour la nuit, avant commission, mais seule une réponse écrite de votre service des impôts des entreprises vous protège.
+
+### Que se passe-t-il si je dépasse 15 000 € une seule année en meublé non classé ?
+
+Selon la FAQ LMNP de l'administration fiscale, le micro-BIC continue de s'appliquer si le dépassement ne se produit qu'une seule année. Le réel devient obligatoire après un dépassement deux années de suite.
+
+### De combien dois-je relever mes prix pour compenser les 15,5 % ?
+
+Divisez le net que vous visez par 0,845, soit 14,8 % de plus que sous l'ancien modèle à 3 %. 100 € de net demandent donc d'afficher environ 118,34 €, hors TVA éventuelle sur les frais.
+
+Airbnbfrais de servicemicro-BICmeublé de tourisme
+
+Citer cet article : Source : « Frais Airbnb de 15,5 % et plafond micro-BIC à surveiller », Marge Brief, 28 décembre 2026, https://www.margebrief.com/fr/frais-airbnb-15-5-seuil-micro-bic-15000-prix-a-afficher-2026
+
+---
+
+# Hillsborough County STR registry: $200 and a one-hour rule
+
+URL: https://www.margebrief.com/en/hillsborough-county-short-term-rental-registry-200-one-hour-rule-jan-1-2027
+Language: en
+Published: 2026-12-28
+Updated: 2026-12-28
+Publisher: Marge Brief
+
+The short version Unincorporated Hillsborough County, Florida, requires short-term rental registration from January 1, 2027, at $200 a year, with a responsible person reachable around the clock and able to arrive within one hour. At AirDNA's Tampa average of $33.9K a year, a co-host at 10% to 15% costs $3,390 to $5,085, which dwarfs the fee.
+
+The registration fee is $200 a year. On the average Tampa short-term rental, which AirDNA puts at $33.9K in trailing-twelve-month revenue, that is 0.6% of gross. The line in Hillsborough County's new ordinance that can actually move your numbers is the one about who picks up the phone: someone reachable 24 hours a day who can get to the property within one hour.
+
+## What starts January 1, and for whom
+
+The Board of County Commissioners approved the ordinance unanimously on Wednesday, September 2, 2026, according to WUSF, Fox 13 and The Capitolist. Registration begins January 1, 2027. Avalara's MyLodgeTax bulletin says registration "will cost $200 and must be renewed every year."
+
+It covers unincorporated Hillsborough County, roughly 3,000 rentals, per WUSF. Tampa, Temple Terrace and Plant City are not covered unless they choose to adopt it. If your listing address says Tampa but sits in the county's unincorporated area, the mailing address will not settle the question; the county's property records will.
+
+One limit on what follows: we could not open the ordinance text (the county's agenda packet would not load for us). Everything about the rules comes from local news and a tax-compliance vendor's bulletin that agree with each other. Treat details such as advertising requirements as unconfirmed, because none of the four pages we read mentions them.
+
+## The one-hour rule is where the money is
+
+Fox 13 reports the ordinance requires owners to "have someone available 24 hours a day who can respond to a reported violation and get to the property within one hour." Avalara words it as responding "24 hours a day, seven days a week" and arriving within one hour of notification.
+
+For a host who lives ten minutes away, that is a promise already kept. For an investor in another state, it means paying someone. The pages we read do not say whether a cleaner, a neighbor or a friend can serve as that person, so ask the county before signing anyone up.
+
+Guesty's July 30, 2026 fee guide, a vendor article that is generic rather than Tampa-specific, puts a co-host handling messages and check-ins at 10% to 15% of booking revenue (its summary box says 10% to 20%) and full-service management at 20% to 30% in the body, 15% to 30% in the summary. Its hybrid example is a $200 monthly base plus 8% to 12% of bookings.
+
+## Fee versus a co-host: the numbers at three revenue levels
+
+AirDNA's Tampa pages, updated December 22, 2026, show an average active rental at $33.9K per year, a $169 average daily rate and 60% occupancy across 7,131 active listings as of November 2026. AirDNA's "Tampa" market is not the same boundary as unincorporated Hillsborough County, so use it as a reference point, not a forecast for your address.
+
+| Annual gross bookings | $200 registration | Co-host at 10% | Co-host at 15% |
+
+| $20,000 | 1.00% | $2,000 | $3,000 |
+
+| $33,900 (AirDNA Tampa average) | 0.59% | $3,390 | $5,085 |
+
+| $50,000 | 0.40% | $5,000 | $7,500 |
+
+At the Tampa average, 10% is $282.50 a month and 15% is $423.75. The question for an out-of-town owner is whether a local person will take a flat on-call retainer below that line. A $200 monthly base, the structure in Guesty's hybrid example, would cost $2,400 a year before any commission, which is 7.1% of $33,900.
+
+Percent-of-revenue pricing also pays for work you may not need, such as pricing and messaging. If you already automate those, the one-hour answer is the only service you are buying, and a flat quote is the number to chase.
+
+## Inspections, fines and what is still open
+
+The Capitolist reports that owners must submit to an inspection by a code enforcement officer. WUSF reports a $50 "no-show" fee if an owner does not allow a scheduled inspection, and says unremedied code violations can go to court. Fox 13 says random inspections were questioned but not settled, and that owners could face a fine for guest code violations. None of these pages gives an inspection fee or a fine schedule.
+
+Next date to watch: Fox 13 reports a staff report due 90 days after the effective date, which lands around April 1, 2027 by our count. A local aggregator, Strisker's December 23 notes, says commissioners may review the program after three months. Both are secondhand, so check the county's agenda in early April before assuming the fee or the one-hour rule will stay as written.
+
+## Before January 1
+
+Check whether your home is in unincorporated Hillsborough County: Tampa, Temple Terrace and Plant City are outside the ordinance unless they opt in. If it is inside, write down who answers at 2 a.m. and whether that person can reach the house within 60 minutes.
+
+If that person is not you, get a written quote for a flat monthly retainer from a local co-host or manager, and compare it with 10% of last year's gross booking revenue from your Airbnb or Vrbo earnings report. Put the $200 renewal and any inspection date on your calendar; the $50 no-show fee is avoidable.
+
+This is general information about a local ordinance, not legal advice. The county, not a news site or a vendor, has the final word on what counts as a compliant contact.
+
+## Sources
+
+- Hillsborough County, Florida, requires short-term rental registration (https://www.avalara.com/mylodgetax/en/blog/2026/09/hillsborough-county,-florida,-requires-short-term-rental-registration.html) — Avalara MyLodgeTax, Sept. 2026
+
+- Hillsborough County approves new rules for short-term vacation rentals (https://wusf.org/text/economy-business/2026-09-03/hillsborough-county-approves-new-rules-short-term-vacation-rentals-airbnb-vrbo) — WUSF, Sept. 3, 2026
+
+- Hillsborough County tightens rules on short-term rentals (https://www.fox13news.com/news/hillsborough-county-tightens-rules-short-term-rentals) — Fox 13
+
+- Hillsborough approves annual fee, inspections for vacation rentals (https://thecapitolist.com/hillsborough-approves-annual-fee-inspections-for-vacation-rentals/) — The Capitolist, Sept. 3, 2026
+
+- Tampa, Florida short-term rental revenue and daily rates (https://www.airdna.co/vacation-rental-data/app/us/florida/tampa/revenue) — AirDNA, updated Dec. 22, 2026
+
+- How much do Airbnb property managers charge? A 2026 host's guide (https://www.guesty.com/blog/airbnb-property-manager-fees-2/) — Guesty (vendor), July 30, 2026
+
+## Questions hosts are asking
+
+### Does the Hillsborough County STR registry apply inside Tampa?
+
+Not by default. WUSF reports the ordinance covers unincorporated Hillsborough County, about 3,000 rentals, and that Tampa, Temple Terrace and Plant City may choose to adopt it. Confirm your property's jurisdiction with the county.
+
+### How much does Hillsborough County short-term rental registration cost?
+
+Avalara reports $200, renewed every year, starting January 1, 2027. WUSF reports a separate $50 fee if an owner does not allow a scheduled inspection.
+
+### Can a cleaner be my 24-hour contact in Hillsborough County?
+
+The pages we read do not say. They only describe someone available 24 hours a day who can reach the property within one hour, so ask the county in writing before relying on a cleaner or neighbor.
+
+short-term rentalHillsborough CountyFloridaregistration
+
+Cite this article: Source: “Hillsborough County STR registry: $200 and a one-hour rule”, Marge Brief, December 28, 2026, https://www.margebrief.com/en/hillsborough-county-short-term-rental-registry-200-one-hour-rule-jan-1-2027
+
+---
+
 # Tenir trois comptes sociaux quand on édite un SaaS : le temps avant l'outil
 
 URL: https://www.margebrief.com/fr/tenir-trois-comptes-sociaux-saas-temps-par-semaine-metricool-calcul-2026

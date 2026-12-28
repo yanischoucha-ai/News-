@@ -987,5 +987,25 @@
       "fr": "Calculatrice et fournitures de bureau posées sur un bureau",
       "en": "Calculator and office supplies on a desk"
     }
+  },
+  "/fr/frais-airbnb-15-5-seuil-micro-bic-15000-prix-a-afficher-2026.html": {
+    "photo": "photo-1729505305192-610539203144",
+    "page": "https://unsplash.com/photos/ZZdsJmzuerA",
+    "author": "Jakub Żerdzicki",
+    "authorUrl": "https://unsplash.com/@jakubzerdzicki",
+    "alt": {
+      "fr": "Une clé de maison tenue devant une calculatrice et des documents",
+      "en": "A house key held in front of a calculator and documents"
+    }
+  },
+  "/en/hillsborough-county-short-term-rental-registry-200-one-hour-rule-jan-1-2027.html": {
+    "photo": "photo-1685886069739-c1b96bba7953",
+    "page": "https://unsplash.com/photos/5Dp7XJxILTk",
+    "author": "Ries Bosch",
+    "authorUrl": "https://unsplash.com/@ries_bosch",
+    "alt": {
+      "fr": "Un trousseau de clés accroché à un crochet",
+      "en": "A bunch of keys hanging on a hook"
+    }
   }
 }
