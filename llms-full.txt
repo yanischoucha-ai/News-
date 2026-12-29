@@ -4,6 +4,190 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Devis pompe à chaleur : le tri à faire avant le 31 décembre
+
+URL: https://www.margebrief.com/fr/devis-pompe-a-chaleur-arrete-8-decembre-2026-maprimerenov-cee-31-decembre
+Language: fr
+Published: 2026-12-29
+Updated: 2026-12-29
+Publisher: Marge Brief
+
+L'essentiel L'arrêté du 8 décembre 2026 (JORF du 10 décembre) applique de nouvelles bonifications CEE aux pompes à chaleur air/eau engagées à partir du 11 décembre, à condition qu'aucun dossier MaPrimeRénov' n'ait été déposé à l'Anah avant le 1er janvier 2027. Une dérogation couvre les devis acceptés depuis le 27 novembre. Les montants sont en kWh cumac, sans valeur officielle en euros.
+
+Deux devis de pompe à chaleur air/eau, l'un accepté le 5 décembre, l'autre signé le 14, peuvent ne plus relever de la même prime. Le texte qui crée cette frontière est l'arrêté du 8 décembre 2026, paru au Journal officiel du 10 décembre (JORF n° 0288, texte n° 20). Il reste jusqu'au 31 décembre pour classer chaque devis en attente dans le bon tiroir.
+
+## Article 4 : deux dates et un dépôt de dossier
+
+L'arrêté (NOR ECOR2633054A) modifie les bonifications des certificats d'économies d'énergie pour les fiches BAR-TH-171 (pompe à chaleur air/eau) et BAR-TH-172 (eau/eau). Il entre en vigueur le lendemain de sa publication, donc le 11 décembre 2026, pour les opérations engagées à partir de cette date.
+
+La condition qui compte pour l'artisan est à l'article 4 : l'opération ne doit pas avoir fait l'objet d'un dossier de demande d'aide déposé auprès de l'Anah avant le 1er janvier 2027, sauf demande ayant fait l'objet d'une décision de refus. L'article vise les dépenses du décret n° 2020-26 du 14 janvier 2020, c'est-à-dire l'aide que le grand public appelle MaPrimeRénov'. Un client qui dépose son dossier à l'Anah le 30 décembre pour cette pompe à chaleur sort donc du nouveau barème CEE.
+
+Le II du même article prévoit une dérogation : le texte peut s'appliquer aux opérations engagées jusqu'à quatorze jours avant le 11 décembre, soit à partir du 27 novembre. Trois conditions s'y ajoutent. Le bénéficiaire est une personne physique ou un syndicat de copropriétaires. La contractualisation de la contribution CEE, ou l'engagement écrit du demandeur prévu à l'article R. 221-22 du code de l'énergie, intervient à compter du 11 décembre. Et aucun dossier d'aide n'a été déposé à l'Anah avant le 1er janvier 2027, hors demandes refusées, ces dernières devant figurer dans une liste que le demandeur de certificats transmet au ministre chargé de l'énergie au plus tard le 31 décembre 2026.
+
+## Le tri des devis en attente, par date d'engagement
+
+Le texte parle de la date à laquelle l'opération est « engagée », pas de la date d'envoi du devis. Pour chaque client, retrouvez la date d'acceptation du devis ou de signature, puis rangez-le ainsi.
+
+| Devis accepté | Ce que dit l'arrêté | À vérifier cette semaine |
+
+| Avant le 27 novembre 2026 | Hors du champ de l'arrêté (ni date d'application, ni dérogation) | Rien à changer, mais ne promettez pas le nouveau forfait |
+
+| Du 27 novembre au 10 décembre | Dérogation possible (article 4, II) | Client particulier ou copropriété ; engagement écrit CEE daté du 11 décembre ou après ; aucun dossier Anah |
+
+| À partir du 11 décembre | Nouveau barème CEE | Aucun dossier Anah déposé avant le 1er janvier 2027 |
+
+| Dossier Anah déjà déposé par le client | Exclu du nouveau barème, sauf décision de refus | Demander la notification de l'Anah au client |
+
+La ligne « avant le 27 novembre » est notre lecture du texte : l'arrêté ne dit rien de ces devis, ce qui les laisse sous les anciennes bonifications. En cas de doute sur un chantier précis, demandez l'avis écrit de votre obligé ou de votre mandataire CEE avant de répondre au client.
+
+## Des kWh cumac, pas des euros : ce que le barème permet de calculer
+
+Pour une pompe à chaleur air/eau en résidence principale, l'annexe de l'arrêté fixe, pour les ménages très modestes, un coefficient 5 plus un forfait de 358 000 kWh cumac, dans la limite de 800 000 kWh cumac. Pour les ménages aux revenus intermédiaires, c'est un coefficient 5 plus un forfait de 690 000 kWh cumac. Aucun texte lu ne donne de montant en euros : la prime dépend du prix auquel le fournisseur rachète le kWh cumac, qui varie d'un contrat à l'autre. Les pages que nous avons lues le confirment (« Aucun montant officiel universel en euros n'est confirmé », écrit Les Artisans Pros).
+
+Le calcul se refait avec le prix de votre contrat. À titre d'hypothèse, voici le plafond de 800 000 kWh cumac (800 MWh cumac) à trois prix.
+
+| Prix du MWh cumac | 800 MWh cumac (plafond très modestes) | 690 MWh cumac (forfait revenus intermédiaires seul) |
+
+| 6 € | 4 800 € | 4 140 € |
+
+| 8 € | 6 400 € | 5 520 € |
+
+| 10 € | 8 000 € | 6 900 € |
+
+Le prix de 8 € est celui qu'un bureau d'études, BH Energy, utilise dans sa simulation ; ce n'est pas un cours officiel. Pour les revenus intermédiaires, la colonne ne montre que le forfait, auquel s'ajoute cinq fois la base de la fiche, que nous n'avons pas pu vérifier. Les plafonds de revenus de cette catégorie, eux, sont dans l'arrêté : 31 185 € pour une personne hors Île-de-France (40 851 € en Île-de-France) et 64 550 € pour un ménage de quatre personnes (84 562 € en Île-de-France), sur le revenu fiscal de référence de l'année N-2, ou N-1 si l'avis est disponible.
+
+## Le coup de fil aux clients qui n'ont pas signé
+
+Le 24 décembre, la sénatrice Annick Billon a posé la question écrite n° 11381 sur le sort des devis en cours. Elle rappelle qu'« un devis établi par un chauffagiste ne vaut pas dépôt » et que le client attend de connaître le montant des aides pour accepter (PolitiqueMatin, 26 décembre). C'est le client qui dépose le dossier Anah, pas vous : un devis envoyé en novembre peut donc dormir chez un particulier qui n'a rien déposé et qui ignore qu'un dépôt le 31 décembre lui ferme la prime renforcée.
+
+Appelez d'abord les devis envoyés depuis le 27 novembre et restés sans réponse. Une question suffit pour trier : « Avez-vous déposé un dossier MaPrimeRénov' pour cette pompe à chaleur ? » Si la réponse est non, dites-lui de ne pas le déposer avant d'avoir comparé les deux aides chiffrées, et proposez-lui le montant CEE que votre fournisseur vous a confirmé par écrit. Si la réponse est oui, demandez la date de dépôt et la notification : un dossier en cours n'est pas un refus, et l'arrêté ne redonne le nouveau barème qu'après une décision de refus.
+
+Ce rappel est un contact avec un client qui a demandé un devis, pas une prospection à froid, mais les règles sur le téléphone ont changé cet été : relisez notre décryptage sur le rappel d'un client après un devis non signé avant de lancer une série d'appels. Un seul message écrit, daté, qui reprend la question et les deux montants, vous protège mieux qu'un appel sans trace.
+
+## Ce que nos sources ne tranchent pas
+
+La date de fermeture de MaPrimeRénov' par geste est contestée entre les pages lues. PolitiqueMatin (17 décembre) écrit que le gouvernement veut appliquer la fin du dispositif « dès le 10 décembre 2026 » dans un projet de décret ; Forcemat et BH Energy disent qu'aucun texte publié ne fixe cette date. Une consultation publique sur ce projet de décret court jusqu'au 1er janvier 2027. L'arrêté, lui, ne ferme rien : il fixe seulement le 1er janvier 2027 comme seuil de dépôt pour bénéficier du barème CEE.
+
+Forcemat, citant l'AFP, indique que l'enveloppe « par geste » de l'Anah pour 2027 (133,5 millions d'euros) ne servira qu'au reliquat des dossiers déposés en 2026 et non engagés : un client qui a déposé garde donc une chance, sans garantie de paiement publiée. Les conditions de pose (installateur RGE, modèle agréé, résidence principale de plus de deux ans, remplacement d'une chaudière individuelle) viennent de Les Artisans Pros, une source secondaire : vérifiez-les sur la fiche BAR-TH-171 avant de signer. Cet article informe et ne remplace pas l'avis de votre mandataire CEE.
+
+Prochaine date à surveiller : le 31 décembre 2026 pour la liste des demandes refusées, puis le 1er janvier 2027, seuil de dépôt à l'Anah et fin de la consultation sur le projet de décret (PolitiqueMatin, Forcemat).
+
+## Sources
+
+- Arrêté du 8 décembre 2026 portant modification des bonifications BAR-TH-171 et BAR-TH-172 (NOR ECOR2633054A) (https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222479) — Légifrance, JORF n° 0288 du 10 décembre 2026, 2026-12-10
+
+- MaPrimeRénov' par geste : au Sénat, Annick Billon demande quel sort attend les devis en cours (https://www.politiquematin.fr/maprimerenov-devis-senat) — PolitiqueMatin, 2026-12-26
+
+- Fin de MaPrimeRénov' par geste : pourquoi le gouvernement retient le 10 décembre (https://www.politiquematin.fr/maprimerenov-guichet-10-decembre) — PolitiqueMatin, 2026-12-17
+
+- Pompe à chaleur : depuis le 11 décembre, un dossier MaPrimeRénov' peut vous priver de la nouvelle prime renforcée (https://www.forcemat.fr/coup-de-pouce-pompe-chaleur-11-decembre/) — Forcemat, 2026-12-11
+
+- Prime CEE 2027 : règles du Coup de pouce chauffage (https://www.lesartisanspros.fr/conseils/prime-cee-coup-de-pouce-chauffage/) — Les Artisans Pros, 2026-12-16
+
+## Les questions des artisans sur le tri des devis
+
+### Un client qui a déjà déposé un dossier MaPrimeRénov' peut-il quand même avoir le nouveau forfait CEE ?
+
+Selon l'article 4 de l'arrêté du 8 décembre 2026, non, sauf si sa demande a fait l'objet d'une décision de refus. Un dossier simplement en cours n'est pas un refus.
+
+### Un devis accepté le 3 décembre peut-il bénéficier du nouveau barème ?
+
+Peut-être : l'article 4, II prévoit une dérogation pour les opérations engagées à partir du 27 novembre, si le client est un particulier ou une copropriété, si l'engagement CEE est daté du 11 décembre ou après et si aucun dossier Anah n'a été déposé avant le 1er janvier 2027.
+
+### Combien rapporte le forfait de 358 000 kWh cumac ?
+
+Aucun texte lu ne le chiffre en euros. À 8 € le MWh cumac, hypothèse d'un bureau d'études, le plafond de 800 000 kWh cumac pour les ménages très modestes donne 6 400 € ; à vérifier avec le prix de votre contrat.
+
+pompe à chaleurCEEMaPrimeRénov'devis artisanarrêté 8 décembre 2026
+
+Citer cet article : Source : « Devis pompe à chaleur : le tri à faire avant le 31 décembre », Marge Brief, 29 décembre 2026, https://www.margebrief.com/fr/devis-pompe-a-chaleur-arrete-8-decembre-2026-maprimerenov-cee-31-decembre
+
+---
+
+# Should Contractors Opt Out of ChatGPT Dots Calls Yet?
+
+URL: https://www.margebrief.com/en/chatgpt-dots-calling-contractors-call-log-opt-out-ai-receptionist-limits-2026
+Language: en
+Published: 2026-12-29
+Updated: 2026-12-29
+Publisher: Marge Brief
+
+The short version OpenAI said on December 9, 2026 that it is testing ChatGPT dots that place phone calls for users, and its help page tells businesses to use chatgpt.com/stopcalls to opt out. No test size, countries or date are published. Contractors should log 14 days of inbound calls before opting out or paying for a metered AI receptionist.
+
+On December 9, an OpenAI employee said the company is testing a feature that lets a user's "dot", its personal assistant inside ChatGPT, place phone calls on the user's behalf, starting with a small group (as quoted by TestingCatalog from his post on X). OpenAI's own help article, written for the business on the receiving end, gives one instruction: if you manage the business phone number, go to chatgpt.com/stopcalls to stop getting these calls. A contractor's phone is a plausible target, since the examples OpenAI gives are checking holiday hours and booking.
+
+Our position: do not opt out yet, and do not buy anything yet either. Count the calls for two weeks first.
+
+## What is confirmed, and what nobody has said
+
+The OpenAI help page (read in a machine-translated version) confirms the test and the opt-out address. It gives no date, no test size and no list of countries. A vendor write-up from Vgentive says outright that OpenAI "has not said how many users," and the plans and countries are unannounced. TestingCatalog guesses a US-only release, which is a guess. A separate service, Meta's Muse, has been calling US businesses for paying subscribers since November 12, according to a Forbes contributor column from December 22 that cites TechCrunch.
+
+On disclosure, the OpenAI employee wrote that a dot "will always disclose itself as an ai assistant." That is a company policy for its own product. It says nothing about the AI agents other companies build, and nobody can verify it from your side of the line.
+
+## Where an AI caller can cost you money
+
+A caller asking about hours is free to answer when a person picks up. It is not free once an AI receptionist answers on a metered plan. Jobber's AI Receptionist add-on, as we read its help article and priced it on December 11 and 16, costs $99 a month for 100 conversations and $0.79 for each one after that, and a call counts when the Receptionist actively engages with the caller (our breakdown). That article does not say whether a call from another AI assistant counts, so the question goes to the vendor in writing.
+
+Here is the bill if every AI-assistant call were counted, on a shop that already has 120 real customer conversations a month. The AI-call volumes are invented for the exercise; nobody has published a real rate.
+
+| AI-assistant calls a month | Total conversations | Over the 100 included | Overage at $0.79 | Bill with the $99 add-on |
+
+| 0 | 120 | 20 | $15.80 | $114.80 |
+
+| 10 | 130 | 30 | $23.70 | $122.70 |
+
+| 30 | 150 | 50 | $39.50 | $138.50 |
+
+| 60 | 180 | 80 | $63.20 | $162.20 |
+
+Even the 60-call row adds $47.40 on top of the baseline overage. That is small next to one recovered job, which is why the opt-out is not obviously the right move: each of those callers may be a customer's assistant checking whether you can take the job. Per-minute plans work differently. The Forbes column's example is that 100 included minutes cover about 50 two-minute calls, and Upfirst's own data puts the median call at 69 seconds (a vendor's customer base, so treat it as an indication).
+
+## A two-week log that settles it
+
+Forbes ends its advice with a line worth taking literally: "Start with a count, not a demo." Make a sheet with one row per inbound call and six columns: date and time, who answered (person, AI receptionist, voicemail), whether the caller said it was an AI assistant, what it asked (hours, price, availability, booking), call length in seconds, and whether a job came out of it. Keep it for 14 days, weekends and after-hours included. Upfirst's call data shows 23.1% of calls arriving outside 8am to 6pm on weekdays, so the evenings are where a log earns its keep.
+
+Then read it with a rule of thumb. This threshold is our judgment, not a published figure. If AI-assistant calls are under 5% of conversations, ignore them and leave the opt-out alone. If they pass 15% and your receptionist plan meters them, ask the vendor whether they count and whether they can be excluded. Opt out at chatgpt.com/stopcalls only if the log shows those callers never turn into booked jobs.
+
+## One rule to write down now: no sensitive request on an AI caller alone
+
+Vgentive, which sells AI voice agents and so has a commercial interest in the topic, makes one recommendation that holds up regardless: never act on a refund, address change, payment or account request from an AI caller alone, and confirm through a callback to the number on file. Add a sentence to your phone script today, before any of these calls arrive: for anything that moves money or changes a booking, a person calls the customer back on the number in your records.
+
+Also put your hours, service area and booking link where an assistant can read them without calling, on your Google Business Profile and your site, so the simple questions never reach the phone. OpenAI has announced no rollout date, so there is no deadline to watch; the next real signal will be OpenAI naming plans and countries.
+
+## Sources
+
+- Why did a dot call my business, and how do I opt out? (https://help.openai.com/en/articles/20001737-why-did-a-dot-call-my-business-and-how-can-i-opt-out) — OpenAI Help Center, 2026-12
+
+- OpenAI tests phone calling for ChatGPT dots with small group (https://www.testingcatalog.com/openai-prepares-verified-caller-id-for-chatgpt-dots-calls/) — TestingCatalog, 2026-12-17
+
+- AI Receptionist Or New Phone System? How Small Firms Decide (https://www.forbes.com/sites/neha-mehra/2026/12/22/how-small-firms-should-choose-between-ai-add-ons-and-a-new-phone-system/) — Forbes (contributor column), 2026-12-22
+
+- The State of Voice AI for Small Businesses 2026 (vendor-run survey and call data) (https://upfirst.ai/blog/state-of-voice-ai-2026) — Upfirst, 2026-10-14
+
+- ChatGPT Dots Phone Calls: What Businesses Should Do (vendor) (https://www.vgentive.com/insights/chatgpt-dots-ai-phone-calls-to-businesses-what-to-do) — Vgentive, 2026-12-14
+
+- Receptionist powered by Jobber AI (help article) (https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/) — Jobber Help Center, 2026-12-10
+
+## Questions contractors are asking about AI callers
+
+### Should a contractor opt out at chatgpt.com/stopcalls?
+
+Not before counting. OpenAI's help page offers the opt-out, but the calls it describes are bookings and hours questions, which may be your customers' assistants. Log 14 days of calls first and opt out only if they never turn into jobs.
+
+### Will an AI assistant tell me it is an AI?
+
+OpenAI staff said a dot will always disclose itself as an AI assistant. That covers its own product only; it is a policy, not something the phone network enforces.
+
+### Do calls from AI assistants count toward an AI receptionist's limit?
+
+Unknown. Jobber's help article, as we read it, says a call counts when the Receptionist actively engages with the caller and does not address AI callers. Ask your vendor in writing.
+
+AI receptionistChatGPT dotsmissed callscontractorscall log
+
+Cite this article: Source: “Should Contractors Opt Out of ChatGPT Dots Calls Yet?”, Marge Brief, December 29, 2026, https://www.margebrief.com/en/chatgpt-dots-calling-contractors-call-log-opt-out-ai-receptionist-limits-2026
+
+---
+
 # Frais Airbnb de 15,5 % et plafond micro-BIC à surveiller
 
 URL: https://www.margebrief.com/fr/frais-airbnb-15-5-seuil-micro-bic-15000-prix-a-afficher-2026

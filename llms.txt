@@ -8,6 +8,7 @@
 - SaaS marketing & growth: Content, community management, social media and algorithms: what grows a SaaS company, with data and methods you can apply this week.
 
 ## Articles (English)
+- [Should Contractors Opt Out of ChatGPT Dots Calls Yet?](https://www.margebrief.com/en/chatgpt-dots-calling-contractors-call-log-opt-out-ai-receptionist-limits-2026): OpenAI is testing ChatGPT dots that phone businesses. Before opting out or buying an AI receptionist, log 14 days of calls: the sheet and the overage math.
 - [Hillsborough County STR registry: $200 and a one-hour rule](https://www.margebrief.com/en/hillsborough-county-short-term-rental-registry-200-one-hour-rule-jan-1-2027): Hillsborough County's short-term rental registry starts Jan. 1, 2027: $200 a year plus a contact who can reach the house in an hour. The cost math for hosts.
 - [Do Links Hurt LinkedIn Reach? Buffer's 3.1M-Post Study](https://www.margebrief.com/en/linkedin-link-preview-card-impressions-buffer-3-million-posts-saas-founder-2026): Buffer's Dec. 21 study of 3.1 million LinkedIn link posts: cards cut impressions 28%, plain URLs 16%. Limits, and a four-week test for a SaaS founder.
 - [2026 IRS Mileage Rate Changed July 1: How to Split Your Log](https://www.margebrief.com/en/2026-irs-mileage-rate-two-rates-july-1-contractor-log): The 2026 business mileage rate is 72.5 cents through June 30 and 76 cents from July 1. How contractors split the log and rebuild a missing reading.
@@ -60,6 +61,7 @@
 - [Airbnb Host Software in 2026: The Fee Switch Most Small Hosts Miss](https://www.margebrief.com/en/airbnb-host-concierge-app-2026): Connecting software can move your Airbnb account to a 15.5% host-only fee. The math on a $150 night, vendor pricing, and a break-even test before you subscribe.
 
 ## Articles (Français)
+- [Devis pompe à chaleur : le tri à faire avant le 31 décembre](https://www.margebrief.com/fr/devis-pompe-a-chaleur-arrete-8-decembre-2026-maprimerenov-cee-31-decembre): Arrêté du 8 décembre 2026 : un dossier MaPrimeRénov' déposé avant le 1er janvier exclut le nouveau barème CEE. Trier vos devis de pompe à chaleur en attente.
 - [Frais Airbnb de 15,5 % et plafond micro-BIC à surveiller](https://www.margebrief.com/fr/frais-airbnb-15-5-seuil-micro-bic-15000-prix-a-afficher-2026): Pour garder le même net après les frais Airbnb de 15,5 %, il faut afficher 14,8 % de plus : le calcul et l'effet sur le plafond micro-BIC de 15 000 €.
 - [Tenir trois comptes sociaux quand on édite un SaaS : le temps avant l'outil](https://www.margebrief.com/fr/tenir-trois-comptes-sociaux-saas-temps-par-semaine-metricool-calcul-2026): Trois comptes, 7 posts par semaine : 124 minutes si l'on décline une idée, 84 si on réécrit. Avec les paliers Metricool lus en euros, le calcul pour décider.
 - [TVA non applicable en 2027 : que mettre à la place de l’article 293 B ?](https://www.margebrief.com/fr/tva-non-applicable-2027-mention-facture-293-b-cibs): Au 1er janvier 2027, la franchise de TVA passe à l’article L. 233-3 du CIBS. La mention à écrire, celle à éviter, et jusqu’à quand garder 293 B.
