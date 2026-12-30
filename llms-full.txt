@@ -4,6 +4,194 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# LMNP 2027 : le plafond de 10 000 € ne mord presque jamais, le taux de 2,5 % si
+
+URL: https://www.margebrief.com/fr/lmnp-plafond-amortissement-2027-trois-cas-chiffres-decision-conseil-constitutionnel
+Language: fr
+Published: 2026-12-30
+Updated: 2026-12-30
+Publisher: Marge Brief
+
+L'essentiel au 30 décembre Adopté le 18 décembre et déféré au Conseil constitutionnel le 21, le plafonnement de l'amortissement des meublés coûte surtout par son taux (2,5 %, 1,5 % en tourisme) : de 649 € à 2 045 € d'impôt en plus par an sur trois cas chiffrés. Rien n'est promulgué.
+
+Le plafond d'amortissement des meublés adopté dans la loi de finances 2027 coûte plus cher par son taux que par son montant : 10 000 € par an et par foyer, c'est un plafond que ne touche, sur le papier, qu'un bien dont la base amortissable dépasse 400 000 €. Ce qui rogne le plus le résultat des petits loueurs, c'est le taux de 2,5 % (1,5 % pour un meublé de tourisme) et la fin du report des excédents. Texte vérifié le 30 décembre 2026 dans la presse spécialisée ; le texte officiel n'a pas pu être relu et le Conseil constitutionnel n'a pas tranché.
+
+## Où en est le texte au 30 décembre : adopté, contesté, pas promulgué
+
+La loi de finances 2027 a été adoptée définitivement le 18 décembre 2026 par l'article 49.3, puis déférée au Conseil constitutionnel le 21 décembre (décision n° 2026-919 DC selon Pierre Fiscale (https://www.pierrefiscale.fr/actualite/budget-2027-conseil-constitutionnel-saisine-immobilier/), six saisines). Le tableau de bord du Conseil indiquait ce 30 décembre quatre affaires de contrôle de constitutionnalité en instance, sans que la page ne permette d'y lire le détail ; nous n'avons donc pas pu confirmer qu'aucune décision n'est tombée dans la journée. Rentila (https://www.rentila.com/news/location-meublee-amortissement-plafonne-budget-2027) écrivait le 29 décembre n'avoir trouvé aucune décision publiée.
+
+Le délai normal est d'un mois, soit jusqu'à la fin de janvier 2027, ou huit jours si le Gouvernement a demandé l'urgence. Aucune source lue ne confirme cette demande. Prochaine date à surveiller : la décision du Conseil, à lire sur conseil-constitutionnel.fr, puis la publication de la loi au Journal officiel. Tant que la loi n'est pas promulguée, les règles actuelles continuent de s'appliquer, comme le rappelle Pierre Fiscale.
+
+Les contestations portent, selon Immover (https://immover.fr/journal/actualites/budget-2027-adopte-lmnp-ptz-jeanbrun-conseil-constitutionnel/), sur la complexité du plafonnement, la perte des amortissements accumulés et un plafond identique pour une personne seule et un couple. Rien ne dit que le volet meublé sera censuré : tout ce qui suit est donc conditionnel à la décision.
+
+## Taux de 2,5 %, plafond par foyer, report supprimé : le texte article par article
+
+D'après Immover, Rentila et SysKB, l'article 17 du texte adopté réécrit l'article 39 C du code général des impôts. L'amortissement déductible d'un meublé loué par un non-professionnel est limité à 2,5 % par an, dans la limite de 10 000 € par foyer fiscal. Pour un meublé de tourisme, le taux tombe à 1,5 % et le plafond à 5 000 €, sans que le total des deux puisse dépasser 10 000 € pour un foyer qui loue les deux types de biens.
+
+Le report des excédents d'amortissement disparaît pour les exercices clos à compter du 1er janvier 2027. Le stock déjà reporté au 31 décembre 2026 reste utilisable jusqu'au 31 décembre 2036 ; pour un meublé de tourisme, sa reprise annuelle est limitée à la moitié du résultat imposable. Le micro-BIC et le statut de loueur professionnel ne sont pas visés. Un point reste flou : SysKB (https://syskb.com/lmnp-amortissement-plafonne-2027/) relève que le texte fixe le taux sans préciser l'assiette, et que le traitement du mobilier devra être confirmé par l'administration.
+
+## Le plafond de 10 000 € ne mord presque jamais, le taux si
+
+Pour qu'un plafond de 10 000 € se déclenche à 2,5 %, il faut une base amortissable de 400 000 € (10 000 divisé par 0,025). Pour le tourisme, 5 000 € divisés par 1,5 % donnent 333 333 €. En dessous, c'est le taux qui décide, et il est plus bas que ce que beaucoup de loueurs pratiquent aujourd'hui : un bâtiment amorti sur 30 ans déduit 3,33 % par an, soit 5 500 € pour une base de 165 000 €, contre 4 125 € à 2,5 %.
+
+Voici trois logements, avec des chiffres que vous pouvez refaire. Hypothèse commune : tranche à 30 % et prélèvements sociaux de 17,2 %, soit 47,2 % de prélèvement sur chaque euro de résultat en plus. L'amortissement actuel est supposé sur 30 ans, bâtiment seul (le mobilier est exclu des calculs, faute de certitude sur son traitement).
+
+| Cas | Base amortissable | Déduction aujourd'hui | Déduction avec la réforme | Résultat imposable en plus | Impôt en plus par an |
+
+| A. Meublé classique, 200 000 € dont 35 000 € de terrain, résultat avant amortissement 8 000 € | 165 000 € | 5 500 € | 4 125 € | 1 375 € | 649 € |
+
+| B. Meublé de tourisme, base 160 000 €, résultat avant amortissement 9 000 € | 160 000 € | 5 333 € | 2 400 € | 2 933 € | 1 384 € |
+
+| C. Grand meublé classique, base 430 000 €, résultat avant amortissement 20 000 € | 430 000 € | 14 333 € | 10 000 € (plafond) | 4 333 € | 2 045 € |
+
+Le cas B est celui qui doit alerter les loueurs saisonniers : le taux de 1,5 % divise la déduction par plus de deux, bien avant que le plafond de 5 000 € n'entre en jeu. Dans le cas C, seul un détail du plafond s'applique : 2,5 % de 430 000 € donneraient 10 750 €, rabotés à 10 000 €. Ces chiffres supposent que la base soit le prix du bâtiment hors terrain, ce que le texte ne dit pas explicitement.
+
+## La fin du report pénalise les premières années de loyer faible
+
+Aujourd'hui, un amortissement qui dépasse le résultat n'est pas perdu : il se reporte sans limite de durée. Prenons un meublé qui dégage 3 200 € avant amortissement (la première année, avec des intérêts d'emprunt élevés). Avec 5 500 € d'amortissement, on déduit 3 200 € et on reporte 2 300 €. Avec la réforme, l'amortissement théorique est de 4 125 € : on déduit 3 200 € et les 925 € restants sont perdus pour les exercices clos à partir de 2027.
+
+C'est la partie du texte que contestent les sénateurs saisis, d'après Immover, et la plus lourde pour un achat récent avec un gros emprunt. Si votre résultat avant amortissement est durablement inférieur à 4 125 € sur un bien de 165 000 € de base, le plafonnement ne change rien à l'impôt mais vous perdez chaque année de la déduction que vous auriez pu reporter.
+
+## Que faire cette semaine, avant le 31 décembre et en janvier
+
+Les exercices concernés sont ceux clos à compter du 1er janvier 2027 : pour une clôture au 31 décembre, ce sont les revenus 2027, déclarés au printemps 2028. Rien ne change pour la déclaration que vous remplirez au printemps 2027 sur les revenus 2026, sous réserve de la décision du Conseil. Il n'y a donc pas d'urgence fiscale au 31 décembre, mais trois gestes utiles.
+
+- Relevez dans votre dernière liasse le stock d'amortissements reportés au 31 décembre 2026 : c'est la somme que vous pourrez déduire jusqu'en 2036 (un tableau d'amortissements à jour dans le dossier de votre comptable suffit).
+
+- Refaites le tableau ci-dessus avec votre base amortissable réelle (prix du bâtiment hors terrain, divisé en parts par composants si vous l'avez fait) et votre résultat avant amortissement de 2026.
+
+- Si vous envisagez de revendre un LMNP, notez que le texte prévoit, selon Pierre Fiscale, une exonération de plus-value en cas de réinvestissement de la totalité du prix en neuf dans les neuf mois pour les cessions de 2027 ; attendez la promulgation avant toute vente.
+
+## Une décision à prendre sans attendre le Conseil : ne pas acheter sur un tableau périmé
+
+Notre position : tout investisseur qui prépare une offre sur un meublé doit dès maintenant bâtir son rendement net avec le taux de 2,5 % (1,5 % pour le tourisme). Si le Conseil censure le volet meublé, ce calcul prudent aura coûté une demi-heure ; s'il le valide, il évitera de payer un bien sur un rendement net qui n'existe plus. Un cas où cette règle ne s'applique pas : le micro-BIC, que ce plafond ne vise pas, ou le statut de loueur professionnel. Un loueur qui gère son meublé de tourisme au micro-BIC, abattement de 30 % ou de 50 % selon le classement, ne subit rien.
+
+Cet article est une information, pas un conseil fiscal : demandez à votre expert-comptable de refaire le calcul sur votre dossier, et relisez le texte promulgué.
+
+## Sources
+
+- Affaires en instance (contrôle de constitutionnalité des lois) (https://www.conseil-constitutionnel.fr/decisions/affaires-en-instances?id=32246) — Conseil constitutionnel, 2026-12-30
+
+- Budget 2027 adopté : LMNP, PTZ, bailleur privé (https://immover.fr/journal/actualites/budget-2027-adopte-lmnp-ptz-jeanbrun-conseil-constitutionnel/) — Immover, 2026-12-22
+
+- Budget 2027 : le Conseil constitutionnel saisi, LMNP et Jeanbrun en attente (https://www.pierrefiscale.fr/actualite/budget-2027-conseil-constitutionnel-saisine-immobilier/) — Pierre Fiscale, 2026-12-23
+
+- LMNP : amortissement plafonné à 10 000 € par an (https://www.rentila.com/news/location-meublee-amortissement-plafonne-budget-2027) — Rentila, 2026-12-29
+
+- LMNP 2027 : amortissement plafonné (https://syskb.com/lmnp-amortissement-plafonne-2027/) — SysKB, 2026-12-20
+
+## Questions posées par les loueurs en meublé
+
+### Le plafond d'amortissement LMNP s'applique-t-il à mes revenus 2026 ?
+
+Selon les sources lues, la fin du report des excédents vise les exercices clos à compter du 1er janvier 2027, donc les revenus 2027 pour une clôture au 31 décembre. Cette lecture reste conditionnelle à la décision du Conseil constitutionnel et au texte promulgué.
+
+### Le plafond de 10 000 € est-il par logement ou par foyer ?
+
+Par foyer fiscal. Un foyer qui loue un meublé classique et un meublé de tourisme ne peut pas dépasser 10 000 € au total, avec 5 000 € au plus pour la partie tourisme, selon Immover, Rentila et SysKB.
+
+### Mes amortissements déjà reportés sont-ils perdus ?
+
+D'après Immover et Rentila, le stock reporté au 31 décembre 2026 reste déductible jusqu'au 31 décembre 2036 ; pour un meublé de tourisme, la reprise annuelle est limitée à la moitié du résultat imposable.
+
+### Le micro-BIC est-il concerné par le plafonnement ?
+
+Non, d'après les pages lues : le plafonnement vise l'amortissement déduit au régime réel par les loueurs non professionnels. Le micro-BIC applique un abattement forfaitaire et n'amortit rien.
+
+LMNPamortissementloi de finances 2027meublé de tourismefiscalité
+
+Citer cet article : Source : « LMNP 2027 : le plafond de 10 000 € ne mord presque jamais, le taux de 2,5 % si », Marge Brief, 30 décembre 2026, https://www.margebrief.com/fr/lmnp-plafond-amortissement-2027-trois-cas-chiffres-decision-conseil-constitutionnel
+
+---
+
+# A 1.72 DSCR Can Still Lose You $4,800 a Year on a Short-Term Rental
+
+URL: https://www.margebrief.com/en/dscr-loan-short-term-rental-gross-rent-ratio-cash-flow-math-7-21-percent-2026
+Language: en
+Published: 2026-12-30
+Updated: 2026-12-30
+Publisher: Marge Brief
+
+The short version Freddie Mac's 30-year rate was 7.21% on December 24, 2026. DSCR lenders divide gross rent by PITIA, so a property can pass at 1.72 and still lose $4,816 a year at a 50% cost ratio. The table shows break-even bookings of about $49,700 to $69,600.
+
+A short-term rental that clears a lender's debt service coverage test with room to spare can still lose money every year. The reason sits in the formula: a DSCR loan divides gross rent by the monthly mortgage payment, and never looks at the cleaning, platform fees, utilities and supplies you pay before any cash reaches your account. On a $400,000 property bought with 25% down at an assumed 8% rate, $60,000 of gross bookings gives a DSCR of 1.72 and a cash loss of about $4,800 a year if operating costs run at 50% of gross.
+
+## Freddie Mac's 7.21% is a ceiling reference, not your rate
+
+Freddie Mac's weekly survey published on December 24, 2026 put the 30-year fixed mortgage at 7.21%, up from 7.15% the week before and well above the 6.18% of a year earlier; the 15-year stood at 6.59% against 5.50% a year ago (Freddie Mac release (https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html)). On a $300,000 loan, that one-point gap is $1,834 a month at 6.18% versus $2,038 at 7.21%, or $2,459 more per year in principal and interest alone.
+
+The survey covers conforming purchase loans for a primary residence with 20% down and excellent credit, so it does not price an investor loan. The two lender guides we read give no DSCR rate range either: The Mortgage Reports (https://themortgagereports.com/137618/dscr-loans-airbnb-short-term-rentals) says short-term rental loans price "slightly higher" than long-term rental loans, and LendFriend (https://www.lendfriendmtg.com/learning-center/dscr-loan-requirements-in-2026) only quotes rate adjustments for a larger down payment (about 0.15 to 0.25 point lower at 25% down than at 20%). Every rate below is therefore an assumption. Replace it with the quote on your loan estimate.
+
+## How lenders count short-term rental income, and what they ask for
+
+The Mortgage Reports (published November 24, 2026, citing LendFriend and Rabbu material checked on November 14) lists three ways a lender may count STR income: 12 to 24 months of Airbnb or Vrbo payout history for a home already rented, a market projection such as AirDNA for a purchase, or a market-rent appraisal as the fallback, usually with a weaker ratio allowed. The formula it gives is DSCR = monthly rental income divided by monthly PITIA, meaning principal, interest, taxes, insurance and any HOA dues. Both guides put the minimum at 1.0 and the preferred level at 1.25 or higher.
+
+Typical entry terms differ by page, so ask for the lender's own sheet. LendFriend (May 12, 2026) treats 20% down as the baseline, 25% as better pricing, and 660 as the usual credit floor, with 740 and above at the best tier. The Mortgage Reports mentions 15% down and a 620 score at some STR-specific programs, which LendFriend does not. Both ask for reserves of 3 to 6 months of PITIA on loans up to $1 million. The LendFriend page is seven months old, so treat its tiers as a starting point.
+
+## Run the same $400,000 house at three levels of bookings
+
+Assumptions, all yours to change: $400,000 price, 25% down ($100,000), $300,000 loan over 30 years at 8%, property tax $4,800 and insurance $3,600 a year (no HOA). That gives $2,201 a month of principal and interest and a PITIA of $2,901, or $34,812 a year. At those numbers a DSCR of 1.0 needs $34,816 of gross rent and 1.25 needs $43,519.
+
+| Gross bookings a year | DSCR on gross | Cash flow if operating costs are 30% of gross | Cash flow if operating costs are 50% of gross |
+
+| $60,000 | 1.72 | +$7,184 | -$4,816 |
+
+| $72,000 | 2.07 | +$15,584 | +$1,184 |
+
+| $90,000 | 2.59 | +$28,184 | +$10,184 |
+
+The 30% to 50% range for operating costs comes from Rabbu figures quoted by The Mortgage Reports; here it is assumed to exclude property tax and insurance, which the table subtracts separately. Cash flow is gross bookings, minus operating costs, minus principal and interest ($26,412), minus tax and insurance ($8,400). Zero cash flow arrives at about $49,700 of gross bookings with a 30% cost ratio and about $69,600 with a 50% ratio. The lender's approval line sits at $34,816. The gap between those numbers is where short-term rental buyers get hurt.
+
+## The cash a DSCR purchase actually asks for
+
+On this house, 25% down is $100,000. Reserves of 3 to 6 months of PITIA add $8,704 to $17,408, before closing costs and furniture, neither of which we priced. A buyer who wants to keep a 12-month cushion for a slow winter should add the shortfall at the 50% cost ratio, $4,816 a year in the first row, to that figure.
+
+## What to do before you write an offer
+
+Our position: underwrite with your own cost ratio, and treat the lender's ratio as a gate, not a forecast. If the property clears $70,000 of conservative gross bookings at the 50% cost ratio, the loan works at 8%. If it only clears the lender's 1.25 line, pass or negotiate the price, because you would be buying a loan approval, not a cash-flowing business. This does not apply to a buyer who has other income to cover a slow year or who plans to hold only a few years for appreciation; those buyers are taking a different bet.
+
+- Ask each lender which income method it uses: 12 to 24 months of Airbnb payout history, an AirDNA-style projection, or a market-rent appraisal, since a lender that accepts only the appraisal may cap your ratio.
+
+- Get a written quote with the rate, points and prepayment penalty, then rerun the table above with that rate.
+
+- Set aside reserves of 6 months of PITIA before you sign, not the 3-month minimum.
+
+- Check your city's STR license rules first: The Mortgage Reports notes that some cities, Nashville among them, require a license before income counts.
+
+Next date to watch: Freddie Mac's following weekly survey, which will show whether the 7.21% holds into January. Educational information, not financial or tax advice; confirm figures with your lender.
+
+## Sources
+
+- Mortgage Rates Average 7.21% (https://globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html) — Freddie Mac (via GlobeNewswire), 2026-12-24
+
+- DSCR Loans for Airbnb and Short-Term Rentals: How Lenders Count STR Income (https://themortgagereports.com/137618/dscr-loans-airbnb-short-term-rentals) — The Mortgage Reports, 2026-11-24
+
+- DSCR Loan Requirements in 2026 (https://www.lendfriendmtg.com/learning-center/dscr-loan-requirements-in-2026) — LendFriend Mortgage, 2026-05-12
+
+## Questions investors ask about DSCR loans
+
+### What DSCR do lenders require for a short-term rental loan?
+
+Both guides we read put the minimum at 1.0 and the preferred level at 1.25 or higher, with ratios under 1.0 limited to lenders that do not use a ratio. Programs differ, so ask the lender for its sheet.
+
+### Does a DSCR loan use gross or net rental income?
+
+Gross. The Mortgage Reports gives the formula as monthly rental income divided by monthly PITIA, so cleaning, platform fees and utilities do not enter the ratio.
+
+### How much down payment does a DSCR loan on an Airbnb need?
+
+LendFriend treats 20% as the baseline and 25% as better pricing; The Mortgage Reports says 20% to 25% is standard and mentions 15% at some STR-specific programs.
+
+### Is the Freddie Mac mortgage rate the rate I will get on an investment property?
+
+No. Freddie Mac's survey covers conforming primary-residence purchase loans with 20% down and excellent credit; the 7.21% of December 24, 2026 is a reference, not an investor quote.
+
+DSCR loanshort-term rentalmortgage ratesAirbnb investingcash flow
+
+Cite this article: Source: “A 1.72 DSCR Can Still Lose You $4,800 a Year on a Short-Term Rental”, Marge Brief, December 30, 2026, https://www.margebrief.com/en/dscr-loan-short-term-rental-gross-rent-ratio-cash-flow-math-7-21-percent-2026
+
+---
+
 # Devis pompe à chaleur : le tri à faire avant le 31 décembre
 
 URL: https://www.margebrief.com/fr/devis-pompe-a-chaleur-arrete-8-decembre-2026-maprimerenov-cee-31-decembre
