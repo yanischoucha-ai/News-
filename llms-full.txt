@@ -827,10 +827,10 @@ Citer cet article : Source : « TVA non applicable en 2027 : que mettre à la pl
 URL: https://www.margebrief.com/en/2026-irs-mileage-rate-two-rates-july-1-contractor-log
 Language: en
 Published: 2026-12-27
-Updated: 2026-12-27
+Updated: 2026-12-30
 Publisher: Marge Brief
 
-The short version: For 2026, the IRS standard mileage rate is 72.5 cents per business mile from January 1 to June 30 and 76 cents from July 1 to December 31. You need a mile count for each half. Photograph your odometer on December 31, then rebuild the June 30 reading from dated receipts.
+The short version: For 2026, the IRS standard mileage rate is 72.5 cents per business mile from January 1 to June 30 and 76 cents from July 1 to December 31. You need a mile count for each half. Photograph your odometer on December 31, then rebuild the June 30 reading from dated receipts. For 2027 the IRS set one rate: 76.5 cents from January 1.
 
 If you drove your own truck to jobs in 2026, one annual mileage total will not get you to the right deduction. The IRS changed the standard rate on July 1, something it had not done mid-year since 2022, and blamed fuel prices. Miles driven through June 30 are worth 72.5 cents. Miles driven from July 1 on are worth 76.
 
@@ -878,9 +878,11 @@ That matters if you are shopping for a truck right now. Writing it off up front 
 
 Leave out commuting. H&R Block’s guidance is that ordinary trips between home and a regular workplace do not count as business miles.
 
-## The 2027 rate was still missing on December 27
+## The 2027 rate is out: 76.5 cents from January 1
 
-The IRS usually announces the next year’s figure in mid to late December. None of the trackers we read had it yet. Until it lands on irs.gov, start a fresh log on January 1, record the odometer, and hold off on updating your reimbursement policy. Every 2026 mile keeps its 2026 rate, even on a return you file next spring.
+The IRS announced it on December 28, 2026 (IR-2026-155, Notice 2027-2): 76.5 cents per business mile for 2027, up half a cent from the 76 cents that applies from July 1 to December 31, 2026. The notice sets a single rate for the year, with no mid-year split. Medical and qualifying moving mileage is 22.5 cents, charitable mileage stays at 14 cents, and the depreciation part of the business rate rises to 36 cents (35 in 2026).
+
+What changes for your log: every mile from January 1, 2027 is worth 76.5 cents, so 10,000 business miles is a $7,650 deduction. Your 2026 miles keep their 2026 rates (72.5 cents through June 30, 76 cents after), even on a return you file next spring. If you reimburse crew members for their own cars, update the policy to 76.5 cents for 2027 trips.
 
 General information, not tax advice. Confirm your situation with a tax professional.
 
@@ -892,11 +894,17 @@ General information, not tax advice. Confirm your situation with a tax professio
 
 - IRS raises standard mileage rates for remainder of 2026 (https://www.journalofaccountancy.com/news/2026/jul/irs-raises-standard-mileage-rates-for-remainder-of-2026/) — Journal of Accountancy, July 2026
 
-- 2027 Tax Changes: Mileage, Payroll and 1099 Numbers (https://www.abelladvisors.com/post/2027-mileage-payroll-and-tax-changes) — Abell Advisors, December 2026
+- IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027 (IR-2026-155) (https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-765-cents-per-mile-for-2027) — IRS, December 28, 2026, read December 30, 2026
+
+- Notice 2027-2, 2027 standard mileage rates (https://www.irs.gov/pub/irs-drop/n-27-02.pdf) — IRS, read December 30, 2026
 
 - Deducting business vehicle expenses (https://www.hrblock.com/tax-center/filing/adjustments-and-deductions/tax-deductions-for-cars/) — H&R Block
 
 ## Frequently asked questions
+
+### What is the IRS business mileage rate for 2027?
+
+76.5 cents per business mile from January 1, 2027, up from 76 cents in the second half of 2026 (IRS Notice 2027-2, announced December 28, 2026). The rate is one figure for the whole year.
 
 ### What is the IRS mileage rate for the second half of 2026?
 

@@ -19,6 +19,12 @@ Anciens sujets planifiés, retirés du planning le 30 nov. 2026. Attention (audi
 - Angi leads: is it worth it? The cost per signed job
 - Short-term rental tax guide for US hosts (1099-K, Schedule E vs C)
 
+## Priorités datées (audit du 30 déc. 2026)
+- [fr, dès la décision 2026-919 DC] Toujours pas rendue le 30 déc. : mise à jour groupée LMNP, loi Le Meur, micro/SASU, net artisan, taxe de séjour (voir 23 déc.).
+- [en, janvier] Barème 2027 publié (76,5 ¢) : l'article du 27 déc. est corrigé ; sujet « 2027 reimbursement policy for crews » possible si la recherche revient. Requête vue sans page : « IRS 2027 mileage rate 76.5 ».
+- [en, avant le 1er févr.] IRIS TCC et 1099-K fin janvier restent sans article dédié (voir 16 et 23 déc.).
+- [fr] Requête sans page : « taux d'intérêt légal 1er semestre 2027 » (7,57 % / 3,33 %), à traiter sur la source Légifrance si l'arrêté devient lisible.
+
 ## Priorités datées (audit du 23 déc. 2026)
 - [fr, dès la décision du Conseil constitutionnel, attendue avant le 31 déc.] Budget 2027 : relire LMNP (plafond 10 000 € / 5 000 €), loi Le Meur, micro/SASU, net artisan, taxe de séjour ; une seule mise à jour groupée.
 - [en, avant le 31 déc.] Placed-in-service 2026 : STR loophole + cost segregation, article du 1er déc. relié à l'affaire Mirch (STR material participation, 23 déc.) ; sujet « last-week checklist » possible.

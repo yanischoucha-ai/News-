@@ -41,3 +41,10 @@ Créé le 5 déc. 2026 après l'audit qualité FR/US. Une échéance qui tombe d
 | 1er janv. 2027 | FR | Nouveau code APE (NAF 2025) ; cotisations prélevées par les plateformes (dates contradictoires selon les sites) | sirene.gouv.fr, urssaf.fr à lire | à vérifier avant d'écrire |
 | 31 déc. 2026 | US | Barème IRS 2026 : 72,5 ¢ puis 76 ¢ dès le 1er juillet ; barème 2027 pas encore annoncé | IRS Announcement 2026-11 | publié le 27 déc., à compléter dès l'annonce 2027 |
 | 1er janv. 2027 | US | Atlanta : ordonnance 26-O-1510 ; règle du DOL sur les independent contractors | atlantaga.gov, dol.gov | Atlanta ajouté à /en/us-short-term-rental-rules-… ; DOL à écrire |
+
+## Ajouts de l'audit du 30 déc. 2026
+| Date | Pays | Quoi | Source | Article |
+|---|---|---|---|---|
+| 1er janv. 2027 | US | Barème IRS 2027 : 76,5 ¢ (affaires), 22,5 ¢ (médical/déménagement), 14 ¢ (bénévolat), amortissement 36 ¢ ; un seul taux sur l'année | irs.gov IR-2026-155 du 28 déc. 2026, Notice 2027-2 (lus le 30 déc.) | /en/2026-irs-mileage-rate-two-rates-july-1-contractor-log corrigé le 30 déc. |
+| 1er janv. 2027 | FR | Taux d'intérêt légal 1er semestre 2027 : 7,57 % (particuliers), 3,33 % (professionnels), arrêté du 17 déc. 2026 publié au JO du 24 déc. ; plancher des pénalités B2B = 3 x 3,33 = 9,99 % ; taux par défaut BCE + 10 points = 12,90 % (inchangé) | legifiscal.fr (source secondaire, lue le 30 déc.) ; arrêté non relu sur Légifrance | outil impayés et article 60 jours inchangés (12,90 %) |
+| 31 déc. 2026 (attendu) | FR | Décision n° 2026-919 DC du Conseil constitutionnel sur la loi de finances 2027 : toujours introuvable le 30 déc. (seules les saisines sont en ligne) | conseil-constitutionnel.fr | mise à jour groupée dès la décision |
