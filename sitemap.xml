@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.margebrief.com/fr</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr"/>
@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/artisans</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/artisans</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -602,6 +602,20 @@
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/generateur-qr-code-gratuit"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/free-qr-code-generator"/>
     <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-qr-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/cabinet-vanity-tariff-50-percent-january-1-2027-open-remodeling-quotes</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/cabinet-vanity-tariff-50-percent-january-1-2027-open-remodeling-quotes.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/code-ape-artisan-batiment-1er-janvier-2027-naf-2025-verifier-corriger</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/code-ape-artisan-batiment-1er-janvier-2027-naf-2025-verifier-corriger.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/lmnp-plafond-amortissement-2027-trois-cas-chiffres-decision-conseil-constitutionnel</loc>

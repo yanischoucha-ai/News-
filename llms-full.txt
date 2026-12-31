@@ -4,6 +4,160 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Cabinet and vanity tariffs hit 50% on January 1. Which of your open quotes are exposed?
+
+URL: https://www.margebrief.com/en/cabinet-vanity-tariff-50-percent-january-1-2027-open-remodeling-quotes
+Language: en
+Published: 2026-12-31
+Updated: 2026-12-31
+Publisher: Marge Brief
+
+The short version Kitchen cabinets and vanities pay 25 percent under Section 232 and are scheduled to pay 50 percent for goods entered on or after January 1, 2027, except from countries with a wood-products agreement. On a $35,000 kitchen with $8,000 of imported cabinets at customs value, the extra duty is $2,000, 57 percent of a 10 percent profit. No delay had been reported as of December 30.
+
+Picture a kitchen quoted in October at a fixed price, cabinets ordered, delivery promised for February. On January 1 at 12:01 a.m. Eastern, the duty on imported kitchen cabinets and vanities is scheduled to go from 25 percent to 50 percent, and nobody told the homeowner or your estimator that the number on page two of the quote is now wrong.
+
+## What the proclamation actually says about January 1
+
+The rule is in Proclamation 11000, signed December 31, 2025 and published in the Federal Register as document 2026-00327. It rewrote clause 5 of Proclamation 10976 (September 29, 2025) so that, in its words, "Effective January 1, 2027, the duty rate in clause 2 shall increase to 30 percent and the duty rate in clause 3 shall increase to 50 percent." Clause 2 is upholstered wooden furniture. Clause 3 is kitchen cabinets and vanities, which have paid 25 percent since entries on or after October 14, 2025. Softwood lumber stays at 10 percent.
+
+The same sentence carries the escape hatch: the increase does not apply to "countries with which the United States reaches an agreement" on wood products. Trade press reports that the UK is capped at 10 percent and the EU and Japan at 15 percent all-in; those caps come from secondary sources, so ask your distributor which country a given line ships from before assuming a cap applies (The Company Chronicle, December 30, 2026 (https://thecompanychronicle.com/story/what-january-1-cabinet-tariff-hike-means-for-remodeler-furniture-store-builder)).
+
+The duty is charged on goods "entered for consumption, or withdrawn from warehouse for consumption" on or after the effective time. It follows the customs entry date, not the date you signed the contract and not the day the boxes reach your shop. Cabinets that cleared customs in December pay the old rate even if they are sitting on a distributor's floor in January.
+
+## Where the fight stood on December 31
+
+A year ago the delay arrived on December 31 itself, the day before the increase was due. This year the pressure runs both ways. NAHB and nine other groups asked Commerce Secretary Lutnick and Trade Representative Greer on December 18 to extend the pause (Residential Contractor, December 23 (https://www.residentialcontractormag.com/cabinet-and-vanity-tariffs/)). Three days later the American Kitchen Cabinet Alliance released a December 17 letter, signed by 17 cabinet company CEOs, urging the full 50 percent; the group claims cabinet imports rose more than 32 percent from February to October 2026 and that 24 plants in 14 states have closed. Those are the alliance's own figures (WWB Daily Digest, December 22 (https://wwbdailydigest.substack.com/p/december-22nd-2026-the-daily-residential)).
+
+The latest report we could read, published December 30 at 10:27 a.m. Eastern, found no new delay on the White House site or in the Federal Register. We found nothing newer when we checked on December 31, but a proclamation can drop at any hour, so check whitehouse.gov before you send anything today. Plan for 50 percent and treat a delay as a bonus.
+
+## What 25 extra points does to a $35,000 kitchen
+
+Take the scenario The Company Chronicle uses: a $35,000 remodel quoted at a 10 percent profit ($3,500), with $8,000 of imported cabinets at customs value. At 25 percent the duty is $2,000. At 50 percent it is $4,000. The extra $2,000 equals 57 percent of the job's profit.
+
+Two corrections make the math more useful for your own shop. First, duty is charged on the importer's customs value, which is generally what the importer paid the foreign maker, not the invoice you pay a domestic distributor after freight and markup. Your exposure is the customs value times 25 points, plus whatever markup the distributor stacks on that increase. If your $8,000 invoice sits on $5,000 of customs value, the added duty is $1,250, not $2,000. Second, absorbing the cost and repricing the job are different decisions. To hold a 30 percent gross margin on that kitchen after a $2,000 cost increase, the price has to rise by $2,000 divided by 0.70, or $2,857, which is 8.2 percent of the original $35,000. Passing on only the $2,000 restores the dollars but dilutes the margin percentage.
+
+With your own numbers, added cost = customs value of imported cabinets and vanities on the job x 0.25; price increase to hold margin = added cost / (1 - your gross margin). For context, NAHB's Remodeling Input Price Index was up 8.6 percent year over year in the third quarter of 2026 according to the WWB digest, so this lands on top of costs already rising; our piece on estimate validity covers that index.
+
+## Sorting your open quotes before the weekend
+
+Not every job is exposed. Cabinets made in the US from domestic boxes carry no tariff, though reports say the duty also reaches imported parts such as doors and drawer fronts, so a domestic assembler can still be hit. Start by sorting.
+
+Pull every open quote that lists cabinets or vanities and write down who makes each line and where. Most distributors can tell you the country of origin per series; if yours cannot, assume the worst case and price it that way. Then ask your distributor two questions in writing: was this stock entered before January 1, and what will the surcharge be on reorders. A written answer protects you when the January invoice arrives higher than the December price list.
+
+For quotes that are still unsigned, add a dated escalation line: material pricing is good for 14 days and adjusts for published tariff changes. Fourteen days is a suggestion, not a legal standard; pick the window your supplier actually honors. For signed jobs with fixed prices, a change in cabinet cost is yours to absorb unless your contract has a price-adjustment clause. If it does not, the practical move is to order and lock stock now, from product that has already cleared customs. Ask a construction attorney in your state about the clause wording; this is information, not legal advice.
+
+## What to watch next
+
+The proclamation directs the Trade Representative to keep negotiating wood-product agreements, and any country that signs one is exempted from the increase. That means the effective rate on a given cabinet line can change mid-quarter without a new proclamation. Keep the country of origin on every line item of your estimate, and date every price you give. Next date to watch: 12:01 a.m. Eastern on January 1, 2027, the scheduled start of the new rates.
+
+## Sources
+
+- Proclamation 11000 of December 31, 2025: Amendments to Adjusting Imports of Timber, Lumber, and Their Derivative Products Into the United States (FR Doc. 2026-00327) (https://www.federalregister.gov/documents/full_text/html/2026/01/09/2026-00327.html) — Federal Register, 2026-01
+
+- What the Jan. 1 cabinet tariff hike actually means for a remodeler, furniture store and builder (https://thecompanychronicle.com/story/what-january-1-cabinet-tariff-hike-means-for-remodeler-furniture-store-builder) — The Company Chronicle, 2026-12-30
+
+- Cabinet tariffs are set to double Jan. 1. Ten trade groups want more time. (https://www.residentialcontractormag.com/cabinet-and-vanity-tariffs/) — Residential Contractor, 2026-12-23
+
+- The Daily Residential Remodeling Brief, December 22, 2026 (https://wwbdailydigest.substack.com/p/december-22nd-2026-the-daily-residential) — WWB Daily Digest, 2026-12-22
+
+## Questions contractors are asking about the tariff
+
+### Do cabinets already in my shop pay the 50 percent rate?
+
+No, if they were entered through customs before 12:01 a.m. Eastern on January 1, 2027. The proclamation applies its rates to goods entered for consumption or withdrawn from warehouse on or after the effective time, so landed and cleared stock keeps the 25 percent it already paid.
+
+### Does the increase apply to cabinets from the EU, Japan or the UK?
+
+Secondary reports say the UK is capped at 10 percent and the EU and Japan at 15 percent all-in, because the proclamation exempts countries that reach a wood-products agreement. Confirm the origin of each line with your distributor and the cap in the agreement text.
+
+### Can I raise the price on a job I already signed?
+
+Only if your contract allows it, usually through a price-adjustment or escalation clause. Without one, the added cost is yours. Have a construction attorney in your state review the wording.
+
+### Could the increase still be delayed?
+
+Yes. The first increase was delayed by a proclamation signed on December 31, 2025, and industry groups asked for another pause on December 18, 2026. No delay had been reported in the sources we read through December 30, so plan for 50 percent and check whitehouse.gov.
+
+tariffskitchen cabinetsremodelingestimatesSection 232
+
+Cite this article: Source: “Cabinet and vanity tariffs hit 50% on January 1. Which of your open quotes are exposed?”, Marge Brief, December 31, 2026, https://www.margebrief.com/en/cabinet-vanity-tariff-50-percent-january-1-2027-open-remodeling-quotes
+
+---
+
+# Votre code APE change le 1er janvier 2027, et un artisan du bâtiment doit le vérifier
+
+URL: https://www.margebrief.com/fr/code-ape-artisan-batiment-1er-janvier-2027-naf-2025-verifier-corriger
+Language: fr
+Published: 2026-12-31
+Updated: 2026-12-31
+Publisher: Marge Brief
+
+Pour les pressés La NAF 2025 devient la référence des codes APE le 1er janvier 2027 (décret n° 2025-736). Aucun code actuel n'est conservé à l'identique : environ 41 % des codes changent de lettre finale, les autres de numéro ou se découpent, comme 43.99C et 43.34Z. À vérifier sur sirene.gouv.fr, plus le code APRM sur artisanat.fr, et à corriger si besoin, en 24 heures avec ProConnect.
+
+Le 31 décembre à minuit, le code APE qui figure sur votre fiche Sirene, vos bulletins de paie et peut-être sur le papier à en-tête de votre logiciel de devis cesse d'être celui de la nomenclature en vigueur. Le lendemain, une nouvelle nomenclature, la NAF 2025, prend le relais. La CAPEB l'écrit sans détour : « aucun code actuel n'est conservé à l'identique ».
+
+## Ce qui bascule le 1er janvier, et ce qui ne bascule pas
+
+Le code APE (activité principale exercée) est attribué par l'Insee à partir de la nomenclature d'activités française. La NAF 2025 a été approuvée par le décret n° 2025-736 du 31 juillet 2025 et devient la référence des codes APE au 1er janvier 2027, selon la CAPEB (article du 15 décembre 2026) (https://www.capeb.fr/actualites/votre-code-ape-change-au-1er-janvier-2027-verifiez-le-des-maintenant). Le changement est automatique, y compris pour les micro-entrepreneurs : aucune démarche n'est nécessaire pour recevoir le nouveau code.
+
+Ce qui ne bascule pas : votre activité déclarée au registre national des entreprises. La CMA de Nouvelle-Aquitaine le dit ainsi : « seul son classement évolue ». La fiche CAPEB de novembre 2026 ajoute que le changement ne crée, à lui seul, ni nouveau droit ni nouvelle obligation. Un chauffagiste reste un chauffagiste, mais son étiquette statistique change de forme.
+
+## Environ 6 codes sur 10 changent plus que la dernière lettre
+
+La CAPEB indique que, sur 730 codes environ, 300 seulement gardent leur numéro avec une simple nouvelle lettre finale. Le calcul se refait en une ligne : 300 / 730 = 41 %, donc 430 codes sur 730, soit 59 %, changent de numéro ou se découpent selon l'activité réellement exercée. Dans le bâtiment, la CAPEB cite deux cas où l'éclatement est le plus marqué : la maçonnerie générale (43.99C) et la peinture-vitrerie (43.34Z). Plombiers, chauffagistes, électriciens, plâtriers, carreleurs et menuisiers voient surtout leur code renommé.
+
+Quelques correspondances, lues sur des sites de référence secondaires (codeape.fr et un tableau Cartegie qui se présente comme issu de l'Insee), donc à confirmer sur Sirene avant de les recopier : 43.22A deviendrait 43.22G (installation d'eau et de gaz), 43.22B deviendrait 43.22H (équipements thermiques et climatisation), 43.21A deviendrait 43.21G (installation électrique), 43.31Z deviendrait 43.31Y (plâtrerie), 43.33Z deviendrait 43.33Y (revêtement des sols et des murs), 43.34Z se scinderait en 43.34G (peinture) et 43.34H (vitrerie), 43.99C se scinderait notamment en 43.91Y (maçonnerie et pose de briques) et 43.99H (autres travaux spécialisés). Quand un ancien code se divise, le bon code est celui de ce que l'entreprise fait réellement, pas celui qui ressemble le plus.
+
+## Les quatre vérifications, dans l'ordre
+
+Ouvrez sirene.gouv.fr, cherchez votre SIREN, puis vérifiez le code de chaque établissement, pas seulement celui du siège. Le site affiche déjà le futur code, ce qui permet de contrôler avant le basculement. Comparez-le à l'activité qui génère le plus gros chiffre d'affaires, car la CMA définit l'activité principale par ce critère, et pas par ce que votre enseigne annonce.
+
+Deuxième vérification, propre aux artisans : le code APRM, issu de la nomenclature d'activités françaises de l'artisanat (NAFA), change aussi au 1er janvier 2027 mais ne se contrôle pas au même endroit. Le simulateur gratuit se trouve sur artisanat.fr et demande le SIRET de l'établissement. La CMA recommande de la contacter avant le 1er janvier (3006 ou depuis le simulateur) si le résultat vous paraît faux ; sa page ne dit pas ce qui se passe après cette date, donc appelez dès la première matinée ouvrée de janvier plutôt que d'attendre.
+
+Troisième vérification : les documents qui reprennent votre code. La CAPEB conseille de mettre à jour les devis, factures types, contrats, le logiciel de paie ou de gestion, puis de signaler le nouveau code aux interlocuteurs qui s'en servent. Le code APE figure sur le bulletin de paie, d'après un site de vulgarisation qui cite service-public.fr, mais ce point est à confirmer pour votre cas auprès de votre expert-comptable.
+
+Quatrième vérification, la plus négligée : ce que le code ne détermine pas. Le décret n° 2007-1888, article 5, que cite un site spécialisé, établit que le code APE n'a pas de valeur juridique et ne fixe pas votre convention collective. Selon codeape.fr, qui a calculé la répartition sur les déclarations sociales, 62,1 % des entreprises du code 43.39Z déclarent la convention du bâtiment pour les entreprises de moins de 11 salariés (IDCC 1596). C'est un repère statistique, pas une règle. Le même site avertit qu'un passage dans une autre division, par exemple vers le nettoyage (81.22Y) pour un artisan de finition, peut avoir des conséquences sur le code risque accident du travail, des listes d'aides ou des référencements. Aucune source officielle lue ne chiffre ces effets : si votre nouveau code sort du bâtiment, demandez par écrit à votre caisse et à votre assureur s'ils s'en servent.
+
+## Corriger un code qui ne correspond pas à votre activité
+
+Deux voies, selon la fiche CAPEB de novembre 2026. Sur sirene.gouv.fr, vous choisissez une activité plus adaptée parmi celles proposées, vous validez et vous vous connectez avec ProConnect : l'Insee annonce un traitement sous 24 heures. Sans compte ProConnect, vous téléchargez le document récapitulatif, vous le signez et vous l'envoyez avec le formulaire « Demander la modification du code APE » : le délai peut aller jusqu'à 20 jours ouvrés. Pour une première rectification, la voie ProConnect épargne trois semaines.
+
+Prochaine date à surveiller : le 1er janvier 2027, jour où le code actuel cesse d'être applicable selon la CAPEB et où le nouveau entre en vigueur. Ce qui reste incertain : les tables de correspondance publiées par des sites privés divergent parfois de libellés, et deux pages lues ne donnent pas la même date de mise en ligne de la table de correspondance de l'Insee (janvier 2026 pour l'une, « tout au long de 2026 » pour l'autre). Seul Sirene fait foi pour votre entreprise.
+
+## Sources
+
+- Votre code APE change au 1er janvier 2027, vérifiez-le dès maintenant (https://www.capeb.fr/actualites/votre-code-ape-change-au-1er-janvier-2027-verifiez-le-des-maintenant) — CAPEB, 2026-12-15
+
+- Modification du code APE en 2027 (fiche pratique) (https://www.capeb.fr/www/capeb/media//gard/document/fp-modification-code-ape-novembre-2026.pdf) — CAPEB, 2026-11
+
+- Réforme NAFA 2027 : ce qui change pour les artisans (https://cma-nouvelleaquitaine.fr/a-cote-de-chez-vous/actualites/refonte-nafa) — CMA Nouvelle-Aquitaine, 2026-11
+
+- Code APE 43.39Z et correspondances NAF 2025 (source secondaire) (https://codeape.fr/code-ape/4339z/) — codeape.fr, 2026-12
+
+## Les questions que posent les artisans sur le code APE
+
+### Dois-je faire une démarche pour recevoir mon nouveau code APE ?
+
+Non. Selon la CAPEB et la CMA, le changement est automatique pour toutes les entreprises actives inscrites à Sirene, micro-entrepreneurs compris. La démarche n'est utile que si le code attribué ne correspond pas à votre activité réelle.
+
+### Le code APE et le code APRM, est-ce la même chose ?
+
+Non. Le code APE vient de l'Insee et se vérifie sur sirene.gouv.fr. Le code APRM vient de la nomenclature de l'artisanat et se vérifie avec le simulateur d'artisanat.fr. Les deux changent au 1er janvier 2027.
+
+### Le nouveau code change-t-il ma convention collective ?
+
+Pas automatiquement. Le code APE est un indicateur statistique sans valeur juridique propre : la convention collective dépend de l'activité réellement exercée, ce que rappellent l'Insee et les sites spécialisés cités.
+
+### Combien de temps pour faire corriger mon code ?
+
+Avec un compte ProConnect, l'Insee annonce un traitement sous 24 heures. Sans compte, la demande passe par un formulaire signé et peut prendre jusqu'à 20 jours ouvrés.
+
+code APENAF 2025artisansSirenebâtiment
+
+Citer cet article : Source : « Votre code APE change le 1er janvier 2027, et un artisan du bâtiment doit le vérifier », Marge Brief, 31 décembre 2026, https://www.margebrief.com/fr/code-ape-artisan-batiment-1er-janvier-2027-naf-2025-verifier-corriger
+
+---
+
 # LMNP 2027 : le plafond de 10 000 € ne mord presque jamais, le taux de 2,5 % si
 
 URL: https://www.margebrief.com/fr/lmnp-plafond-amortissement-2027-trois-cas-chiffres-decision-conseil-constitutionnel
