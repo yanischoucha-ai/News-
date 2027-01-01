@@ -1067,5 +1067,25 @@
       "fr": "Une professionnelle du bâtiment en casque relit un document sur un chantier",
       "en": "A construction professional in a hard hat reviewing a document on site"
     }
+  },
+  "/fr/outil-visibilite-ia-saas-qwairy-79-euros-credits-prompts-cout-3-mois.html": {
+    "photo": "photo-1729714055320-4d1c5d5e213d",
+    "page": "https://unsplash.com/photos/jdS1UfbbIA8",
+    "author": "Mina Rad",
+    "authorUrl": "https://unsplash.com/@miinrad",
+    "alt": {
+      "fr": "Une personne travaille sur un ordinateur portable à son bureau",
+      "en": "A person typing on a laptop at a desk"
+    }
+  },
+  "/en/search-console-ai-overviews-ai-mode-clicks-dec-1-2026-saas-what-to-measure.html": {
+    "photo": "photo-1599658880436-c61792e70672",
+    "page": "https://unsplash.com/photos/person-using-macbook-pro-on-black-table-eveI7MOcSmw",
+    "author": "Myriam Jessier",
+    "authorUrl": "https://unsplash.com/@mjessier",
+    "alt": {
+      "fr": "Une personne consulte un rapport Google Analytics sur un MacBook Pro",
+      "en": "A person reviewing an analytics overview report on a MacBook Pro"
+    }
   }
 }

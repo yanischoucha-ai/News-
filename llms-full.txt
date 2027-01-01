@@ -4,6 +4,186 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Outil de visibilité IA : ce que 79 € par mois achètent
+
+URL: https://www.margebrief.com/fr/outil-visibilite-ia-saas-qwairy-79-euros-credits-prompts-cout-3-mois
+Language: fr
+Published: 2027-01-01
+Updated: 2027-01-01
+Publisher: Marge Brief
+
+L'essentiel Un crédit paie un prompt, sur un moteur, une fois. Le Starter de Qwairy (79 € hors taxes par mois, 790 € par an) couvre donc 192 prompts suivis chaque semaine sur 3 moteurs, ou 28 suivis chaque jour. Après 3 mois en mensuel : 237 €. L'essai gratuit de 120 crédits permet un premier test.
+
+Le Starter de Qwairy coûte 79 € hors taxes par mois en facturation mensuelle, ou 790 € par an, et il verse 2 500 crédits chaque mois (page tarifs de Qwairy lue le 1er janvier 2027). Un crédit paie un prompt, sur un moteur, une fois. Ces 2 500 crédits couvrent donc environ 192 prompts suivis chaque semaine sur 3 moteurs, ou 28 prompts suivis chaque jour. L'éditeur donne lui-même l'ordre de grandeur dans sa FAQ : « environ 190 prompts sur 3 moteurs suivis chaque semaine, ou environ 27 suivis chaque jour ».
+
+## Un crédit égale un prompt, un moteur, une passe
+
+La confusion vient de là. Les comparatifs affichent « 50 prompts » ou « 25 questions » comme s'il s'agissait d'une unité stable, alors que chaque éditeur compte autrement. Chez Qwairy, la page tarifs précise qu'il n'y a aucun plafond de prompts : le volume dépend des crédits, à raison d'un crédit par prompt, par moteur principal et par exécution. La formule se refait avec une calculatrice : crédits du mois divisés par (moteurs suivis × passes par mois).
+
+Avec 2 500 crédits et 4,345 semaines par mois, trois moteurs suivis une fois par semaine donnent 191,8 prompts. Cinq moteurs hebdomadaires donnent 115,1 prompts. Trois moteurs en quotidien, sur 30 passes, donnent 27,8 prompts. Le même abonnement couvre donc une bibliothèque de 190 questions ou un tableau de bord de 28 questions surveillées de près. Choisissez avant d'acheter, pas après.
+
+## Un prompt lancé une fois ne dit presque rien
+
+La Fabrique du Net, annuaire de logiciels financé en partie par les éditeurs qu'il référence, rapporte dans son guide mis à jour le 16 novembre 2026 deux études de SparkToro. La seconde porte sur 2 961 réponses obtenues auprès de 600 volontaires, avec 12 questions et 3 assistants. Selon ce résumé, ChatGPT redonne une liste de marques identique moins d'une fois sur 100, et dans le même ordre environ une fois sur 1 000. Le guide en tire qu'il faut de 60 à 100 répétitions pour connaître la liste d'un assistant. Nous n'avons pas lu les études elles-mêmes, et La Fabrique signale qu'un chercheur de SparkToro travaille aussi pour une jeune pousse de suivi de visibilité.
+
+Si l'on prend cette exigence au sérieux, le calcul change. Avec 60 répétitions sur un seul moteur, 2 500 crédits couvrent 41,7 prompts. Sur trois moteurs, 13,9 prompts. Un éditeur de SaaS qui suit « meilleur logiciel de facturation pour freelances » une fois par semaine lit donc un tirage au sort, pas une position. Ce qui compte est la part de passes où la marque apparaît sur un mois, jamais le classement d'un jour.
+
+## 79 € mensuels, 790 € annuels : ce que vous avez payé après trois mois
+
+Après trois mois de facturation mensuelle, la dépense est de 237 € hors taxes (3 × 79 €). L'offre annuelle affiche 65 € par mois mais se règle en une fois, 790 € : vous avez sorti 790 € au premier jour, soit 553 € de plus qu'avec le mensuel au bout de trois mois, et vous ne gagnez que si vous gardez l'outil au moins dix mois (12 × 79 € = 948 € contre 790 €, soit 158 € d'écart). Pour un outil qu'on n'a pas encore adopté, le mensuel est la bonne formule, même plus chère au mois.
+
+L'offre gratuite, qui comprend 120 crédits sans carte bancaire selon la même page, suffit pour un premier essai : 20 prompts sur 3 moteurs, 2 passes chacun, font exactement 120 crédits (20 × 3 × 2).
+
+## Ce que coûtent les autres, et qui écrit ces comparatifs
+
+Les trois comparatifs français lus pour cet article vendent chacun quelque chose : Peekl commercialise un audit à 99 € et un suivi à 39 € par mois, Beeleven est une agence qui facture l'accompagnement à partir de 1 990 € hors taxes par mois, La Fabrique du Net vend des fiches. Aucun ne documente un échantillon de prix et Beeleven écrit n'avoir testé aucun des outils cités. Ils se contredisent d'ailleurs sur Semrush et sur Ahrefs. Les lignes où ils concordent sont les plus fiables.
+
+| Outil | Prix lu (hors taxes sauf mention) | Volume annoncé | Source et date |
+
+| Qwairy Starter | 79 € par mois ; 790 € par an | 2 500 crédits | Page tarifs de l'éditeur, 1er janv. 2027 |
+
+| LLM Pulse | 49 € par mois | 50 prompts | Peekl, révision du 11 déc. 2026 |
+
+| Omnia | 69 € par mois (55 € en annuel) | 50 prompts | Peekl, 11 déc. 2026 |
+
+| Botrank | 89 € par mois | 25 questions | Peekl, 11 déc. ; La Fabrique du Net, 16 nov. 2026 |
+
+| Mentionable, offre Présence | 249 € par mois | jusqu'à 50 par assistant, 3 assistants | La Fabrique du Net, 16 nov. 2026 |
+
+Rapporté au prompt, l'écart est peu lisible : 49 € pour 50 prompts donne 0,98 € le prompt, 89 € pour 25 questions donne 3,56 €. Mais un prompt « une fois par semaine sur 3 moteurs » chez Qwairy ne se compare pas à un prompt chez un concurrent qui compte autrement. Demandez à chaque éditeur combien de réponses d'IA votre forfait génère par mois, puis divisez.
+
+## Ce que Google livre gratuitement depuis le 1er décembre
+
+Le 1er décembre 2026, Google a ajouté les clics et le taux de clic au rapport « IA générative » de la Search Console, avec des groupes de requêtes et une part d'impressions par tranches de 20 points (annonce sur Google Search Central). Ce rapport ne remplace pas un outil de suivi de marque : il mesure les visites que Google vous envoie depuis ses réponses IA, pas ce que ChatGPT ou Perplexity disent de vous. Il coûte zéro et il dit si le canal pèse déjà. Google n'annonce pas de date de déploiement complète pour les groupes de requêtes.
+
+Pour un éditeur qui reçoit 10 visites par mois depuis les réponses IA de Google, un outil à 79 € mensuels surveille un canal qui n'existe pas encore. Pour celui qui en reçoit 500, l'outil aide à comprendre lesquelles de ses pages sont citées.
+
+## Quand payer, quand attendre
+
+Hypothèses d'exemple, à remplacer par les vôtres : un abonnement de 49 € par mois, une durée de vie client de 18 mois, 80 % de marge. Un client rapporte 49 × 18 × 0,8 = 705,60 € de marge. Les 237 € de trois mois d'abonnement mensuel représentent 0,34 client, les 790 € de l'offre annuelle 1,12 client. L'outil est rentable s'il vous fait corriger une page ou une comparaison qui amène ce client en plus. Il ne l'est pas si le tableau de bord reste ouvert sans que personne ne modifie une page.
+
+- Moins de 30 visites mensuelles depuis les réponses IA de Google et aucun contenu de comparatif : restez sur la Search Console et sur un test manuel de 20 questions.
+
+- Entre 30 et 200 visites : prenez l'essai de 120 crédits, puis le mensuel sur trois mois, jamais l'annuel.
+
+- Plus de 200 visites ou plusieurs marques à suivre : comparez deux outils sur le nombre de réponses par mois avant de regarder le prix.
+
+Seuils proposés par la rédaction, non issus d'une étude : ils servent à décider, pas à prouver. Ouvrez la page tarifs de l'éditeur le jour de votre achat, car ces prix ont été lus le 1er janvier 2027 et les offres de ce marché bougent d'un mois à l'autre. Pour chiffrer ce que rapporte un canal une fois mesuré, le calculateur de ROI du contenu SaaS du site reprend vos visites, votre taux d'inscription et votre conversion payante : calculateur de ROI du contenu SaaS.
+
+## Sources
+
+- Tarifs et offres (page tarifs en français) (https://www.qwairy.co/fr/pricing) — Qwairy, 2027-01
+
+- Deeper insights into your Search generative AI and property group performance in Search Console (https://developers.google.com/search/blog/2026/12/search-generative-ai-insights?hl=fr) — Google Search Central, 2026-12-01
+
+- Visibilité IA des logiciels : ChatGPT cite-t-il le vôtre ? (https://www.lafabriquedunet.fr/logiciels/marketing-digital/outils-geo/visibilite-ia-logiciels) — La Fabrique du Net, 2026-11-16
+
+- Prix des outils de visibilité IA en 2026 (https://peekl.io/fr/ai-visibility/guides/ai-visibility-tools-pricing) — Peekl, 2026-12-11
+
+- Combien coûte un outil de suivi de visibilité IA ? Les prix publics comparés (https://beeleven.fr/blog/prix-outil-suivi-visibilite-ia.html) — Beeleven, 2026-12-22
+
+## Questions posées sur les crédits et les prix
+
+### Combien de prompts peut-on suivre avec 2 500 crédits ?
+
+Environ 192 prompts suivis chaque semaine sur 3 moteurs, 115 sur 5 moteurs, ou 28 prompts suivis chaque jour sur 3 moteurs. Un crédit paie un prompt, sur un moteur, une fois (Qwairy, 1er janvier 2027).
+
+### L'offre annuelle de Qwairy vaut-elle le coup ?
+
+Elle revient à 790 € payés d'avance contre 948 € en 12 mois mensuels (79 € × 12), soit 158 € d'écart, mais seulement si vous gardez l'outil au moins dix mois. Avant adoption, le mensuel limite le risque.
+
+### Existe-t-il une version gratuite pour tester le suivi de visibilité IA ?
+
+Qwairy propose une offre gratuite de 120 crédits sans carte bancaire. La Search Console de Google affiche gratuitement, depuis le 1er décembre 2026, les clics et le taux de clic venus des réponses IA de Google.
+
+visibilité IAGEOQwairySaaSprixSearch Console
+
+Citer cet article : Source : « Outil de visibilité IA : ce que 79 € par mois achètent », Marge Brief, 1 janvier 2027, https://www.margebrief.com/fr/outil-visibilite-ia-saas-qwairy-79-euros-credits-prompts-cout-3-mois
+
+---
+
+# Search Console's AI Clicks: What a SaaS Can Actually Read
+
+URL: https://www.margebrief.com/en/search-console-ai-overviews-ai-mode-clicks-dec-1-2026-saas-what-to-measure
+Language: en
+Published: 2027-01-01
+Updated: 2027-01-01
+Publisher: Marge Brief
+
+The short version On December 1, 2026 Google added clicks and CTR to the Search Console generative AI report. AI Overviews and AI Mode are counted together, the clicks are already inside your normal web totals, and queries are hidden behind query groups. Use it to see which pages earn AI clicks, then check signups in your analytics.
+
+Since December 1, 2026, the generative AI report in Google Search Console shows clicks and click-through rate, not only impressions, for AI Overviews and AI Mode. Google's announcement that day says "Starting today, we are adding clicks and average CTR to both reports." For a SaaS team the useful part is narrow: the report tells you which pages Google sends visitors to from its AI answers, and it cannot tell you which queries, which of the two features, or whether those visitors signed up.
+
+## Four changes on one day, and only one is live for everyone
+
+Google's Search Central post lists four updates: query groups with impression share, clicks and CTR, generative AI reporting for platform properties (YouTube, Instagram, TikTok and X), and property groups that combine a site with its social and video channels. Clicks and CTR are the part that arrived as a plain metric in a report you may already have open. Query groups live in the Insights report, in a new "Generative AI features" card, and the platform-property and property-group views depend on having verified properties of that kind. Google says the Insights update is rolling out, and gives no date for completion.
+
+Open Performance, use the menu next to "Search results" and pick the generative AI report. You can toggle Total clicks, Total impressions and Average CTR above the chart and group the table by pages, countries, dates or devices. Google's help page adds a search-type filter for text-based and multimodal searches, and an export button.
+
+## What the report cannot separate
+
+Two lines in Google's help page matter more than the launch post. First, the report covers "AI Overviews" and "AI Mode" together, and there is no filter between them. Second, it "includes data from the Web search type in the Performance report", so these clicks are already inside your main Performance totals. Adding the AI report to the standard one counts the same visits twice. The Keyword and Searchable, two independent write-ups published in early December, both make the same point.
+
+Google also says it cannot show individual queries: AI searches are long and one-of-a-kind, and the company cites its privacy filtering. The replacement is query groups, with impression share shown as one of five bands (0 to 20 percent up to 80 to 100 percent) and only for groups above 100 impressions. A group at 41 percent and one at 59 percent land in the same band. Two links from the same site in one response count as one impression.
+
+Smaller limits from the same help page: dates use Pacific Time, the newest figures are preliminary, tables stop at 1,000 rows, and the Gemini app and Search Labs experiments are excluded. Searchable also reports that the report has no entry in the Search Analytics API or the BigQuery export at launch, a claim we could not confirm on a Google page, so check before building a dashboard on it.
+
+## A share you can compute in five minutes
+
+Take a fictional SaaS with 12,000 web clicks in a month and 420 clicks in the generative AI report. Because the AI clicks sit inside the web total, the AI share is 420 divided by 12,000, or 3.5 percent, and the other 11,580 clicks come from everything else. These numbers are an example to replace with yours. The share matters less than its direction over three months, and less still than what the visitors do next.
+
+Search Console stops at the click. To connect it to revenue, export the pages table from the generative AI report, then pull signups by landing page from your analytics tool for the same dates. Pages with AI clicks and a signup rate below your site average deserve a rewrite of the first screen. Pages with AI clicks and a high signup rate deserve internal links and a fresher date. Our earlier piece on ChatGPT traffic in GA4 covers the other half of AI referrals, which Search Console never sees.
+
+## If you publish on YouTube, Instagram, TikTok or X
+
+Verified platform properties now get the same generative AI report, with clicks, impressions and CTR across Search results and Discover. Accounts with at least two related verified properties, one of them a platform property, get a property group at the top of the property selector, as Promptwatch and Searchable both describe. For a SaaS that runs a founder video channel next to its docs site, the overview finally shows whether Google's AI answers cite the site, the channel or both. It is a measurement tool for social content that already exists, and it says nothing about how often to post.
+
+## What to do this week
+
+- Open the generative AI report for your main property and set the range to December 1 onward. Google says "starting today" and states no history before that date, so do not expect earlier months.
+
+- Export the pages table, and write down the AI click count, the total web click count for the same dates, and the ratio.
+
+- In your analytics tool, list signups by landing page for the same dates and match them to the ten pages with the most AI clicks.
+
+- Repeat on the first of each month and keep the four numbers in one sheet. A flat or falling ratio after a rewrite tells you more than a single good month.
+
+Google's own yardstick is thin. The Keyword reports that Google said half of the sites with daily impressions in AI features see a higher CTR from those features than from Search overall, which leaves the other half at the same level or lower. Your ratio matters more than that average. To turn clicks into a monthly figure for a budget conversation, the SaaS content ROI calculator takes visits, signup rate and paid conversion.
+
+Two caveats on the sources. Promptwatch and Searchable both sell AI visibility tracking and have an interest in this report looking incomplete; their facts match Google's pages, their opinions are theirs. And Promptwatch labels the query-group card Beta, and Google says the Insights update is still rolling out, so its figures may change as the rollout reaches more properties.
+
+## Sources
+
+- Deeper insights into your Search generative AI and property group performance in Search Console (https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) — Google Search Central Blog, 2026-12-01
+
+- Generative AI performance report (Search) (https://support.google.com/webmasters/answer/16984139) — Search Console Help, Google, 2026-12
+
+- Search Console Now Reports AI Overviews and AI Mode Clicks (https://www.thekeyword.co/news/search-console-ai-overviews-clicks) — The Keyword, 2026-12-06
+
+- Search Console AI Overview Clicks: What's New and Missing (https://www.searchable.com/blog/search-console-ai-overview-clicks) — Searchable, 2026-12-01
+
+- Search Console AI Overview Clicks: What's New (Dec 2026) (https://promptwatch.com/blog/search-console-ai-overview-clicks) — Promptwatch, 2026-12-01
+
+## Questions about the new AI report
+
+### Can Search Console separate AI Overviews clicks from AI Mode clicks?
+
+No. Google's help page lists AI Overviews and AI Mode as one generative AI report, and the write-ups by The Keyword and Searchable say there is no filter between them.
+
+### Are AI clicks already counted in my normal Search Console totals?
+
+Yes. Google's help page says the generative AI report includes data from the Web search type in the Performance report, so adding the two reports double counts the same visits.
+
+### Does Search Console show which queries trigger AI answers?
+
+Not individually. Google says it cannot expose one-of-a-kind AI queries under its privacy standards, so it shows query groups with impression share in five bands, only for groups above 100 impressions.
+
+Search ConsoleAI OverviewsAI ModeSaaSmeasurement
+
+Cite this article: Source: “Search Console's AI Clicks: What a SaaS Can Actually Read”, Marge Brief, January 1, 2027, https://www.margebrief.com/en/search-console-ai-overviews-ai-mode-clicks-dec-1-2026-saas-what-to-measure
+
+---
+
 # Cabinet and vanity tariffs hit 50% on January 1. Which of your open quotes are exposed?
 
 URL: https://www.margebrief.com/en/cabinet-vanity-tariff-50-percent-january-1-2027-open-remodeling-quotes
