@@ -3236,7 +3236,7 @@ Prochaine date à surveiller : la décision du Conseil constitutionnel, saisi le
 
 ### Le plafond LMNP s'applique-t-il aux locations commencées avant 2027 ?
 
-Oui, dans la version du 49.3 du 11 décembre 2026 : l'exception votée par le Sénat pour les locations démarrées au plus tard le 1er octobre 2026 n'a pas été reprise. Le texte n'est pas encore promulgué.
+Oui, dans la version du 49.3 du 11 décembre 2026 : l'exception votée par le Sénat pour les locations démarrées au plus tard le 1er octobre 2026 n'a pas été reprise. Le texte est promulgué (loi n° 2026-1330 du 30 décembre 2026, JO du 31 décembre).
 
 ### Le micro-BIC est-il touché par ce plafond ?
 
@@ -6028,7 +6028,7 @@ Publisher: Marge Brief
 
 En résumé : Pour un studio meublé de 30 m², le rendement brut (4,8 à 5,6 %) tombe à 3,2 à 4,0 % net et le cash-flow reste négatif de 267 à 299 € par mois avec 20 % d'apport et 20 ans à 3,54 %. Le calcul se refait avec votre annonce, avant impôt.
 
-Changement sur l'amortissementMis à jour le 21 décembre 2026. Le budget 2027 adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi n’est pas encore promulguée : le Conseil constitutionnel doit d’abord statuer. Pour un meublé classique, le plafond est de 10 000 € (5 000 € en meublé de tourisme). Détail : plafond LMNP après le 49.3.
+Changement sur l'amortissementMis à jour le 21 décembre 2026. Le budget 2027 adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi de finances pour 2027 (loi n° 2026-1330 du 30 décembre 2026, JO du 31 décembre) est promulguée : le Conseil constitutionnel a validé le plafonnement (décision 2026-919 DC). Pour un meublé classique, le plafond est de 10 000 € (5 000 € en meublé de tourisme). Détail : plafond LMNP après le 49.3.
 
 À retenir (chiffres lus le 4 décembre 2026)
 
@@ -6070,7 +6070,7 @@ Trois données datées des 60 derniers jours changent le calcul.
 
 - Les loyers meublés divergent. Selon le baromètre Lodgis du troisième trimestre 2026, le loyer meublé recule de 7,0 % à Lyon et de 6,3 % à Montpellier sur un an, mais progresse de 14,3 % à Aix-en-Provence. Un recul de 7 % ramène le rendement net lyonnais de 3,57 % à 3,30 %. Limite : Lodgis observe ses propres logements sous gestion (plus de 10 000, surtout en Île-de-France) et la location meublée traditionnelle, pas la courte durée touristique.
 
-- Le plafond d'amortissement LMNP arrive. Le budget 2027 limiterait l'amortissement du bâti à 2,5 % par an et 10 000 € par foyer (1,5 % et 5 000 € pour un meublé de tourisme). Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi n’est pas encore promulguée : le Conseil constitutionnel doit d’abord statuer. Détail dans notre article sur le plafond LMNP.
+- Le plafond d'amortissement LMNP arrive. Le budget 2027 limiterait l'amortissement du bâti à 2,5 % par an et 10 000 € par foyer (1,5 % et 5 000 € pour un meublé de tourisme). Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi de finances pour 2027 (loi n° 2026-1330 du 30 décembre 2026, JO du 31 décembre) est promulguée : le Conseil constitutionnel a validé le plafonnement (décision 2026-919 DC). Détail dans notre article sur le plafond LMNP.
 
 ## Quatre lignes de frais que l'annonce ne montre pas
 
@@ -8086,11 +8086,11 @@ Published: 2026-11-25
 Updated: 2026-12-21
 Publisher: Marge Brief
 
-En résumé : La résidence principale est plafonnée à 120 jours et les amendes vont jusqu'à 20 000 € selon le manquement. Le téléservice national n'est pas ouvert. Le plafond LMNP du budget 2027 n'est pas encore promulgué, et la version soumise au 49.3 l'applique aussi aux locations déjà en cours. Dans notre exemple, ce plafond coûterait environ 1 425 € par an.
+En résumé : La résidence principale est plafonnée à 120 jours et les amendes vont jusqu'à 20 000 € selon le manquement. Le téléservice national n'est pas ouvert. Le plafond LMNP du budget 2027 est promulgué (loi n° 2026-1330 du 30 décembre 2026), et la version soumise au 49.3 l'applique aussi aux locations déjà en cours. Dans notre exemple, ce plafond coûterait environ 1 425 € par an.
 
-Changement sur l'amortissementMis à jour le 31 décembre 2026 : le Conseil constitutionnel a déclaré conforme, le 30 décembre (décision n° 2026-919 DC du 30 décembre 2026 (https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm)), le plafonnement de l'article 39 C du CGI issu de l'article 17, y compris pour les locations déjà en cours ; la promulgation reste à vérifier. Version du 21 décembre : Le budget 2027 adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi n’est pas encore promulguée : le Conseil constitutionnel doit d’abord statuer. En meublé classique, le plafond passe à 10 000 € (5 000 € en meublé de tourisme). Détail : plafond LMNP après le 49.3.
+Changement sur l'amortissementMis à jour le 31 décembre 2026 : le Conseil constitutionnel a déclaré conforme, le 30 décembre (décision n° 2026-919 DC du 30 décembre 2026 (https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm)), le plafonnement de l'article 39 C du CGI issu de l'article 17, y compris pour les locations déjà en cours ; la loi a été promulguée le 30 décembre 2026 (JO du 31). Version du 21 décembre : Le budget 2027 adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi de finances pour 2027 (loi n° 2026-1330 du 30 décembre 2026, JO du 31 décembre) est promulguée : le Conseil constitutionnel a validé le plafonnement (décision 2026-919 DC). En meublé classique, le plafond passe à 10 000 € (5 000 € en meublé de tourisme). Détail : plafond LMNP après le 49.3.
 
-Depuis le 20 mai 2026, une résidence principale louée en meublé de tourisme ne peut pas dépasser 120 jours par année civile (90 si la commune le décide), et l'amende pour dépassement atteint 15 000 €. Deux choses annoncées ne s'appliquent pas encore : le téléservice national d'enregistrement, et le plafond d'amortissement LMNP du budget 2027, adopté le 18 décembre 2026 mais pas encore promulgué au 27 décembre.
+Depuis le 20 mai 2026, une résidence principale louée en meublé de tourisme ne peut pas dépasser 120 jours par année civile (90 si la commune le décide), et l'amende pour dépassement atteint 15 000 €. Deux choses annoncées ne s'appliquent pas encore : le téléservice national d'enregistrement, et le plafond d'amortissement LMNP du budget 2027, adopté le 18 décembre 2026 et promulgué le 30 décembre (loi n° 2026-1330) au 27 décembre.
 
 À retenir
 
@@ -8164,7 +8164,7 @@ Surveillez aussi votre stock d'amortissements différés. Selon le texte du gouv
 
 ## L'exception pour les locations en cours n'a pas été retenue
 
-Le 24 novembre, le Sénat avait adopté l'article 7 en épargnant (https://www.senat.fr/cra/s20261124/s20261124_mono.html) les logements mis en location avant le 1er octobre 2026. Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi n’est pas encore promulguée : le Conseil constitutionnel doit d’abord statuer.
+Le 24 novembre, le Sénat avait adopté l'article 7 en épargnant (https://www.senat.fr/cra/s20261124/s20261124_mono.html) les logements mis en location avant le 1er octobre 2026. Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi de finances pour 2027 (loi n° 2026-1330 du 30 décembre 2026, JO du 31 décembre) est promulguée : le Conseil constitutionnel a validé le plafonnement (décision 2026-919 DC).
 
 Cette semaine, faites deux choses. Refaites le calcul ci-dessus avec et sans plafond, que vous louiez déjà ou non. Si vous achetez, ne signez pas sur la base de l'amortissement actuel. Notre méthode pour évaluer un investissement en location courte durée aide à poser ce scénario prudent.
 
@@ -8551,7 +8551,7 @@ Gérer seul un meublé de tourisme coûte plus cher qu'une conciergerie dès que
 
 - Un 18 % affiché peut revenir à 39,9 % des revenus une fois ménage, linge et mise en service additionnés (exemple construit par Rentaplus, hypothèses de marge à remplacer par vos devis).
 
-- Plafond d’amortissement des meublés de tourisme : 1,5 % et 5 000 € par an et par foyer. Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi n’est pas encore promulguée : le Conseil constitutionnel doit d’abord statuer.
+- Plafond d’amortissement des meublés de tourisme : 1,5 % et 5 000 € par an et par foyer. Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi de finances pour 2027 (loi n° 2026-1330 du 30 décembre 2026, JO du 31 décembre) est promulguée : le Conseil constitutionnel a validé le plafonnement (décision 2026-919 DC).
 
 ## Pourquoi « à partir de combien de logements ? » est la mauvaise question
 
@@ -8597,7 +8597,7 @@ Ce calcul linéaire sous-estime le coût de la gestion solo à partir du moment 
 
 Mise à jour du 27 novembre 2026 : seul le suivi du budget 2027 a été actualisé ; les autres chiffres datent du 23 novembre.
 
-Le 30 octobre 2026, les députés ont voté la suppression du plafonnement de l'amortissement des meublés prévu à l'article 7 du projet de loi de finances, par 45 voix contre 41. Le 4 novembre, l'Assemblée a ensuite rejeté toute la partie recettes du budget par 458 voix contre 0 : les amendements tombent, et le Sénat examine le texte initial du gouvernement, selon le suivi tenu par Olympe Services (https://olympe.services/budget-2027-meuble-de-tourisme-lmnp/) (mis à jour le 5 novembre 2026, avec renvois aux scrutins de l'Assemblée). Ce texte limiterait l'amortissement d'un meublé de tourisme à 1,5 % de la valeur du bien par an, dans la limite de 5 000 € par foyer fiscal. Le 24 novembre, le Sénat avait adopté l'article 7 avec une exception (https://www.senat.fr/cra/s20261124/s20261124_mono.html) pour les logements déjà loués. Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi n’est pas encore promulguée : le Conseil constitutionnel doit d’abord statuer.
+Le 30 octobre 2026, les députés ont voté la suppression du plafonnement de l'amortissement des meublés prévu à l'article 7 du projet de loi de finances, par 45 voix contre 41. Le 4 novembre, l'Assemblée a ensuite rejeté toute la partie recettes du budget par 458 voix contre 0 : les amendements tombent, et le Sénat examine le texte initial du gouvernement, selon le suivi tenu par Olympe Services (https://olympe.services/budget-2027-meuble-de-tourisme-lmnp/) (mis à jour le 5 novembre 2026, avec renvois aux scrutins de l'Assemblée). Ce texte limiterait l'amortissement d'un meublé de tourisme à 1,5 % de la valeur du bien par an, dans la limite de 5 000 € par foyer fiscal. Le 24 novembre, le Sénat avait adopté l'article 7 avec une exception (https://www.senat.fr/cra/s20261124/s20261124_mono.html) pour les logements déjà loués. Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi de finances pour 2027 (loi n° 2026-1330 du 30 décembre 2026, JO du 31 décembre) est promulguée : le Conseil constitutionnel a validé le plafonnement (décision 2026-919 DC).
 
 Quel rapport avec la conciergerie ? Au régime réel, les frais de conciergerie restent déductibles ; au micro-BIC, aucune charge ne se déduit puisque l'abattement forfaitaire (30 % pour un meublé non classé, 50 % pour un classé, d'après Service-Public (https://www.service-public.gouv.fr/particuliers/actualites/A18880)) en tient lieu. Une charge déductible ne vaut que si elle réduit un bénéfice imposable. Aujourd'hui, l'amortissement ramène souvent ce bénéfice vers zéro : dans l'exemple d'Olympe Services, une maison normande à 22 000 € de recettes ne paie aucun impôt. Avec le plafond, le même bien dégagerait 5 557 € de bénéfice imposable et paierait environ 2 701 €. Dans ce cas, la commission devient utile fiscalement : avec une tranche à 30 % et 18,6 % de prélèvements sociaux, soit 48,6 %, 5 760 € de commission ne coûteraient plus que 2 961 € après impôt, soit environ 20,50 € de l'heure à 1 h 30 par séjour au lieu de 40 €.
 
@@ -8901,7 +8901,7 @@ La seule comparaison honnête met le même travail dans les deux structures et c
 
 - Impôt sur les sociétés : 15 % jusqu'à 42 500 € de bénéfice, 25 % au-delà (service-public.gouv.fr, fiche vérifiée le 17 février 2026). Dividendes : prélèvement forfaitaire de 31,4 % (12,8 % d'impôt plus 18,6 % de prélèvements sociaux), taux global depuis le 1er janvier 2026 selon economie.gouv.fr.
 
-- Barème : 0 % jusqu'à 11 600 €, 11 % jusqu'à 29 579 €, 30 % jusqu'à 84 577 €, 41 % jusqu'à 181 917 €, 45 % au-delà (service-public.gouv.fr, barème applicable aux revenus 2025, utilisé ici comme référence). Le budget 2027, adopté le 18 décembre 2026 mais pas encore promulgué, relève les tranches de 2,2 % (LégiFiscal, 14 décembre) : l'effet sur ces calculs est de quelques dizaines à quelques centaines d'euros.
+- Barème : 0 % jusqu'à 11 600 €, 11 % jusqu'à 29 579 €, 30 % jusqu'à 84 577 €, 41 % jusqu'à 181 917 €, 45 % au-delà (service-public.gouv.fr, barème applicable aux revenus 2025, utilisé ici comme référence). Le budget 2027, adopté le 18 décembre 2026 et promulgué le 30 décembre (loi n° 2026-1330), relève les tranches de 2,2 % (LégiFiscal, 14 décembre) : l'effet sur ces calculs est de quelques dizaines à quelques centaines d'euros.
 
 ## Que reste-t-il dans la poche à 30 000, 60 000 et 83 600 € de chiffre d'affaires ?
 
@@ -9683,7 +9683,7 @@ Avec 24 000 € de recettes, un logement non classé dépasse déjà le plafond 
 
 Au régime réel, vous déduisez les charges réellement payées, les intérêts d'emprunt et l'amortissement du bien. Dans l'exemple, les intérêts de la première année sont d'environ 6 600 € ; avec 11 220 € de charges, le résultat avant amortissement est d'environ 6 180 € (24 000 − 11 220 − 6 600), contre 12 000 € d'assiette au micro-BIC classé. Plus le prêt est élevé et récent, plus l'écart se creuse en faveur du réel ; sur un bien payé comptant avec peu de charges, le micro-BIC classé redevient compétitif. La comparaison dépend de votre situation : faites-la valider par un expert-comptable avant de choisir, car ce choix se fait pour plusieurs années.
 
-Mise à jour du 21 décembre 2026 : n'achetez pas en comptant sur l'amortissement actuel. Le budget 2027 plafonne, pour un meublé de tourisme au régime réel, l'amortissement des locaux à 1,5 % et 5 000 € par an. Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi n’est pas encore promulguée : le Conseil constitutionnel doit d’abord statuer. Le détail figure dans notre point sur le plafond LMNP après le 49.3.
+Mise à jour du 21 décembre 2026 : n'achetez pas en comptant sur l'amortissement actuel. Le budget 2027 plafonne, pour un meublé de tourisme au régime réel, l'amortissement des locaux à 1,5 % et 5 000 € par an. Le budget adopté le 18 décembre n’a pas repris l’exception votée par le Sénat : le plafond vaudrait aussi pour les locations déjà en cours. La loi de finances pour 2027 (loi n° 2026-1330 du 30 décembre 2026, JO du 31 décembre) est promulguée : le Conseil constitutionnel a validé le plafonnement (décision 2026-919 DC). Le détail figure dans notre point sur le plafond LMNP après le 49.3.
 
 ## Faut-il faire classer le logement ?
 
