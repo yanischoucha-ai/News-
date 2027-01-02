@@ -4,6 +4,180 @@ Each article below is the plain-text version of a page on https://www.margebrief
 
 ---
 
+# Vos cotisations retenues par la plateforme : que reste-t-il sur le virement ?
+
+URL: https://www.margebrief.com/fr/cotisations-retenues-plateforme-micro-entrepreneur-1er-janvier-2027-virement
+Language: fr
+Published: 2027-01-02
+Updated: 2027-01-02
+Publisher: Marge Brief
+
+L'essentiel Depuis le 1er janvier 2027, les plateformes doivent prélever les cotisations sociales des micro-entrepreneurs. En BNC à 25,6 %, 1 500 € de chiffre d'affaires donnent 1 116 € de virement. Les clients directs ne sont pas prélevés, et les seuils de TVA se lisent sur le brut.
+
+Une plateforme vous doit 1 500 € de prestations pour le mois de janvier. Si vous êtes en BNC hors Cipav, au taux de cotisations de 25,6 %, elle retient 384 € et vous virera 1 116 €, avant sa propre commission. Depuis le 1er janvier 2027, ce n'est plus une option réservée à quelques applications : le service-public.fr écrit que toutes les plateformes numériques doivent calculer et prélever directement les cotisations sociales des micro-entrepreneurs, puis les reverser à l'Urssaf.
+
+## Ce qui est obligatoire depuis le 1er janvier, et ce qui reste flou
+
+Le texte d'application est le décret n° 2026-1213 du 18 décembre 2026, publié au Journal officiel du 20 décembre, selon LégiFiscal (décret non relu sur Légifrance). Il crée les articles R. 613-6-1 à R. 613-6-20 du code de la sécurité sociale et vise le chiffre d'affaires réalisé à compter du 1er janvier 2027. La plateforme transmet chaque mois ses données à l'Acoss, qui lui renvoie le taux à appliquer à chaque vendeur selon son activité et sa situation. Elle déclare et reverse au plus tard le 10 du mois suivant.
+
+Le service-public.fr (page mise à jour le 15 septembre 2026) précise deux choses utiles. Des plateformes volontaires ont commencé dès octobre 2026, dont Uber Eats, Wecasa, Student Pop, Les Sherpas, Extracadabra, Truckrs et Mon Spécialiste Auto. Et la plateforme déclare le chiffre d'affaires chaque mois, même pour un micro-entrepreneur qui a opté pour la déclaration trimestrielle.
+
+Le calendrier réel des grandes places de marché est moins net. Économie Matin (28 décembre 2026) rapporte que Uber pour les chauffeurs, Malt et Airbnb annoncent le 1er juillet 2027 et qu'Etsy se donne jusqu'à cette date, alors que LégiFiscal cite Etsy, Amazon, Uber et Deliveroo dès le 1er janvier. Nous n'avons pas trouvé la source officielle qui tranche. La règle pratique : tant que votre plateforme n'a pas reçu votre taux de l'Urssaf, elle vous verse la somme entière, ce qui arrive notamment le premier mois, et vous déclarez et payez vous-même.
+
+## Un virement de 1 500 € qui devient 1 116 €
+
+Le taux de cotisations 2027 pour les prestations BNC hors Cipav est de 25,6 %, contre 21,2 % pour les prestations BIC, artisanales ou commerciales, et 12,3 % pour la vente de marchandises (fiche LégiSocial du 1er décembre 2026, antérieure aux lois publiées au Journal officiel du 31 décembre : à recouper sur urssaf.fr). La contribution à la formation professionnelle et le versement libératoire de l'impôt, s'ils s'appliquent, s'ajoutent : les précomptes cités par LeFreelance les intègrent dans le taux communiqué par l'Urssaf. Les calculs ci-dessous prennent 25,6 % seul, donc un minimum.
+
+| Pour 1 000 € de chiffre d'affaires BNC | Retenu par la plateforme | Reste à provisionner soi-même |
+
+| 100 % via la plateforme | 256 € | 0 € |
+
+| 50 % plateforme, 50 % clients directs | 128 € | 128 € |
+
+| 0 % via la plateforme | 0 € | 256 € |
+
+Le total des cotisations ne bouge pas : 256 € par tranche de 1 000 €. Ce qui change, c'est qui les prélève et quand. Prenez un mois à 4 000 € de chiffre d'affaires, dont 1 500 € par la plateforme et 2 500 € en direct. La plateforme retient 384 € et vous virera 1 116 €. Vous devez encore 640 € sur les 2 500 € en direct, soit 1 024 € de cotisations au total, 25,6 % de 4 000 €. Le virement de la plateforme représente 27,9 % de votre chiffre d'affaires du mois , alors que seuls trois huitièmes des cotisations du mois (384 € sur 1 024 €) sont réglés.
+
+Le risque que pointe Économie Matin est celui-là : piloter sa trésorerie sur le montant reçu et croire que les cotisations sont payées pour tout le chiffre d'affaires, alors que les clients directs ne sont pas prélevés. Les recettes réalisées en direct ou sur une plateforme qui n'a pas encore démarré restent à déclarer et à payer vous-même, selon LégiFiscal.
+
+## Le plafond de TVA ne regarde pas le virement, il regarde le brut
+
+Le chiffre d'affaires précompté compte dans les plafonds : LeFreelance et Économie Matin le disent, et c'est le brut qui compte, pas le net reçu. Pour les prestations de services, la franchise en base de TVA est de 37 500 € et le seuil majoré de 41 250 €, le plafond du régime micro de 83 600 € (LégiSocial, TPE Actu : mêmes montants). À 4 000 € par mois, vous atteignez 37 500 € au bout de 9,4 mois et 41 250 € au bout de 10,3 mois, donc au cours du onzième mois. Au dépassement du seuil majoré, la TVA se facture dès le jour du dépassement, exemple à l'appui chez TPE Actu.
+
+Un indépendant qui ne regarde que ses virements (1 116 € dans l'exemple) croira être à 27,9 % de son rythme réel. Celui qui tient un livre des recettes en brut, comme LeFreelance le recommande, voit le seuil arriver.
+
+## L'attestation France Travail, à vérifier avant envoi
+
+Si vous touchez l'ARE, l'attestation de déclaration de chiffre d'affaires de l'Urssaf, disponible entre le 11 et le 15 du mois, doit regrouper ce que vous déclarez directement et ce que les plateformes ont déclaré. Économie Matin donne un cas : 3 300 € de chiffre d'affaires, dont 3 000 € précomptés, avec le risque que l'attestation n'affiche que 300 €. Il conseille de contrôler que les 3 300 € y figurent. Nous n'avons pas de confirmation de l'Urssaf que ce défaut existe : c'est une vigilance, pas un constat.
+
+## La décision à prendre cette semaine, et la limite de cette analyse
+
+Pour chaque plateforme, trois choses à établir : a-t-elle reçu votre taux, vous verse-t-elle net ou brut, à quelle date démarre-t-elle. Tant que l'une des trois manque, partez du principe que rien n'est retenu. Si vous mélangez plateforme et clients directs, mettez de côté 25,6 % de chaque encaissement direct dès le jour du paiement, et vérifiez sur le détail des déclarations disponible sur autoentrepreneur.urssaf.fr ce que la plateforme a déclaré en votre nom.
+
+Limites : la FAQ de l'Urssaf et le guide Urssaf pour les plateformes n'ont pas pu être lus pendant cette rédaction, donc la base exacte du prélèvement (commission incluse ou non), le sort de la taxe de chambre de métiers et le montant des pénalités restent non confirmés. Prochaine date à surveiller : le 1er juillet 2027, démarrage annoncé par Uber, Malt et Airbnb selon Économie Matin. Information générale, pas un conseil juridique ou fiscal ; données vérifiées le 2 janvier 2027.
+
+## Sources
+
+- Cotisations sociales : prélèvement à la source par les plateformes, quel calendrier ? (https://entreprendre.service-public.gouv.fr/actualites/A18550) — Service-Public.fr Entreprendre, 2026-09
+
+- Micro-entrepreneurs : les plateformes prélèveront les cotisations sociales au 1er janvier 2027 (https://www.legifiscal.fr/actualites-fiscales/4805-micro-entrepreneurs-plateformes-preleveront-cotisations-sociales-1er-janvier-2027.html) — LégiFiscal, 2026-12
+
+- Micro-entrepreneurs, zéro euro à payer à l'Urssaf et une déclaration à valider (https://www.economiematin.fr/micro-entrepreneurs-declaration-urssaf-plateformes-2027) — Économie Matin, 2026-12
+
+- Précompte Urssaf par les plateformes : ce qui change en micro-entreprise (https://lefreelance.fr/articles/precompte-urssaf-plateformes-micro-entrepreneurs/) — LeFreelance, 2026-10
+
+- Cotisations sociales auto-entrepreneurs 2027 : taux et plafonds (https://www.legisocial.fr/reperes-sociaux/cotisations-sociales-auto-entrepreneurs-2027.html) — LégiSocial, 2026-12
+
+- Ce qui change au 1er janvier 2027 pour les TPE, les indépendants et les salariés (https://tpeactu.fr/2026/12/28/ce-qui-change-1er-janvier-2027-tpe-independants-salaries/) — TPE Actu, 2026-12
+
+## Autres questions posées
+
+### Dois-je encore déclarer le chiffre d'affaires que la plateforme a précompté ?
+
+Non pour la part que la plateforme déclare et prélève : LégiFiscal précise que seules les recettes réalisées en direct ou ailleurs restent à déclarer et à payer par l'entrepreneur. Économie Matin recommande de vérifier la déclaration préremplie.
+
+### Le versement libératoire de l'impôt est-il prélevé aussi ?
+
+LégiFiscal indique que la plateforme retient les cotisations, impôts et taxes dus sur chaque somme versée, versement libératoire inclus pour ceux qui l'ont choisi. Le taux exact est communiqué par l'Urssaf à la plateforme.
+
+### Que faire si la plateforme applique un mauvais taux ?
+
+La contestation se fait auprès de l'Urssaf ou de la caisse compétente, pas auprès de la plateforme, selon LégiFiscal.
+
+### Le chiffre d'affaires précompté compte-t-il pour les plafonds ?
+
+Oui. LeFreelance et Économie Matin indiquent qu'il compte dans les plafonds du régime micro et de la franchise de TVA, sur la base du brut.
+
+micro-entrepreneurplateformescotisationsUrssaf2027trésorerie
+
+Citer cet article : Source : « Vos cotisations retenues par la plateforme : que reste-t-il sur le virement ? », Marge Brief, 2 janvier 2027, https://www.margebrief.com/fr/cotisations-retenues-plateforme-micro-entrepreneur-1er-janvier-2027-virement
+
+---
+
+# Solo 401(k) or SEP-IRA in 2027? The math
+
+URL: https://www.margebrief.com/en/solo-401k-vs-sep-ira-2027-limits-self-employed-60k-120k-220k-profit
+Language: en
+Published: 2027-01-02
+Updated: 2027-01-02
+Publisher: Marge Brief
+
+The short version For 2027 the IRS raised the 401(k) deferral to $25,500 and the total cap to $75,000 (Notice 2026-66). A self-employed owner at $60,000 of profit can put in up to $11,152 in a SEP or $36,652 in a solo 401(k), but only $14,870 remains after SE tax and a full solo 401(k), before income tax.
+
+A self-employed person with $60,000 of net profit can put $11,152 into a SEP-IRA for 2027, or $36,652 into a solo 401(k). The extra $25,500 is the employee deferral, and it is the reason the plan you pick matters more than the year's limit increase. The IRS raised the 2027 deferral limit to $25,500 and the defined contribution cap to $75,000 in Notice 2026-66, published November 12, 2026.
+
+## What the IRS changed for 2027, and what it did not
+
+Notice 2026-66 lists the 2027 amounts. The section 415(c) cap on total contributions rises from $72,000 to $75,000. The elective deferral limit goes from $24,500 to $25,500. The extra contribution allowed at age 50 and older goes from $8,000 to $8,500, and from $11,250 to $11,750 for people who turn 60 to 63 in 2027. The compensation limit used to compute contributions moves from $360,000 to $375,000. The SEP compensation threshold stays at $800, and the IRA limit stays at $7,500.
+
+The same week's Social Security news works in the other direction. The Social Security wage base rises from $184,500 to $192,300 in 2027 (SSA announcement of October 14, 2026, as reported by PayrollOrg). At $220,000 of profit, that adds $967 of self-employment tax: $28,770 in 2026 terms, $29,737 in 2027. Below about $208,000 of profit the wage base does not bite, so your self-employment tax is unchanged at 15.3 percent of 92.35 percent of profit.
+
+## The formula sole proprietors have to run on themselves
+
+An employee's 25 percent of pay does not translate directly to a sole proprietor. IRS Publication 560 says you compute your own contribution indirectly by reducing the plan's contribution rate, and your net earnings must already account for the contribution and for half of your self-employment tax. A 25 percent plan rate becomes a 20 percent rate (0.25 divided by 1.25), applied to profit minus half of the self-employment tax. Pub. 560 lists a separate worksheet for this and the contribution goes on Schedule 1, line 16.
+
+To redo it with your own figures: take Schedule C profit, multiply by 0.9235, apply 12.4 percent to the smaller of that amount or $192,300, add 2.9 percent of the full amount, halve the total, subtract it from profit, and multiply by 20 percent. That is the employer part, for a SEP or a solo 401(k). A solo 401(k) adds the employee deferral on top, up to $25,500 and never more than your net earnings, with the combined total capped at $75,000.
+
+## Three profit levels, one plan each
+
+| 2027 net profit | SE tax | SEP-IRA max | Solo 401(k) max | Cash left after SE tax and a full solo 401(k) |
+
+| $60,000 | $8,478 | $11,152 | $36,652 | $14,870 |
+
+| $120,000 | $16,955 | $22,304 | $47,804 | $55,240 |
+
+| $220,000 | $29,737 | $41,026 | $66,526 | $123,737 |
+
+Those are upper bounds, computed from the formulas above with Python, before federal and state income tax, and before any health insurance or business costs that are already in the profit figure. The last column is the part people skip. At $60,000 of profit, a full solo 401(k) leaves $14,870 to pay income tax and live on for the year, which is not a plan for most households. The cap is a ceiling. What counts is the amount left after the tax bill and twelve months of rent.
+
+At $120,000 the gap between the two plans is $25,500 of pre-tax money, exactly the deferral. At $220,000 the SEP route gets you $41,026 and the solo 401(k) $66,526, still below the $75,000 cap. Your profit has to reach about $262,900 before the combined limit binds, because 20 percent of net earnings plus $25,500 only touches $75,000 around that level.
+
+## Which plan, for whom
+
+If your profit is under roughly $100,000 and you can afford to set aside more than a SEP would allow, the solo 401(k) is the one that lets you contribute a sensible share of your income. A SEP caps you near 18.6 percent of profit at these levels. Its advantage is paperwork: Pub. 560 lets you set one up as late as the due date of your return for that year, including extensions.
+
+The solo 401(k) is stricter on timing. Pub. 560 states that employee deferrals must be elected by the end of the tax year and can be made up to the return deadline. The same publication notes that a sole proprietor with no employees can adopt a 401(k) after the end of the tax year, provided it is adopted by the filing deadline without extensions. The two statements do not fully agree for a 2026 deferral, so for 2026 count on the employer contribution and ask the plan provider in writing whether a retroactive deferral is allowed. It is not a solo 401(k) if you have employees other than a spouse.
+
+## What to do before April
+
+For tax year 2026 the limits are the old ones: $24,500 deferral, $72,000 cap. At $120,000 of profit that gives a solo 401(k) maximum of $46,804 and a SEP maximum of $22,304. Funding a SEP for 2026 is possible up to your return's due date, April 15, 2027, or later with an extension. For 2027, open the solo 401(k) early in the year: Pub. 560 says employee deferrals must be elected by the end of the tax year.
+
+Decision rule: compute the employer part with the formula, then subtract SE tax and a realistic income tax estimate from profit before deciding how much to defer. If the leftover cash covers your annual spending with room to spare, choose the solo 401(k) and defer what the cash allows. If it does not, the employer part alone (about 18.6 percent of profit) is the safer amount. Limits of this analysis: it excludes income tax, the Additional Medicare Tax, the qualified business income deduction and state rules. The 20 percent figure follows Pub. 560's reduced-rate method (0.25 divided by 1.25); confirm it on the IRS rate worksheet before you fund a plan. Information, not tax or legal advice; figures checked January 2, 2027.
+
+## Sources
+
+- Notice 2026-66: 2027 Amounts Relating to Retirement Plans and IRAs (https://www.irs.gov/pub/irs-drop/n-26-66.pdf) — Internal Revenue Service, 2026-11
+
+- 401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500 (https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500) — Internal Revenue Service, 2026-11
+
+- Publication 560: Retirement Plans for Small Business (https://www.irs.gov/pub/irs-pdf/p560.pdf) — Internal Revenue Service, 2026-02
+
+- Social Security Wage Base Increases to $192,300 for 2027 (https://www.payroll.org/news-resources/news/news-detail/2026/10/14/social-security-wage-base-increases-to-$192-300-for-2027) — PayrollOrg, 2026-10
+
+## Other questions self-employed owners ask
+
+### Can I open a solo 401(k) and a SEP-IRA for the same business?
+
+The combined employer contributions across plans are limited by the same section 415(c) cap, so the two do not add up. Most owners pick one plan.
+
+### What is the 2027 limit for a self-employed person over 50?
+
+Notice 2026-66 sets the 2027 extra-contribution limit at $8,500 for age 50 and older and $11,750 for people who turn 60, 61, 62 or 63 in 2027, on top of the $25,500 deferral.
+
+### Is the SEP-IRA contribution really 25 percent of income for a sole proprietor?
+
+No. Pub. 560 has sole proprietors reduce the rate, so a 25 percent plan rate works out to 20 percent of net earnings after half of self-employment tax, which is about 18.6 percent of profit at the levels above.
+
+### Does the 2027 Social Security wage base change my retirement limit?
+
+No. It changes self-employment tax, which lowers your net earnings slightly and so the employer contribution, but the plan limits come from Notice 2026-66.
+
+solo 401(k)SEP-IRAself-employed2027Notice 2026-66
+
+Cite this article: Source: “Solo 401(k) or SEP-IRA in 2027? The math”, Marge Brief, January 2, 2027, https://www.margebrief.com/en/solo-401k-vs-sep-ira-2027-limits-self-employed-60k-120k-220k-profit
+
+---
+
 # Outil de visibilité IA : ce que 79 € par mois achètent
 
 URL: https://www.margebrief.com/fr/outil-visibilite-ia-saas-qwairy-79-euros-credits-prompts-cout-3-mois

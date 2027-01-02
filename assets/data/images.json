@@ -1087,5 +1087,25 @@
       "fr": "Une personne consulte un rapport Google Analytics sur un MacBook Pro",
       "en": "A person reviewing an analytics overview report on a MacBook Pro"
     }
+  },
+  "/fr/cotisations-retenues-plateforme-micro-entrepreneur-1er-janvier-2027-virement.html": {
+    "photo": "photo-1768483538267-fce52de424d5",
+    "page": "https://unsplash.com/photos/pPpUCaudT5Q",
+    "author": "Gabriel Weyand",
+    "authorUrl": "https://unsplash.com/@werealproduction",
+    "alt": {
+      "fr": "Une personne travaille sur un ordinateur portable à un bureau",
+      "en": "A person working on a laptop at a desk"
+    }
+  },
+  "/en/solo-401k-vs-sep-ira-2027-limits-self-employed-60k-120k-220k-profit.html": {
+    "photo": "photo-1753955900090-d252808f350d",
+    "page": "https://unsplash.com/photos/bills-and-calculator-sit-on-a-desk-hBhouoXClKw",
+    "author": "Giorgio Tomassetti",
+    "authorUrl": "https://unsplash.com/@gtomassetti",
+    "alt": {
+      "fr": "Factures et calculatrice posées sur un bureau",
+      "en": "Bills and calculator on a desk"
+    }
   }
 }

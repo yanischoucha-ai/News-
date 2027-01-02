@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.margebrief.com/fr</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr"/>
@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/categorie/artisans</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://www.margebrief.com/en/category/artisans</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.margebrief.com/fr/categorie/artisans"/>
@@ -602,6 +602,20 @@
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.margebrief.com/fr/outils/generateur-qr-code-gratuit"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.margebrief.com/en/tools/free-qr-code-generator"/>
     <image:image><image:loc>https://www.margebrief.com/assets/img/og/tool-qr-en.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/fr/cotisations-retenues-plateforme-micro-entrepreneur-1er-janvier-2027-virement</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/cotisations-retenues-plateforme-micro-entrepreneur-1er-janvier-2027-virement.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.margebrief.com/en/solo-401k-vs-sep-ira-2027-limits-self-employed-60k-120k-220k-profit</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.margebrief.com/assets/img/articles/solo-401k-vs-sep-ira-2027-limits-self-employed-60k-120k-220k-profit.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.margebrief.com/fr/outil-visibilite-ia-saas-qwairy-79-euros-credits-prompts-cout-3-mois</loc>

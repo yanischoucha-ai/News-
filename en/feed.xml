@@ -7,6 +7,14 @@
     <description>One article a day for short-term rental hosts, US contractors and SaaS founders. Sourced data, calculations you can redo.</description>
     <language>en-US</language>
     <item>
+      <title>Solo 401(k) or SEP-IRA in 2027? The math</title>
+      <link>https://www.margebrief.com/en/solo-401k-vs-sep-ira-2027-limits-self-employed-60k-120k-220k-profit</link>
+      <guid isPermaLink="true">https://www.margebrief.com/en/solo-401k-vs-sep-ira-2027-limits-self-employed-60k-120k-220k-profit</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 GMT</pubDate>
+      <description>IRS Notice 2026-66 lifts the 2027 deferral to $25,500 and the cap to $75,000. See the SEP vs solo 401(k) math for a self-employed owner at three profit levels.</description>
+      <media:content url="https://www.margebrief.com/assets/img/articles/solo-401k-vs-sep-ira-2027-limits-self-employed-60k-120k-220k-profit.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Search Console's AI Clicks: What a SaaS Can Actually Read</title>
       <link>https://www.margebrief.com/en/search-console-ai-overviews-ai-mode-clicks-dec-1-2026-saas-what-to-measure</link>
       <guid isPermaLink="true">https://www.margebrief.com/en/search-console-ai-overviews-ai-mode-clicks-dec-1-2026-saas-what-to-measure</guid>
@@ -157,14 +165,6 @@
       <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
       <description>Census data put AI use in construction under 10%. A three-number test and Jobber's $99-per-100-conversations price show when an AI add-on pays for a contractor.</description>
       <media:content url="https://www.margebrief.com/assets/img/articles/do-contractors-need-ai-census-construction-under-10-percent-2026.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Will your Airbnb earn 4.1% more in 2027?</title>
-      <link>https://www.margebrief.com/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math</link>
-      <guid isPermaLink="true">https://www.margebrief.com/en/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math</guid>
-      <pubDate>Mon, 14 Dec 2026 06:00:00 GMT</pubDate>
-      <description>AirDNA forecasts U.S. RevPAR +4.1% for 2027, but the same home gains about 2.9%. Worked net math: $72 a month after 3.7% cost inflation.</description>
-      <media:content url="https://www.margebrief.com/assets/img/articles/airdna-2027-outlook-airbnb-income-forecast-one-home-net-math.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
